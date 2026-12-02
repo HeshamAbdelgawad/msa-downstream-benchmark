@@ -1,0 +1,171 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12004.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 sequences with 311 amino-acid sites
+Number of constant sites: 65 (= 20.9003% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 65 (= 20.9003% of all sites)
+Number of parsimony informative sites: 209
+Number of distinct site patterns: 278
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9473
+
+ Category  Relative_rate  Proportion
+  1         0.1263         0.2500
+  2         0.4603         0.2500
+  3         0.9907         0.2500
+  4         2.4226         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7892.6828 (s.e. 250.5791)
+Unconstrained log-likelihood (without tree): -1724.6600
+Number of free parameters (#branches + #model parameters): 28
+Akaike information criterion (AIC) score: 15841.3656
+Corrected Akaike information criterion (AICc) score: 15847.1244
+Bayesian information criterion (BIC) score: 15946.0798
+
+Total tree length (sum of branch lengths): 17.3288
+Sum of internal branch lengths: 2.1527 (12.4225% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1amk_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------1amk_
+|
+|   +-----------------1lyx_A
++---| (60)
+|   |                  +-------------TPIS_BACAA
+|   |               +--| (66)
+|   |               |  +---------------------------TPI1_BRUME
+|   |           +---| (63)
+|   |           |   +-----------------------------TPI2_RHILO
+|   |      +----| (64)
+|   |      |    +---------------------TPIS_CHLCV
+|   |   +--| (31)
+|   |   |  |          +--------------TPIS_BIFLO
+|   |   |  |  +-------| (95)
+|   |   |  |  |       +----------------------------------TPIS_TROW8
+|   |   |  +--| (34)
+|   |   |     |  +-------------------TPIS_FRATU
+|   |   |     +--| (32)
+|   |   |        +------------------------------------------TPI2_LISIN
+|   +---| (51)
+|       |              +-------------------TPIS_MYCGE
+|       |     +--------| (82)
+|       |     |        +----------------------------------TPIS_UREPA
+|       |  +--| (27)
+|       |  |  +-----------------------------------TPIS_WOLSU
+|       +--| (22)
+|          +-------------------TPIS_RHIET
+|
++----------------TPIS_LATCH
+
+Tree in newick format:
+
+(1amk_:0.5003600099,(1lyx_A:0.7396918160,(((((TPIS_BACAA:0.5850172692,TPI1_BRUME:1.1636496649)66:0.1528433029,TPI2_RHILO:1.2479780539)63:0.1642927239,TPIS_CHLCV:0.8977663925)64:0.2267714082,((TPIS_BIFLO:0.6395514739,TPIS_TROW8:1.4469463437)95:0.3521134487,(TPIS_FRATU:0.8350350695,TPI2_LISIN:1.7894285792)32:0.0326427182)34:0.1117406857)31:0.1095631519,(((TPIS_MYCGE:0.8436297289,TPIS_UREPA:1.4393807562)82:0.3723079203,TPIS_WOLSU:1.4957176974)27:0.1384799158,TPIS_RHIET:0.8546442910)22:0.1173897951)51:0.1944071476)60:0.1801178627,TPIS_LATCH:0.6973674302);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7899.005994
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------1amk_
+|
+|   +---------------1lyx_A
++---| (60)
+|   |                 +------------TPIS_BACAA
+|   |              +--| (66)
+|   |              |  +--------------------------TPI1_BRUME
+|   |           +--| (63)
+|   |           |  +----------------------------TPI2_RHILO
+|   |      +----| (64)
+|   |      |    +--------------------TPIS_CHLCV
+|   |   +--| (8)
+|   |   |  |             +-----------------TPIS_MYCGE
+|   |   |  |  +----------| (82)
+|   |   |  |  |          +---------------------------------TPIS_UREPA
+|   |   |  +--| (27)
+|   |   |     +------------------TPIS_RHIET
+|   +---| (51)
+|       |             +-------------TPIS_BIFLO
+|       |     +-------| (95)
+|       |     |       +--------------------------------TPIS_TROW8
+|       |  +--| (18)
+|       |  |  |   +--------------TPIS_FRATU
+|       |  |  +---| (34)
+|       |  |      +---------------------------------TPIS_WOLSU
+|       +--| (21)
+|          +----------------------------------------TPI2_LISIN
+|
++---------------TPIS_LATCH
+
+
+Consensus tree in newick format: 
+
+(1amk_:0.5034155307,(1lyx_A:0.7236634801,(((((TPIS_BACAA:0.5766504807,TPI1_BRUME:1.1926610018)66:0.1490271879,TPI2_RHILO:1.2683268432)63:0.1655963923,TPIS_CHLCV:0.9206810878)64:0.2609646948,((TPIS_MYCGE:0.7940751230,TPIS_UREPA:1.5206746761)82:0.5063107238,TPIS_RHIET:0.8683672391)27:0.1472303723)8:0.0292581639,(((TPIS_BIFLO:0.6402338953,TPIS_TROW8:1.4577432584)95:0.3498362137,(TPIS_FRATU:0.6674525180,TPIS_WOLSU:1.5105792385)34:0.2150485364)18:0.0381016584,TPI2_LISIN:1.8064267671)21:0.1437905225)51:0.2071903457)60:0.2006199165,TPIS_LATCH:0.7040500957);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB12004/BB12004.treefile -m "LG+G4{0.947341}" --length 311
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12004.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12004.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:41:39 2026
+Total CPU time used: 24.488584 seconds (0h:0m:24s)
+Total wall-clock time used: 24.83293891 seconds (0h:0m:24s)
+

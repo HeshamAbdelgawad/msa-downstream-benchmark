@@ -1,0 +1,360 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40049.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 62 sequences with 3569 amino-acid sites
+Number of constant sites: 411 (= 11.5158% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 411 (= 11.5158% of all sites)
+Number of parsimony informative sites: 1925
+Number of distinct site patterns: 3107
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6565
+
+ Category  Relative_rate  Proportion
+  1         0.0649         0.2500
+  2         0.3423         0.2500
+  3         0.9076         0.2500
+  4         2.6852         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -135102.2592 (s.e. 2102.4163)
+Unconstrained log-likelihood (without tree): -28021.9587
+Number of free parameters (#branches + #model parameters): 122
+Akaike information criterion (AIC) score: 270448.5184
+Corrected Akaike information criterion (AICc) score: 270457.2277
+Bayesian information criterion (BIC) score: 271202.4834
+
+Total tree length (sum of branch lengths): 339.0046
+Sum of internal branch lengths: 103.0486 (30.3974% of tree length)
+
+WARNING: 2 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1ad5_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------1ad5_A
+|
+|     +-----------FAK1_CHICK
+|  +--| (79)
+|  |  +-----------------ACK1_HUMAN
++--| (82)
+|  +-------------KROS_HUMAN
+|
+|                 +--------CTR1_ARATH
+|              +--| (90)
+|              |  +------------KYK1_DICDI
+|           +--| (75)
+|           |  +-------------------RIK3_RAT
+|        +--| (61)
+|        |  |                            +------BYR2_SCHPO
+|        |  |                        +---| (99)
+|        |  |                        |   |   +-------BCK1_YEAST
+|        |  |                        |   +---| (100)
+|        |  |                        |       +-----MKH1_SCHPO
+|        |  |                     +--| (98)
+|        |  |                     |  |  +-------------M3K5_HUMAN
+|        |  |                     |  +--| (98)
+|        |  |                     |     +-------------WR19_ARATH
+|        |  |                  +--| (98)
+|        |  |                  |  |  +-----------WIS4_SCHPO
+|        |  |                  |  +--| (100)
+|        |  |                  |     +------------M3K4_HUMAN
+|        |  |               +--| (98)
+|        |  |               |  +------------CC15_YEAST
+|        |  |           +---| (99)
+|        |  |           |   |                 +--1f3m_C
+|        |  |           |   |              +--| (88)
+|        |  |           |   |              |  |  +--PAK1_SCHPO
+|        |  |           |   |              |  +--| (82)
+|        |  |           |   |              |     |  +--ST20_YEAST
+|        |  |           |   |              |     +--| (80)
+|        |  |           |   |              |        |     +--CLA4_CANAL
+|        |  |           |   |              |        |  +--| (87)
+|        |  |           |   |              |        |  |  |  +-----SKM1_YEAST
+|        |  |           |   |              |        |  |  +--| (100)
+|        |  |           |   |              |        |  |     +--CLA4_YEAST
+|        |  |           |   |              |        +--| (100)
+|        |  |           |   |              |           +---SHK2_SCHPO
+|        |  |           |   |         +----| (100)
+|        |  |           |   |         |    |       +--PAK7_HUMAN
+|        |  |           |   |         |    |    +--| (97)
+|        |  |           |   |         |    |    |  +--PAK4_HUMAN
+|        |  |           |   |         |    +----| (100)
+|        |  |           |   |         |         +--PAK6_HUMAN
+|        |  |           |   |      +--| (41)
+|        |  |           |   |      |  +---------SPAK_HUMAN
+|        |  |           |   |   +--| (85)
+|        |  |           |   |   |  |            +--TNIK_HUMAN
+|        |  |           |   |   |  |        +---| (100)
+|        |  |           |   |   |  |        |   +-----MI15_CAEEL
+|        |  |           |   |   |  |     +--| (87)
+|        |  |           |   |   |  |     |  +-------------------NINC_DROME
+|        |  |           |   |   |  |  +--| (89)
+|        |  |           |   |   |  |  |  +------M4K3_HUMAN
+|        |  |           |   |   |  +--| (45)
+|        |  |           |   |   |     +-----------STKA_HUMAN
+|        |  |           |   +---| (99)
+|        |  |           |       |     +---------SPS1_YEAST
+|        |  |           |       |  +--| (62)
+|        |  |           |       |  |  +--ST25_HUMAN
+|        |  |           |       +--| (72)
+|        |  |           |          |  +------NAK1_SCHPO
+|        |  |           |          +--| (100)
+|        |  |           |             +----NRK1_YEAST
+|        |  |        +--| (77)
+|        |  |        |  |             +---------1a06_
+|        |  |        |  |      +------| (100)
+|        |  |        |  |      |      +---------DAK1_HUMAN
+|        |  |        |  |  +---| (95)
+|        |  |        |  |  |   |               +--PLK1_HUMAN
+|        |  |        |  |  |   |            +--| (99)
+|        |  |        |  |  |   |            |  +--POLO_DROME
+|        |  |        |  |  |   |         +--| (100)
+|        |  |        |  |  |   |         |  +--PLK2_CAEEL
+|        |  |        |  |  |   |      +--| (98)
+|        |  |        |  |  |   |      |  |  +--CNK_MOUSE
+|        |  |        |  |  |   |      |  +--| (100)
+|        |  |        |  |  |   |      |     +--SNK_HUMAN
+|        |  |        |  |  |   +------| (100)
+|        |  |        |  |  |          |  +--PLO1_SCHPO
+|        |  |        |  |  |          +--| (100)
+|        |  |        |  |  |             +---CDC5_YEAST
+|        |  |        |  +--| (95)
+|        |  |        |     |  +---------------FUSE_DROME
+|        |  |        |     +--| (27)
+|        |  |        |        +-----------ULK1_HUMAN
+|        |  |  +-----| (100)
+|        |  |  |     |                 +------1mru_A
+|        |  |  |     |              +--| (65)
+|        |  |  |     |              |  +-------PKN1_THETN
+|        |  |  |     |           +--| (25)
+|        |  |  |     |           |  |  +-----------------SPKA_SYNY3
+|        |  |  |     |           |  +--| (38)
+|        |  |  |     |           |     |  +----------PKN1_MYXXA
+|        |  |  |     |           |     +--| (96)
+|        |  |  |     |           |        +------PKN3_MYXXA
+|        |  |  |     |        +--| (28)
+|        |  |  |     |        |  |     +--------------PKNK_MYCTU
+|        |  |  |     |        |  |  +--| (86)
+|        |  |  |     |        |  |  |  |                  +--AFSK_STRCO
+|        |  |  |     |        |  |  |  +------------------| (100)
+|        |  |  |     |        |  |  |                     +--AFSK_STRGR
+|        |  |  |     |        |  +--| (78)
+|        |  |  |     |        |     +-----------PKNA_BIFLO
+|        |  |  |     +--------| (100)
+|        |  |  |              |                +-----PKN1_CHLPN
+|        |  |  |              |  +-------------| (100)
+|        |  |  |              |  |             |  +--PKN1_CHLTR
+|        |  |  |              |  |             +--| (87)
+|        |  |  |              |  |                +--PKN1_CHLMU
+|        |  |  |              +--| (70)
+|        |  |  |                 +----------PKND_MYCTU
+|        |  +--| (65)
+|        |     |            +--MIL_AVIMH
+|        |     +------------| (100)
+|        |                  +--BRAF_CHICK
++--------| (100)
+         +---------M3K9_HUMAN
+
+Tree in newick format:
+
+(1ad5_A:3.7140036788,((FAK1_CHICK:5.8238852459,ACK1_HUMAN:8.8504918375)79:0.7111514760,KROS_HUMAN:7.0513437659)82:1.4543724780,((((CTR1_ARATH:4.4908814847,KYK1_DICDI:6.3460806518)90:1.2238915950,RIK3_RAT:9.9999982620)75:1.1071031590,((((((((BYR2_SCHPO:3.5021107087,(BCK1_YEAST:3.8854966147,MKH1_SCHPO:2.9179995741)100:2.2334093420)99:1.9164341230,(M3K5_HUMAN:6.7071767743,WR19_ARATH:6.8192202449)98:1.1200219990)98:1.7497212320,(WIS4_SCHPO:6.1585814466,M3K4_HUMAN:6.3254890644)100:1.6934651200)98:1.0917818720,CC15_YEAST:6.5398695163)98:0.6221773951,(((((1f3m_C:1.0192040046,(PAK1_SCHPO:1.7789267173,(ST20_YEAST:1.7683866228,((CLA4_CANAL:1.8750865404,(SKM1_YEAST:2.9492502051,CLA4_YEAST:1.1104664716)100:0.9458550163)87:0.4521631455,SHK2_SCHPO:2.1835161654)100:1.4615770720)80:0.4411438857)82:0.5021877383)88:0.7923373469,((PAK7_HUMAN:0.8027139801,PAK4_HUMAN:0.8004952587)97:0.3556474718,PAK6_HUMAN:1.1967122106)100:2.6861109530)100:2.3958449290,SPAK_HUMAN:5.2155596820)41:0.7199351765,((((TNIK_HUMAN:1.8654973309,MI15_CAEEL:3.1730026741)100:1.9714536400,NINC_DROME:9.9999987684)87:0.8883047370,M4K3_HUMAN:3.5987347028)89:1.0500517650,STKA_HUMAN:6.1371318685)45:0.4337241750)85:0.8511780057,((SPS1_YEAST:5.1684586832,ST25_HUMAN:1.3855655360)62:0.5449600029,(NAK1_SCHPO:3.8246943940,NRK1_YEAST:2.8636293941)100:1.5024294960)72:1.0150362760)99:1.9543027460)99:2.0773476880,(((1a06_:4.9727309138,DAK1_HUMAN:4.8699084834)100:3.7559313110,((((PLK1_HUMAN:0.7211633496,POLO_DROME:1.3343986866)99:0.2062662747,PLK2_CAEEL:1.4239754073)100:0.7367811094,(CNK_MOUSE:1.1603169780,SNK_HUMAN:1.0071594253)100:1.1563939490)98:0.5888318754,(PLO1_SCHPO:1.4927034855,CDC5_YEAST:2.2622701777)100:1.2709374580)100:3.7096711390)95:1.9761582960,(FUSE_DROME:8.1350258617,ULK1_HUMAN:5.8282729067)27:0.7116525111)95:1.3639741190)77:1.8480896210,((((1mru_A:3.4850873140,PKN1_THETN:4.0395870076)65:1.1467474190,(SPKA_SYNY3:8.8019865779,(PKN1_MYXXA:5.5297153413,PKN3_MYXXA:3.7797278953)96:1.5495443390)38:0.7763728196)25:0.4763336947,((PKNK_MYCTU:7.5510989005,(AFSK_STRCO:0.3194562278,AFSK_STRGR:0.3810211136)100:9.4540690030)86:1.6152882050,PKNA_BIFLO:5.9863831472)78:1.1791954940)28:0.6703270112,((PKN1_CHLPN:2.9239950814,(PKN1_CHLTR:0.1697493021,PKN1_CHLMU:0.1163439795)87:1.9126231510)100:6.9644180200,PKND_MYCTU:5.4125269761)70:1.4623087060)100:4.6520960450)100:3.0840418630,(MIL_AVIMH:0.9420611700,BRAF_CHICK:0.3601869519)100:6.2703030050)65:1.1427701720)61:0.8806091552,M3K9_HUMAN:5.0994514008)100:4.5217459940);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -135102.617105
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------1ad5_A
+|
+|     +-----------FAK1_CHICK
+|  +--| (79)
+|  |  +-----------------ACK1_HUMAN
++--| (82)
+|  +-------------KROS_HUMAN
+|
+|                 +--------CTR1_ARATH
+|              +--| (90)
+|              |  +------------KYK1_DICDI
+|           +--| (75)
+|           |  +-------------------RIK3_RAT
+|        +--| (61)
+|        |  |                            +------BYR2_SCHPO
+|        |  |                        +---| (99)
+|        |  |                        |   |   +-------BCK1_YEAST
+|        |  |                        |   +---| (100)
+|        |  |                        |       +-----MKH1_SCHPO
+|        |  |                     +--| (98)
+|        |  |                     |  |  +------------M3K5_HUMAN
+|        |  |                     |  +--| (98)
+|        |  |                     |     +-------------WR19_ARATH
+|        |  |                  +--| (98)
+|        |  |                  |  |  +-----------WIS4_SCHPO
+|        |  |                  |  +--| (100)
+|        |  |                  |     +------------M3K4_HUMAN
+|        |  |               +--| (98)
+|        |  |               |  +------------CC15_YEAST
+|        |  |           +---| (99)
+|        |  |           |   |                +--1f3m_C
+|        |  |           |   |             +--| (88)
+|        |  |           |   |             |  |  +--PAK1_SCHPO
+|        |  |           |   |             |  +--| (82)
+|        |  |           |   |             |     |  +--ST20_YEAST
+|        |  |           |   |             |     +--| (80)
+|        |  |           |   |             |        |     +--CLA4_CANAL
+|        |  |           |   |             |        |  +--| (87)
+|        |  |           |   |             |        |  |  |  +-----SKM1_YEAST
+|        |  |           |   |             |        |  |  +--| (100)
+|        |  |           |   |             |        |  |     +--CLA4_YEAST
+|        |  |           |   |             |        +--| (100)
+|        |  |           |   |             |           +---SHK2_SCHPO
+|        |  |           |   |        +----| (100)
+|        |  |           |   |        |    |       +--PAK7_HUMAN
+|        |  |           |   |        |    |    +--| (97)
+|        |  |           |   |        |    |    |  +--PAK4_HUMAN
+|        |  |           |   |        |    +----| (100)
+|        |  |           |   |        |         +--PAK6_HUMAN
+|        |  |           |   |     +--| (57)
+|        |  |           |   |     |  |            +--TNIK_HUMAN
+|        |  |           |   |     |  |        +---| (100)
+|        |  |           |   |     |  |        |   +-----MI15_CAEEL
+|        |  |           |   |     |  |     +--| (87)
+|        |  |           |   |     |  |     |  +-------------------NINC_DROME
+|        |  |           |   |     |  |  +--| (89)
+|        |  |           |   |     |  |  |  +------M4K3_HUMAN
+|        |  |           |   |     |  +--| (45)
+|        |  |           |   |     |     +-----------STKA_HUMAN
+|        |  |           |   |  +--| (85)
+|        |  |           |   |  |  +----------SPAK_HUMAN
+|        |  |           |   +--| (99)
+|        |  |           |      |     +---------SPS1_YEAST
+|        |  |           |      |  +--| (62)
+|        |  |           |      |  |  +--ST25_HUMAN
+|        |  |           |      +--| (72)
+|        |  |           |         |  +------NAK1_SCHPO
+|        |  |           |         +--| (100)
+|        |  |           |            +-----NRK1_YEAST
+|        |  |        +--| (77)
+|        |  |        |  |               +---------1a06_
+|        |  |        |  |        +------| (100)
+|        |  |        |  |        |      +---------DAK1_HUMAN
+|        |  |        |  |     +--| (95)
+|        |  |        |  |     |  |               +--PLK1_HUMAN
+|        |  |        |  |     |  |            +--| (99)
+|        |  |        |  |     |  |            |  +--POLO_DROME
+|        |  |        |  |     |  |         +--| (100)
+|        |  |        |  |     |  |         |  +--PLK2_CAEEL
+|        |  |        |  |     |  |      +--| (98)
+|        |  |        |  |     |  |      |  |  +--CNK_MOUSE
+|        |  |        |  |     |  |      |  +--| (100)
+|        |  |        |  |     |  |      |     +--SNK_HUMAN
+|        |  |        |  |     |  +------| (100)
+|        |  |        |  |     |         |  +--PLO1_SCHPO
+|        |  |        |  |     |         +--| (100)
+|        |  |        |  |     |            +---CDC5_YEAST
+|        |  |        |  |  +--| (54)
+|        |  |        |  |  |  +---------------FUSE_DROME
+|        |  |        |  +--| (95)
+|        |  |        |     +-----------ULK1_HUMAN
+|        |  |  +-----| (100)
+|        |  |  |     |                +------1mru_A
+|        |  |  |     |             +--| (65)
+|        |  |  |     |             |  +-------PKN1_THETN
+|        |  |  |     |          +--| (18)
+|        |  |  |     |          |  |   +----------PKN1_MYXXA
+|        |  |  |     |          |  +---| (96)
+|        |  |  |     |          |      +-------PKN3_MYXXA
+|        |  |  |     |       +--| (40)
+|        |  |  |     |       |  |        +--------------PKNK_MYCTU
+|        |  |  |     |       |  |     +--| (86)
+|        |  |  |     |       |  |     |  |                  +--AFSK_STRCO
+|        |  |  |     |       |  |     |  +------------------| (100)
+|        |  |  |     |       |  |     |                     +--AFSK_STRGR
+|        |  |  |     |       |  |  +--| (78)
+|        |  |  |     |       |  |  |  +-----------PKNA_BIFLO
+|        |  |  |     |       |  +--| (12)
+|        |  |  |     |       |     |                 +-----PKN1_CHLPN
+|        |  |  |     |       |     |   +-------------| (100)
+|        |  |  |     |       |     |   |             |  +--PKN1_CHLTR
+|        |  |  |     |       |     |   |             +--| (87)
+|        |  |  |     |       |     |   |                +--PKN1_CHLMU
+|        |  |  |     |       |     +---| (70)
+|        |  |  |     |       |         +---------PKND_MYCTU
+|        |  |  |     +-------| (100)
+|        |  |  |             +----------------SPKA_SYNY3
+|        |  +--| (65)
+|        |     |            +--MIL_AVIMH
+|        |     +------------| (100)
+|        |                  +--BRAF_CHICK
++--------| (100)
+         +---------M3K9_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1ad5_A:3.8004740683,((FAK1_CHICK:5.8601048061,ACK1_HUMAN:8.7923719055)79:0.7075636982,KROS_HUMAN:7.1281352602)82:1.4196368259,((((CTR1_ARATH:4.4937731331,KYK1_DICDI:6.3428646891)90:1.2060446108,RIK3_RAT:9.9999980496)75:1.1423698357,((((((((BYR2_SCHPO:3.5411286196,(BCK1_YEAST:3.8802210422,MKH1_SCHPO:2.9456510611)100:2.1970692375)99:1.9558754948,(M3K5_HUMAN:6.6886077937,WR19_ARATH:6.8654417571)98:1.0975229069)98:1.7680010217,(WIS4_SCHPO:6.1850382707,M3K4_HUMAN:6.2994905992)100:1.6341785746)98:1.1604943340,CC15_YEAST:6.5115198833)98:0.7668763402,(((((1f3m_C:1.0861543241,(PAK1_SCHPO:1.7847490110,(ST20_YEAST:1.7786044303,((CLA4_CANAL:1.8834345405,(SKM1_YEAST:2.9573860434,CLA4_YEAST:1.1078039528)100:0.9519920427)87:0.4503168166,SHK2_SCHPO:2.1981723451)100:1.4682673063)80:0.4364083767)82:0.4356187742)88:0.7145500294,((PAK7_HUMAN:0.8025347901,PAK4_HUMAN:0.8049367812)97:0.3896481728,PAK6_HUMAN:1.1690453525)100:2.7865210426)100:2.8769191940,((((TNIK_HUMAN:1.8895669152,MI15_CAEEL:3.1759581059)100:2.0260152198,NINC_DROME:9.9999985978)87:0.9231008102,M4K3_HUMAN:3.5485130672)89:1.0457833601,STKA_HUMAN:6.1865726052)45:0.2759992489)57:0.5908896006,SPAK_HUMAN:5.5073443487)85:0.6497727973,((SPS1_YEAST:5.2096064980,ST25_HUMAN:1.3643818250)62:0.5550929869,(NAK1_SCHPO:3.8100020965,NRK1_YEAST:2.8951061432)100:1.4916224898)72:0.9783870586)99:1.8598362605)99:2.1458958383,((((1a06_:5.0185047160,DAK1_HUMAN:4.8504699409)100:3.7109721805,((((PLK1_HUMAN:0.7226944905,POLO_DROME:1.3418851484)99:0.2062694550,PLK2_CAEEL:1.4287367809)100:0.7332286351,(CNK_MOUSE:1.1661871202,SNK_HUMAN:1.0093129019)100:1.1674971367)98:0.5708538352,(PLO1_SCHPO:1.5013519480,CDC5_YEAST:2.2691193810)100:1.2982047111)100:3.7096645412)95:1.8576903423,FUSE_DROME:8.0464970302)54:0.6974947246,ULK1_HUMAN:5.9542758556)95:1.3627567583)77:1.9005717119,((((1mru_A:3.5453948041,PKN1_THETN:4.0228921271)65:1.2491631859,(PKN1_MYXXA:5.5584510365,PKN3_MYXXA:3.8859063305)96:1.9875575011)18:0.3490129077,(((PKNK_MYCTU:7.5035713919,(AFSK_STRCO:0.3103408073,AFSK_STRGR:0.3925594577)100:9.5810503314)86:1.6704921114,PKNA_BIFLO:6.0586739030)78:1.0063380478,((PKN1_CHLPN:2.9573895614,(PKN1_CHLTR:0.1667538600,PKN1_CHLMU:0.1200022131)87:1.8990627378)100:7.1293023298,PKND_MYCTU:5.1931757913)70:2.0028541553)12:0.4280098818)40:1.1327517172,SPKA_SYNY3:8.2552970243)100:4.2574430509)100:2.9830912507,(MIL_AVIMH:0.9367216717,BRAF_CHICK:0.3706522403)100:6.3301239207)65:1.1156697917)61:0.8441342677,M3K9_HUMAN:5.0395788387)100:4.5133880196);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB40049/BB40049.treefile -m "LG+G4{0.656514}" --length 3569
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40049.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40049.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 21:59:52 2026
+Total CPU time used: 2451.661638 seconds (0h:40m:51s)
+Total wall-clock time used: 3360.30263 seconds (0h:56m:0s)
+

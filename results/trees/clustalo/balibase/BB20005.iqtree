@@ -1,0 +1,279 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20005.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 42 sequences with 778 amino-acid sites
+Number of constant sites: 148 (= 19.0231% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 148 (= 19.0231% of all sites)
+Number of parsimony informative sites: 442
+Number of distinct site patterns: 710
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3271
+
+ Category  Relative_rate  Proportion
+  1         0.1973         0.2500
+  2         0.5570         0.2500
+  3         1.0384         0.2500
+  4         2.2073         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -28978.0283 (s.e. 902.9418)
+Unconstrained log-likelihood (without tree): -5065.4042
+Number of free parameters (#branches + #model parameters): 82
+Akaike information criterion (AIC) score: 58120.0566
+Corrected Akaike information criterion (AICc) score: 58139.6422
+Bayesian information criterion (BIC) score: 58501.9082
+
+Total tree length (sum of branch lengths): 49.0952
+Sum of internal branch lengths: 12.8677 (26.2096% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '2gsa_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--2gsa_A
+|
+|                    +--GSA_AQUAE
+|                 +--| (44)
+|                 |  +---GSA_DEIRA
+|              +--| (47)
+|              |  +----GSA_MYCLE
+|           +--| (37)
+|           |  |     +--GSAB_BACSU
+|           |  |  +--| (100)
+|           |  |  |  +--GSAB_LISIN
+|           |  +--| (80)
+|           |     |        +--GSA_METKA
+|           |     |     +--| (96)
+|           |     |     |  |  +--GSA_AERPE
+|           |     |     |  +--| (99)
+|           |     |     |     +--GSA_PYRAE
+|           |     |  +--| (64)
+|           |     |  |  |  +--GSA_METAC
+|           |     |  |  +--| (68)
+|           |     |  |     +----GSA_HALN1
+|           |     +--| (97)
+|           |        +--GSA_METJA
+|        +--| (24)
+|        |  |        +--GSA_BACHD
+|        |  |     +--| (87)
+|        |  |     |  |  +--GSA_BACSU
+|        |  |     |  +--| (92)
+|        |  |     |     +--GSA_STAAM
+|        |  |  +--| (100)
+|        |  |  |  +--GSA1_LISIN
+|        |  +--| (33)
+|        |     |     +--GSA_CLOPE
+|        |     |  +--| (100)
+|        |     |  |  +--GSA_CLOAB
+|        |     +--| (85)
+|        |        |  +--GSA_CAMJE
+|        |        +--| (100)
+|        |           +--GSA_HELPJ
+|     +--| (100)
+|     |  |              +--GSA_ECO57
+|     |  |           +--| (39)
+|     |  |           |  +--GSA_PASMU
+|     |  |        +--| (98)
+|     |  |        |  |  +--GSA_VIBCH
+|     |  |        |  +--| (95)
+|     |  |        |     +--GSA_SHEON
+|     |  |     +--| (44)
+|     |  |     |  |  +--GSA_XANAC
+|     |  |     |  +--| (100)
+|     |  |     |     +--GSA_XYLFA
+|     |  |  +--| (86)
+|     |  |  |  |  +--GSA_PSEAE
+|     |  |  |  +--| (67)
+|     |  |  |     +--GSA_NEIMA
+|     |  +--| (56)
+|     |     |         +---------------1ohv_A
+|     |     |      +--| (31)
+|     |     |      |  |                       +---------1b5o_A
+|     |     |      |  |                +------| (66)
+|     |     |      |  |                |      |       +-------------1b8g_A
+|     |     |      |  |                |      |  +----| (99)
+|     |     |      |  |                |      |  |    +-----------1d2f_A
+|     |     |      |  |                |      +--| (56)
+|     |     |      |  |                |         |   +----------1fg3_A
+|     |     |      |  |                |         +---| (98)
+|     |     |      |  |                |             +----------1lc5_A
+|     |     |      |  |           +----| (93)
+|     |     |      |  |           |    +----------------1jg8_A
+|     |     |      |  +-----------| (100)
+|     |     |      |              +---------------1ax4_A
+|     |     +------| (96)
+|     |            +------------------------1ajs_A
+|  +--| (96)
+|  |  |     +--GSA_SOYBN
+|  |  |  +--| (82)
+|  |  |  |  +--GSA_HORVU
+|  |  +--| (100)
+|  |     +--GSA1_ARATH
++--| (99)
+|  +--GSA_CHLRE
+|
++--GSA_SYNY3
+
+Tree in newick format:
+
+(2gsa_A:0.1227191923,(((((((GSA_AQUAE:0.5196408634,GSA_DEIRA:0.7308601937)44:0.0555243351,GSA_MYCLE:0.8992638894)47:0.1055459053,((GSAB_BACSU:0.1402924803,GSAB_LISIN:0.2609611335)100:0.5907587822,(((GSA_METKA:0.6303343627,(GSA_AERPE:0.6276925992,GSA_PYRAE:0.6081714653)99:0.2248748199)96:0.0815385279,(GSA_METAC:0.5334161417,GSA_HALN1:0.9251376466)68:0.1681029097)64:0.0618022543,GSA_METJA:0.5903947708)97:0.1551896978)80:0.0892807651)37:0.0382772520,(((GSA_BACHD:0.2285555951,(GSA_BACSU:0.1490570223,GSA_STAAM:0.2745736090)92:0.0655601389)87:0.0684012791,GSA1_LISIN:0.3097655136)100:0.2044036037,((GSA_CLOPE:0.3336868313,GSA_CLOAB:0.3216040842)100:0.4040332695,(GSA_CAMJE:0.3850626489,GSA_HELPJ:0.4713007545)100:0.3469942253)85:0.1262574204)33:0.0579853645)24:0.0530820372,(((((GSA_ECO57:0.2146022080,GSA_PASMU:0.2417787228)39:0.0338717019,(GSA_VIBCH:0.2079593984,GSA_SHEON:0.2566902937)95:0.0668713332)98:0.0978190970,(GSA_XANAC:0.1390440513,GSA_XYLFA:0.1457939056)100:0.3706308913)44:0.0435138901,(GSA_PSEAE:0.2964646620,GSA_NEIMA:0.5633870624)67:0.0882218468)86:0.0946924018,((1ohv_A:2.8649693566,(((1b5o_A:1.7911344320,((1b8g_A:2.5519425655,1d2f_A:2.2786804850)99:0.9391271679,(1fg3_A:1.9877057388,1lc5_A:2.0143779517)98:0.8284324161)56:0.4884587805)66:1.2775967850,1jg8_A:3.1963879338)93:1.0411636950,1ax4_A:2.9627804915)100:2.2737645680)31:0.2334411945,1ajs_A:4.4936606257)96:1.2904494530)56:0.1128467032)100:0.3437592192,((GSA_SOYBN:0.1506367956,GSA_HORVU:0.1635620952)82:0.0556200975,GSA1_ARATH:0.1428044454)100:0.1654061570)96:0.0803207561,GSA_CHLRE:0.3329087650)99:0.0440713217,GSA_SYNY3:0.1677911422);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -28978.218616
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--2gsa_A
+|
+|                    +--GSA_AQUAE
+|                 +--| (44)
+|                 |  +---GSA_DEIRA
+|              +--| (47)
+|              |  +----GSA_MYCLE
+|           +--| (37)
+|           |  |     +--GSAB_BACSU
+|           |  |  +--| (100)
+|           |  |  |  +--GSAB_LISIN
+|           |  +--| (80)
+|           |     |        +--GSA_METKA
+|           |     |     +--| (96)
+|           |     |     |  |  +--GSA_AERPE
+|           |     |     |  +--| (99)
+|           |     |     |     +--GSA_PYRAE
+|           |     |  +--| (64)
+|           |     |  |  |  +--GSA_METAC
+|           |     |  |  +--| (68)
+|           |     |  |     +----GSA_HALN1
+|           |     +--| (97)
+|           |        +--GSA_METJA
+|        +--| (24)
+|        |  |        +--GSA_BACHD
+|        |  |     +--| (87)
+|        |  |     |  |  +--GSA_BACSU
+|        |  |     |  +--| (92)
+|        |  |     |     +--GSA_STAAM
+|        |  |  +--| (100)
+|        |  |  |  +--GSA1_LISIN
+|        |  +--| (33)
+|        |     |     +--GSA_CLOPE
+|        |     |  +--| (100)
+|        |     |  |  +--GSA_CLOAB
+|        |     +--| (85)
+|        |        |  +--GSA_CAMJE
+|        |        +--| (100)
+|        |           +--GSA_HELPJ
+|     +--| (100)
+|     |  |              +--GSA_ECO57
+|     |  |           +--| (39)
+|     |  |           |  +--GSA_PASMU
+|     |  |        +--| (98)
+|     |  |        |  |  +--GSA_VIBCH
+|     |  |        |  +--| (95)
+|     |  |        |     +--GSA_SHEON
+|     |  |     +--| (44)
+|     |  |     |  |  +--GSA_XANAC
+|     |  |     |  +--| (100)
+|     |  |     |     +--GSA_XYLFA
+|     |  |  +--| (86)
+|     |  |  |  |  +--GSA_PSEAE
+|     |  |  |  +--| (67)
+|     |  |  |     +--GSA_NEIMA
+|     |  +--| (56)
+|     |     |      +----------------1ohv_A
+|     |     +------| (96)
+|     |            |                          +---------1b5o_A
+|     |            |                   +------| (66)
+|     |            |                   |      |       +-------------1b8g_A
+|     |            |                   |      |  +----| (99)
+|     |            |                   |      |  |    +-----------1d2f_A
+|     |            |                   |      +--| (56)
+|     |            |                   |         |   +----------1fg3_A
+|     |            |                   |         +---| (98)
+|     |            |                   |             +----------1lc5_A
+|     |            |              +----| (93)
+|     |            |              |    +-----------------1jg8_A
+|     |            |  +-----------| (100)
+|     |            |  |           +----------------1ax4_A
+|     |            +--| (40)
+|     |               +-----------------------1ajs_A
+|  +--| (96)
+|  |  |     +--GSA_SOYBN
+|  |  |  +--| (82)
+|  |  |  |  +--GSA_HORVU
+|  |  +--| (100)
+|  |     +--GSA1_ARATH
++--| (99)
+|  +--GSA_CHLRE
+|
++--GSA_SYNY3
+
+
+Consensus tree in newick format: 
+
+(2gsa_A:0.1225380605,(((((((GSA_AQUAE:0.5185420323,GSA_DEIRA:0.7296171814)44:0.0554174070,GSA_MYCLE:0.8975318693)47:0.1055060564,((GSAB_BACSU:0.1401903211,GSAB_LISIN:0.2605697751)100:0.5898135401,(((GSA_METKA:0.6294674076,(GSA_AERPE:0.6268210723,GSA_PYRAE:0.6070859146)99:0.2246713067)96:0.0814357088,(GSA_METAC:0.5324023904,GSA_HALN1:0.9237517793)68:0.1680048737)64:0.0619026455,GSA_METJA:0.5895088208)97:0.1550482754)80:0.0891760795)37:0.0382545580,(((GSA_BACHD:0.2282442179,(GSA_BACSU:0.1488426779,GSA_STAAM:0.2741745489)92:0.0654630229)87:0.0683142311,GSA1_LISIN:0.3092730837)100:0.2039861626,((GSA_CLOPE:0.3331156340,GSA_CLOAB:0.3211356401)100:0.4033692866,(GSA_CAMJE:0.3844387072,GSA_HELPJ:0.4704283727)100:0.3463875983)85:0.1260803970)33:0.0579116262)24:0.0530015365,(((((GSA_ECO57:0.2142402170,GSA_PASMU:0.2414101614)39:0.0337593126,(GSA_VIBCH:0.2076170333,GSA_SHEON:0.2563425476)95:0.0668621351)98:0.0976803184,(GSA_XANAC:0.1388172194,GSA_XYLFA:0.1456024376)100:0.3699710288)44:0.0435136428,(GSA_PSEAE:0.2959377015,GSA_NEIMA:0.5622125837)67:0.0880499897)86:0.0994176494,(1ohv_A:2.9987129554,((((1b5o_A:1.8154409761,((1b8g_A:2.5457601927,1d2f_A:2.2740794045)99:0.9394206065,(1fg3_A:1.9903795149,1lc5_A:2.0065695516)98:0.8185537398)56:0.4700322777)66:1.2464312566,1jg8_A:3.2323882800)93:0.9857762255,1ax4_A:3.0091239640)100:2.1528580799,1ajs_A:4.3067487387)40:0.2716629257)96:1.3255598212)56:0.1081187354)100:0.3432467196,((GSA_SOYBN:0.1504412775,GSA_HORVU:0.1633357285)82:0.0555407335,GSA1_ARATH:0.1426351340)100:0.1651940128)96:0.0801896207,GSA_CHLRE:0.3324272855)99:0.0440170281,GSA_SYNY3:0.1675471411);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB20005/BB20005.treefile -m "LG+G4{1.32709}" --length 778
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20005.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20005.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:49:34 2026
+Total CPU time used: 346.781591 seconds (0h:5m:46s)
+Total wall-clock time used: 347.8244059 seconds (0h:5m:47s)
+

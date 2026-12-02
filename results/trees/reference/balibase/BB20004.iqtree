@@ -1,0 +1,331 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20004.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 55 sequences with 903 amino-acid sites
+Number of constant sites: 124 (= 13.732% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 124 (= 13.732% of all sites)
+Number of parsimony informative sites: 633
+Number of distinct site patterns: 836
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9699
+
+ Category  Relative_rate  Proportion
+  1         0.1309         0.2500
+  2         0.4675         0.2500
+  3         0.9948         0.2500
+  4         2.4068         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -53832.4293 (s.e. 1337.6402)
+Unconstrained log-likelihood (without tree): -6008.4142
+Number of free parameters (#branches + #model parameters): 108
+Akaike information criterion (AIC) score: 107880.8586
+Corrected Akaike information criterion (AICc) score: 107910.5110
+Bayesian information criterion (BIC) score: 108399.8766
+
+Total tree length (sum of branch lengths): 41.5670
+Sum of internal branch lengths: 10.7736 (25.9187% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1evk_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1evk_A
+|
+|                                   +------------------------------------------------1nj8_A
+|                                +--| (82)
+|                                |  |        +--SYT_SULTO
+|                                |  |  +-----| (100)
+|                                |  |  |     +--SYT_SULSO
+|                                |  +--| (62)
+|                                |     +-----SYT_HALN1
+|                             +--| (53)
+|                             |  |                 +--SYT_THETH
+|                             |  |              +--| (100)
+|                             |  |              |  +--SYT_DEIRA
+|                             |  |           +--| (98)
+|                             |  |           |  +----SYT_CHLTE
+|                             |  |        +--| (99)
+|                             |  |        |  +----SYT_SYNY3
+|                             |  |     +--| (80)
+|                             |  |     |  |                 +--SYT1_BACSU
+|                             |  |     |  |              +--| (100)
+|                             |  |     |  |              |  +--SYT_BACHD
+|                             |  |     |  |           +--| (66)
+|                             |  |     |  |           |  +--SYT_LISIN
+|                             |  |     |  |        +--| (97)
+|                             |  |     |  |        |  +--SYT_STAAM
+|                             |  |     |  |     +--| (98)
+|                             |  |     |  |     |  |  +--SYT_STRP3
+|                             |  |     |  |     |  +--| (100)
+|                             |  |     |  |     |     |  +--SYT_LACPL
+|                             |  |     |  |     |     +--| (86)
+|                             |  |     |  |     |        +--SYT_LACLA
+|                             |  |     |  |  +--| (98)
+|                             |  |     |  |  |  |     +---SYT_UREPA
+|                             |  |     |  |  |  |  +--| (99)
+|                             |  |     |  |  |  |  |  |       +--SYT_MYCPN
+|                             |  |     |  |  |  |  |  +-------| (100)
+|                             |  |     |  |  |  |  |          +--SYT_MYCGE
+|                             |  |     |  |  |  +--| (100)
+|                             |  |     |  |  |     +-----SYT_MYCPU
+|                             |  |     |  +--| (95)
+|                             |  |     |     +----SYT_CLOPE
+|                             |  |  +--| (68)
+|                             |  |  |  +----------------------SYT1_AERPE
+|                             |  +--| (65)
+|                             |     |     +---SYT_AQUAE
+|                             |     |  +--| (83)
+|                             |     |  |  +---SYT_BORBU
+|                             |     +--| (88)
+|                             |        |    +--SYT_STRCO
+|                             |        +----| (100)
+|                             |             +--SYT_MYCLE
+|                          +--| (62)
+|                          |  |           +--SYT_THETN
+|                          |  |        +--| (100)
+|                          |  |        |  +--SYT_CLOAB
+|                          |  |     +--| (84)
+|                          |  |     |  |       +--SYT_CHLMU
+|                          |  |     |  |  +----| (100)
+|                          |  |     |  |  |    |  +--SYT_CHLCV
+|                          |  |     |  |  |    +--| (99)
+|                          |  |     |  |  |       +--SYT_CHLPN
+|                          |  |     |  +--| (83)
+|                          |  |     |     +--SYT_FUSNN
+|                          |  |  +--| (64)
+|                          |  |  |  |  +---SYT_THEMA
+|                          |  |  |  +--| (69)
+|                          |  |  |     +--SYT2_BACSU
+|                          |  +--| (40)
+|                          |     +-------SYT_HELPJ
+|                       +--| (100)
+|                       |  |           +--SYTC_YEAST
+|                       |  |        +--| (100)
+|                       |  |        |  +--SYTC_SCHPO
+|                       |  |     +--| (59)
+|                       |  |     |  |  +--SYT_HUMAN
+|                       |  |     |  +--| (100)
+|                       |  |     |     +--SYT_CAEEL
+|                       |  +-----| (100)
+|                       |        +--SYT_ARATH
+|                    +--| (99)
+|                    |  +-----SYT_TREPA
+|                 +--| (100)
+|                 |  |  +--SYT_RICCN
+|                 |  +--| (100)
+|                 |     |  +--SYT_CAUCR
+|                 |     +--| (100)
+|                 |        |  +--SYT_BRUME
+|                 |        +--| (100)
+|                 |           +--SYT_AGRT5
+|              +--| (100)
+|              |  +--SYT_RALSO
+|           +--| (100)
+|           |  +--SYT_NEIMA
+|        +--| (94)
+|        |  +--SYT_XANAC
+|     +--| (100)
+|     |  +--SYT_PSEAE
+|  +--| (79)
+|  |  +--SYT_VIBCH
++--| (88)
+|  +--SYT_HAEIN
+|
+|        +--SYT_BUCAI
+|     +--| (100)
+|     |  +--SYT_BUCAP
+|  +--| (100)
+|  |  +---SYT_BUCBP
++--| (100)
+   +---SYT_WIGBR
+
+Tree in newick format:
+
+(1evk_A:0.1634299741,((((((((((((1nj8_A:6.9457085312,((SYT_SULTO:0.2514325882,SYT_SULSO:0.3550605277)100:0.8764956588,SYT_HALN1:0.9105703753)62:0.1804366419)82:0.1263062723,((((((SYT_THETH:0.4545315031,SYT_DEIRA:0.3716726281)100:0.1986016018,SYT_CHLTE:0.6994260379)98:0.1122097684,SYT_SYNY3:0.7671557510)99:0.1370522956,((((((SYT1_BACSU:0.1278544566,SYT_BACHD:0.1625886677)100:0.0667319905,SYT_LISIN:0.1503466060)66:0.0581534416,SYT_STAAM:0.2697515540)97:0.0660356153,(SYT_STRP3:0.1888363198,(SYT_LACPL:0.4851014353,SYT_LACLA:0.2599981692)86:0.0807307262)100:0.2123634461)98:0.0864334015,((SYT_UREPA:0.5998876147,(SYT_MYCPN:0.2523786567,SYT_MYCGE:0.2875047810)100:1.1563921700)99:0.2813658377,SYT_MYCPU:0.9079198158)100:0.3957872664)98:0.1709967494,SYT_CLOPE:0.7473642975)95:0.1371402749)80:0.0218542887,SYT1_AERPE:3.2480566051)68:0.0344209390,((SYT_AQUAE:0.5835773164,SYT_BORBU:0.6890283353)83:0.1475031947,(SYT_STRCO:0.2862465858,SYT_MYCLE:0.4526263895)100:0.7525498538)88:0.2095336731)65:0.0380730263)53:0.0502720907,((((SYT_THETN:0.1787695728,SYT_CLOAB:0.3370233107)100:0.0965755970,((SYT_CHLMU:0.0981413720,(SYT_CHLCV:0.1000761945,SYT_CHLPN:0.1633442438)99:0.0793302081)100:0.8114289611,SYT_FUSNN:0.5096994347)83:0.1131180115)84:0.0998114617,(SYT_THEMA:0.6582852314,SYT2_BACSU:0.4874829257)69:0.0787839190)64:0.0518106263,SYT_HELPJ:1.1608808601)40:0.0688072407)62:0.0833180912,(((SYTC_YEAST:0.3255641362,SYTC_SCHPO:0.2995674373)100:0.3741385412,(SYT_HUMAN:0.3787619097,SYT_CAEEL:0.3387095022)100:0.1423918476)59:0.0787129212,SYT_ARATH:0.4635404526)100:0.8525932252)100:0.1657840532,SYT_TREPA:0.8393382102)99:0.1230247457,(SYT_RICCN:0.3800760271,(SYT_CAUCR:0.4036922477,(SYT_BRUME:0.1992593954,SYT_AGRT5:0.1174541463)100:0.2727040694)100:0.1273385967)100:0.1374516626)100:0.1126716923,SYT_RALSO:0.2359500761)100:0.1411585972,SYT_NEIMA:0.1958150335)100:0.0845365316,SYT_XANAC:0.3083846657)94:0.0887348352,SYT_PSEAE:0.1712084607)100:0.2999629322,SYT_VIBCH:0.1670897463)79:0.0484784766,SYT_HAEIN:0.1313879767)88:0.0951763155,(((SYT_BUCAI:0.1493878131,SYT_BUCAP:0.1626241604)100:0.1890885616,SYT_BUCBP:0.6430635973)100:0.1353166507,SYT_WIGBR:0.5707051262)100:0.2239490440);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -53832.414045
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1evk_A
+|
+|                                   +------------------------------------------------1nj8_A
+|                                +--| (82)
+|                                |  |        +--SYT_SULTO
+|                                |  |  +-----| (100)
+|                                |  |  |     +--SYT_SULSO
+|                                |  +--| (62)
+|                                |     +-----SYT_HALN1
+|                             +--| (53)
+|                             |  |                 +--SYT_THETH
+|                             |  |              +--| (100)
+|                             |  |              |  +--SYT_DEIRA
+|                             |  |           +--| (98)
+|                             |  |           |  +---SYT_CHLTE
+|                             |  |        +--| (99)
+|                             |  |        |  +----SYT_SYNY3
+|                             |  |     +--| (80)
+|                             |  |     |  |                 +--SYT1_BACSU
+|                             |  |     |  |              +--| (100)
+|                             |  |     |  |              |  +--SYT_BACHD
+|                             |  |     |  |           +--| (66)
+|                             |  |     |  |           |  +--SYT_LISIN
+|                             |  |     |  |        +--| (97)
+|                             |  |     |  |        |  +--SYT_STAAM
+|                             |  |     |  |     +--| (98)
+|                             |  |     |  |     |  |  +--SYT_STRP3
+|                             |  |     |  |     |  +--| (100)
+|                             |  |     |  |     |     |  +--SYT_LACPL
+|                             |  |     |  |     |     +--| (86)
+|                             |  |     |  |     |        +--SYT_LACLA
+|                             |  |     |  |  +--| (98)
+|                             |  |     |  |  |  |     +---SYT_UREPA
+|                             |  |     |  |  |  |  +--| (99)
+|                             |  |     |  |  |  |  |  |       +--SYT_MYCPN
+|                             |  |     |  |  |  |  |  +-------| (100)
+|                             |  |     |  |  |  |  |          +--SYT_MYCGE
+|                             |  |     |  |  |  +--| (100)
+|                             |  |     |  |  |     +-----SYT_MYCPU
+|                             |  |     |  +--| (95)
+|                             |  |     |     +----SYT_CLOPE
+|                             |  |  +--| (68)
+|                             |  |  |  +----------------------SYT1_AERPE
+|                             |  +--| (65)
+|                             |     |     +---SYT_AQUAE
+|                             |     |  +--| (83)
+|                             |     |  |  +---SYT_BORBU
+|                             |     +--| (88)
+|                             |        |    +--SYT_STRCO
+|                             |        +----| (100)
+|                             |             +--SYT_MYCLE
+|                          +--| (62)
+|                          |  |           +--SYT_THETN
+|                          |  |        +--| (100)
+|                          |  |        |  +--SYT_CLOAB
+|                          |  |     +--| (84)
+|                          |  |     |  |       +--SYT_CHLMU
+|                          |  |     |  |  +----| (100)
+|                          |  |     |  |  |    |  +--SYT_CHLCV
+|                          |  |     |  |  |    +--| (99)
+|                          |  |     |  |  |       +--SYT_CHLPN
+|                          |  |     |  +--| (83)
+|                          |  |     |     +--SYT_FUSNN
+|                          |  |  +--| (64)
+|                          |  |  |  |  +---SYT_THEMA
+|                          |  |  |  +--| (69)
+|                          |  |  |     +--SYT2_BACSU
+|                          |  +--| (40)
+|                          |     +-------SYT_HELPJ
+|                       +--| (100)
+|                       |  |           +--SYTC_YEAST
+|                       |  |        +--| (100)
+|                       |  |        |  +--SYTC_SCHPO
+|                       |  |     +--| (59)
+|                       |  |     |  |  +--SYT_HUMAN
+|                       |  |     |  +--| (100)
+|                       |  |     |     +--SYT_CAEEL
+|                       |  +-----| (100)
+|                       |        +--SYT_ARATH
+|                    +--| (99)
+|                    |  +----SYT_TREPA
+|                 +--| (100)
+|                 |  |  +--SYT_RICCN
+|                 |  +--| (100)
+|                 |     |  +--SYT_CAUCR
+|                 |     +--| (100)
+|                 |        |  +--SYT_BRUME
+|                 |        +--| (100)
+|                 |           +--SYT_AGRT5
+|              +--| (100)
+|              |  +--SYT_RALSO
+|           +--| (100)
+|           |  +--SYT_NEIMA
+|        +--| (94)
+|        |  +--SYT_XANAC
+|     +--| (100)
+|     |  +--SYT_PSEAE
+|  +--| (79)
+|  |  +--SYT_VIBCH
++--| (88)
+|  +--SYT_HAEIN
+|
+|        +--SYT_BUCAI
+|     +--| (100)
+|     |  +--SYT_BUCAP
+|  +--| (100)
+|  |  +---SYT_BUCBP
++--| (100)
+   +---SYT_WIGBR
+
+
+Consensus tree in newick format: 
+
+(1evk_A:0.1633411435,((((((((((((1nj8_A:6.9642444187,((SYT_SULTO:0.2515973876,SYT_SULSO:0.3546119807)100:0.8760215428,SYT_HALN1:0.9095616238)62:0.1456043839)82:0.1627154030,((((((SYT_THETH:0.4542474587,SYT_DEIRA:0.3714594195)100:0.1984735215,SYT_CHLTE:0.6989767153)98:0.1121660266,SYT_SYNY3:0.7665967283)99:0.1370390517,((((((SYT1_BACSU:0.1277802262,SYT_BACHD:0.1624718487)100:0.0666911642,SYT_LISIN:0.1502410340)66:0.0581262588,SYT_STAAM:0.2695603868)97:0.0659939853,(SYT_STRP3:0.1887043252,(SYT_LACPL:0.4847864477,SYT_LACLA:0.2598160725)86:0.0806929586)100:0.2122316204)98:0.0863903062,((SYT_UREPA:0.5995437544,(SYT_MYCPN:0.2524169632,SYT_MYCGE:0.2871791633)100:1.1557211928)99:0.2812565708,SYT_MYCPU:0.9074160268)100:0.3955367757)98:0.1708103014,SYT_CLOPE:0.7469243224)95:0.1370864018)80:0.0218532173,SYT1_AERPE:3.2465511039)68:0.0344262290,((SYT_AQUAE:0.5832019003,SYT_BORBU:0.6886208021)83:0.1474117494,(SYT_STRCO:0.2861822976,SYT_MYCLE:0.4522981391)100:0.7521732413)88:0.2094725893)65:0.0380947436)53:0.0500817200,((((SYT_THETN:0.1786674934,SYT_CLOAB:0.3368444866)100:0.0965427030,((SYT_CHLMU:0.0981660603,(SYT_CHLCV:0.1000294215,SYT_CHLPN:0.1632552498)99:0.0792394533)100:0.8109872478,SYT_FUSNN:0.5094761710)83:0.1130241425)84:0.0997188741,(SYT_THEMA:0.6578940376,SYT2_BACSU:0.4871761044)69:0.0788396851)64:0.0518069214,SYT_HELPJ:1.1603028280)40:0.0687877700)62:0.0832813791,(((SYTC_YEAST:0.3254201233,SYTC_SCHPO:0.2994446206)100:0.3739660159,(SYT_HUMAN:0.3785785646,SYT_CAEEL:0.3385855649)100:0.1423568985)59:0.0786102325,SYT_ARATH:0.4634053764)100:0.8521464012)100:0.1656953908,SYT_TREPA:0.8389221813)99:0.1229496577,(SYT_RICCN:0.3799038383,(SYT_CAUCR:0.4034929199,(SYT_BRUME:0.1991992180,SYT_AGRT5:0.1173854170)100:0.2725920065)100:0.1272781038)100:0.1374367912)100:0.1126030259,SYT_RALSO:0.2358519328)100:0.1410919470,SYT_NEIMA:0.1957287415)100:0.0845157860,SYT_XANAC:0.3082281924)94:0.0886937584,SYT_PSEAE:0.1711368497)100:0.2998207120,SYT_VIBCH:0.1670219834)79:0.0484614826,SYT_HAEIN:0.1313309619)88:0.0951676699,(((SYT_BUCAI:0.1493419374,SYT_BUCAP:0.1625478085)100:0.1890028761,SYT_BUCBP:0.6427971494)100:0.1352665655,SYT_WIGBR:0.5704415195)100:0.2238590533);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB20004/BB20004.treefile -m "LG+G4{0.969895}" --length 903
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20004.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20004.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:33:55 2026
+Total CPU time used: 658.216268 seconds (0h:10m:58s)
+Total wall-clock time used: 1231.19011 seconds (0h:20m:31s)
+

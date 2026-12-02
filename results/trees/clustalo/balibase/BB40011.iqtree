@@ -1,0 +1,267 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40011.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 39 sequences with 2643 amino-acid sites
+Number of constant sites: 478 (= 18.0855% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 478 (= 18.0855% of all sites)
+Number of parsimony informative sites: 905
+Number of distinct site patterns: 2238
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.1153
+
+ Category  Relative_rate  Proportion
+  1         0.3067         0.2500
+  2         0.6667         0.2500
+  3         1.0726         0.2500
+  4         1.9540         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43114.2480 (s.e. 804.7865)
+Unconstrained log-likelihood (without tree): -20022.5437
+Number of free parameters (#branches + #model parameters): 76
+Akaike information criterion (AIC) score: 86380.4961
+Corrected Akaike information criterion (AICc) score: 86385.0573
+Bayesian information criterion (BIC) score: 86827.3510
+
+Total tree length (sum of branch lengths): 49.9104
+Sum of internal branch lengths: 20.2175 (40.5076% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '2pna_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------2pna_
+|
+|                           +-------------1a81_A
+|                        +--| (59)
+|                        |  |       +----------1d4t_A
+|                        |  +-------| (98)
+|                        |          +-----------1i3z_A
+|                     +--| (42)
+|                     |  |          +--1ab2_
+|                     |  |       +--| (99)
+|                     |  |       |  +--ABL_DROME
+|                     |  |  +----| (98)
+|                     |  |  |    +---------ABL1_CAEEL
+|                     |  +--| (58)
+|                     |     |             +----BMX_HUMAN
+|                     |     |          +--| (99)
+|                     |     |          |  +-----1lui_A
+|                     |     |       +--| (99)
+|                     |     |       |  +------BTKL_DROME
+|                     |     |    +--| (91)
+|                     |     |    |  +----------------------LCP2_HUMAN
+|                     |     +----| (95)
+|                     |          |           +----FER_HUMAN
+|                     |          +-----------| (100)
+|                     |                      |  +--FPS_AVISP
+|                     |                      +--| (87)
+|                     |                         +--FES_FELCA
+|               +-----| (78)
+|               |     +--------------HT16_HYDAT
+|          +----| (94)
+|          |    |                              +--LNK_RAT
+|          |    |              +---------------| (100)
+|          |    |              |               +--LNK_MOUSE
+|          |    |           +--| (64)
+|          |    |           |  |         +---SCK_HUMAN
+|          |    |           |  +---------| (100)
+|          |    |           |            +--1mil_
+|          |    |        +--| (74)
+|          |    |        |  |   +-------------------CRKL_HUMAN
+|          |    |        |  +---| (85)
+|          |    |        |      +------------------------SH2A_MOUSE
+|          |    |     +--| (77)
+|          |    |     |  +--------------1jwo_A
+|          |    |  +--| (83)
+|          |    |  |  |           +--GRBA_HUMAN
+|          |    |  |  +-----------| (100)
+|          |    |  |              +--1mw4_A
+|          |    +--| (70)
+|          |       |            +------SLA2_MOUSE
+|          |       +------------| (100)
+|          |                    +-------SLA1_HUMAN
+|    +-----| (96)
+|    |     |              +----1bm2_A
+|    |     |        +-----| (100)
+|    |     |        |     +---SEM5_CAEEL
+|    |     |     +--| (93)
+|    |     |     |  +----------NCK2_HUMAN
+|    |     |  +--| (90)
+|    |     |  |  |           +--1aya_A
+|    |     |  |  +-----------| (100)
+|    |     |  |              |  +--CSW_DROME
+|    |     |  |              +--| (78)
+|    |     |  |                 +--CSW_DROVI
+|    |     +--| (93)
+|    |        |               +----PIG2_HUMAN
+|    |        +---------------| (100)
+|    |                        +--2pld_A
++----| (99)
+|    +---------------VAV3_HUMAN
+|
+|        +------SOC4_HUMAN
+|    +---| (86)
+|    |   |         +------CISH_HUMAN
+|    |   +---------| (100)
+|    |             +------SOC2_HUMAN
++----| (99)
+     +-----------SOC6_HUMAN
+
+Tree in newick format:
+
+(2pna_:0.9616518352,((((((1a81_A:1.3462619304,(1d4t_A:1.0670457113,1i3z_A:1.1451254446)98:0.8020612753)59:0.2380636950,(((1ab2_:0.1452185886,ABL_DROME:0.3714563116)99:0.2937372920,ABL1_CAEEL:1.0126680573)98:0.4717462099,((((BMX_HUMAN:0.5281578526,1lui_A:0.6153490712)99:0.3197285501,BTKL_DROME:0.6576415278)99:0.3345537554,LCP2_HUMAN:2.2120922120)91:0.2726872749,(FER_HUMAN:0.5136463539,(FPS_AVISP:0.3455357084,FES_FELCA:0.2406173066)87:0.2343764216)100:1.1787180500)95:0.5416822947)58:0.2261837869)42:0.0914992730,HT16_HYDAT:1.4599208612)78:0.6198402866,((((((LNK_RAT:0.2601794854,LNK_MOUSE:0.2085032112)100:1.5372886150,(SCK_HUMAN:0.4534853113,1mil_:0.2460119942)100:0.9590627234)64:0.2897964494,(CRKL_HUMAN:1.9047199077,SH2A_MOUSE:2.4097542211)85:0.3893875300)74:0.3077249289,1jwo_A:1.4169047102)77:0.2660864121,(GRBA_HUMAN:0.3296993602,1mw4_A:0.2536099429)100:1.1663244640)83:0.3540580978,(SLA2_MOUSE:0.6728728520,SLA1_HUMAN:0.7685502933)100:1.2751720850)70:0.1473409569)94:0.5410164609,((((1bm2_A:0.4970693612,SEM5_CAEEL:0.4080860728)100:0.6489316203,NCK2_HUMAN:1.1053600764)93:0.3032955362,(1aya_A:0.1000941158,(CSW_DROME:0.2302444068,CSW_DROVI:0.1326721530)78:0.1556146894)100:1.1400132200)90:0.2113128532,(PIG2_HUMAN:0.4808745496,2pld_A:0.3367038713)100:1.5835532900)93:0.2888861630)96:0.6073027771,VAV3_HUMAN:1.5739924278)99:0.5150706432,((SOC4_HUMAN:0.7035070606,(CISH_HUMAN:0.7468615923,SOC2_HUMAN:0.6912162000)100:0.9798399802)86:0.3913698171,SOC6_HUMAN:1.1395258258)99:0.5341999645);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43114.247179
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---------2pna_
+|
+|                           +-------------1a81_A
+|                        +--| (59)
+|                        |  |       +----------1d4t_A
+|                        |  +-------| (98)
+|                        |          +-----------1i3z_A
+|                     +--| (42)
+|                     |  |          +--1ab2_
+|                     |  |       +--| (99)
+|                     |  |       |  +--ABL_DROME
+|                     |  |  +----| (98)
+|                     |  |  |    +---------ABL1_CAEEL
+|                     |  +--| (58)
+|                     |     |             +----BMX_HUMAN
+|                     |     |          +--| (99)
+|                     |     |          |  +-----1lui_A
+|                     |     |       +--| (99)
+|                     |     |       |  +------BTKL_DROME
+|                     |     |    +--| (91)
+|                     |     |    |  +----------------------LCP2_HUMAN
+|                     |     +----| (95)
+|                     |          |           +----FER_HUMAN
+|                     |          +-----------| (100)
+|                     |                      |  +--FPS_AVISP
+|                     |                      +--| (87)
+|                     |                         +--FES_FELCA
+|               +-----| (78)
+|               |     +--------------HT16_HYDAT
+|          +----| (94)
+|          |    |                              +--LNK_RAT
+|          |    |              +---------------| (100)
+|          |    |              |               +--LNK_MOUSE
+|          |    |           +--| (64)
+|          |    |           |  |         +---SCK_HUMAN
+|          |    |           |  +---------| (100)
+|          |    |           |            +--1mil_
+|          |    |        +--| (74)
+|          |    |        |  |   +-------------------CRKL_HUMAN
+|          |    |        |  +---| (85)
+|          |    |        |      +------------------------SH2A_MOUSE
+|          |    |     +--| (77)
+|          |    |     |  +--------------1jwo_A
+|          |    |  +--| (83)
+|          |    |  |  |           +--GRBA_HUMAN
+|          |    |  |  +-----------| (100)
+|          |    |  |              +--1mw4_A
+|          |    +--| (70)
+|          |       |            +------SLA2_MOUSE
+|          |       +------------| (100)
+|          |                    +-------SLA1_HUMAN
+|    +-----| (96)
+|    |     |              +----1bm2_A
+|    |     |        +-----| (100)
+|    |     |        |     +---SEM5_CAEEL
+|    |     |     +--| (93)
+|    |     |     |  +----------NCK2_HUMAN
+|    |     |  +--| (90)
+|    |     |  |  |           +--1aya_A
+|    |     |  |  +-----------| (100)
+|    |     |  |              |  +--CSW_DROME
+|    |     |  |              +--| (78)
+|    |     |  |                 +--CSW_DROVI
+|    |     +--| (93)
+|    |        |               +----PIG2_HUMAN
+|    |        +---------------| (100)
+|    |                        +--2pld_A
++----| (99)
+|    +---------------VAV3_HUMAN
+|
+|        +------SOC4_HUMAN
+|    +---| (86)
+|    |   |         +------CISH_HUMAN
+|    |   +---------| (100)
+|    |             +------SOC2_HUMAN
++----| (99)
+     +-----------SOC6_HUMAN
+
+
+Consensus tree in newick format: 
+
+(2pna_:0.9616528945,((((((1a81_A:1.3462732131,(1d4t_A:1.0669944508,1i3z_A:1.1451525905)98:0.8019633400)59:0.2381322480,(((1ab2_:0.1452332688,ABL_DROME:0.3714191300)99:0.2937721871,ABL1_CAEEL:1.0126322541)98:0.4717714188,((((BMX_HUMAN:0.5282388698,1lui_A:0.6153201107)99:0.3196450429,BTKL_DROME:0.6576331325)99:0.3345635056,LCP2_HUMAN:2.2120428794)91:0.2726696765,(FER_HUMAN:0.5136588219,(FPS_AVISP:0.3455279252,FES_FELCA:0.2406137773)87:0.2343603592)100:1.1787054031)95:0.5416865906)58:0.2260553134)42:0.0915708330,HT16_HYDAT:1.4599254932)78:0.6196217932,((((((LNK_RAT:0.2602595927,LNK_MOUSE:0.2084429276)100:1.5373450821,(SCK_HUMAN:0.4534691648,1mil_:0.2460140428)100:0.9590636988)64:0.2897127048,(CRKL_HUMAN:1.9047908294,SH2A_MOUSE:2.4096715060)85:0.3892937888)74:0.3079350445,1jwo_A:1.4169026231)77:0.2659706900,(GRBA_HUMAN:0.3296112223,1mw4_A:0.2536753303)100:1.1664054666)83:0.3536760995,(SLA2_MOUSE:0.6728738391,SLA1_HUMAN:0.7685116732)100:1.2750776246)70:0.1478940756)94:0.5409338020,((((1bm2_A:0.4971520366,SEM5_CAEEL:0.4079690834)100:0.6490206615,NCK2_HUMAN:1.1051906658)93:0.3034281739,(1aya_A:0.0998767231,(CSW_DROME:0.2292643325,CSW_DROVI:0.1334948645)78:0.1569471338)100:1.1389660898)90:0.2112193909,(PIG2_HUMAN:0.4812424583,2pld_A:0.3364294582)100:1.5829637703)93:0.2890695597)96:0.6072525388,VAV3_HUMAN:1.5739788176)99:0.5150883442,((SOC4_HUMAN:0.7035027370,(CISH_HUMAN:0.7468565475,SOC2_HUMAN:0.6912001634)100:0.9798154032)86:0.3913619142,SOC6_HUMAN:1.1395246461)99:0.5341668946);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB40011/BB40011.treefile -m "LG+G4{2.1153}" --length 2643
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40011.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40011.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:38:59 2026
+Total CPU time used: 858.532933 seconds (0h:14m:18s)
+Total wall-clock time used: 861.1877921 seconds (0h:14m:21s)
+

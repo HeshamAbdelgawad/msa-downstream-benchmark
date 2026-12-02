@@ -1,0 +1,195 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30015.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 21 sequences with 752 amino-acid sites
+Number of constant sites: 226 (= 30.0532% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 226 (= 30.0532% of all sites)
+Number of parsimony informative sites: 281
+Number of distinct site patterns: 587
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5585
+
+ Category  Relative_rate  Proportion
+  1         0.2342         0.2500
+  2         0.5980         0.2500
+  3         1.0537         0.2500
+  4         2.1141         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9503.8586 (s.e. 281.2886)
+Unconstrained log-likelihood (without tree): -4596.9137
+Number of free parameters (#branches + #model parameters): 40
+Akaike information criterion (AIC) score: 19087.7171
+Corrected Akaike information criterion (AICc) score: 19092.3304
+Bayesian information criterion (BIC) score: 19272.6266
+
+Total tree length (sum of branch lengths): 16.4538
+Sum of internal branch lengths: 7.2428 (44.0192% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aac_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------------1aac_
+|
+|                   +---1j5c_A
+|                +--| (41)
+|                |  |      +---------------1ag6_
+|                |  +------| (79)
+|                |         +---PLAS_SCEOB
+|             +--| (34)
+|             |  +----PLAS_SYNP7
+|          +--| (42)
+|          |  |   +-------PLAS_ANASO
+|          |  +---| (78)
+|          |      +---1baw_A
+|     +----| (56)
+|     |    +-----------1b3i_A
++-----| (65)
+|     +------------------------------AZUP_RHILV
+|
+|                                                 +----1cuo_A
+|                                         +-------| (76)
+|                                         |       +-------AZUR_METFL
+|                                      +--| (67)
+|                                      |  |  +----AZU2_ALCXX
+|                                      |  +--| (74)
+|                                      |     |  +--AZU1_ALCXX
+|                                      |     +--| (82)
+|                                      |        +--AZUR_BORPE
+|       +------------------------------| (100)
+|       |                              +--AZU1_METJ
++-------| (76)
+        |                                          +-----1fwx_A
+        |                                       +--| (86)
+        |                                       |  |  +--NOSZ_BRUME
+        |                                       |  +--| (98)
+        |                                       |     +--NOSZ_BRAJA
+        |                                   +---| (69)
+        |                                   |   |  +--NSZ1_PSEAE
+        |                                   |   +--| (98)
+        |                                   |      +--NOSZ_PSEFL
+        +-----------------------------------| (100)
+                                            +---------NOSZ_ALCEU
+
+Tree in newick format:
+
+(1aac_:1.4931173229,(((((1j5c_A:0.2492321647,(1ag6_:0.8752826140,PLAS_SCEOB:0.2372227404)79:0.4023428080)41:0.1118505906,PLAS_SYNP7:0.2860729176)34:0.0976631384,(PLAS_ANASO:0.4687058625,1baw_A:0.2568518992)78:0.2139959983)42:0.1099674045,1b3i_A:0.6757241184)56:0.3019931627,AZUP_RHILV:1.7011417915)65:0.3539488800,((((1cuo_A:0.3173946005,AZUR_METFL:0.4274494323)76:0.4406299069,(AZU2_ALCXX:0.3022742134,(AZU1_ALCXX:0.1240511055,AZUR_BORPE:0.1682100579)82:0.1077520307)74:0.1430556874)67:0.1340030854,AZU1_METJ:0.1235652992)100:1.6955036510,(((1fwx_A:0.3702836236,(NOSZ_BRUME:0.1796299709,NOSZ_BRAJA:0.1484743997)98:0.1523238003)86:0.1738882222,(NSZ1_PSEAE:0.1125297138,NOSZ_PSEFL:0.1423693280)98:0.1466314732)69:0.2197178871,NOSZ_ALCEU:0.5513635702)100:1.9734377510)76:0.4641036677);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9503.861350
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------------1aac_
+|
+|                   +---1j5c_A
+|                +--| (41)
+|                |  |      +---------------1ag6_
+|                |  +------| (79)
+|                |         +---PLAS_SCEOB
+|             +--| (34)
+|             |  +----PLAS_SYNP7
+|          +--| (42)
+|          |  |   +-------PLAS_ANASO
+|          |  +---| (78)
+|          |      +---1baw_A
+|     +----| (56)
+|     |    +-----------1b3i_A
++-----| (65)
+|     +------------------------------AZUP_RHILV
+|
+|                                                 +----1cuo_A
+|                                         +-------| (76)
+|                                         |       +------AZUR_METFL
+|                                      +--| (67)
+|                                      |  |  +----AZU2_ALCXX
+|                                      |  +--| (74)
+|                                      |     |  +--AZU1_ALCXX
+|                                      |     +--| (82)
+|                                      |        +--AZUR_BORPE
+|       +------------------------------| (100)
+|       |                              +--AZU1_METJ
++-------| (76)
+        |                                          +-----1fwx_A
+        |                                       +--| (86)
+        |                                       |  |  +--NOSZ_BRUME
+        |                                       |  +--| (98)
+        |                                       |     +--NOSZ_BRAJA
+        |                                   +---| (69)
+        |                                   |   |  +--NSZ1_PSEAE
+        |                                   |   +--| (98)
+        |                                   |      +--NOSZ_PSEFL
+        +-----------------------------------| (100)
+                                            +--------NOSZ_ALCEU
+
+
+Consensus tree in newick format: 
+
+(1aac_:1.4919738790,(((((1j5c_A:0.2491249113,(1ag6_:0.8745223364,PLAS_SCEOB:0.2369969068)79:0.4018823432)41:0.1117431669,PLAS_SYNP7:0.2859275419)34:0.0971777901,(PLAS_ANASO:0.4685782095,1baw_A:0.2565500363)78:0.2139767543)42:0.1104686992,1b3i_A:0.6749609646)56:0.3035445687,AZUP_RHILV:1.6979126541)65:0.3535597547,((((1cuo_A:0.3172490601,AZUR_METFL:0.4273356420)76:0.4405752350,(AZU2_ALCXX:0.3021725258,(AZU1_ALCXX:0.1240257366,AZUR_BORPE:0.1680650528)82:0.1076380873)74:0.1429371914)67:0.1340112565,AZU1_METJ:0.1234335978)100:1.6970072260,(((1fwx_A:0.3701364582,(NOSZ_BRUME:0.1795623391,NOSZ_BRAJA:0.1484285061)98:0.1522809166)86:0.1738609528,(NSZ1_PSEAE:0.1124688644,NOSZ_PSEFL:0.1423397043)98:0.1465844819)69:0.2403958105,NOSZ_ALCEU:0.5287833452)100:1.9647873629)76:0.4592445541);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30015/BB30015.treefile -m "LG+G4{1.55849}" --length 752
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30015.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30015.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 00:51:36 2026
+Total CPU time used: 86.923583 seconds (0h:1m:26s)
+Total wall-clock time used: 87.37544703 seconds (0h:1m:27s)
+

@@ -1,0 +1,307 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50012.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 49 sequences with 2545 amino-acid sites
+Number of constant sites: 244 (= 9.58743% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 244 (= 9.58743% of all sites)
+Number of parsimony informative sites: 1115
+Number of distinct site patterns: 2282
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8537
+
+ Category  Relative_rate  Proportion
+  1         0.1069         0.2500
+  2         0.4279         0.2500
+  3         0.9708         0.2500
+  4         2.4944         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -81535.6486 (s.e. 1578.8195)
+Unconstrained log-likelihood (without tree): -19499.2359
+Number of free parameters (#branches + #model parameters): 96
+Akaike information criterion (AIC) score: 163263.2973
+Corrected Akaike information criterion (AICc) score: 163270.9051
+Bayesian information criterion (BIC) score: 163824.1183
+
+Total tree length (sum of branch lengths): 135.3240
+Sum of internal branch lengths: 35.5071 (26.2386% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ot5_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ot5_A
+|
+|                             +--1p8j_A
+|                          +--| (100)
+|                          |  +--NEC3_MOUSE
+|                       +--| (79)
+|                       |  +--FUR1_DROME
+|                    +--| (76)
+|                    |  |  +--FUR2_DROME
+|                    |  +--| (99)
+|                    |     +---BLI4_CAEEL
+|                 +--| (48)
+|                 |  |  +--NEC1_HUMAN
+|                 |  +--| (57)
+|                 |     +--NEC2_HUMAN
+|              +--| (80)
+|              |  |  +--PCK5_BRACL
+|              |  +--| (100)
+|              |     |  +--PAC4_HUMAN
+|              |     +--| (100)
+|              |        +--PCK5_HUMAN
+|           +--| (100)
+|           |  +---NECA_HYDAT
+|        +--| (57)
+|        |  +--PCK7_HUMAN
+|     +--| (71)
+|     |  |            +-------------------ASPA_AERSA
+|     |  |         +--| (72)
+|     |  |         |  |          +--BPRX_BACNO
+|     |  |         |  |       +--| (100)
+|     |  |         |  |       |  +--BPRV_BACNO
+|     |  |         |  |    +--| (98)
+|     |  |         |  |    |  +--EXPR_XANCP
+|     |  |         |  +----| (99)
+|     |  |         |       |               +--2prk_
+|     |  |         |       |            +--| (90)
+|     |  |         |       |            |  +--CUDP_METAN
+|     |  |         |       |         +--| (100)
+|     |  |         |       |         |  +---PRTT_TRIAL
+|     |  |         |       |      +--| (99)
+|     |  |         |       |      |  +----ISP6_SCHPO
+|     |  |         |       |  +---| (100)
+|     |  |         |       |  |   +--PROA_VIBAL
+|     |  |         |       +--| (87)
+|     |  |         |          |              +--1dbi_A
+|     |  |         |          |           +--| (100)
+|     |  |         |          |           |  +--THET_THEVU
+|     |  |         |          |        +--| (87)
+|     |  |         |          |        |  +------HLY_HAL17
+|     |  |         |          |     +--| (93)
+|     |  |         |          |     |  +----------WPRA_BACSU
+|     |  |         |          |  +--| (51)
+|     |  |         |          |  |  |              +-----------------PRTS_SERMA
+|     |  |         |          |  |  |           +--| (68)
+|     |  |         |          |  |  |           |  |     +--1ea7_A
+|     |  |         |          |  |  |           |  +-----| (100)
+|     |  |         |          |  |  |           |        +--SUBT_BACS9
+|     |  |         |          |  |  |        +--| (36)
+|     |  |         |          |  |  |        |  |        +--ISP_PAEPO
+|     |  |         |          |  |  |        |  |     +--| (99)
+|     |  |         |          |  |  |        |  |     |  +--ISP1_BACSU
+|     |  |         |          |  |  |        |  |  +--| (100)
+|     |  |         |          |  |  |        |  |  |  +---ISP_BACCS
+|     |  |         |          |  |  |        |  +--| (91)
+|     |  |         |          |  |  |        |     +-----------------MS1P_CRIGR
+|     |  |         |          |  |  |     +--| (16)
+|     |  |         |          |  |  |     |  |        +--1st3_
+|     |  |         |          |  |  |     |  |     +--| (100)
+|     |  |         |          |  |  |     |  |     |  +--ELYA_BACSP
+|     |  |         |          |  |  |     |  |  +--| (95)
+|     |  |         |          |  |  |     |  |  |  +--ELYA_BACHD
+|     |  |         |          |  |  |     |  +--| (88)
+|     |  |         |          |  |  |     |     |  +--1sbc_
+|     |  |         |          |  |  |     |     +--| (95)
+|     |  |         |          |  |  |     |        +--SUBN_BACNA
+|     |  |         |          |  |  |  +--| (25)
+|     |  |         |          |  |  |  |  +------SUBE_BACSU
+|     |  |         |          |  |  +--| (55)
+|     |  |         |          |  |     +------TKSU_PYRKO
+|     |  |         |          +--| (74)
+|     |  |         |             |        +----------------P1P_LACLC
+|     |  |         |             |     +--| (80)
+|     |  |         |             |     |  |      +------------------TPP2_HUMAN
+|     |  |         |             |     |  +------| (99)
+|     |  |         |             |     |         +--------PLS_PYRFU
+|     |  |         |             |  +--| (80)
+|     |  |         |             |  |  +------SUBV_BACSU
+|     |  |         |             +--| (71)
+|     |  |         |                +-----------SUBF_BACSU
+|     |  +---------| (100)
+|     |            +---------PRCA_ANASP
+|  +--| (100)
+|  |  +--KRP1_SCHPO
++--| (99)
+|  +--KEX2_CANAL
+|
++--KEX1_KLULA
+
+Tree in newick format:
+
+(1ot5_A:0.4894609854,((((((((((1p8j_A:0.4215949252,NEC3_MOUSE:1.0563007964)100:0.2974785617,FUR1_DROME:1.4535786718)79:0.1273553541,(FUR2_DROME:1.3442431455,BLI4_CAEEL:1.5390024187)99:0.5261374806)76:0.2372455958,(NEC1_HUMAN:1.0590387699,NEC2_HUMAN:1.3091305368)57:0.1556228386)48:0.1315485353,(PCK5_BRACL:1.3753746910,(PAC4_HUMAN:0.4707301234,PCK5_HUMAN:0.5289024892)100:0.5001865619)100:0.3920223561)80:0.2154531185,NECA_HYDAT:1.5471076178)100:0.7033899567,PCK7_HUMAN:1.4617456851)57:0.2654069995,((ASPA_AERSA:7.7615337144,(((BPRX_BACNO:0.7196254313,BPRV_BACNO:0.7582258438)100:1.2907591870,EXPR_XANCP:1.0454719685)98:0.9292407472,(((((2prk_:1.4100225387,CUDP_METAN:0.6283392285)90:0.2177348947,PRTT_TRIAL:1.6743311775)100:0.7953588236,ISP6_SCHPO:1.8989791605)99:0.6628050218,PROA_VIBAL:1.4349511533)100:1.5878313880,(((((1dbi_A:0.9714304237,THET_THEVU:0.9982343350)100:0.8149565891,HLY_HAL17:2.9312920411)87:0.2902643852,WPRA_BACSU:4.3718277293)93:0.6979053267,(((((PRTS_SERMA:6.8964899008,(1ea7_A:0.3716786232,SUBT_BACS9:0.6640508909)100:2.2827151240)68:0.9164047218,(((ISP_PAEPO:0.7673099870,ISP1_BACSU:1.0066720612)99:0.4927613130,ISP_BACCS:1.5616318336)100:1.4424573050,MS1P_CRIGR:6.9942066444)91:1.2913267780)36:0.3217539954,(((1st3_:0.2025656489,ELYA_BACSP:0.4541557937)100:0.3840307264,ELYA_BACHD:1.0000802181)95:0.3831320632,(1sbc_:0.6195444562,SUBN_BACNA:0.6256781089)95:0.5426250708)88:0.4501270150)16:0.0358700497,SUBE_BACSU:2.6887878624)25:0.2473270817,TKSU_PYRKO:2.7627014441)55:0.5141598988)51:0.1888157030,(((P1P_LACLC:6.7066553858,(TPP2_HUMAN:7.5377897438,PLS_PYRFU:3.5263698443)99:2.8287204550)80:1.1409057670,SUBV_BACSU:2.7203140404)80:0.9300340129,SUBF_BACSU:4.8689101472)71:0.9446240414)74:0.4825849314)87:0.2960340599)99:2.0677568060)72:0.7250898463,PRCA_ANASP:4.0353608011)100:3.9775935660)71:0.4266256943,KRP1_SCHPO:1.4300378205)100:1.0797407040,KEX2_CANAL:1.1189818682)99:0.2751912685,KEX1_KLULA:0.5964041941);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -81535.648600
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ot5_A
+|
+|                             +--1p8j_A
+|                          +--| (100)
+|                          |  +--NEC3_MOUSE
+|                       +--| (79)
+|                       |  +--FUR1_DROME
+|                    +--| (76)
+|                    |  |  +--FUR2_DROME
+|                    |  +--| (99)
+|                    |     +---BLI4_CAEEL
+|                 +--| (48)
+|                 |  |  +--NEC1_HUMAN
+|                 |  +--| (57)
+|                 |     +--NEC2_HUMAN
+|              +--| (80)
+|              |  |  +--PCK5_BRACL
+|              |  +--| (100)
+|              |     |  +--PAC4_HUMAN
+|              |     +--| (100)
+|              |        +--PCK5_HUMAN
+|           +--| (100)
+|           |  +---NECA_HYDAT
+|        +--| (57)
+|        |  +--PCK7_HUMAN
+|     +--| (71)
+|     |  |            +-------------------ASPA_AERSA
+|     |  |         +--| (72)
+|     |  |         |  |          +--BPRX_BACNO
+|     |  |         |  |       +--| (100)
+|     |  |         |  |       |  +--BPRV_BACNO
+|     |  |         |  |    +--| (98)
+|     |  |         |  |    |  +--EXPR_XANCP
+|     |  |         |  +----| (99)
+|     |  |         |       |               +--2prk_
+|     |  |         |       |            +--| (90)
+|     |  |         |       |            |  +--CUDP_METAN
+|     |  |         |       |         +--| (100)
+|     |  |         |       |         |  +---PRTT_TRIAL
+|     |  |         |       |      +--| (99)
+|     |  |         |       |      |  +----ISP6_SCHPO
+|     |  |         |       |  +---| (100)
+|     |  |         |       |  |   +--PROA_VIBAL
+|     |  |         |       +--| (87)
+|     |  |         |          |              +--1dbi_A
+|     |  |         |          |           +--| (100)
+|     |  |         |          |           |  +--THET_THEVU
+|     |  |         |          |        +--| (87)
+|     |  |         |          |        |  +------HLY_HAL17
+|     |  |         |          |     +--| (93)
+|     |  |         |          |     |  +----------WPRA_BACSU
+|     |  |         |          |  +--| (51)
+|     |  |         |          |  |  |              +-----------------PRTS_SERMA
+|     |  |         |          |  |  |           +--| (68)
+|     |  |         |          |  |  |           |  |     +--1ea7_A
+|     |  |         |          |  |  |           |  +-----| (100)
+|     |  |         |          |  |  |           |        +--SUBT_BACS9
+|     |  |         |          |  |  |        +--| (36)
+|     |  |         |          |  |  |        |  |        +--ISP_PAEPO
+|     |  |         |          |  |  |        |  |     +--| (99)
+|     |  |         |          |  |  |        |  |     |  +--ISP1_BACSU
+|     |  |         |          |  |  |        |  |  +--| (100)
+|     |  |         |          |  |  |        |  |  |  +---ISP_BACCS
+|     |  |         |          |  |  |        |  +--| (91)
+|     |  |         |          |  |  |        |     +-----------------MS1P_CRIGR
+|     |  |         |          |  |  |     +--| (16)
+|     |  |         |          |  |  |     |  |        +--1st3_
+|     |  |         |          |  |  |     |  |     +--| (100)
+|     |  |         |          |  |  |     |  |     |  +--ELYA_BACSP
+|     |  |         |          |  |  |     |  |  +--| (95)
+|     |  |         |          |  |  |     |  |  |  +--ELYA_BACHD
+|     |  |         |          |  |  |     |  +--| (88)
+|     |  |         |          |  |  |     |     |  +--1sbc_
+|     |  |         |          |  |  |     |     +--| (95)
+|     |  |         |          |  |  |     |        +--SUBN_BACNA
+|     |  |         |          |  |  |  +--| (25)
+|     |  |         |          |  |  |  |  +------SUBE_BACSU
+|     |  |         |          |  |  +--| (55)
+|     |  |         |          |  |     +------TKSU_PYRKO
+|     |  |         |          +--| (74)
+|     |  |         |             |        +----------------P1P_LACLC
+|     |  |         |             |     +--| (80)
+|     |  |         |             |     |  |      +------------------TPP2_HUMAN
+|     |  |         |             |     |  +------| (99)
+|     |  |         |             |     |         +--------PLS_PYRFU
+|     |  |         |             |  +--| (80)
+|     |  |         |             |  |  +------SUBV_BACSU
+|     |  |         |             +--| (71)
+|     |  |         |                +-----------SUBF_BACSU
+|     |  +---------| (100)
+|     |            +---------PRCA_ANASP
+|  +--| (100)
+|  |  +--KRP1_SCHPO
++--| (99)
+|  +--KEX2_CANAL
+|
++--KEX1_KLULA
+
+
+Consensus tree in newick format: 
+
+(1ot5_A:0.4894441563,((((((((((1p8j_A:0.4215930547,NEC3_MOUSE:1.0563052251)100:0.2974710770,FUR1_DROME:1.4535933279)79:0.1273415631,(FUR2_DROME:1.3442372221,BLI4_CAEEL:1.5390162693)99:0.5261200106)76:0.2372526766,(NEC1_HUMAN:1.0590475018,NEC2_HUMAN:1.3091414462)57:0.1556074347)48:0.1315595375,(PCK5_BRACL:1.3753767687,(PAC4_HUMAN:0.4707189124,PCK5_HUMAN:0.5289157957)100:0.5001966570)100:0.3919917632)80:0.2154408212,NECA_HYDAT:1.5471430392)100:0.7034486447,PCK7_HUMAN:1.4617558048)57:0.2666729932,((ASPA_AERSA:7.7618700741,(((BPRX_BACNO:0.7196000709,BPRV_BACNO:0.7582632372)100:1.2908546747,EXPR_XANCP:1.0454250552)98:0.9293820402,(((((2prk_:1.4100475107,CUDP_METAN:0.6283610170)90:0.2177447139,PRTT_TRIAL:1.6743603407)100:0.7953894249,ISP6_SCHPO:1.8989803564)99:0.6627691602,PROA_VIBAL:1.4350557845)100:1.5879157348,(((((1dbi_A:0.9714718649,THET_THEVU:0.9982650380)100:0.8150063453,HLY_HAL17:2.9314480238)87:0.2902575729,WPRA_BACSU:4.3718815464)93:0.6978502842,(((((PRTS_SERMA:6.8955115073,(1ea7_A:0.3718272173,SUBT_BACS9:0.6639898546)100:2.2806027167)68:0.9199999908,(((ISP_PAEPO:0.7673050366,ISP1_BACSU:1.0067906461)99:0.4922865385,ISP_BACCS:1.5620993909)100:1.4427492506,MS1P_CRIGR:6.9947400671)91:1.2915435411)36:0.3214162818,(((1st3_:0.2025593726,ELYA_BACSP:0.4541874688)100:0.3840439993,ELYA_BACHD:1.0001263275)95:0.3831384248,(1sbc_:0.6195810505,SUBN_BACNA:0.6256932961)95:0.5426349217)88:0.4501555945)16:0.0358337028,SUBE_BACSU:2.6889480683)25:0.2472814265,TKSU_PYRKO:2.7627392571)55:0.5142546440)51:0.1889294061,(((P1P_LACLC:6.7068508723,(TPP2_HUMAN:7.5377179034,PLS_PYRFU:3.5266313909)99:2.8289539830)80:1.1402938413,SUBV_BACSU:2.7204978703)80:0.9301831475,SUBF_BACSU:4.8691910669)71:0.9443395558)74:0.4823594929)87:0.2959681076)99:2.0679019830)72:0.7255799717,PRCA_ANASP:4.0344481131)100:3.9780268413)71:0.4248585037,KRP1_SCHPO:1.4300169087)100:1.0797647176,KEX2_CANAL:1.1189650943)99:0.2752262691,KEX1_KLULA:0.5964416318);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB50012/BB50012.treefile -m "LG+G4{0.853731}" --length 2545
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50012.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50012.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 22:28:11 2026
+Total CPU time used: 2182.00714 seconds (0h:36m:22s)
+Total wall-clock time used: 3767.276602 seconds (1h:2m:47s)
+

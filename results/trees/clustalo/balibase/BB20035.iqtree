@@ -1,0 +1,251 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20035.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 35 sequences with 1267 amino-acid sites
+Number of constant sites: 272 (= 21.468% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 272 (= 21.468% of all sites)
+Number of parsimony informative sites: 759
+Number of distinct site patterns: 1103
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9231
+
+ Category  Relative_rate  Proportion
+  1         0.1214         0.2500
+  2         0.4524         0.2500
+  3         0.9860         0.2500
+  4         2.4403         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34795.0656 (s.e. 763.2330)
+Unconstrained log-likelihood (without tree): -8724.1456
+Number of free parameters (#branches + #model parameters): 68
+Akaike information criterion (AIC) score: 69726.1312
+Corrected Akaike information criterion (AICc) score: 69733.9642
+Bayesian information criterion (BIC) score: 70075.9509
+
+Total tree length (sum of branch lengths): 41.5684
+Sum of internal branch lengths: 10.1030 (24.3046% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ndh_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----1ndh_
+|
+|           +--NIA2_MAIZE
+|        +--| (100)
+|        |  +--NIA7_HORVU
+|     +--| (99)
+|     |  |  +--NIA3_MAIZE
+|     |  +--| (99)
+|     |     +--NIA1_HORVU
+|  +--| (100)
+|  |  |           +--NIA_SPIOL
+|  |  |        +--| (79)
+|  |  |        |  +--NIA1_TOBAC
+|  |  |     +--| (62)
+|  |  |     |  |  +--NIA1_ARATH
+|  |  |     |  +--| (100)
+|  |  |     |     +--NIA2_ARATH
+|  |  |  +--| (61)
+|  |  |  |  |     +--NIA_BETVE
+|  |  |  |  |  +--| (82)
+|  |  |  |  |  |  +--NIA_CUCMA
+|  |  |  |  +--| (46)
+|  |  |  |     +--NIA_CICIN
+|  |  +--| (100)
+|  |     |     +--NIA1_PHAVU
+|  |     |  +--| (99)
+|  |     |  |  +--NIA1_SOYBN
+|  |     +--| (98)
+|  |        +--NIA_LOTJA
++--| (78)
+|  |              +--NIA_LEPMC
+|  |           +--| (100)
+|  |           |  |  +--NIA_ASPNG
+|  |           |  +--| (100)
+|  |           |     +--NIA_EMENI
+|  |        +--| (100)
+|  |        |  |     +--NIA_FUSOX
+|  |        |  |  +--| (99)
+|  |        |  |  |  +--NIA_BEABA
+|  |        |  +--| (74)
+|  |        |     +---NIA_NEUCR
+|  |     +--| (99)
+|  |     |  +------NIA_PICAN
+|  |  +--| (99)
+|  |  |  +----------NIA_USTMA
+|  +--| (95)
+|     |            +----YMM5_YEAST
+|     |      +-----| (100)
+|     |      |     +---YMI7_YEAST
+|     |  +---| (100)
+|     |  |   +---------NC5R_YEAST
+|     +--| (87)
+|        |   +-----------MCR1_YEAST
+|        +---| (96)
+|            |             +------------------------1fnc_
+|            |          +--| (76)
+|            |          |  |      +--------------------2pia_
+|            |          |  +------| (95)
+|            |          |         +--------------------------1ep1_B
+|            +----------| (100)
+|                       |     +-----------------------1fdr_
+|                       +-----| (96)
+|                             |  +---------1krh_A
+|                             +--| (86)
+|                                +------------------------1qfj_A
+|
+|  +-----NIA_VOLCA
++--| (90)
+   +--------NIA_PHYIN
+
+Tree in newick format:
+
+(1ndh_:0.7519927592,((((NIA2_MAIZE:0.2474996399,NIA7_HORVU:0.1181970228)100:0.2613326617,(NIA3_MAIZE:0.4123532254,NIA1_HORVU:0.1679597307)99:0.0995426281)99:0.1047252734,((((NIA_SPIOL:0.2322295277,NIA1_TOBAC:0.1229827094)79:0.0463916434,(NIA1_ARATH:0.2071939727,NIA2_ARATH:0.1557676375)100:0.1153066846)62:0.0305732037,((NIA_BETVE:0.1972250860,NIA_CUCMA:0.1439091514)82:0.0319621816,NIA_CICIN:0.2401410127)46:0.0218594630)61:0.0475354522,((NIA1_PHAVU:0.1881589494,NIA1_SOYBN:0.1496814111)99:0.0555346612,NIA_LOTJA:0.1556732874)98:0.0528657290)100:0.1599168923)100:0.4440673660,(((((NIA_LEPMC:0.3852397462,(NIA_ASPNG:0.1698707033,NIA_EMENI:0.2614517434)100:0.3169583250)100:0.1654841166,((NIA_FUSOX:0.4404785353,NIA_BEABA:0.3513697409)99:0.1054875430,NIA_NEUCR:0.5469824405)74:0.1167684848)100:0.4280708442,NIA_PICAN:1.0002140751)99:0.2542687000,NIA_USTMA:1.4762611923)99:0.4597727107,(((YMM5_YEAST:0.7484141428,YMI7_YEAST:0.6252420627)100:0.8739005215,NC5R_YEAST:1.3635434838)100:0.5816010417,(MCR1_YEAST:1.5176843344,((1fnc_:3.2577392210,(2pia_:2.7406584525,1ep1_B:3.4686551081)95:0.9812716402)76:0.3367055487,(1fdr_:3.0537989503,(1krh_A:1.3130090974,1qfj_A:3.2510798319)86:0.2276644049)96:0.8634140124)100:1.4552536900)96:0.5362611096)87:0.3603674689)95:0.3677307002)78:0.0638532469,(NIA_VOLCA:0.8113673898,NIA_PHYIN:1.1913317609)90:0.1365600819);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34795.065666
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----1ndh_
+|
+|           +--NIA2_MAIZE
+|        +--| (100)
+|        |  +--NIA7_HORVU
+|     +--| (99)
+|     |  |  +--NIA3_MAIZE
+|     |  +--| (99)
+|     |     +--NIA1_HORVU
+|  +--| (100)
+|  |  |           +--NIA_SPIOL
+|  |  |        +--| (79)
+|  |  |        |  +--NIA1_TOBAC
+|  |  |     +--| (62)
+|  |  |     |  |  +--NIA1_ARATH
+|  |  |     |  +--| (100)
+|  |  |     |     +--NIA2_ARATH
+|  |  |  +--| (61)
+|  |  |  |  |     +--NIA_BETVE
+|  |  |  |  |  +--| (82)
+|  |  |  |  |  |  +--NIA_CUCMA
+|  |  |  |  +--| (46)
+|  |  |  |     +--NIA_CICIN
+|  |  +--| (100)
+|  |     |     +--NIA1_PHAVU
+|  |     |  +--| (99)
+|  |     |  |  +--NIA1_SOYBN
+|  |     +--| (98)
+|  |        +--NIA_LOTJA
++--| (78)
+|  |              +--NIA_LEPMC
+|  |           +--| (100)
+|  |           |  |  +--NIA_ASPNG
+|  |           |  +--| (100)
+|  |           |     +--NIA_EMENI
+|  |        +--| (100)
+|  |        |  |     +--NIA_FUSOX
+|  |        |  |  +--| (99)
+|  |        |  |  |  +--NIA_BEABA
+|  |        |  +--| (74)
+|  |        |     +---NIA_NEUCR
+|  |     +--| (99)
+|  |     |  +------NIA_PICAN
+|  |  +--| (99)
+|  |  |  +----------NIA_USTMA
+|  +--| (95)
+|     |            +----YMM5_YEAST
+|     |      +-----| (100)
+|     |      |     +---YMI7_YEAST
+|     |  +---| (100)
+|     |  |   +---------NC5R_YEAST
+|     +--| (87)
+|        |   +-----------MCR1_YEAST
+|        +---| (96)
+|            |             +------------------------1fnc_
+|            |          +--| (76)
+|            |          |  |      +--------------------2pia_
+|            |          |  +------| (95)
+|            |          |         +--------------------------1ep1_B
+|            +----------| (100)
+|                       |     +-----------------------1fdr_
+|                       +-----| (96)
+|                             |  +---------1krh_A
+|                             +--| (86)
+|                                +------------------------1qfj_A
+|
+|  +-----NIA_VOLCA
++--| (90)
+   +--------NIA_PHYIN
+
+
+Consensus tree in newick format: 
+
+(1ndh_:0.7511921568,((((NIA2_MAIZE:0.2473162140,NIA7_HORVU:0.1180708067)100:0.2612232927,(NIA3_MAIZE:0.4120562495,NIA1_HORVU:0.1678324980)99:0.0994872493)99:0.1047650775,((((NIA_SPIOL:0.2320855437,NIA1_TOBAC:0.1228977698)79:0.0463743409,(NIA1_ARATH:0.2070750683,NIA2_ARATH:0.1556677319)100:0.1152465333)62:0.0305611028,((NIA_BETVE:0.1971131224,NIA_CUCMA:0.1438205683)82:0.0319537997,NIA_CICIN:0.2399909898)46:0.0218575680)61:0.0475064279,((NIA1_PHAVU:0.1880321201,NIA1_SOYBN:0.1495737198)99:0.0555083948,NIA_LOTJA:0.1555677837)98:0.0528460338)100:0.1597245163)100:0.4435962552,(((((NIA_LEPMC:0.3848380533,(NIA_ASPNG:0.1697571536,NIA_EMENI:0.2611329660)100:0.3165991603)100:0.1653703540,((NIA_FUSOX:0.4400769260,NIA_BEABA:0.3510099919)99:0.1054019208,NIA_NEUCR:0.5464233782)74:0.1166647735)100:0.4276677552,NIA_PICAN:0.9991246496)99:0.2541152558,NIA_USTMA:1.4745220523)99:0.4600479432,(((YMM5_YEAST:0.7480664178,YMI7_YEAST:0.6242321692)100:0.8729165445,NC5R_YEAST:1.3616789989)100:0.5815473993,(MCR1_YEAST:1.5159262465,((1fnc_:3.2537089469,(2pia_:2.7378087423,1ep1_B:3.4643224920)95:0.9805720819)76:0.3364163549,(1fdr_:3.0505609043,(1krh_A:1.3115691188,1qfj_A:3.2473112674)86:0.2279597553)96:0.8625331963)100:1.4535766863)96:0.5361260461)87:0.3600412955)95:0.3669162858)78:0.0639248577,(NIA_VOLCA:0.8106324857,NIA_PHYIN:1.1902391222)90:0.1366291310);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB20035/BB20035.treefile -m "LG+G4{0.923138}" --length 1267
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20035.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20035.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 00:19:00 2026
+Total CPU time used: 271.529388 seconds (0h:4m:31s)
+Total wall-clock time used: 273.131927 seconds (0h:4m:33s)
+

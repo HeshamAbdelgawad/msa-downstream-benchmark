@@ -1,0 +1,247 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40024.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 34 sequences with 1985 amino-acid sites
+Number of constant sites: 407 (= 20.5038% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 407 (= 20.5038% of all sites)
+Number of parsimony informative sites: 667
+Number of distinct site patterns: 1716
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.5135
+
+ Category  Relative_rate  Proportion
+  1         0.3477         0.2500
+  2         0.7005         0.2500
+  3         1.0788         0.2500
+  4         1.8730         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -42875.2951 (s.e. 1064.2278)
+Unconstrained log-likelihood (without tree): -14499.4236
+Number of free parameters (#branches + #model parameters): 66
+Akaike information criterion (AIC) score: 85882.5903
+Corrected Akaike information criterion (AICc) score: 85887.2013
+Bayesian information criterion (BIC) score: 86251.7530
+
+Total tree length (sum of branch lengths): 37.9976
+Sum of internal branch lengths: 13.1881 (34.7076% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'NORW_VIBVU' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----NORW_VIBVU
+|
++-----NORW_ECO57
+|
+|   +---------RURE_ACICA
++---| (100)
+    |                       +---------RURE_PSEOL
+    |                    +--| (82)
+    |                    |  +---------TERA_PSESP
+    |                 +--| (77)
+    |                 |  |  +-------THCD_RHOER
+    |                 |  +--| (59)
+    |                 |     +-------CAMA_PSEPU
+    |              +--| (86)
+    |              |  |     +------------HCAD_ECOLI
+    |              |  |  +--| (67)
+    |              |  |  |  +----------1d7y_A
+    |              |  +--| (75)
+    |              |     |       +----BEDA_PSEPU
+    |              |     +-------| (100)
+    |              |             +----BPHG_BURCE
+    |          +---| (97)
+    |          |   |  +--------------YDGE_SCHPO
+    |          |   +--| (42)
+    |          |      |               +----PCD8_DROME
+    |          |      +---------------| (100)
+    |          |                      +-----1gv4_A
+    |       +--| (78)
+    |       |  |                         +--------------1djn_A
+    |       |  |           +-------------| (100)
+    |       |  |           |             |     +--------NADO_THEBR
+    |       |  |           |             +-----| (99)
+    |       |  |           |                   +-----------BAIH_EUBSP
+    |       |  +-----------| (100)
+    |       |              |         +----------------YGFK_ECO57
+    |       |              |  +------| (100)
+    |       |              |  |      |  +-------------AEGA_ECOLI
+    |       |              |  |      +--| (45)
+    |       |              |  |         +--------------DPYD_CAEEL
+    |       |              +--| (80)
+    |       |                 |                   +--1cl0_A
+    |       |                 |             +-----| (100)
+    |       |                 |             |     +--TRXB_HAEIN
+    |       |                 |          +--| (99)
+    |       |                 |          |  |  +--TRXB_MYCSM
+    |       |                 |          |  +--| (100)
+    |       |                 |          |     +--TRXB_MYCLE
+    |       |                 |       +--| (55)
+    |       |                 |       |  +------------AHPF_PSEPK
+    |       |                 +-------| (99)
+    |       |                         +--------R34K_CLOPA
+    +-------| (100)
+            |          +-------NASB_BACSU
+            |      +---| (100)
+            |      |   +---NASD_BACSU
+            |  +---| (100)
+            |  |   |    +------NIR_EMENI
+            |  |   +----| (100)
+            |  |        +-----NIRB_ECOLI
+            +--| (47)
+               |              +------1nhp_
+               |      +-------| (100)
+               |      |       |  +---NAOX_ENTFA
+               |      |       +--| (78)
+               |      |          +----------NAOX_MYCGE
+               +------| (100)
+                      +----------NAOX_METJA
+
+Tree in newick format:
+
+(NORW_VIBVU:0.5536658042,NORW_ECO57:0.5524845477,(RURE_ACICA:0.8604190438,((((((RURE_PSEOL:0.8405939268,TERA_PSESP:0.8544655866)82:0.1911093879,(THCD_RHOER:0.6859007393,CAMA_PSEPU:0.7294210477)59:0.0947505229)77:0.1225074984,((HCAD_ECOLI:1.1000137874,1d7y_A:0.9149930540)67:0.1137958260,(BEDA_PSEPU:0.4152710957,BPHG_BURCE:0.4775624695)100:0.6691910208)75:0.1556917224)86:0.2794076254,(YDGE_SCHPO:1.2937422186,(PCD8_DROME:0.4327107376,1gv4_A:0.5305816947)100:1.3415987100)42:0.1545411298)97:0.3656694567,((1djn_A:1.2960389329,(NADO_THEBR:0.7491824407,BAIH_EUBSP:0.9826104782)99:0.4943383791)100:1.1725703540,((YGFK_ECO57:1.4474056976,(AEGA_ECOLI:1.1685496852,DPYD_CAEEL:1.2624043422)45:0.2566704514)100:0.6481319912,((((1cl0_A:0.1306319626,TRXB_HAEIN:0.2227410150)100:0.5045744119,(TRXB_MYCSM:0.0998814823,TRXB_MYCLE:0.2659500432)100:0.2968052100)99:0.3234276639,AHPF_PSEPK:1.1340335773)55:0.1141340019,R34K_CLOPA:0.7754228920)99:0.6958097929)80:0.1799393406)100:1.0120987640)78:0.1658953978,(((NASB_BACSU:0.6786858728,NASD_BACSU:0.3597811541)100:0.3861381534,(NIR_EMENI:0.6072230989,NIRB_ECOLI:0.4978765864)100:0.4495122787)100:0.3873304153,((1nhp_:0.6498036735,(NAOX_ENTFA:0.3766917092,NAOX_MYCGE:0.9067808687)78:0.1154774816)100:0.7174283547,NAOX_METJA:0.9560402909)100:0.5754559443)47:0.1284679578)100:0.6915021705)100:0.3840920540);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -42875.360336
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----NORW_VIBVU
+|
++-----NORW_ECO57
+|
+|   +--------RURE_ACICA
++---| (100)
+    |                             +---------RURE_PSEOL
+    |                          +--| (82)
+    |                          |  +---------TERA_PSESP
+    |                       +--| (77)
+    |                       |  |  +-------THCD_RHOER
+    |                       |  +--| (59)
+    |                       |     +-------CAMA_PSEPU
+    |                    +--| (86)
+    |                    |  |     +-----------HCAD_ECOLI
+    |                    |  |  +--| (67)
+    |                    |  |  |  +---------1d7y_A
+    |                    |  +--| (75)
+    |                    |     |      +---BEDA_PSEPU
+    |                    |     +------| (100)
+    |                    |            +----BPHG_BURCE
+    |                 +--| (56)
+    |                 |  +---------------YDGE_SCHPO
+    |             +---| (97)
+    |             |   |               +----PCD8_DROME
+    |             |   +---------------| (100)
+    |             |                   +-----1gv4_A
+    |          +--| (78)
+    |          |  |                        +--------------1djn_A
+    |          |  |           +------------| (100)
+    |          |  |           |            |    +-------NADO_THEBR
+    |          |  |           |            +----| (99)
+    |          |  |           |                 +----------BAIH_EUBSP
+    |          |  +-----------| (100)
+    |          |              |            +----------------YGFK_ECO57
+    |          |              |         +--| (55)
+    |          |              |         |  +------------AEGA_ECOLI
+    |          |              |  +------| (100)
+    |          |              |  |      +-------------DPYD_CAEEL
+    |          |              +--| (80)
+    |          |                 |                 +--1cl0_A
+    |          |                 |            +----| (100)
+    |          |                 |            |    +--TRXB_HAEIN
+    |          |                 |         +--| (99)
+    |          |                 |         |  |  +--TRXB_MYCSM
+    |          |                 |         |  +--| (100)
+    |          |                 |         |     +--TRXB_MYCLE
+    |          |                 |      +--| (55)
+    |          |                 |      |  +------------AHPF_PSEPK
+    |          |                 +------| (99)
+    |          |                        +--------R34K_CLOPA
+    |       +--| (47)
+    |       |  |             +------1nhp_
+    |       |  |     +-------| (100)
+    |       |  |     |       |  +---NAOX_ENTFA
+    |       |  |     |       +--| (78)
+    |       |  |     |          +---------NAOX_MYCGE
+    |       |  +-----| (100)
+    |       |        +----------NAOX_METJA
+    +-------| (100)
+            |       +-------NASB_BACSU
+            |   +---| (100)
+            |   |   +---NASD_BACSU
+            +---| (100)
+                |    +------NIR_EMENI
+                +----| (100)
+                     +----NIRB_ECOLI
+
+
+Consensus tree in newick format: 
+
+(NORW_VIBVU:0.5615196561,NORW_ECO57:0.5453735122,(RURE_ACICA:0.8378830648,((((((((RURE_PSEOL:0.8454946241,TERA_PSESP:0.8478606324)82:0.1920117336,(THCD_RHOER:0.6776710989,CAMA_PSEPU:0.7338139599)59:0.0941382120)77:0.1155370725,((HCAD_ECOLI:1.0948062509,1d7y_A:0.9154200113)67:0.1204178715,(BEDA_PSEPU:0.4133693215,BPHG_BURCE:0.4781785763)100:0.6696030228)75:0.1570524262)86:0.2850887077,YDGE_SCHPO:1.3611904854)56:0.1247918677,(PCD8_DROME:0.4365897685,1gv4_A:0.5264503948)100:1.3586927249)97:0.3411261476,((1djn_A:1.2980001303,(NADO_THEBR:0.7511435490,BAIH_EUBSP:0.9830675056)99:0.4960504988)100:1.1639217594,(((YGFK_ECO57:1.4691269197,AEGA_ECOLI:1.1591215419)55:0.3125066666,DPYD_CAEEL:1.2017234720)100:0.6609648910,((((1cl0_A:0.1304935518,TRXB_HAEIN:0.2225170392)100:0.5009436473,(TRXB_MYCSM:0.0985192545,TRXB_MYCLE:0.2669045250)100:0.2999402561)99:0.3177665096,AHPF_PSEPK:1.1320640406)55:0.1023697389,R34K_CLOPA:0.7854693953)99:0.6503749617)80:0.2392807810)100:1.0183668327)78:0.1510418813,((1nhp_:0.6432396639,(NAOX_ENTFA:0.3761768711,NAOX_MYCGE:0.9050836505)78:0.1210531313)100:0.7041832411,NAOX_METJA:0.9612032703)100:0.5521629765)47:0.1092552362,((NASB_BACSU:0.6773847818,NASD_BACSU:0.3594869149)100:0.3651699695,(NIR_EMENI:0.6050996886,NIRB_ECOLI:0.4985629903)100:0.4640287339)100:0.4142148381)100:0.6969361411)100:0.4020318661);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB40024/BB40024.treefile -m "LG+G4{2.5135}" --length 1985
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40024.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40024.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:49:39 2026
+Total CPU time used: 499.90498 seconds (0h:8m:19s)
+Total wall-clock time used: 501.3176441 seconds (0h:8m:21s)
+

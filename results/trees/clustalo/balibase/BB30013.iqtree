@@ -1,0 +1,455 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30013.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 86 sequences with 1470 amino-acid sites
+Number of constant sites: 216 (= 14.6939% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 216 (= 14.6939% of all sites)
+Number of parsimony informative sites: 1020
+Number of distinct site patterns: 1382
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1732
+
+ Category  Relative_rate  Proportion
+  1         0.1702         0.2500
+  2         0.5233         0.2500
+  3         1.0237         0.2500
+  4         2.2829         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -85079.8209 (s.e. 1988.1623)
+Unconstrained log-likelihood (without tree): -10558.4239
+Number of free parameters (#branches + #model parameters): 170
+Akaike information criterion (AIC) score: 170499.6418
+Corrected Akaike information criterion (AICc) score: 170544.3993
+Bayesian information criterion (BIC) score: 171399.4548
+
+Total tree length (sum of branch lengths): 60.8922
+Sum of internal branch lengths: 25.6167 (42.0690% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1vjs_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1vjs_
+|
++--AMY_BACAM
+|
+|  +--AMT6_BACS7
++--| (100)
+   |  +--AMY_BACST
+   +--| (63)
+      |  +------AMY2_ECOLI
+      +--| (60)
+         |                               +---1bvz_A
+         |                            +--| (100)
+         |                            |  |        +--NEPU_BACST
+         |                            |  |     +--| (100)
+         |                            |  |     |  +--AMYM_BACAD
+         |                            |  |  +--| (98)
+         |                            |  |  |  +---CDAS_BACSH
+         |                            |  +--| (86)
+         |                            |     +---CDAS_THEET
+         |                      +-----| (100)
+         |                      |     |  +-----NEP1_THEVU
+         |                      |     +--| (99)
+         |                      |        +--------MALZ_ECOLI
+         |                  +---| (96)
+         |                  |   |                                                    +--1m7x_A
+         |                  |   |                                                 +--| (100)
+         |                  |   |                                                 |  |  +--GLGB_ERWCH
+         |                  |   |                                                 |  +--| (100)
+         |                  |   |                                                 |     +--GLGB_YERPE
+         |                  |   |                                              +--| (100)
+         |                  |   |                                              |  |  +--GLGB_HAEIN
+         |                  |   |                                              |  +--| (100)
+         |                  |   |                                              |     +--GLGB_NEIDE
+         |                  |   |                                           +--| (97)
+         |                  |   |                                           |  +--GLGB_BRAJA
+         |                  |   |                                        +--| (67)
+         |                  |   |                                        |  |        +--GLGB_RHILO
+         |                  |   |                                        |  |     +--| (100)
+         |                  |   |                                        |  |     |  |  +--GLGB_RHIME
+         |                  |   |                                        |  |     |  +--| (100)
+         |                  |   |                                        |  |     |     +--GLGB_AGRT5
+         |                  |   |                                        |  |  +--| (90)
+         |                  |   |                                        |  |  |  |     +--GLB1_XANAC
+         |                  |   |                                        |  |  |  |  +--| (99)
+         |                  |   |                                        |  |  |  |  |  |  +--GLGB_RALSO
+         |                  |   |                                        |  |  |  |  |  +--| (95)
+         |                  |   |                                        |  |  |  |  |     +--GLB2_XANAC
+         |                  |   |                                        |  |  |  +--| (100)
+         |                  |   |                                        |  |  |     |  +--GLGB_PSEAE
+         |                  |   |                                        |  |  |     +--| (100)
+         |                  |   |                                        |  |  |        |  +--GLGB_PSEPK
+         |                  |   |                                        |  |  |        +--| (99)
+         |                  |   |                                        |  |  |           +--GLGB_PSESM
+         |                  |   |                                        |  +--| (58)
+         |                  |   |                                        |     +---GLGB_SHEON
+         |                  |   |                                     +--| (99)
+         |                  |   |                                     |  |    +--GLGB_VIBCH
+         |                  |   |                                     |  +----| (100)
+         |                  |   |                                     |       +--GLGB_VIBPA
+         |                  |   |                                  +--| (71)
+         |                  |   |                                  |  |        +--GLGB_MYCBO
+         |                  |   |                                  |  |     +--| (97)
+         |                  |   |                                  |  |     |  |  +--GLGB_COREF
+         |                  |   |                                  |  |     |  +--| (100)
+         |                  |   |                                  |  |     |     +--GLGB_CORGL
+         |                  |   |                                  |  |  +--| (64)
+         |                  |   |                                  |  |  |  +--GLGB_BIFLO
+         |                  |   |                                  |  +--| (90)
+         |                  |   |                                  |     |     +--GLGB_STRAU
+         |                  |   |                                  |     |  +--| (95)
+         |                  |   |                                  |     |  |  |  +--GLGB_STRAW
+         |                  |   |                                  |     |  |  +--| (100)
+         |                  |   |                                  |     |  |     +--GLB1_STRCO
+         |                  |   |                                  |     +--| (100)
+         |                  |   |                                  |        +--GLB2_STRCO
+         |                  |   |                               +--| (47)
+         |                  |   |                               |  |     +--GLGB_AQUAE
+         |                  |   |                               |  |  +--| (100)
+         |                  |   |                               |  |  |  +--GLGB_RHOMR
+         |                  |   |                               |  +--| (63)
+         |                  |   |                               |     |  +----GLGB_DEIRA
+         |                  |   |                               |     +--| (80)
+         |                  |   |                               |        |     +--GLGB_CHLCV
+         |                  |   |                               |        |  +--| (100)
+         |                  |   |                               |        |  |  +--GLGB_CHLPN
+         |                  |   |                               |        +--| (100)
+         |                  |   |                               |           +--GLGB_CHLMU
+         |                  |   |                            +--| (50)
+         |                  |   |                            |  |  +--GLGB_SYNP7
+         |                  |   |                            |  +--| (100)
+         |                  |   |                            |     |  +--GLGB_ANASP
+         |                  |   |                            |     +--| (100)
+         |                  |   |                            |        +--GLGB_SYNY3
+         |                  |   |                         +--| (55)
+         |                  |   |                         |  +---GLGB_NITEU
+         |                  |   |                      +--| (60)
+         |                  |   |                      |  +----GLGB_BUTFI
+         |                  |   |                   +--| (52)
+         |                  |   |                   |  +---GLGB_OCEIH
+         |                  |   +-------------------| (100)
+         |                  |                       |           +--GLGB_BACST
+         |                  |                       |        +--| (100)
+         |                  |                       |        |  +--GLGB_BACCL
+         |                  |                       |     +--| (99)
+         |                  |                       |     |  +--GLGB_BACSU
+         |                  |                       |  +--| (100)
+         |                  |                       |  |  +--GLGB_BACAA
+         |                  |                       +--| (70)
+         |                  |                          |     +--GLB1_CLOPE
+         |                  |                          |  +--| (100)
+         |                  |                          |  |  +--GLB2_CLOPE
+         |                  |                          +--| (96)
+         |                  |                             |  +----GLGB_FUSNN
+         |                  |                             +--| (99)
+         |                  |                                |  +---GLGB_LACPL
+         |                  |                                +--| (100)
+         |                  |                                   |     +--GLGB_STRMU
+         |                  |                                   |  +--| (100)
+         |                  |                                   |  |  +--GLGB_STRPN
+         |                  |                                   +--| (100)
+         |                  |                                      +--GLGB_STRA3
+         |             +----| (99)
+         |             |    |               +--1pam_A
+         |             |    |            +--| (93)
+         |             |    |            |  |  +--AMY_BACCI
+         |             |    |            |  +--| (89)
+         |             |    |            |     +--CDGT_BACCI
+         |             |    |         +--| (91)
+         |             |    |         |  |  +--CDGT_THETU
+         |             |    |         |  +--| (97)
+         |             |    |         |     |  +--CDGT_BACST
+         |             |    |         |     +--| (100)
+         |             |    |         |        |  +--CDGT_BACOH
+         |             |    |         |        +--| (100)
+         |             |    |         |           +--CDGT_BACS2
+         |             |    |      +--| (100)
+         |             |    |      |  |  +--CDG1_PAEMA
+         |             |    |      |  +--| (100)
+         |             |    |      |     +--CDG2_PAEMA
+         |             |    |   +--| (92)
+         |             |    |   |  +--AMYM_BACST
+         |             |    +---| (100)
+         |             |        +------CDGT_KLEOX
+         +-------------| (100)
+                       |                  +--1smd_
+                       |               +--| (100)
+                       |               |  +--AMY_PECMA
+                       |            +--| (100)
+                       |            |  |        +----AMY1_AEDAE
+                       |            |  |     +--| (99)
+                       |            |  |     |  |  +--AMYR_DROSU
+                       |            |  |     |  +--| (100)
+                       |            |  |     |     +--AMYR_DROAN
+                       |            |  |  +--| (99)
+                       |            |  |  |  +--AMYA_DROMA
+                       |            |  +--| (99)
+                       |            |     |  +--AMY_TENMO
+                       |            |     +--| (100)
+                       |            |        +--AMY_TRICA
+                       |         +--| (100)
+                       |         |  +----AMY_ALTHA
+                       |      +--| (95)
+                       |      |  +---AMY_THECU
+                       +------| (100)
+                              |  +---AMY_STRHY
+                              +--| (100)
+                                 |     +--AMY_STRVL
+                                 |  +--| (99)
+                                 |  |  +--AMY_STRGR
+                                 +--| (100)
+                                    +--AMY_STRTL
+
+Tree in newick format:
+
+(1vjs_:0.1224707255,AMY_BACAM:0.2224515602,(AMT6_BACS7:0.2808496720,(AMY_BACST:0.2801550188,(AMY2_ECOLI:1.2848729101,(((((1bvz_A:0.6724350929,(((NEPU_BACST:0.3212546623,AMYM_BACAD:0.5765154955)100:0.2109131821,CDAS_BACSH:0.7271027955)98:0.2480243222,CDAS_THEET:0.7580984547)86:0.1353533350)100:0.4523483008,(NEP1_THEVU:1.0829551676,MALZ_ECOLI:1.6126083777)99:0.4022334972)100:1.0233271570,((((((((((((1m7x_A:0.2669491338,(GLGB_ERWCH:0.2375989382,GLGB_YERPE:0.2306632181)100:0.0956569785)100:0.0735275106,(GLGB_HAEIN:0.3073946891,GLGB_NEIDE:0.4258951018)100:0.1147763501)100:0.2490926572,GLGB_BRAJA:0.5429415420)97:0.0991369648,(((GLGB_RHILO:0.2243734856,(GLGB_RHIME:0.1584495083,GLGB_AGRT5:0.2344381449)100:0.1335671758)100:0.4085814229,((GLB1_XANAC:0.3680495766,(GLGB_RALSO:0.3054195499,GLB2_XANAC:0.5885750833)95:0.0753841087)99:0.0827630001,(GLGB_PSEAE:0.3283282590,(GLGB_PSEPK:0.2105274629,GLGB_PSESM:0.2674553975)99:0.0791077915)100:0.2358217743)100:0.1802997762)90:0.0574488895,GLGB_SHEON:0.7648049460)58:0.0333450056)67:0.0585218190,(GLGB_VIBCH:0.1782400816,GLGB_VIBPA:0.1465387053)100:0.8247966768)99:0.0982880110,(((GLGB_MYCBO:0.4419179405,(GLGB_COREF:0.1511339907,GLGB_CORGL:0.1723241381)100:0.4462243272)97:0.1314806976,GLGB_BIFLO:0.6098915726)64:0.0683705272,((GLGB_STRAU:0.2612470509,(GLGB_STRAW:0.1659135618,GLB1_STRCO:0.1739316555)100:0.0914144416)95:0.0802131593,GLB2_STRCO:0.2135323828)100:0.3119495700)90:0.2698290751)71:0.1441601358,((GLGB_AQUAE:0.3848013203,GLGB_RHOMR:0.5562478622)100:0.1535445844,(GLGB_DEIRA:0.9330884631,((GLGB_CHLCV:0.2411446184,GLGB_CHLPN:0.2769313019)100:0.1048987496,GLGB_CHLMU:0.3603077121)100:0.6353738916)80:0.1679587428)63:0.0923468048)47:0.0995646567,(GLGB_SYNP7:0.1676222275,(GLGB_ANASP:0.1594692985,GLGB_SYNY3:0.1950566296)100:0.0980685666)100:0.5062627031)50:0.1094955239,GLGB_NITEU:0.6985043403)55:0.1406876292,GLGB_BUTFI:0.9654299880)60:0.1316466450,GLGB_OCEIH:0.6835155525)52:0.0349362741,((((GLGB_BACST:0.1716128153,GLGB_BACCL:0.1735661008)100:0.1360485202,GLGB_BACSU:0.5180522654)99:0.1198907365,GLGB_BACAA:0.4007470185)100:0.3152238882,((GLB1_CLOPE:0.3387571877,GLB2_CLOPE:0.4536942849)100:0.4339298166,(GLGB_FUSNN:0.8294873398,(GLGB_LACPL:0.6946081698,((GLGB_STRMU:0.1348597884,GLGB_STRPN:0.2770608047)100:0.1243107613,GLGB_STRA3:0.2003116803)100:0.4977023088)100:0.4143280610)99:0.1381944792)96:0.1379359166)70:0.1102183815)100:3.3261454430)96:0.6652573324,(((((1pam_A:0.2428528580,(AMY_BACCI:0.1881322748,CDGT_BACCI:0.2230468760)89:0.0281203239)93:0.0389243899,(CDGT_THETU:0.1623390825,(CDGT_BACST:0.2335023584,(CDGT_BACOH:0.1340972369,CDGT_BACS2:0.1347600071)100:0.3839413716)100:0.1787306986)97:0.0839074466)91:0.0697316127,(CDG1_PAEMA:0.2237908316,CDG2_PAEMA:0.1767649592)100:0.0911769826)100:0.4305866053,AMYM_BACST:0.5900374355)92:0.2679259277,CDGT_KLEOX:1.2413754974)100:0.7077317555)99:0.8335773996,(((((1smd_:0.5052978562,AMY_PECMA:0.4363442099)100:0.1880093475,(((AMY1_AEDAE:0.9107511976,(AMYR_DROSU:0.1549045839,AMYR_DROAN:0.1619555856)100:0.3573948304)99:0.0927956538,AMYA_DROMA:0.3310158865)99:0.0988544147,(AMY_TENMO:0.2200085363,AMY_TRICA:0.1588055162)100:0.2458889713)99:0.1215121062)100:0.3308040849,AMY_ALTHA:0.9168994901)100:0.3314564111,AMY_THECU:0.7549276236)95:0.1256881399,(AMY_STRHY:0.6948326955,((AMY_STRVL:0.2164569148,AMY_STRGR:0.2333566787)99:0.0904423414,AMY_STRTL:0.2959951298)100:0.1411902281)100:0.2761722510)100:1.2934801600)100:2.4375747660)60:0.2959952630)63:0.1892998596)100:0.2759024729);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -85079.821088
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1vjs_
+|
++--AMY_BACAM
+|
+|  +--AMT6_BACS7
++--| (100)
+   |  +--AMY_BACST
+   +--| (63)
+      |  +------AMY2_ECOLI
+      +--| (60)
+         |                               +---1bvz_A
+         |                            +--| (100)
+         |                            |  |        +--NEPU_BACST
+         |                            |  |     +--| (100)
+         |                            |  |     |  +--AMYM_BACAD
+         |                            |  |  +--| (98)
+         |                            |  |  |  +---CDAS_BACSH
+         |                            |  +--| (86)
+         |                            |     +---CDAS_THEET
+         |                      +-----| (100)
+         |                      |     |  +-----NEP1_THEVU
+         |                      |     +--| (99)
+         |                      |        +--------MALZ_ECOLI
+         |                  +---| (96)
+         |                  |   |                                                    +--1m7x_A
+         |                  |   |                                                 +--| (100)
+         |                  |   |                                                 |  |  +--GLGB_ERWCH
+         |                  |   |                                                 |  +--| (100)
+         |                  |   |                                                 |     +--GLGB_YERPE
+         |                  |   |                                              +--| (100)
+         |                  |   |                                              |  |  +--GLGB_HAEIN
+         |                  |   |                                              |  +--| (100)
+         |                  |   |                                              |     +--GLGB_NEIDE
+         |                  |   |                                           +--| (97)
+         |                  |   |                                           |  +--GLGB_BRAJA
+         |                  |   |                                        +--| (67)
+         |                  |   |                                        |  |        +--GLGB_RHILO
+         |                  |   |                                        |  |     +--| (100)
+         |                  |   |                                        |  |     |  |  +--GLGB_RHIME
+         |                  |   |                                        |  |     |  +--| (100)
+         |                  |   |                                        |  |     |     +--GLGB_AGRT5
+         |                  |   |                                        |  |  +--| (90)
+         |                  |   |                                        |  |  |  |     +--GLB1_XANAC
+         |                  |   |                                        |  |  |  |  +--| (99)
+         |                  |   |                                        |  |  |  |  |  |  +--GLGB_RALSO
+         |                  |   |                                        |  |  |  |  |  +--| (95)
+         |                  |   |                                        |  |  |  |  |     +--GLB2_XANAC
+         |                  |   |                                        |  |  |  +--| (100)
+         |                  |   |                                        |  |  |     |  +--GLGB_PSEAE
+         |                  |   |                                        |  |  |     +--| (100)
+         |                  |   |                                        |  |  |        |  +--GLGB_PSEPK
+         |                  |   |                                        |  |  |        +--| (99)
+         |                  |   |                                        |  |  |           +--GLGB_PSESM
+         |                  |   |                                        |  +--| (58)
+         |                  |   |                                        |     +---GLGB_SHEON
+         |                  |   |                                     +--| (99)
+         |                  |   |                                     |  |    +--GLGB_VIBCH
+         |                  |   |                                     |  +----| (100)
+         |                  |   |                                     |       +--GLGB_VIBPA
+         |                  |   |                                  +--| (71)
+         |                  |   |                                  |  |        +--GLGB_MYCBO
+         |                  |   |                                  |  |     +--| (97)
+         |                  |   |                                  |  |     |  |  +--GLGB_COREF
+         |                  |   |                                  |  |     |  +--| (100)
+         |                  |   |                                  |  |     |     +--GLGB_CORGL
+         |                  |   |                                  |  |  +--| (64)
+         |                  |   |                                  |  |  |  +--GLGB_BIFLO
+         |                  |   |                                  |  +--| (90)
+         |                  |   |                                  |     |     +--GLGB_STRAU
+         |                  |   |                                  |     |  +--| (95)
+         |                  |   |                                  |     |  |  |  +--GLGB_STRAW
+         |                  |   |                                  |     |  |  +--| (100)
+         |                  |   |                                  |     |  |     +--GLB1_STRCO
+         |                  |   |                                  |     +--| (100)
+         |                  |   |                                  |        +--GLB2_STRCO
+         |                  |   |                               +--| (47)
+         |                  |   |                               |  |     +--GLGB_AQUAE
+         |                  |   |                               |  |  +--| (100)
+         |                  |   |                               |  |  |  +--GLGB_RHOMR
+         |                  |   |                               |  +--| (63)
+         |                  |   |                               |     |  +----GLGB_DEIRA
+         |                  |   |                               |     +--| (80)
+         |                  |   |                               |        |     +--GLGB_CHLCV
+         |                  |   |                               |        |  +--| (100)
+         |                  |   |                               |        |  |  +--GLGB_CHLPN
+         |                  |   |                               |        +--| (100)
+         |                  |   |                               |           +--GLGB_CHLMU
+         |                  |   |                            +--| (50)
+         |                  |   |                            |  |  +--GLGB_SYNP7
+         |                  |   |                            |  +--| (100)
+         |                  |   |                            |     |  +--GLGB_ANASP
+         |                  |   |                            |     +--| (100)
+         |                  |   |                            |        +--GLGB_SYNY3
+         |                  |   |                         +--| (55)
+         |                  |   |                         |  +---GLGB_NITEU
+         |                  |   |                      +--| (60)
+         |                  |   |                      |  +----GLGB_BUTFI
+         |                  |   |                   +--| (52)
+         |                  |   |                   |  +---GLGB_OCEIH
+         |                  |   +-------------------| (100)
+         |                  |                       |           +--GLGB_BACST
+         |                  |                       |        +--| (100)
+         |                  |                       |        |  +--GLGB_BACCL
+         |                  |                       |     +--| (99)
+         |                  |                       |     |  +--GLGB_BACSU
+         |                  |                       |  +--| (100)
+         |                  |                       |  |  +--GLGB_BACAA
+         |                  |                       +--| (70)
+         |                  |                          |     +--GLB1_CLOPE
+         |                  |                          |  +--| (100)
+         |                  |                          |  |  +--GLB2_CLOPE
+         |                  |                          +--| (96)
+         |                  |                             |  +----GLGB_FUSNN
+         |                  |                             +--| (99)
+         |                  |                                |  +---GLGB_LACPL
+         |                  |                                +--| (100)
+         |                  |                                   |     +--GLGB_STRMU
+         |                  |                                   |  +--| (100)
+         |                  |                                   |  |  +--GLGB_STRPN
+         |                  |                                   +--| (100)
+         |                  |                                      +--GLGB_STRA3
+         |             +----| (99)
+         |             |    |               +--1pam_A
+         |             |    |            +--| (93)
+         |             |    |            |  |  +--AMY_BACCI
+         |             |    |            |  +--| (89)
+         |             |    |            |     +--CDGT_BACCI
+         |             |    |         +--| (91)
+         |             |    |         |  |  +--CDGT_THETU
+         |             |    |         |  +--| (97)
+         |             |    |         |     |  +--CDGT_BACST
+         |             |    |         |     +--| (100)
+         |             |    |         |        |  +--CDGT_BACOH
+         |             |    |         |        +--| (100)
+         |             |    |         |           +--CDGT_BACS2
+         |             |    |      +--| (100)
+         |             |    |      |  |  +--CDG1_PAEMA
+         |             |    |      |  +--| (100)
+         |             |    |      |     +--CDG2_PAEMA
+         |             |    |   +--| (92)
+         |             |    |   |  +--AMYM_BACST
+         |             |    +---| (100)
+         |             |        +------CDGT_KLEOX
+         +-------------| (100)
+                       |                  +--1smd_
+                       |               +--| (100)
+                       |               |  +--AMY_PECMA
+                       |            +--| (100)
+                       |            |  |        +----AMY1_AEDAE
+                       |            |  |     +--| (99)
+                       |            |  |     |  |  +--AMYR_DROSU
+                       |            |  |     |  +--| (100)
+                       |            |  |     |     +--AMYR_DROAN
+                       |            |  |  +--| (99)
+                       |            |  |  |  +--AMYA_DROMA
+                       |            |  +--| (99)
+                       |            |     |  +--AMY_TENMO
+                       |            |     +--| (100)
+                       |            |        +--AMY_TRICA
+                       |         +--| (100)
+                       |         |  +----AMY_ALTHA
+                       |      +--| (95)
+                       |      |  +---AMY_THECU
+                       +------| (100)
+                              |  +---AMY_STRHY
+                              +--| (100)
+                                 |     +--AMY_STRVL
+                                 |  +--| (99)
+                                 |  |  +--AMY_STRGR
+                                 +--| (100)
+                                    +--AMY_STRTL
+
+
+Consensus tree in newick format: 
+
+(1vjs_:0.1224464844,AMY_BACAM:0.2223984256,(AMT6_BACS7:0.2807917856,(AMY_BACST:0.2800953501,(AMY2_ECOLI:1.2846225481,(((((1bvz_A:0.6722360561,(((NEPU_BACST:0.3211891955,AMYM_BACAD:0.5763345036)100:0.2108515078,CDAS_BACSH:0.7268973436)98:0.2479609924,CDAS_THEET:0.7578937585)86:0.1353243901)100:0.4521434443,(NEP1_THEVU:1.0826594284,MALZ_ECOLI:1.6120961499)99:0.4022430384)100:1.0232938812,((((((((((((1m7x_A:0.2668695272,(GLGB_ERWCH:0.2375352420,GLGB_YERPE:0.2305945844)100:0.0956283428)100:0.0735003634,(GLGB_HAEIN:0.3073056385,GLGB_NEIDE:0.4257635644)100:0.1147601864)100:0.2490097448,GLGB_BRAJA:0.5427496109)97:0.0991292011,(((GLGB_RHILO:0.2243146980,(GLGB_RHIME:0.1584083696,GLGB_AGRT5:0.2343591431)100:0.1335227263)100:0.4084647871,((GLB1_XANAC:0.3679249656,(GLGB_RALSO:0.3053002641,GLB2_XANAC:0.5883661234)95:0.0753972944)99:0.0827460109,(GLGB_PSEAE:0.3282092138,(GLGB_PSEPK:0.2104663051,GLGB_PSESM:0.2673686038)99:0.0791038660)100:0.2357463369)100:0.1802391086)90:0.0574287188,GLGB_SHEON:0.7645550759)58:0.0333319903)67:0.0585083510,(GLGB_VIBCH:0.1782113581,GLGB_VIBPA:0.1464814782)100:0.8245375624)99:0.0982681926,(((GLGB_MYCBO:0.4417851604,(GLGB_COREF:0.1511143538,GLGB_CORGL:0.1722621885)100:0.4460769661)97:0.1314560458,GLGB_BIFLO:0.6097001458)64:0.0683574721,((GLGB_STRAU:0.2611783285,(GLGB_STRAW:0.1658785734,GLB1_STRCO:0.1738828049)100:0.0913895546)95:0.0801905661,GLB2_STRCO:0.2134796539)100:0.3118645137)90:0.2697401311)71:0.1441400428,((GLGB_AQUAE:0.3846932736,GLGB_RHOMR:0.5560717875)100:0.1534941791,(GLGB_DEIRA:0.9327766523,((GLGB_CHLCV:0.2410595540,GLGB_CHLPN:0.2768756395)100:0.1048764049,GLGB_CHLMU:0.3602128553)100:0.6351448922)80:0.1679557417)63:0.0923172601)47:0.0995753210,(GLGB_SYNP7:0.1675875419,(GLGB_ANASP:0.1594324021,GLGB_SYNY3:0.1950044801)100:0.0980427940)100:0.5060787596)50:0.1094967494,GLGB_NITEU:0.6982920145)55:0.1406531545,GLGB_BUTFI:0.9652131916)60:0.1314976834,GLGB_OCEIH:0.6832163462)52:0.0358915426,((((GLGB_BACST:0.1715679353,GLGB_BACCL:0.1735209236)100:0.1360217202,GLGB_BACSU:0.5179009235)99:0.1198831714,GLGB_BACAA:0.4006004723)100:0.3151053475,((GLB1_CLOPE:0.3386180822,GLB2_CLOPE:0.4536200248)100:0.4338249963,(GLGB_FUSNN:0.8292619846,(GLGB_LACPL:0.6944297534,((GLGB_STRMU:0.1348150136,GLGB_STRPN:0.2770002603)100:0.1242807497,GLGB_STRA3:0.2002678375)100:0.4975694168)100:0.4142338819)99:0.1381792302)96:0.1378753028)70:0.1094539440)100:3.3252313284)96:0.6648974319,(((((1pam_A:0.2427908353,(AMY_BACCI:0.1880824413,CDGT_BACCI:0.2229915019)89:0.0281146897)93:0.0389185115,(CDGT_THETU:0.1622975631,(CDGT_BACST:0.2334485978,(CDGT_BACOH:0.1340740894,CDGT_BACS2:0.1347249016)100:0.3838485515)100:0.1786946147)97:0.0838942184)91:0.0697145934,(CDG1_PAEMA:0.2237389175,CDG2_PAEMA:0.1767202089)100:0.0911573746)100:0.4304608680,AMYM_BACST:0.5899035476)92:0.2678907293,CDGT_KLEOX:1.2409819316)100:0.7075471064)99:0.8334893585,(((((1smd_:0.5051825547,AMY_PECMA:0.4362407422)100:0.1879928761,(((AMY1_AEDAE:0.9105452712,(AMYR_DROSU:0.1548748753,AMYR_DROAN:0.1619206090)100:0.3573024874)99:0.0927934040,AMYA_DROMA:0.3309417051)99:0.0988324903,(AMY_TENMO:0.2199609121,AMY_TRICA:0.1587681587)100:0.2458347511)99:0.1214725465)100:0.3307166703,AMY_ALTHA:0.9167015790)100:0.3314005107,AMY_THECU:0.7547549021)95:0.1256641261,(AMY_STRHY:0.6946596615,((AMY_STRVL:0.2164154696,AMY_STRGR:0.2332984511)99:0.0904170691,AMY_STRTL:0.2959284783)100:0.1411600539)100:0.2761142405)100:1.2930665476)100:2.4370345893)60:0.2958772541)63:0.1892601347)100:0.2758330747);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30013/BB30013.treefile -m "LG+G4{1.17321}" --length 1470
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30013.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30013.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:02:53 2026
+Total CPU time used: 963.609263 seconds (0h:16m:3s)
+Total wall-clock time used: 969.260329 seconds (0h:16m:9s)
+

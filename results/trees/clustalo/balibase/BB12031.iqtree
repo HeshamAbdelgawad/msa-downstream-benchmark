@@ -1,0 +1,151 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12031.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 10 sequences with 1139 amino-acid sites
+Number of constant sites: 194 (= 17.0325% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 194 (= 17.0325% of all sites)
+Number of parsimony informative sites: 585
+Number of distinct site patterns: 1023
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9841
+
+ Category  Relative_rate  Proportion
+  1         0.1338         0.2500
+  2         0.4719         0.2500
+  3         0.9973         0.2500
+  4         2.3970         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19787.9348 (s.e. 295.1350)
+Unconstrained log-likelihood (without tree): -7794.9531
+Number of free parameters (#branches + #model parameters): 18
+Akaike information criterion (AIC) score: 39611.8695
+Corrected Akaike information criterion (AICc) score: 39612.4802
+Bayesian information criterion (BIC) score: 39702.5518
+
+Total tree length (sum of branch lengths): 11.9405
+Sum of internal branch lengths: 1.3169 (11.0289% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1bgx_T' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------------1bgx_T
+|
+|             +------------------DPO1_RHILE
+|     +-------| (99)
+|     |       +----------------------------DPO1_RICFE
+|  +--| (49)
+|  |  |      +-------------------DPO1_ANATH
+|  |  |  +---| (70)
+|  |  |  |   +-----------------------DPO1_LACLA
+|  |  +--| (54)
+|  |     +-------------------------------DPO1_MYCLE
++--| (46)
+|  |            +------------------------DPO1_TREPA
+|  |    +-------| (96)
+|  |    |       +-----------------------DPO1_BORBU
+|  +----| (46)
+|       +--------------------------------------------------DPO1_HELPJ
+|
++-------------------------------DPO1_SYNY3
+
+Tree in newick format:
+
+(1bgx_T:0.9709755482,(((DPO1_RHILE:0.7149176798,DPO1_RICFE:1.1026022716)99:0.3085928843,((DPO1_ANATH:0.7600670383,DPO1_LACLA:0.9033163263)70:0.1697876601,DPO1_MYCLE:1.2154074454)54:0.0946769082)49:0.1275850703,((DPO1_TREPA:0.9298377319,DPO1_BORBU:0.9031618851)96:0.3121573356,DPO1_HELPJ:1.9183151162)46:0.2009978029)46:0.1031009212,DPO1_SYNY3:1.2049713135);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19787.934833
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------------1bgx_T
+|
+|             +------------------DPO1_RHILE
+|     +-------| (99)
+|     |       +----------------------------DPO1_RICFE
+|  +--| (49)
+|  |  |      +-------------------DPO1_ANATH
+|  |  |  +---| (70)
+|  |  |  |   +-----------------------DPO1_LACLA
+|  |  +--| (54)
+|  |     +-------------------------------DPO1_MYCLE
++--| (46)
+|  |            +------------------------DPO1_TREPA
+|  |    +-------| (96)
+|  |    |       +-----------------------DPO1_BORBU
+|  +----| (46)
+|       +--------------------------------------------------DPO1_HELPJ
+|
++-------------------------------DPO1_SYNY3
+
+
+Consensus tree in newick format: 
+
+(1bgx_T:0.9699402587,(((DPO1_RHILE:0.7141613797,DPO1_RICFE:1.1014289560)99:0.3085706818,((DPO1_ANATH:0.7592753438,DPO1_LACLA:0.9021350578)70:0.1695478103,DPO1_MYCLE:1.2139302257)54:0.0946597967)49:0.1273996276,((DPO1_TREPA:0.9293350413,DPO1_BORBU:0.9025398096)96:0.3120150417,DPO1_HELPJ:1.9166641250)46:0.2011652871)46:0.1034149481,DPO1_SYNY3:1.2037583064);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB12031/BB12031.treefile -m "LG+G4{0.984051}" --length 1139
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12031.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12031.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:42:52 2026
+Total CPU time used: 40.507746 seconds (0h:0m:40s)
+Total wall-clock time used: 40.76670003 seconds (0h:0m:40s)
+

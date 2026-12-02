@@ -1,0 +1,175 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20001.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 sequences with 780 amino-acid sites
+Number of constant sites: 85 (= 10.8974% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 85 (= 10.8974% of all sites)
+Number of parsimony informative sites: 242
+Number of distinct site patterns: 699
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.2442
+
+ Category  Relative_rate  Proportion
+  1         0.3208         0.2500
+  2         0.6787         0.2500
+  3         1.0751         0.2500
+  4         1.9255         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10918.0436 (s.e. 253.4828)
+Unconstrained log-likelihood (without tree): -5038.3566
+Number of free parameters (#branches + #model parameters): 30
+Akaike information criterion (AIC) score: 21896.0872
+Corrected Akaike information criterion (AICc) score: 21898.5705
+Bayesian information criterion (BIC) score: 22035.8660
+
+Total tree length (sum of branch lengths): 21.1931
+Sum of internal branch lengths: 5.9954 (28.2896% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aab_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**1aab_
+|
+|                                   +--1e7j_A
+|                              +----| (98)
+|                              |    +--HMGA_CHITE
+|                         +----| (89)
+|                         |    |  +-----SSRP_CHICK
+|                         |    +--| (47)
+|                         |       +---------SSRP_CAEEL
+|                      +--| (67)
+|                      |  |  +----------HMGC_TETTH
+|                      |  +--| (58)
+|                      |     |     +----HMGL_VICFA
+|                      |     |  +--| (87)
+|                      |     |  |  +-----HMGL_SOYBN
+|                      |     +--| (46)
+|                      |        +----------------------------2lef_A
+|           +----------| (87)
+|           |          |  +---------------------HG12_CAEEL
+|           |          +--| (57)
+|           |             |   +--SSRP_ARATH
+|           |             +---| (93)
+|           |                 +--SSTP_CATRO
+|     +-----| (95)
+|     |     +-------------HMGL_TRYBR
+|  +--| (74)
+|  |  +-----HMGH_STRPU
++--| (91)
+|  +-------HMG2_DROME
+|
++-------SP10_GORGO
+
+Tree in newick format:
+
+(1aab_:0.0000029099,(((((((1e7j_A:0.1795386057,HMGA_CHITE:0.1798221213)98:0.6028733690,(SSRP_CHICK:0.7423365443,SSRP_CAEEL:1.1633178737)47:0.2334728339)89:0.5803783284,(HMGC_TETTH:1.2763061685,((HMGL_VICFA:0.5940931328,HMGL_SOYBN:0.6849766314)87:0.3390136242,2lef_A:3.2642173066)46:0.3255326654)58:0.1837704389)67:0.3991746426,(HG12_CAEEL:2.4759305081,(SSRP_ARATH:0.0369894074,SSTP_CATRO:0.3947464703)93:0.5208906121)57:0.3667764652)87:1.2454311630,HMGL_TRYBR:1.6517364695)95:0.7646464363,HMGH_STRPU:0.6891532058)74:0.1094766939,HMG2_DROME:0.9545839781)91:0.3239994352,SP10_GORGO:0.9098785620);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10918.043674
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1aab_
+|
+|                                   +--1e7j_A
+|                              +----| (98)
+|                              |    +--HMGA_CHITE
+|                         +----| (89)
+|                         |    |  +-----SSRP_CHICK
+|                         |    +--| (47)
+|                         |       +---------SSRP_CAEEL
+|                      +--| (67)
+|                      |  |  +----------HMGC_TETTH
+|                      |  +--| (58)
+|                      |     |     +----HMGL_VICFA
+|                      |     |  +--| (87)
+|                      |     |  |  +-----HMGL_SOYBN
+|                      |     +--| (46)
+|                      |        +----------------------------2lef_A
+|           +----------| (87)
+|           |          |  +---------------------HG12_CAEEL
+|           |          +--| (57)
+|           |             |   +--SSRP_ARATH
+|           |             +---| (93)
+|           |                 +--SSTP_CATRO
+|     +-----| (95)
+|     |     +--------------HMGL_TRYBR
+|  +--| (74)
+|  |  +-----HMGH_STRPU
++--| (91)
+|  +-------HMG2_DROME
+|
++-------SP10_GORGO
+
+
+Consensus tree in newick format: 
+
+(1aab_:0.0000024461,(((((((1e7j_A:0.1797016529,HMGA_CHITE:0.1797306656)98:0.6017495016,(SSRP_CHICK:0.7421435202,SSRP_CAEEL:1.1635783505)47:0.2354928824)89:0.5809473884,(HMGC_TETTH:1.2777986015,((HMGL_VICFA:0.5938458544,HMGL_SOYBN:0.6854658210)87:0.3426749209,2lef_A:3.2640313273)46:0.3223228564)58:0.1837227982)67:0.3949554466,(HG12_CAEEL:2.4799203837,(SSRP_ARATH:0.0373429399,SSTP_CATRO:0.3944570219)93:0.5162329749)57:0.3736918133)87:1.2459996834,HMGL_TRYBR:1.6529595314)95:0.7639210367,HMGH_STRPU:0.6891885932)74:0.1094813235,HMG2_DROME:0.9545794427)91:0.3240609855,SP10_GORGO:0.9100697749);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB20001/BB20001.treefile -m "LG+G4{2.24423}" --length 780
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20001.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20001.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:14:36 2026
+Total CPU time used: 117.624405 seconds (0h:1m:57s)
+Total wall-clock time used: 129.2558181 seconds (0h:2m:9s)
+

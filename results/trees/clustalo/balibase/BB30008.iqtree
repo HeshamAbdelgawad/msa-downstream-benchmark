@@ -1,0 +1,258 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30008.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 36 sequences with 1417 amino-acid sites
+Number of constant sites: 286 (= 20.1835% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 286 (= 20.1835% of all sites)
+Number of parsimony informative sites: 590
+Number of distinct site patterns: 1230
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.2789
+
+ Category  Relative_rate  Proportion
+  1         0.1891         0.2500
+  2         0.5471         0.2500
+  3         1.0343         0.2500
+  4         2.2296         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -26864.2209 (s.e. 697.0031)
+Unconstrained log-likelihood (without tree): -9910.3521
+Number of free parameters (#branches + #model parameters): 70
+Akaike information criterion (AIC) score: 53868.4419
+Corrected Akaike information criterion (AICc) score: 53875.8267
+Bayesian information criterion (BIC) score: 54236.3827
+
+Total tree length (sum of branch lengths): 23.8781
+Sum of internal branch lengths: 11.7937 (49.3911% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1kjz_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1kjz_A
+|
+|           +--IF2G_METTH
+|        +--| (84)
+|        |  |  +--IF2G_ARCFU
+|        |  +--| (81)
+|        |     |  +--IF2G_METAC
+|        |     +--| (72)
+|        |        +---IF2G_HALSA
+|     +--| (30)
+|     |  |            +--IF2G_SCHPO
+|     |  |         +--| (99)
+|     |  |         |  +--IF2G_YEAST
+|     |  |      +--| (100)
+|     |  |      |  |  +--IF2G_HUMAN
+|     |  |      |  +--| (94)
+|     |  |      |     +--IF2G_DROME
+|     |  |  +---| (100)
+|     |  |  |   +----IF2G_ENCCU
+|     |  +--| (73)
+|     |     |                                              +--1f60_A
+|     |     |                                           +--| (88)
+|     |     |                                           |  |  +--EF11_DROME
+|     |     |                                           |  +--| (99)
+|     |     |                                           |     |  +--EF1A_ONCVO
+|     |     |                                           |     +--| (100)
+|     |     |                                           |        +--EF1A_HYDAT
+|     |     |                                        +--| (67)
+|     |     |                                        |  |  +--EF1A_DICDI
+|     |     |                                        |  +--| (79)
+|     |     |                                        |     +--EF1A_ARATH
+|     |     |                                     +--| (78)
+|     |     |                                     |  +--EF1C_PORPU
+|     |     |                                  +--| (51)
+|     |     |                                  |  |  +--EF1A_TETPY
+|     |     |                                  |  +--| (86)
+|     |     |                                  |     +--EF1A_STYLE
+|     |     |                             +----| (100)
+|     |     |                             |    +--EF1A_TRYBB
+|     |     |                          +--| (87)
+|     |     |                          |  |     +--EF1A_AERPE
+|     |     |                          |  |  +--| (96)
+|     |     |                          |  |  |  +--EF1A_DESMO
+|     |     |                          |  +--| (93)
+|     |     |                          |     +--EF1A_PYRAE
+|     |     |                       +**| (23)
+|     |     |                       |  |  +--EF1A_METKA
+|     |     |                       |  +--| (100)
+|     |     |                       |     +--EF1A_METTH
+|     |     |             +---------| (99)
+|     |     |             |         +--EF1A_METJA
+|     |     +-------------| (100)
+|     |                   |                                    +----1g7r_A
+|     |                   |                                 +--| (96)
+|     |                   |                                 |  +--IF2P_METJA
+|     |                   |                        +--------| (100)
+|     |                   |                        |        |     +--IF2P_PYRAB
+|     |                   |                        |        |  +--| (96)
+|     |                   |                        |        |  |  +--IF2P_PYRFU
+|     |                   |                        |        +--| (100)
+|     |                   |                        |           +--IF2P_PYRHO
+|     |                   +------------------------| (100)
+|     |                                            +-------IF2P_YEAST
+|  +--| (42)
+|  |  +--IF2G_METKA
++--| (39)
+|  |  +----IF2G_THEAC
+|  +--| (55)
+|     +---IF2G_AERPE
+|
++--IF2G_METJA
+
+Tree in newick format:
+
+(1kjz_A:0.3432876767,((((IF2G_METTH:0.3242693021,(IF2G_ARCFU:0.4198374655,(IF2G_METAC:0.4075224430,IF2G_HALSA:0.6184358187)72:0.0909759083)81:0.0583255326)84:0.0645420509,((((IF2G_SCHPO:0.1702108578,IF2G_YEAST:0.2568832153)99:0.1256181957,(IF2G_HUMAN:0.1265013064,IF2G_DROME:0.1645383870)94:0.0540316715)100:0.3936639733,IF2G_ENCCU:0.6436677774)100:0.5919585506,(((((((((1f60_A:0.1811304918,(EF11_DROME:0.1511193495,(EF1A_ONCVO:0.1497561336,EF1A_HYDAT:0.2040533264)100:0.0599369283)99:0.0613176237)88:0.0670016008,(EF1A_DICDI:0.2599740529,EF1A_ARATH:0.1913091716)79:0.0518369854)67:0.0278494776,EF1C_PORPU:0.2629119228)78:0.0344762259,(EF1A_TETPY:0.2331815904,EF1A_STYLE:0.2659980772)86:0.0668116417)51:0.0218668682,EF1A_TRYBB:0.1966496352)100:0.6765374517,((EF1A_AERPE:0.2116487483,EF1A_DESMO:0.3028593696)96:0.1000833132,EF1A_PYRAE:0.4878328925)93:0.1911532484)87:0.1477058944,(EF1A_METKA:0.2555609338,EF1A_METTH:0.2474129447)100:0.1519945754)23:0.0000020488,EF1A_METJA:0.2581211695)99:1.3266258110,(((1g7r_A:0.6754625907,IF2P_METJA:0.4877898050)96:0.1518976881,((IF2P_PYRAB:0.1435044581,IF2P_PYRFU:0.1549979736)96:0.0475431900,IF2P_PYRHO:0.1142530235)100:0.3038138118)100:1.2222668980,IF2P_YEAST:1.1275551800)100:3.1994858350)100:1.8909949810)73:0.3004070374)30:0.0275583852,IF2G_METKA:0.4681780373)42:0.0592320144,(IF2G_THEAC:0.6663386019,IF2G_AERPE:0.5624988689)55:0.1615786683)39:0.0645936819,IF2G_METJA:0.3492082259);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -26864.424282
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1kjz_A
+|
+|           +--IF2G_METTH
+|        +--| (84)
+|        |  |  +--IF2G_ARCFU
+|        |  +--| (81)
+|        |     |  +--IF2G_METAC
+|        |     +--| (72)
+|        |        +---IF2G_HALSA
+|     +--| (31)
+|     |  +--IF2G_METKA
+|  +--| (42)
+|  |  |            +--IF2G_SCHPO
+|  |  |         +--| (99)
+|  |  |         |  +--IF2G_YEAST
+|  |  |      +--| (100)
+|  |  |      |  |  +--IF2G_HUMAN
+|  |  |      |  +--| (94)
+|  |  |      |     +--IF2G_DROME
+|  |  |  +---| (100)
+|  |  |  |   +----IF2G_ENCCU
+|  |  +--| (73)
+|  |     |                                              +--1f60_A
+|  |     |                                           +--| (88)
+|  |     |                                           |  |  +--EF11_DROME
+|  |     |                                           |  +--| (99)
+|  |     |                                           |     |  +--EF1A_ONCVO
+|  |     |                                           |     +--| (100)
+|  |     |                                           |        +--EF1A_HYDAT
+|  |     |                                        +--| (67)
+|  |     |                                        |  |  +--EF1A_DICDI
+|  |     |                                        |  +--| (79)
+|  |     |                                        |     +--EF1A_ARATH
+|  |     |                                     +--| (78)
+|  |     |                                     |  +--EF1C_PORPU
+|  |     |                                  +--| (51)
+|  |     |                                  |  |  +--EF1A_TETPY
+|  |     |                                  |  +--| (86)
+|  |     |                                  |     +--EF1A_STYLE
+|  |     |                             +----| (100)
+|  |     |                             |    +--EF1A_TRYBB
+|  |     |                          +--| (87)
+|  |     |                          |  |     +--EF1A_AERPE
+|  |     |                          |  |  +--| (96)
+|  |     |                          |  |  |  +--EF1A_DESMO
+|  |     |                          |  +--| (93)
+|  |     |                          |     +--EF1A_PYRAE
+|  |     |                       +--| (40)
+|  |     |                       |  +--EF1A_METJA
+|  |     |             +---------| (99)
+|  |     |             |         |  +--EF1A_METKA
+|  |     |             |         +--| (100)
+|  |     |             |            +--EF1A_METTH
+|  |     +-------------| (100)
+|  |                   |                                    +----1g7r_A
+|  |                   |                                 +--| (96)
+|  |                   |                                 |  +--IF2P_METJA
+|  |                   |                        +--------| (100)
+|  |                   |                        |        |     +--IF2P_PYRAB
+|  |                   |                        |        |  +--| (96)
+|  |                   |                        |        |  |  +--IF2P_PYRFU
+|  |                   |                        |        +--| (100)
+|  |                   |                        |           +--IF2P_PYRHO
+|  |                   +------------------------| (100)
+|  |                                            +--------IF2P_YEAST
++--| (39)
+|  |  +----IF2G_THEAC
+|  +--| (55)
+|     +---IF2G_AERPE
+|
++--IF2G_METJA
+
+
+Consensus tree in newick format: 
+
+(1kjz_A:0.3435944146,((((IF2G_METTH:0.3231208911,(IF2G_ARCFU:0.4196252991,(IF2G_METAC:0.4073022722,IF2G_HALSA:0.6182418237)72:0.0908507650)81:0.0603089295)84:0.0768981535,IF2G_METKA:0.4703672148)31:0.0218722916,((((IF2G_SCHPO:0.1702525039,IF2G_YEAST:0.2569713900)99:0.1255872623,(IF2G_HUMAN:0.1265799432,IF2G_DROME:0.1645129583)94:0.0541752676)100:0.3937232034,IF2G_ENCCU:0.6441937619)100:0.5922623993,(((((((((1f60_A:0.1812148470,(EF11_DROME:0.1511912962,(EF1A_ONCVO:0.1498696888,EF1A_HYDAT:0.2041849891)100:0.0598854152)99:0.0613465345)88:0.0670309615,(EF1A_DICDI:0.2600872514,EF1A_ARATH:0.1913691909)79:0.0518731480)67:0.0278615323,EF1C_PORPU:0.2630205703)78:0.0344893328,(EF1A_TETPY:0.2332842557,EF1A_STYLE:0.2660736837)86:0.0668423831)51:0.0218477071,EF1A_TRYBB:0.1967455408)100:0.6768804987,((EF1A_AERPE:0.2118013652,EF1A_DESMO:0.3028661681)96:0.1001437444,EF1A_PYRAE:0.4879494040)93:0.1911542843)87:0.1475723748,EF1A_METJA:0.2584085673)40:0.0000026621,(EF1A_METKA:0.2556119599,EF1A_METTH:0.2474753498)100:0.1519820183)99:1.3133341275,(((1g7r_A:0.6757725461,IF2P_METJA:0.4878874788)96:0.1519656790,((IF2P_PYRAB:0.1435524172,IF2P_PYRFU:0.1550478735)96:0.0475582165,IF2P_PYRHO:0.1142809055)100:0.3038801140)100:1.2153680630,IF2P_YEAST:1.1358978124)100:3.2111824315)100:1.8898171381)73:0.3007644174)42:0.0526346715,(IF2G_THEAC:0.6717284525,IF2G_AERPE:0.5570262307)55:0.1624668064)39:0.0644182239,IF2G_METJA:0.3489856002);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30008/BB30008.treefile -m "LG+G4{1.27893}" --length 1417
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30008.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30008.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 00:46:43 2026
+Total CPU time used: 500.25581 seconds (0h:8m:20s)
+Total wall-clock time used: 501.8596509 seconds (0h:8m:21s)
+

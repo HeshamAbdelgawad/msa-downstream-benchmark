@@ -1,0 +1,239 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50015.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 32 sequences with 1728 amino-acid sites
+Number of constant sites: 423 (= 24.4792% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 423 (= 24.4792% of all sites)
+Number of parsimony informative sites: 678
+Number of distinct site patterns: 1380
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.2769
+
+ Category  Relative_rate  Proportion
+  1         0.3242         0.2500
+  2         0.6816         0.2500
+  3         1.0756         0.2500
+  4         1.9186         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -36374.1172 (s.e. 949.1818)
+Unconstrained log-likelihood (without tree): -11972.2312
+Number of free parameters (#branches + #model parameters): 62
+Akaike information criterion (AIC) score: 72872.2344
+Corrected Akaike information criterion (AICc) score: 72876.9263
+Bayesian information criterion (BIC) score: 73210.4270
+
+Total tree length (sum of branch lengths): 56.3601
+Sum of internal branch lengths: 19.7562 (35.0536% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'NCPR_PHACH' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----NCPR_PHACH
+|
++----1amo_A
+|
+|        +------------------MT10_YEAST
+|     +--| (45)
+|     |  |        +--1fnc_
+|     |  |    +---| (99)
+|     |  |    |   +--FENR_SPISP
+|     |  +----| (97)
+|     |       |            +--------------------2pia_
+|     |       |        +---| (72)
+|     |       |        |   |        +-----1fdr_
+|     |       |        |   +--------| (100)
+|     |       |        |            +---------FENR_AZOVI
+|     |       +--------| (99)
+|     |                |  +------------------K502_ACTCH
+|     |                +--| (43)
+|     |                   |                      +-----1ndh_
+|     |                   |     +----------------| (100)
+|     |                   |     |                |    +----NIA_NEUCR
+|     |                   |     |                +----| (98)
+|     |                   |     |                     +--NIA_PICAN
+|     |                   |  +--| (56)
+|     |                   |  |  |   +--------NQRF_HAEIN
+|     |                   |  |  +---| (94)
+|     |                   |  |      |    +-----DMPP_PSESP
+|     |                   |  |      +----| (96)
+|     |                   |  |           |        +------------TMOF_PSEME
+|     |                   |  |           |     +--| (47)
+|     |                   |  |           |     |  |  +--------XYLA_PSEPU
+|     |                   |  |           |     |  +--| (56)
+|     |                   |  |           |     |     |       +--XYLZ_PSEPU
+|     |                   |  |           |     |     |  +----| (100)
+|     |                   |  |           |     |     |  |    |  +--CBDC_BURCE
+|     |                   |  |           |     |     |  |    +--| (97)
+|     |                   |  |           |     |     |  |       +----1krh_A
+|     |                   |  |           |     |     +--| (99)
+|     |                   |  |           |     |        +------MMOC_METCA
+|     |                   |  |           |  +--| (40)
+|     |                   |  |           |  |  |       +--ASCD_YERPE
+|     |                   |  |           |  |  |  +----| (99)
+|     |                   |  |           |  |  |  |    +--RFBI_SALTY
+|     |                   |  |           |  |  +--| (87)
+|     |                   |  |           |  |     +------------1qfj_A
+|     |                   |  |           +--| (62)
+|     |                   |  |              +--------NDOR_PSEPU
+|     |                   +--| (50)
+|     |                      |              +----1ep1_B
+|     |                      |       +------| (98)
+|     |                      |       |      |  +--PYRK_BACHD
+|     |                      |       |      +--| (99)
+|     |                      |       |         +---PYRK_LISIN
+|     |                      +-------| (98)
+|     |                              +--------------ASRB_SALTY
+|  +--| (89)
+|  |  |           +---NOS2_RABIT
+|  |  +-----------| (100)
+|  |              |  +---NOS_DROME
+|  |              +--| (94)
+|  |                 +---NOS_LYMST
++--| (94)
+   +----------------YB63_SCHPO
+
+Tree in newick format:
+
+(NCPR_PHACH:0.8797957738,1amo_A:0.7102042697,(((MT10_YEAST:2.7640866322,((1fnc_:0.5140902382,FENR_SPISP:0.2992395475)99:0.6329447061,((2pia_:3.0263992927,(1fdr_:0.9258066115,FENR_AZOVI:1.4711730121)100:1.3993647950)72:0.7046596967,(K502_ACTCH:2.8244048749,(((1ndh_:0.8605180079,(NIA_NEUCR:0.7584666625,NIA_PICAN:0.5098356533)98:0.7831644126)100:2.4531537730,(NQRF_HAEIN:1.3340897345,(DMPP_PSESP:0.9441407150,(((TMOF_PSEME:1.9247479066,(XYLA_PSEPU:1.3293076929,((XYLZ_PSEPU:0.4118632166,(CBDC_BURCE:0.5255110909,1krh_A:0.7173776089)97:0.1482017374)100:0.7230517983,MMOC_METCA:1.0917810840)99:0.4455875744)56:0.1759046063)47:0.0608698018,((ASCD_YERPE:0.5269670776,RFBI_SALTY:0.4950562316)99:0.8064941450,1qfj_A:1.9048798384)87:0.4043349019)40:0.2135713253,NDOR_PSEPU:1.3449672189)62:0.1945329069)96:0.7259170472)94:0.5710248827)56:0.5028521984,((1ep1_B:0.8085251351,(PYRK_BACHD:0.5604859177,PYRK_LISIN:0.5983621016)99:0.3003668067)98:1.1290200650,ASRB_SALTY:2.1498314419)98:1.2009922700)50:0.2111185061)43:0.3348550787)99:1.2971298060)97:0.7761319685)45:0.5495370044,(NOS2_RABIT:0.7016517527,(NOS_DROME:0.6167884181,NOS_LYMST:0.5990229811)94:0.4677707470)100:1.7515517110)89:0.3832119480,YB63_SCHPO:2.4744385030)94:0.4089206051);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -36374.313324
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----NCPR_PHACH
+|
++---1amo_A
+|
+|     +---------------------MT10_YEAST
+|  +--| (89)
+|  |  |            +----NOS2_RABIT
+|  |  |  +---------| (100)
+|  |  |  |         |  +---NOS_DROME
+|  |  |  |         +--| (94)
+|  |  |  |            +---NOS_LYMST
+|  |  +--| (55)
+|  |     |         +--1fnc_
+|  |     |     +---| (99)
+|  |     |     |   +--FENR_SPISP
+|  |     +-----| (97)
+|  |           |            +--------------------2pia_
+|  |           |        +---| (72)
+|  |           |        |   |        +-----1fdr_
+|  |           |        |   +--------| (100)
+|  |           |        |            +---------FENR_AZOVI
+|  |           +--------| (99)
+|  |                    |  +-------------------K502_ACTCH
+|  |                    +--| (43)
+|  |                       |                      +----1ndh_
+|  |                       |     +----------------| (100)
+|  |                       |     |                |    +----NIA_NEUCR
+|  |                       |     |                +----| (98)
+|  |                       |     |                     +--NIA_PICAN
+|  |                       |  +--| (56)
+|  |                       |  |  |   +--------NQRF_HAEIN
+|  |                       |  |  +---| (94)
+|  |                       |  |      |    +-----DMPP_PSESP
+|  |                       |  |      +----| (96)
+|  |                       |  |           |        +------------TMOF_PSEME
+|  |                       |  |           |     +--| (47)
+|  |                       |  |           |     |  |  +--------XYLA_PSEPU
+|  |                       |  |           |     |  +--| (56)
+|  |                       |  |           |     |     |       +--XYLZ_PSEPU
+|  |                       |  |           |     |     |  +----| (100)
+|  |                       |  |           |     |     |  |    |  +--CBDC_BURCE
+|  |                       |  |           |     |     |  |    +--| (97)
+|  |                       |  |           |     |     |  |       +----1krh_A
+|  |                       |  |           |     |     +--| (99)
+|  |                       |  |           |     |        +------MMOC_METCA
+|  |                       |  |           |  +--| (40)
+|  |                       |  |           |  |  |       +--ASCD_YERPE
+|  |                       |  |           |  |  |  +----| (99)
+|  |                       |  |           |  |  |  |    +--RFBI_SALTY
+|  |                       |  |           |  |  +--| (87)
+|  |                       |  |           |  |     +------------1qfj_A
+|  |                       |  |           +--| (62)
+|  |                       |  |              +--------NDOR_PSEPU
+|  |                       +--| (50)
+|  |                          |              +----1ep1_B
+|  |                          |       +------| (98)
+|  |                          |       |      |  +--PYRK_BACHD
+|  |                          |       |      +--| (99)
+|  |                          |       |         +---PYRK_LISIN
+|  |                          +-------| (98)
+|  |                                  +--------------ASRB_SALTY
++--| (94)
+   +----------------YB63_SCHPO
+
+
+Consensus tree in newick format: 
+
+(NCPR_PHACH:0.8839898440,1amo_A:0.7052913036,((MT10_YEAST:3.1956721285,((NOS2_RABIT:0.7584789197,(NOS_DROME:0.6138844629,NOS_LYMST:0.6010933938)94:0.4038566715)100:1.4475010620,((1fnc_:0.5221956462,FENR_SPISP:0.2919130287)99:0.6433416915,((2pia_:3.0199425541,(1fdr_:0.9086044974,FENR_AZOVI:1.4913438863)100:1.4017112771)72:0.6982961419,(K502_ACTCH:2.8395950782,(((1ndh_:0.8431044037,(NIA_NEUCR:0.7571577183,NIA_PICAN:0.5120059261)98:0.8096065100)100:2.4625926750,(NQRF_HAEIN:1.3469918960,(DMPP_PSESP:0.9527325718,(((TMOF_PSEME:1.9327333782,(XYLA_PSEPU:1.3317196072,((XYLZ_PSEPU:0.4136756422,(CBDC_BURCE:0.5262775055,1krh_A:0.7194160088)97:0.1482553773)100:0.7260411428,MMOC_METCA:1.0939323033)99:0.4481168397)56:0.1757589362)47:0.0615963246,((ASCD_YERPE:0.5284404125,RFBI_SALTY:0.4951085544)99:0.8091989424,1qfj_A:1.9088651566)87:0.4066925154)40:0.2153806917,NDOR_PSEPU:1.3468552187)62:0.1928304733)96:0.7218275211)94:0.5763307698)56:0.4856283725,((1ep1_B:0.8057649054,(PYRK_BACHD:0.5611460651,PYRK_LISIN:0.5992629580)99:0.3018192720)98:1.1269680032,ASRB_SALTY:2.1541584687)98:1.1957486332)50:0.2158895651)43:0.3375786637)99:1.2872539724)97:0.9271766137)55:0.5109519405)89:0.2327781211,YB63_SCHPO:2.4647437313)94:0.4658972257);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB50015/BB50015.treefile -m "LG+G4{2.27688}" --length 1728
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50015.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB50015.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 21:41:10 2026
+Total CPU time used: 436.706503 seconds (0h:7m:16s)
+Total wall-clock time used: 437.927119 seconds (0h:7m:17s)
+

@@ -1,0 +1,419 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30023.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 77 sequences with 731 amino-acid sites
+Number of constant sites: 256 (= 35.0205% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 256 (= 35.0205% of all sites)
+Number of parsimony informative sites: 378
+Number of distinct site patterns: 541
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.6228
+
+ Category  Relative_rate  Proportion
+  1         0.2437         0.2500
+  2         0.6078         0.2500
+  3         1.0569         0.2500
+  4         2.0916         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -40157.7810 (s.e. 1712.6059)
+Unconstrained log-likelihood (without tree): -4273.6755
+Number of free parameters (#branches + #model parameters): 152
+Akaike information criterion (AIC) score: 80619.5620
+Corrected Akaike information criterion (AICc) score: 80700.0326
+Bayesian information criterion (BIC) score: 81317.9129
+
+Total tree length (sum of branch lengths): 75.1769
+Sum of internal branch lengths: 23.1791 (30.8328% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '2hsd_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----2hsd_A
+|
+|                             +--------YQJQ_BACSU
+|                          +--| (99)
+|                          |  |     +------Y432_LISMO
+|                          |  |  +--| (99)
+|                          |  |  |  +-----------Y945_MYCTU
+|                          |  +--| (25)
+|                          |     |   +---YM71_YEAST
+|                          |     +---| (100)
+|                          |         |  +---YDFG_ECOLI
+|                          |         +--| (100)
+|                          |            +--SDH_AGRT5
+|                       +--| (76)
+|                       |  +------YOXD_BACSU
+|                    +--| (68)
+|                    |  |                +----1cyd_A
+|                    |  |           +----| (100)
+|                    |  |           |    +----CBR2_CAEEL
+|                    |  |        +--| (93)
+|                    |  |        |  |   +---DHBA_BACSU
+|                    |  |        |  +---| (100)
+|                    |  |        |      +------ENTA_ECOLI
+|                    |  |     +--| (83)
+|                    |  |     |  |  +---------1o5i_A
+|                    |  |     |  +--| (88)
+|                    |  |     |     |          +--1ae1_A
+|                    |  |     |     |  +-------| (100)
+|                    |  |     |     |  |       +--TRNH_DATST
+|                    |  |     |     +--| (96)
+|                    |  |     |        |    +--DHS4_BOVIN
+|                    |  |     |        +----| (100)
+|                    |  |     |             |  +--DHS4_PIG
+|                    |  |     |             +--| (98)
+|                    |  |     |                +--DHS4_MOUSE
+|                    |  |  +--| (61)
+|                    |  |  |  +-----------FIXR_BRAJA
+|                    |  +--| (63)
+|                    |     |        +--------YOHF_ECOLI
+|                    |     |     +--| (89)
+|                    |     |     |  +------DHG2_BACSU
+|                    |     |  +--| (86)
+|                    |     |  |  |     +--------1doh_A
+|                    |     |  |  |  +--| (95)
+|                    |     |  |  |  |  +--------YJGI_ECOLI
+|                    |     |  |  +--| (89)
+|                    |     |  |     +-------YGFF_ECOLI
+|                    |     +--| (80)
+|                    |        |   +-----1h5q_A
+|                    |        +---| (100)
+|                    |            +-------SOU1_CANAL
+|                 +--| (31)
+|                 |  |              +--PHBB_RHIME
+|                 |  |           +--| (100)
+|                 |  |           |  +--PHAB_PARDE
+|                 |  |        +--| (100)
+|                 |  |        |  |  +----PHAB_ACISP
+|                 |  |        |  +--| (99)
+|                 |  |        |     |  +--NODG_AZOBR
+|                 |  |        |     +--| (99)
+|                 |  |        |        |  +--PHBB_ALCEU
+|                 |  |        |        +--| (82)
+|                 |  |        |           +--PHBB_CHRVI
+|                 |  |     +--| (80)
+|                 |  |     |  |  +------FABG_MYCAV
+|                 |  |     |  +--| (57)
+|                 |  |     |     +------FABG_ACTAC
+|                 |  |  +--| (42)
+|                 |  |  |  |        +--FABG_ECOLI
+|                 |  |  |  |     +--| (97)
+|                 |  |  |  |     |  +--FABG_VIBHA
+|                 |  |  |  |  +--| (97)
+|                 |  |  |  |  |  |     +--FABG_BUCAP
+|                 |  |  |  |  |  |  +--| (99)
+|                 |  |  |  |  |  |  |  +--FABG_BUCAI
+|                 |  |  |  |  |  +--| (100)
+|                 |  |  |  |  |     +--FABG_BUCBP
+|                 |  |  |  +--| (74)
+|                 |  |  |     |  +--FABG_RICPR
+|                 |  |  |     +--| (100)
+|                 |  |  |        |  +--NODG_RHIME
+|                 |  |  |        +--| (100)
+|                 |  |  |           +--NOG4_RHIME
+|                 |  +--| (67)
+|                 |     +-----FABG_CHLPN
+|              +--| (24)
+|              |  |      +----SORD_KLEPN
+|              |  |  +---| (94)
+|              |  |  |   |                           +-----1kep_A
+|              |  |  |   |                        +--| (96)
+|              |  |  |   |                        |  |     +--RFBB_NEIGO
+|              |  |  |   |                        |  |  +--| (98)
+|              |  |  |   |                        |  |  |  |     +--RFFG_ECOLI
+|              |  |  |   |                        |  |  |  |  +--| (98)
+|              |  |  |   |                        |  |  |  |  |  +--RBB1_ECOLI
+|              |  |  |   |                        |  |  |  +--| (74)
+|              |  |  |   |                        |  |  |     +---RFBB_RHISN
+|              |  |  |   |                        |  +--| (100)
+|              |  |  |   |                        |     +--RFFG_HAEIN
+|              |  |  |   |                     +--| (93)
+|              |  |  |   |                     |  |     +--ACBB_ACTS5
+|              |  |  |   |                     |  |  +--| (100)
+|              |  |  |   |                     |  |  |  +---STRE_STRGR
+|              |  |  |   |                     |  +--| (86)
+|              |  |  |   |                     |     +---SPSJ_BACSU
+|              |  |  |   +---------------------| (100)
+|              |  |  |                         |  +------TGDS_HUMAN
+|              |  |  |                         +--| (84)
+|              |  |  |                            |      +-----GALE_METJA
+|              |  |  |                            |   +--| (95)
+|              |  |  |                            |   |  |       +----EXOB_RHIME
+|              |  |  |                            |   |  |    +--| (85)
+|              |  |  |                            |   |  |    |  |     +--1a9y_
+|              |  |  |                            |   |  |    |  +-----| (100)
+|              |  |  |                            |   |  |    |        +--GALE_YERPE
+|              |  |  |                            |   |  +----| (100)
+|              |  |  |                            |   |       +---GALE_LACCA
+|              |  |  |                            +---| (100)
+|              |  |  |                                +-----------RFBE_SALTI
+|              |  +--| (50)
+|              |     +---------YKUF_BACSU
+|           +--| (77)
+|           |  |        +------DHKR_STRCM
+|           |  |     +--| (90)
+|           |  |     |  |    +--BDHA_ALCEU
+|           |  |     |  +----| (100)
+|           |  |     |       +--BDHA_RHIME
+|           |  |  +--| (28)
+|           |  |  |  |   +-----KDUD_ECOLI
+|           |  |  |  +---| (100)
+|           |  |  |      +-----YGCW_ECOLI
+|           |  +--| (23)
+|           |     +-----------Y4VI_RHISN
+|        +--| (94)
+|        |  |        +----YWFD_BACSU
+|        |  |     +--| (98)
+|        |  |     |  +-----YXBG_BACSU
+|        |  |  +--| (90)
+|        |  |  |  |      +--GS39_BACSU
+|        |  |  |  +------| (100)
+|        |  |  |         +--YHDF_BACSU
+|        |  +--| (91)
+|        |     +---------DHMA_FLAS1
+|     +--| (79)
+|     |  |  +-----DHB8_HUMAN
+|     |  +--| (81)
+|     |     +---------HCD2_DROME
+|  +--| (94)
+|  |  +----YD50_MYCTU
++--| (100)
+|  +------BUTA_STAAM
+|
++---YK02_MYCTU
+
+Tree in newick format:
+
+(2hsd_A:0.7994883211,((((((((((YQJQ_BACSU:1.2166017328,((Y432_LISMO:0.9575984807,Y945_MYCTU:1.6406357587)99:0.2565587151,(YM71_YEAST:0.6270958437,(YDFG_ECOLI:0.5258917336,SDH_AGRT5:0.4608273233)100:0.4832584094)100:0.5420138293)25:0.1652282542)99:0.4384411758,YOXD_BACSU:0.9600397859)76:0.3306011512,(((((1cyd_A:0.6983695884,CBR2_CAEEL:0.7462275351)100:0.7090127419,(DHBA_BACSU:0.5681399766,ENTA_ECOLI:0.9134510660)100:0.5240618186)93:0.2293955556,(1o5i_A:1.3625122992,((1ae1_A:0.2267267606,TRNH_DATST:0.3896814252)100:1.0589287560,(DHS4_BOVIN:0.0953027621,(DHS4_PIG:0.1235895940,DHS4_MOUSE:0.1611567852)98:0.0570506201)100:0.7142526630)96:0.2270282016)88:0.1295770710)83:0.1135806442,FIXR_BRAJA:1.5993632038)61:0.0599707196,(((YOHF_ECOLI:1.2314803712,DHG2_BACSU:0.8922768831)89:0.0961936891,((1doh_A:1.2277765735,YJGI_ECOLI:1.1970648981)95:0.2969332188,YGFF_ECOLI:1.0867583935)89:0.1138376076)86:0.1522132712,(1h5q_A:0.8596204951,SOU1_CANAL:1.0743045115)100:0.5453944203)80:0.0869803781)63:0.1107046157)68:0.0247634108,(((((PHBB_RHIME:0.1426922912,PHAB_PARDE:0.1713672885)100:0.3213812978,(PHAB_ACISP:0.6558310055,(NODG_AZOBR:0.3770146645,(PHBB_ALCEU:0.3816395042,PHBB_CHRVI:0.4549475680)82:0.0854647285)99:0.1506230142)99:0.1778269156)100:0.3920090908,(FABG_MYCAV:0.9108147790,FABG_ACTAC:0.9570800444)57:0.0817213976)80:0.2308237927,(((FABG_ECOLI:0.1254626479,FABG_VIBHA:0.1738565373)97:0.1622333714,((FABG_BUCAP:0.1653880567,FABG_BUCAI:0.2289190549)99:0.1797989514,FABG_BUCBP:0.4859867692)100:0.3450621048)97:0.2243702489,(FABG_RICPR:0.4452814674,(NODG_RHIME:0.0111345245,NOG4_RHIME:0.2685295574)100:0.4942886788)100:0.2870601609)74:0.1251845143)42:0.0851042100,FABG_CHLPN:0.8369246937)67:0.1615871611)31:0.0578581688,((SORD_KLEPN:0.7610188681,(((1kep_A:0.7680729309,((RFBB_NEIGO:0.2130176653,((RFFG_ECOLI:0.1264506253,RBB1_ECOLI:0.2461606675)98:0.0628416584,RFBB_RHISN:0.5240915508)74:0.0372992922)98:0.1064539143,RFFG_HAEIN:0.2764245356)100:0.2815861507)96:0.1394561418,((ACBB_ACTS5:0.4146565860,STRE_STRGR:0.5174801247)100:0.3274348478,SPSJ_BACSU:0.5526937511)86:0.0869038916)93:0.2423174514,(TGDS_HUMAN:0.9133896395,((GALE_METJA:0.8551522086,((EXOB_RHIME:0.7417386996,(1a9y_:0.2229861324,GALE_YERPE:0.1673975188)100:0.7736247275)85:0.0997081338,GALE_LACCA:0.5162122469)100:0.6935104640)95:0.2753207344,RFBE_SALTI:1.5921752632)100:0.6072297743)84:0.1856548359)100:2.8251425490)94:0.5455856410,YKUF_BACSU:1.2750656426)50:0.3660321795)24:0.0288759505,(((DHKR_STRCM:0.9503012702,(BDHA_ALCEU:0.3842749919,BDHA_RHIME:0.4839869478)100:0.7594534333)90:0.2687542974,(KDUD_ECOLI:0.8008780129,YGCW_ECOLI:0.7653961278)100:0.6363794893)28:0.1101272837,Y4VI_RHISN:1.6018710936)23:0.0891956168)77:0.1290725667,(((YWFD_BACSU:0.7264387629,YXBG_BACSU:0.8263722840)98:0.2191339605,(GS39_BACSU:0.3002439779,YHDF_BACSU:0.2212763066)100:0.9980274499)90:0.1107098187,DHMA_FLAS1:1.2858295592)91:0.1667841284)94:0.0938984124,(DHB8_HUMAN:0.8614050489,HCD2_DROME:1.3932943526)81:0.0871632846)79:0.1809893725,YD50_MYCTU:0.6880931595)94:0.1150550940,BUTA_STAAM:1.0090712407)100:0.5010464148,YK02_MYCTU:0.5799478148);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -40159.395296
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----2hsd_A
+|
+|                                +--------YQJQ_BACSU
+|                             +--| (75)
+|                             |  |   +----YM71_YEAST
+|                             |  +---| (100)
+|                             |      |  +---YDFG_ECOLI
+|                             |      +--| (100)
+|                             |         +--SDH_AGRT5
+|                          +--| (99)
+|                          |  |  +------Y432_LISMO
+|                          |  +--| (99)
+|                          |     +------------Y945_MYCTU
+|                       +--| (76)
+|                       |  +------YOXD_BACSU
+|                    +--| (68)
+|                    |  |                +----1cyd_A
+|                    |  |           +----| (100)
+|                    |  |           |    +----CBR2_CAEEL
+|                    |  |        +--| (93)
+|                    |  |        |  |   +---DHBA_BACSU
+|                    |  |        |  +---| (100)
+|                    |  |        |      +------ENTA_ECOLI
+|                    |  |     +--| (83)
+|                    |  |     |  |  +---------1o5i_A
+|                    |  |     |  +--| (88)
+|                    |  |     |     |          +--1ae1_A
+|                    |  |     |     |  +-------| (100)
+|                    |  |     |     |  |       +--TRNH_DATST
+|                    |  |     |     +--| (96)
+|                    |  |     |        |    +--DHS4_BOVIN
+|                    |  |     |        +----| (100)
+|                    |  |     |             |  +--DHS4_PIG
+|                    |  |     |             +--| (98)
+|                    |  |     |                +--DHS4_MOUSE
+|                    |  |  +--| (61)
+|                    |  |  |  +-----------FIXR_BRAJA
+|                    |  +--| (63)
+|                    |     |        +--------YOHF_ECOLI
+|                    |     |     +--| (89)
+|                    |     |     |  +------DHG2_BACSU
+|                    |     |  +--| (86)
+|                    |     |  |  |     +--------1doh_A
+|                    |     |  |  |  +--| (95)
+|                    |     |  |  |  |  +--------YJGI_ECOLI
+|                    |     |  |  +--| (89)
+|                    |     |  |     +-------YGFF_ECOLI
+|                    |     +--| (80)
+|                    |        |   +-----1h5q_A
+|                    |        +---| (100)
+|                    |            +-------SOU1_CANAL
+|                 +--| (34)
+|                 |  |     +-----DHKR_STRCM
+|                 |  |  +--| (90)
+|                 |  |  |  |     +--BDHA_ALCEU
+|                 |  |  |  +-----| (100)
+|                 |  |  |        +--BDHA_RHIME
+|                 |  +--| (44)
+|                 |     |              +--PHBB_RHIME
+|                 |     |           +--| (100)
+|                 |     |           |  +--PHAB_PARDE
+|                 |     |        +--| (100)
+|                 |     |        |  |  +----PHAB_ACISP
+|                 |     |        |  +--| (99)
+|                 |     |        |     |  +--NODG_AZOBR
+|                 |     |        |     +--| (99)
+|                 |     |        |        |  +--PHBB_ALCEU
+|                 |     |        |        +--| (82)
+|                 |     |        |           +--PHBB_CHRVI
+|                 |     |     +--| (80)
+|                 |     |     |  |  +------FABG_MYCAV
+|                 |     |     |  +--| (57)
+|                 |     |     |     +------FABG_ACTAC
+|                 |     |  +--| (42)
+|                 |     |  |  |        +--FABG_ECOLI
+|                 |     |  |  |     +--| (97)
+|                 |     |  |  |     |  +--FABG_VIBHA
+|                 |     |  |  |  +--| (97)
+|                 |     |  |  |  |  |     +--FABG_BUCAP
+|                 |     |  |  |  |  |  +--| (99)
+|                 |     |  |  |  |  |  |  +--FABG_BUCAI
+|                 |     |  |  |  |  +--| (100)
+|                 |     |  |  |  |     +--FABG_BUCBP
+|                 |     |  |  +--| (74)
+|                 |     |  |     |  +--FABG_RICPR
+|                 |     |  |     +--| (100)
+|                 |     |  |        |  +--NODG_RHIME
+|                 |     |  |        +--| (100)
+|                 |     |  |           +--NOG4_RHIME
+|                 |     +--| (67)
+|                 |        +-----FABG_CHLPN
+|              +--| (19)
+|              |  |  +-----------Y4VI_RHISN
+|              |  +--| (11)
+|              |     |     +-----SORD_KLEPN
+|              |     |  +--| (94)
+|              |     |  |  |                           +-----1kep_A
+|              |     |  |  |                        +--| (96)
+|              |     |  |  |                        |  |     +--RFBB_NEIGO
+|              |     |  |  |                        |  |  +--| (98)
+|              |     |  |  |                        |  |  |  |     +--RFFG_ECOLI
+|              |     |  |  |                        |  |  |  |  +--| (98)
+|              |     |  |  |                        |  |  |  |  |  +--RBB1_ECOLI
+|              |     |  |  |                        |  |  |  +--| (74)
+|              |     |  |  |                        |  |  |     +---RFBB_RHISN
+|              |     |  |  |                        |  +--| (100)
+|              |     |  |  |                        |     +--RFFG_HAEIN
+|              |     |  |  |                     +--| (93)
+|              |     |  |  |                     |  |     +--ACBB_ACTS5
+|              |     |  |  |                     |  |  +--| (100)
+|              |     |  |  |                     |  |  |  +---STRE_STRGR
+|              |     |  |  |                     |  +--| (86)
+|              |     |  |  |                     |     +---SPSJ_BACSU
+|              |     |  |  +---------------------| (100)
+|              |     |  |                        |  +------TGDS_HUMAN
+|              |     |  |                        +--| (84)
+|              |     |  |                           |      +-----GALE_METJA
+|              |     |  |                           |   +--| (95)
+|              |     |  |                           |   |  |       +----EXOB_RHIME
+|              |     |  |                           |   |  |    +--| (85)
+|              |     |  |                           |   |  |    |  |     +--1a9y_
+|              |     |  |                           |   |  |    |  +-----| (100)
+|              |     |  |                           |   |  |    |        +--GALE_YERPE
+|              |     |  |                           |   |  +----| (100)
+|              |     |  |                           |   |       +---GALE_LACCA
+|              |     |  |                           +---| (100)
+|              |     |  |                               +-----------RFBE_SALTI
+|              |     +--| (50)
+|              |        +--------YKUF_BACSU
+|           +--| (77)
+|           |  |    +-----KDUD_ECOLI
+|           |  +----| (100)
+|           |       +-----YGCW_ECOLI
+|        +--| (94)
+|        |  |        +----YWFD_BACSU
+|        |  |     +--| (98)
+|        |  |     |  +-----YXBG_BACSU
+|        |  |  +--| (90)
+|        |  |  |  |      +--GS39_BACSU
+|        |  |  |  +------| (100)
+|        |  |  |         +--YHDF_BACSU
+|        |  +--| (91)
+|        |     +---------DHMA_FLAS1
+|     +--| (79)
+|     |  |  +-----DHB8_HUMAN
+|     |  +--| (81)
+|     |     +---------HCD2_DROME
+|  +--| (94)
+|  |  +----YD50_MYCTU
++--| (100)
+|  +-------BUTA_STAAM
+|
++---YK02_MYCTU
+
+
+Consensus tree in newick format: 
+
+(2hsd_A:0.7834427010,(((((((((((YQJQ_BACSU:1.1892223542,(YM71_YEAST:0.6353156092,(YDFG_ECOLI:0.5065328570,SDH_AGRT5:0.4710963759)100:0.4643678818)100:0.5187430518)75:0.2181226837,(Y432_LISMO:0.9346082380,Y945_MYCTU:1.6439228079)99:0.2730270918)99:0.4102334284,YOXD_BACSU:0.9443999036)76:0.3224277225,(((((1cyd_A:0.6950211113,CBR2_CAEEL:0.7390019465)100:0.6974627789,(DHBA_BACSU:0.5621590779,ENTA_ECOLI:0.9103684438)100:0.5224859046)93:0.2309936625,(1o5i_A:1.3522691744,((1ae1_A:0.2237145506,TRNH_DATST:0.3881992791)100:1.0444682634,(DHS4_BOVIN:0.0933637473,(DHS4_PIG:0.1226156969,DHS4_MOUSE:0.1599934003)98:0.0576960867)100:0.7151992353)96:0.2280340597)88:0.1323919869)83:0.1143518845,FIXR_BRAJA:1.5824017869)61:0.0573251074,(((YOHF_ECOLI:1.2211713630,DHG2_BACSU:0.8931662983)89:0.0941234132,((1doh_A:1.2217256872,YJGI_ECOLI:1.1796656847)95:0.2889110584,YGFF_ECOLI:1.0877876013)89:0.1137504619)86:0.1524758377,(1h5q_A:0.8545103736,SOU1_CANAL:1.0621423297)100:0.5367722529)80:0.0851797793)63:0.1038974435)68:0.0253272113,((DHKR_STRCM:0.8610492431,(BDHA_ALCEU:0.3908668133,BDHA_RHIME:0.4682638253)100:0.8269758605)90:0.3688853605,(((((PHBB_RHIME:0.1417773687,PHAB_PARDE:0.1696679972)100:0.3245392169,(PHAB_ACISP:0.6499259464,(NODG_AZOBR:0.3750612456,(PHBB_ALCEU:0.3796174234,PHBB_CHRVI:0.4491141653)82:0.0848477498)99:0.1516511848)99:0.1649586717)100:0.3773132848,(FABG_MYCAV:0.9008424217,FABG_ACTAC:0.9436397037)57:0.0918448039)80:0.2483959842,(((FABG_ECOLI:0.1271015437,FABG_VIBHA:0.1691810808)97:0.1608693870,((FABG_BUCAP:0.1649321800,FABG_BUCAI:0.2249741225)99:0.1770889007,FABG_BUCBP:0.4822622087)100:0.3421381572)97:0.2146700663,(FABG_RICPR:0.4337748832,(NODG_RHIME:0.0110542475,NOG4_RHIME:0.2658488075)100:0.4959233684)100:0.2869199807)74:0.1180537306)42:0.0374123739,FABG_CHLPN:0.8471985210)67:0.1144421134)44:0.1296687364)34:0.0719471152,(Y4VI_RHISN:1.5717294192,((SORD_KLEPN:0.8058364868,(((1kep_A:0.7604223265,((RFBB_NEIGO:0.2110968536,((RFFG_ECOLI:0.1254605004,RBB1_ECOLI:0.2440060196)98:0.0622895214,RFBB_RHISN:0.5193649459)74:0.0372021001)98:0.1060253498,RFFG_HAEIN:0.2739732674)100:0.2816872873)96:0.1370547787,((ACBB_ACTS5:0.4119515885,STRE_STRGR:0.5129910890)100:0.3228077061,SPSJ_BACSU:0.5484718511)86:0.0872457367)93:0.2260298431,(TGDS_HUMAN:0.9062872402,((GALE_METJA:0.8510094258,((EXOB_RHIME:0.7374720095,(1a9y_:0.2212307312,GALE_YERPE:0.1661838381)100:0.7671396256)85:0.0990235187,GALE_LACCA:0.5115241437)100:0.6859880379)95:0.2743288412,RFBE_SALTI:1.5786739291)100:0.6031044687)84:0.1976208605)100:2.7895900289)94:0.4836956521,YKUF_BACSU:1.2566323473)50:0.2784996871)11:0.1124256493)19:0.0720216439,(KDUD_ECOLI:0.7788678562,YGCW_ECOLI:0.7695895470)100:0.7256933906)77:0.0558645148,(((YWFD_BACSU:0.7264704847,YXBG_BACSU:0.8248327871)98:0.2192425665,(GS39_BACSU:0.3015303061,YHDF_BACSU:0.2169373005)100:0.9860147768)90:0.1201916303,DHMA_FLAS1:1.2612680270)91:0.1665254199)94:0.1087206267,(DHB8_HUMAN:0.8528009188,HCD2_DROME:1.3836494215)81:0.0764799044)79:0.1838792244,YD50_MYCTU:0.6740548430)94:0.1128084386,BUTA_STAAM:1.0156397142)100:0.5024516490,YK02_MYCTU:0.5852597119);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30023/BB30023.treefile -m "LG+G4{1.62284}" --length 731
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30023.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30023.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:10:54 2026
+Total CPU time used: 701.016405 seconds (0h:11m:41s)
+Total wall-clock time used: 702.688133 seconds (0h:11m:42s)
+

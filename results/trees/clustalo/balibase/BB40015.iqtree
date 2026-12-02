@@ -1,0 +1,243 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40015.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 sequences with 4639 amino-acid sites
+Number of constant sites: 1415 (= 30.5023% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1415 (= 30.5023% of all sites)
+Number of parsimony informative sites: 924
+Number of distinct site patterns: 2820
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.4901
+
+ Category  Relative_rate  Proportion
+  1         0.3455         0.2500
+  2         0.6987         0.2500
+  3         1.0785         0.2500
+  4         1.8773         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -54542.6747 (s.e. 819.0894)
+Unconstrained log-likelihood (without tree): -34047.2690
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 109213.3493
+Corrected Akaike information criterion (AICc) score: 109215.1683
+Bayesian information criterion (BIC) score: 109625.6536
+
+Total tree length (sum of branch lengths): 39.2582
+Sum of internal branch lengths: 10.0314 (25.5523% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'HM09_CAEEL' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------HM09_CAEEL
+|
+|           +--HMA2_HELTR
+|        +--| (87)
+|        |  |         +--HXD3_HUMAN
+|        |  |      +--| (78)
+|        |  |      |  +-------------------HXA2_CHICK
+|        |  +------| (99)
+|        |         +--HXA3_HETFR
+|     +--| (83)
+|     |  |                                                 +--1fjl_A
+|     |  |                                             +---| (100)
+|     |  |                                             |   +----PAX3_HUMAN
+|     |  |                                          +--| (89)
+|     |  |                                          |  +-----------ARX_BRARE
+|     |  |                                       +--| (90)
+|     |  |                                       |  +------------PAX6_DROME
+|     |  |                                    +--| (76)
+|     |  |                                    |  +----------RX_DROME
+|     |  |                                 +--| (64)
+|     |  |                                 |  +-----------PIX1_CHICK
+|     |  |                              +--| (60)
+|     |  |                              |  |      +--OTP_MOUSE
+|     |  |                              |  +------| (100)
+|     |  |                              |         +------OTP_DROME
+|     |  |                      +-------| (99)
+|     |  |                      |       |  +------------HMOC_DROME
+|     |  |                      |       +--| (55)
+|     |  |                      |          +----------------MIX1_XENLA
+|     |  |                   +--| (50)
+|     |  |                   |  |          +---------------1bw5_
+|     |  |                   |  |       +--| (85)
+|     |  |                   |  |       |  +--ABF1_HUMAN
+|     |  |                   |  |  +----| (99)
+|     |  |                   |  |  |    +-----------ZFH2_HUMAN
+|     |  |                   |  +--| (91)
+|     |  |                   |     +-----------------------ZFH1_DROME
+|     |  |              +----| (82)
+|     |  |              |    |             +--------1au7_A
+|     |  |              |    +-------------| (100)
+|     |  |              |                  +----RPF1_HUMAN
+|     |  |           +--| (61)
+|     |  |           |  +---------ZFH2_DROME
+|     |  |    +------| (94)
+|     |  |    |      +-------------------------------1mnm_C
+|     |  +----| (68)
+|     |       |       +---1ftz_
+|     |       |   +---| (45)
+|     |       |   |   +-----HMDF_DROME
+|     |       +---| (92)
+|     |           |   +-------HMAA_DROME
+|     |           +---| (99)
+|     |               +----------HML2_HELRO
+|  +--| (89)
+|  |  +-------------------HOX1_HALRO
++--| (91)
+|  |        +--1ftt_
+|  |     +--| (51)
+|  |     |  +-------HMN2_DROME
+|  +-----| (99)
+|        +---------------HMH1_DUGTI
+|
+|  +------------HMN1_DROME
++--| (98)
+   +---------BRH1_DROME
+
+Tree in newick format:
+
+(HM09_CAEEL:0.6876911782,((((HMA2_HELTR:0.2808795107,((HXD3_HUMAN:0.1269326007,HXA2_CHICK:1.6718948822)78:0.2158253534,HXA3_HETFR:0.3167292312)99:0.6022436287)87:0.2260807010,((((((((((((1fjl_A:0.2381177084,PAX3_HUMAN:0.4682074520)100:0.4048790275,ARX_BRARE:1.0162260081)89:0.1792341411,PAX6_DROME:1.1197565787)90:0.2889497767,RX_DROME:0.9424857886)76:0.1092627472,PIX1_CHICK:1.0056098091)64:0.1541982861,(OTP_MOUSE:0.2706430358,OTP_DROME:0.6192127859)100:0.6429470660)60:0.1375806540,(HMOC_DROME:1.1241464536,MIX1_XENLA:1.4753380785)55:0.1107660460)99:0.7460832091,(((1bw5_:1.3372832774,ABF1_HUMAN:0.3130863817)85:0.0558057930,ZFH2_HUMAN:1.0106633009)99:0.4485004617,ZFH1_DROME:1.9906761916)91:0.2440304770)50:0.1211196439,(1au7_A:0.7719492795,RPF1_HUMAN:0.4490155181)100:1.2036716780)82:0.4713539780,ZFH2_DROME:0.8358270958)61:0.1530690064,1mnm_C:2.7305973532)94:0.6629210111,((1ftz_:0.3641118692,HMDF_DROME:0.5647155894)45:0.3510458858,(HMAA_DROME:0.6689659271,HML2_HELRO:0.9785660659)99:0.3839003659)92:0.3490600492)68:0.4197356698)83:0.1625956236,HOX1_HALRO:1.7077254872)89:0.2024894075,((1ftt_:0.1198836106,HMN2_DROME:0.6666018645)51:0.0967161537,HMH1_DUGTI:1.3506648005)99:0.5547314131)91:0.1512226211,(HMN1_DROME:1.1408286716,BRH1_DROME:0.8618083503)98:0.1813735454);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -54542.800030
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------HM09_CAEEL
+|
+|           +--HMA2_HELTR
+|        +--| (87)
+|        |  |         +--HXD3_HUMAN
+|        |  |      +--| (78)
+|        |  |      |  +------------------HXA2_CHICK
+|        |  +------| (99)
+|        |         +--HXA3_HETFR
+|     +--| (83)
+|     |  |                                                  +--1fjl_A
+|     |  |                                              +---| (100)
+|     |  |                                              |   +----PAX3_HUMAN
+|     |  |                                           +--| (89)
+|     |  |                                           |  +-----------ARX_BRARE
+|     |  |                                        +--| (90)
+|     |  |                                        |  +------------PAX6_DROME
+|     |  |                                     +--| (76)
+|     |  |                                     |  +----------RX_DROME
+|     |  |                                  +--| (64)
+|     |  |                                  |  +-----------PIX1_CHICK
+|     |  |                               +--| (60)
+|     |  |                               |  |      +--OTP_MOUSE
+|     |  |                               |  +------| (100)
+|     |  |                               |         +------OTP_DROME
+|     |  |                       +-------| (99)
+|     |  |                       |       |  +------------HMOC_DROME
+|     |  |                       |       +--| (55)
+|     |  |                       |          +----------------MIX1_XENLA
+|     |  |                    +--| (50)
+|     |  |                    |  |          +--------------1bw5_
+|     |  |                    |  |       +--| (85)
+|     |  |                    |  |       |  +--ABF1_HUMAN
+|     |  |                    |  |  +----| (99)
+|     |  |                    |  |  |    +-----------ZFH2_HUMAN
+|     |  |                    |  +--| (91)
+|     |  |                    |     +----------------------ZFH1_DROME
+|     |  |               +----| (82)
+|     |  |               |    |             +--------1au7_A
+|     |  |               |    +-------------| (100)
+|     |  |               |                  +----RPF1_HUMAN
+|     |  |            +--| (61)
+|     |  |            |  +--------ZFH2_DROME
+|     |  |    +-------| (94)
+|     |  |    |       +------------------------------1mnm_C
+|     |  +----| (68)
+|     |       |     +---1ftz_
+|     |       |  +--| (54)
+|     |       |  |  |  +------HMAA_DROME
+|     |       |  |  +--| (99)
+|     |       |  |     +----------HML2_HELRO
+|     |       +--| (92)
+|     |          +--------HMDF_DROME
+|  +--| (89)
+|  |  +-------------------HOX1_HALRO
++--| (91)
+|  |        +--1ftt_
+|  |     +--| (51)
+|  |     |  +------HMN2_DROME
+|  +-----| (99)
+|        +---------------HMH1_DUGTI
+|
+|  +------------HMN1_DROME
++--| (98)
+   +---------BRH1_DROME
+
+
+Consensus tree in newick format: 
+
+(HM09_CAEEL:0.6862625243,((((HMA2_HELTR:0.2799435583,((HXD3_HUMAN:0.1265616458,HXA2_CHICK:1.6703921848)78:0.2151965649,HXA3_HETFR:0.3174929519)99:0.6289257981)87:0.1870229334,((((((((((((1fjl_A:0.2364294687,PAX3_HUMAN:0.4655120059)100:0.4076323625,ARX_BRARE:1.0153785622)89:0.1807805711,PAX6_DROME:1.1197557016)90:0.2884718493,RX_DROME:0.9424107214)76:0.1091506435,PIX1_CHICK:1.0056298763)64:0.1543122253,(OTP_MOUSE:0.2714458768,OTP_DROME:0.6177245153)100:0.6408410920)60:0.1367889811,(HMOC_DROME:1.1286097156,MIX1_XENLA:1.4755642589)55:0.1071162199)99:0.7516446395,(((1bw5_:1.3388063217,ABF1_HUMAN:0.3126523186)85:0.0563555220,ZFH2_HUMAN:1.0103116947)99:0.4482058732,ZFH1_DROME:1.9899504300)91:0.2416596189)50:0.1184864779,(1au7_A:0.7727744520,RPF1_HUMAN:0.4492561298)100:1.2045891393)82:0.4789233012,ZFH2_DROME:0.8325781076)61:0.1537562528,1mnm_C:2.6720271238)94:0.6752509940,((1ftz_:0.4054035906,(HMAA_DROME:0.6505238109,HML2_HELRO:0.9886517038)99:0.3057269005)54:0.1843668497,HMDF_DROME:0.8234593111)92:0.3337183000)68:0.4305025752)83:0.1685403441,HOX1_HALRO:1.6968411586)89:0.2070719130,((1ftt_:0.1179467670,HMN2_DROME:0.6628580357)51:0.1026225738,HMH1_DUGTI:1.3495796425)99:0.5531605538)91:0.1520329485,(HMN1_DROME:1.1397004008,BRH1_DROME:0.8617132969)98:0.1847142950);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB40015/BB40015.treefile -m "LG+G4{2.49011}" --length 4639
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40015.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40015.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:44:13 2026
+Total CPU time used: 796.152547 seconds (0h:13m:16s)
+Total wall-clock time used: 800.0924451 seconds (0h:13m:20s)
+

@@ -1,0 +1,207 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20019.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 24 sequences with 1000 amino-acid sites
+Number of constant sites: 439 (= 43.9% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 439 (= 43.9% of all sites)
+Number of parsimony informative sites: 418
+Number of distinct site patterns: 620
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3840
+
+ Category  Relative_rate  Proportion
+  1         0.2068         0.2500
+  2         0.5680         0.2500
+  3         1.0428         0.2500
+  4         2.1823         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20991.8267 (s.e. 653.3057)
+Unconstrained log-likelihood (without tree): -5760.0369
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 42075.6534
+Corrected Akaike information criterion (AICc) score: 42080.1906
+Bayesian information criterion (BIC) score: 42301.4101
+
+Total tree length (sum of branch lengths): 23.4813
+Sum of internal branch lengths: 4.4210 (18.8280% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1lvl_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------1lvl_
+|
+|              +-----------DLDH_MYCPN
+|           +--| (64)
+|           |  |     +-------------------------------------------1djn_A
+|           |  +-----| (93)
+|           |        |     +-----------------------------1gv4_A
+|           |        +-----| (79)
+|           |              +----------------------------------1fcd_A
+|        +--| (54)
+|        |  |     +-------DLDH_CHLTE
+|        |  |  +--| (93)
+|        |  |  |  +------DLDH_ZYMMO
+|        |  +--| (98)
+|        |     +------DLD2_BACSU
+|     +--| (64)
+|     |  |     +----DLDH_ALCEU
+|     |  |  +--| (98)
+|     |  |  |  +----DLD2_PSEPU
+|     |  +--| (99)
+|     |     |        +----DLDH_RHOCA
+|     |     |     +--| (49)
+|     |     |     |  +---DLDH_TRYBB
+|     |     |  +--| (50)
+|     |     |  |  |  +---DLDH_PEA
+|     |     |  |  +--| (81)
+|     |     |  |     |     +--DLDH_YEAST
+|     |     |  |     |  +--| (100)
+|     |     |  |     |  |  +--DLDH_SCHPO
+|     |     |  |     +--| (100)
+|     |     |  |        |  +--DLHD_MANSE
+|     |     |  |        +--| (100)
+|     |     |  |           +--DLDH_CANFA
+|     |     +--| (92)
+|     |        +----DLD3_PSEPU
+|  +--| (81)
+|  |  |     +--DLDH_ECOLI
+|  |  +-----| (100)
+|  |        +-----DLDH_BUCAP
++--| (93)
+|  |   +--DLD1_BACST
+|  +---| (100)
+|      |  +--DLD1_BACSU
+|      +--| (91)
+|         +--DLDH_STAAM
+|
++----DLDH_HALVO
+
+Tree in newick format:
+
+(1lvl_:0.8662026410,(((((DLDH_MYCPN:1.0350196449,(1djn_A:3.8142510140,(1gv4_A:2.6593636795,1fcd_A:3.0314873956)79:0.5999934491)93:0.5693671948)64:0.1600475978,((DLDH_CHLTE:0.7410051674,DLDH_ZYMMO:0.6445826487)93:0.1373851048,DLD2_BACSU:0.6559733069)98:0.1686200696)54:0.0909666342,((DLDH_ALCEU:0.4426572247,DLD2_PSEPU:0.4553916705)98:0.1614874927,(((DLDH_RHOCA:0.4576143817,DLDH_TRYBB:0.4138718391)49:0.1047826314,(DLDH_PEA:0.3888680877,((DLDH_YEAST:0.3328748765,DLDH_SCHPO:0.3004638234)100:0.1373996122,(DLHD_MANSE:0.3337285532,DLDH_CANFA:0.2683806303)100:0.1690131471)100:0.1531611967)81:0.0516009890)50:0.0695117641,DLD3_PSEPU:0.4663755061)92:0.1001861067)99:0.2377301377)64:0.1792795431,(DLDH_ECOLI:0.2604179710,DLDH_BUCAP:0.5323863383)100:0.5642932636)81:0.1400974831,(DLD1_BACST:0.0934435910,(DLD1_BACSU:0.1289279982,DLDH_STAAM:0.2440745110)91:0.0567747762)100:0.3683622772)93:0.2009828417,DLDH_HALVO:0.4928644743);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20991.826701
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---------1lvl_
+|
+|              +-----------DLDH_MYCPN
+|           +--| (64)
+|           |  |     +-------------------------------------------1djn_A
+|           |  +-----| (93)
+|           |        |     +-----------------------------1gv4_A
+|           |        +-----| (79)
+|           |              +----------------------------------1fcd_A
+|        +--| (54)
+|        |  |     +-------DLDH_CHLTE
+|        |  |  +--| (93)
+|        |  |  |  +------DLDH_ZYMMO
+|        |  +--| (98)
+|        |     +------DLD2_BACSU
+|     +--| (64)
+|     |  |     +----DLDH_ALCEU
+|     |  |  +--| (98)
+|     |  |  |  +----DLD2_PSEPU
+|     |  +--| (99)
+|     |     |        +----DLDH_RHOCA
+|     |     |     +--| (49)
+|     |     |     |  +---DLDH_TRYBB
+|     |     |  +--| (50)
+|     |     |  |  |  +---DLDH_PEA
+|     |     |  |  +--| (81)
+|     |     |  |     |     +--DLDH_YEAST
+|     |     |  |     |  +--| (100)
+|     |     |  |     |  |  +--DLDH_SCHPO
+|     |     |  |     +--| (100)
+|     |     |  |        |  +--DLHD_MANSE
+|     |     |  |        +--| (100)
+|     |     |  |           +--DLDH_CANFA
+|     |     +--| (92)
+|     |        +----DLD3_PSEPU
+|  +--| (81)
+|  |  |     +--DLDH_ECOLI
+|  |  +-----| (100)
+|  |        +-----DLDH_BUCAP
++--| (93)
+|  |   +--DLD1_BACST
+|  +---| (100)
+|      |  +--DLD1_BACSU
+|      +--| (91)
+|         +--DLDH_STAAM
+|
++----DLDH_HALVO
+
+
+Consensus tree in newick format: 
+
+(1lvl_:0.8658925142,(((((DLDH_MYCPN:1.0338450632,(1djn_A:3.8121940120,(1gv4_A:2.6577237582,1fcd_A:3.0300436427)79:0.6003502656)93:0.5694943046)64:0.1607102991,((DLDH_CHLTE:0.7406479595,DLDH_ZYMMO:0.6442351455)93:0.1373569386,DLD2_BACSU:0.6556203033)98:0.1685646589)54:0.0909304266,((DLDH_ALCEU:0.4424189839,DLD2_PSEPU:0.4551179185)98:0.1614359436,(((DLDH_RHOCA:0.4573214849,DLDH_TRYBB:0.4135921824)49:0.1048012577,(DLDH_PEA:0.3886320741,((DLDH_YEAST:0.3326764805,DLDH_SCHPO:0.3002740068)100:0.1373327699,(DLHD_MANSE:0.3335529386,DLDH_CANFA:0.2682102094)100:0.1689356394)100:0.1530895931)81:0.0515599621)50:0.0695038163,DLD3_PSEPU:0.4660895241)92:0.1001489833)99:0.2376066355)64:0.1792381485,(DLDH_ECOLI:0.2604001642,DLDH_BUCAP:0.5321408254)100:0.5640464771)81:0.1400664110,(DLD1_BACST:0.0934173284,(DLD1_BACSU:0.1288881282,DLDH_STAAM:0.2439949809)91:0.0567629469)100:0.3682171945)93:0.2009969076,DLDH_HALVO:0.4926592288);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB20019/BB20019.treefile -m "LG+G4{1.38404}" --length 1000
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20019.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20019.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:59:04 2026
+Total CPU time used: 91.211438 seconds (0h:1m:31s)
+Total wall-clock time used: 92.61284304 seconds (0h:1m:32s)
+

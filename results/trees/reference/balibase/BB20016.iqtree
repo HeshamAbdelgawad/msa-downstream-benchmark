@@ -1,0 +1,220 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20016.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 sequences with 652 amino-acid sites
+Number of constant sites: 199 (= 30.5215% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 199 (= 30.5215% of all sites)
+Number of parsimony informative sites: 235
+Number of distinct site patterns: 498
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9979
+
+ Category  Relative_rate  Proportion
+  1         0.1365         0.2500
+  2         0.4761         0.2500
+  3         0.9996         0.2500
+  4         2.3877         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13048.4879 (s.e. 507.1732)
+Unconstrained log-likelihood (without tree): -3828.5367
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 26200.9757
+Corrected Akaike information criterion (AICc) score: 26210.1777
+Bayesian information criterion (BIC) score: 26433.9380
+
+Total tree length (sum of branch lengths): 77.2465
+Sum of internal branch lengths: 16.4759 (21.3290% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1a7x_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------1a7x_A
+|
+|                               +----------1jvw_A
+|                            +--| (61)
+|                            |  +---------------------FKBZ_PSEAE
+|                         +--| (55)
+|                         |  +----FKBB_ECOLI
+|                      +--| (41)
+|                      |  +---FKBA_AERHY
+|                   +--| (51)
+|                   |  |  +---FKBY_HAEIN
+|                   |  +--| (69)
+|                   |     +-------------FKBA_BUCAP
+|              +----| (91)
+|              |    |  +-----MIP_COXBU
+|              |    +--| (52)
+|              |       +-------------------MIP_CHLMU
+|           +--| (43)
+|           |  |   +-------------FKB3_ARATH
+|           |  +---| (65)
+|           |      |  +----------------FKB2_ARATH
+|           |      +--| (66)
+|           |         +---------------FKB3_YEAST
+|        +--| (47)
+|        |  +-------FKBP_NEIMA
+|     +--| (44)
+|     |  |        +-----FKB2_NEUCR
+|     |  |  +-----| (84)
+|     |  |  |     |        +--FKB2_VICFA
+|     |  |  |     |     +--| (75)
+|     |  |  |     |     |  |  +--FK22_ARATH
+|     |  |  |     |     |  +--| (80)
+|     |  |  |     |     |     +--FK21_ARATH
+|     |  |  |     |  +--| (90)
+|     |  |  |     |  |  +-----------------------FK11_HUMAN
+|     |  |  |     +--| (89)
+|     |  |  |        +------------------FK14_HUMAN
+|     |  +--| (60)
+|     |     +--FKBP_NEUCR
+|  +--| (47)
+|  |  +------------------------------------------------------1l1p_A
++--| (41)
+|  +------FKBP_CANAL
+|
+|                                  +--1kt0_A
+|      +---------------------------| (100)
+|      |                           +--FKB4_HUMAN
+|  +---| (75)
+|  |   +---------1pbk_
++--| (47)
+   |  +-------1r9h_A
+   +--| (61)
+      +----------------------------------FKB6_HUMAN
+
+Tree in newick format:
+
+(1a7x_A:1.3166439903,((((((((((1jvw_A:2.0560125191,FKBZ_PSEAE:4.0705950570)61:0.5948101035,FKBB_ECOLI:1.0419461640)55:0.5447905733,FKBA_AERHY:0.8538259115)41:0.4455997934,(FKBY_HAEIN:0.7655938165,FKBA_BUCAP:2.6725121651)69:0.3475371514)51:0.3019846868,(MIP_COXBU:1.1252473185,MIP_CHLMU:3.6484332743)52:0.4670785153)91:1.0377880090,(FKB3_ARATH:2.6156268566,(FKB2_ARATH:3.2022088946,FKB3_YEAST:3.0104205709)66:0.2955060786)65:0.7294379020)43:0.3144016084,FKBP_NEIMA:1.5162084507)47:0.0967147686,((FKB2_NEUCR:1.2122081278,(((FKB2_VICFA:0.2719622886,(FK22_ARATH:0.4253548378,FK21_ARATH:0.4056297406)80:0.1928316347)75:0.3420065665,FK11_HUMAN:4.4957374198)90:0.6276363371,FK14_HUMAN:3.4724855500)89:0.7049050451)84:1.1904178610,FKBP_NEUCR:0.5934068982)60:0.7002884844)44:0.0617561698,1l1p_A:9.9999982236)47:0.6247419138,FKBP_CANAL:1.4167713447)41:0.1715087060,(((1kt0_A:0.2499448034,FKB4_HUMAN:0.6153101916)100:5.1375632540,1pbk_:1.8366187999)75:0.7787024584,(1r9h_A:1.5684494076,FKB6_HUMAN:6.3113892694)61:0.5656412176)47:0.2022744893);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13048.486675
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------1a7x_A
+|
+|                               +----------1jvw_A
+|                            +--| (61)
+|                            |  +---------------------FKBZ_PSEAE
+|                         +--| (55)
+|                         |  +----FKBB_ECOLI
+|                      +--| (41)
+|                      |  +---FKBA_AERHY
+|                   +--| (51)
+|                   |  |  +---FKBY_HAEIN
+|                   |  +--| (69)
+|                   |     +-------------FKBA_BUCAP
+|              +----| (91)
+|              |    |  +-----MIP_COXBU
+|              |    +--| (52)
+|              |       +-------------------MIP_CHLMU
+|           +--| (43)
+|           |  |   +-------------FKB3_ARATH
+|           |  +---| (65)
+|           |      |  +----------------FKB2_ARATH
+|           |      +--| (66)
+|           |         +---------------FKB3_YEAST
+|        +--| (47)
+|        |  +-------FKBP_NEIMA
+|     +--| (44)
+|     |  |        +-----FKB2_NEUCR
+|     |  |  +-----| (84)
+|     |  |  |     |        +--FKB2_VICFA
+|     |  |  |     |     +--| (75)
+|     |  |  |     |     |  |  +--FK22_ARATH
+|     |  |  |     |     |  +--| (80)
+|     |  |  |     |     |     +--FK21_ARATH
+|     |  |  |     |  +--| (90)
+|     |  |  |     |  |  +------------------------FK11_HUMAN
+|     |  |  |     +--| (89)
+|     |  |  |        +------------------FK14_HUMAN
+|     |  +--| (60)
+|     |     +--FKBP_NEUCR
+|  +--| (47)
+|  |  +-------------------------------------------------------1l1p_A
++--| (41)
+|  +------FKBP_CANAL
+|
+|                                  +--1kt0_A
+|      +---------------------------| (100)
+|      |                           +--FKB4_HUMAN
+|  +---| (75)
+|  |   +---------1pbk_
++--| (47)
+   |  +-------1r9h_A
+   +--| (61)
+      +----------------------------------FKB6_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1a7x_A:1.3141692291,((((((((((1jvw_A:2.0547437283,FKBZ_PSEAE:4.0667351645)61:0.5943599330,FKBB_ECOLI:1.0409484622)55:0.5444768227,FKBA_AERHY:0.8531612157)41:0.4457080322,(FKBY_HAEIN:0.7649722975,FKBA_BUCAP:2.6694444348)69:0.3472142531)51:0.3004917169,(MIP_COXBU:1.1235075024,MIP_CHLMU:3.6442029033)52:0.4684744145)91:1.0374519213,(FKB3_ARATH:2.6118969673,(FKB2_ARATH:3.1984599981,FKB3_YEAST:3.0084062238)66:0.2984776081)65:0.7297491743)43:0.3149761169,FKBP_NEIMA:1.5130857139)47:0.0963352763,((FKB2_NEUCR:1.2113985747,(((FKB2_VICFA:0.2717317644,(FK22_ARATH:0.4250462851,FK21_ARATH:0.4052538448)80:0.1926657330)75:0.3415788288,FK11_HUMAN:4.4903670167)90:0.6266007537,FK14_HUMAN:3.4672556632)89:0.7046002804)84:1.1893303706,FKBP_NEUCR:0.5918142668)60:0.7004590490)44:0.1526270655,1l1p_A:9.9999988355)47:0.5362436426,FKBP_CANAL:1.4151326924)41:0.1713333628,(((1kt0_A:0.2494204971,FKB4_HUMAN:0.6153151357)100:5.1350459821,1pbk_:1.8343552816)75:0.7794831443,(1r9h_A:1.5676260352,FKB6_HUMAN:6.3068923128)61:0.5640068502)47:0.2020402888);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB20016/BB20016.treefile -m "LG+G4{0.997884}" --length 652
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20016.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20016.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:42:28 2026
+Total CPU time used: 209.978021 seconds (0h:3m:29s)
+Total wall-clock time used: 222.8480701 seconds (0h:3m:42s)
+

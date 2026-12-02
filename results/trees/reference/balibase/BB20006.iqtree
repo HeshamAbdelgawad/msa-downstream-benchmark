@@ -1,0 +1,315 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20006.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 51 sequences with 336 amino-acid sites
+Number of constant sites: 52 (= 15.4762% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 52 (= 15.4762% of all sites)
+Number of parsimony informative sites: 235
+Number of distinct site patterns: 316
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8285
+
+ Category  Relative_rate  Proportion
+  1         0.1016         0.2500
+  2         0.4183         0.2500
+  3         0.9645         0.2500
+  4         2.5155         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21040.6495 (s.e. 841.0979)
+Unconstrained log-likelihood (without tree): -1924.7305
+Number of free parameters (#branches + #model parameters): 100
+Akaike information criterion (AIC) score: 42281.2991
+Corrected Akaike information criterion (AICc) score: 42367.2565
+Bayesian information criterion (BIC) score: 42663.0102
+
+Total tree length (sum of branch lengths): 36.2667
+Sum of internal branch lengths: 9.0450 (24.9402% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1tim_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---1tim_A
+|
+|                             +--1tmh_D
+|                          +--| (87)
+|                          |  |      +--TPIS_BUCAI
+|                          |  |   +--| (100)
+|                          |  |   |  +--TPIS_BUCAP
+|                          |  +---| (96)
+|                          |      |  +---TPIS_CANBF
+|                          |      +--| (95)
+|                          |         +--------TPIS_BUCBP
+|                       +--| (89)
+|                       |  +--TPIS_PHOLL
+|                    +--| (89)
+|                    |  +--TPIS_HAEDU
+|                 +--| (96)
+|                 |  +--TPIS_VIBCH
+|              +--| (90)
+|              |  |  +----TPIS_XANAC
+|              |  +--| (71)
+|              |     |        +--TPIS_RALSO
+|              |     |     +--| (98)
+|              |     |     |  +----TPIS_BORBR
+|              |     |  +--| (94)
+|              |     |  |  +--TPIS_NITEU
+|              |     +--| (88)
+|              |        +-----TPIS_COXBU
+|           +--| (91)
+|           |  +----TPIS_SHEON
+|        +--| (81)
+|        |  |     +-----TPIS_RHOBA
+|        |  |  +--| (71)
+|        |  |  |  |        +-----TPIS_CHLTE
+|        |  |  |  |     +--| (93)
+|        |  |  |  |     |  +-----TPIS_PORGI
+|        |  |  |  |  +--| (68)
+|        |  |  |  |  |  |         +--TPIS_STRAW
+|        |  |  |  |  |  |     +---| (100)
+|        |  |  |  |  |  |     |   |  +------TPIS_BIFLO
+|        |  |  |  |  |  |     |   +--| (65)
+|        |  |  |  |  |  |     |      +----------------TPIS_TROW8
+|        |  |  |  |  |  |  +--| (63)
+|        |  |  |  |  |  |  |  |               +--TPIS_SYNY3
+|        |  |  |  |  |  |  |  |            +--| (77)
+|        |  |  |  |  |  |  |  |            |  +--TPIS_ANASP
+|        |  |  |  |  |  |  |  |         +--| (87)
+|        |  |  |  |  |  |  |  |         |  +--TPIS_SYNEL
+|        |  |  |  |  |  |  |  |      +--| (66)
+|        |  |  |  |  |  |  |  |      |  +---TPIS_GLOVI
+|        |  |  |  |  |  |  |  |  +---| (100)
+|        |  |  |  |  |  |  |  |  |   |  +--TPIS_SYNPX
+|        |  |  |  |  |  |  |  |  |   +--| (100)
+|        |  |  |  |  |  |  |  |  |      |  +--TPIS_PROMA
+|        |  |  |  |  |  |  |  |  |      +--| (93)
+|        |  |  |  |  |  |  |  |  |         +--TPIS_PROMP
+|        |  |  |  |  |  |  |  +--| (76)
+|        |  |  |  |  |  |  |     |     +--TPIS_MYCPU
+|        |  |  |  |  |  |  |     |  +--| (99)
+|        |  |  |  |  |  |  |     |  |  |  +--TPIS_MYCHR
+|        |  |  |  |  |  |  |     |  |  +--| (96)
+|        |  |  |  |  |  |  |     |  |     +------TPIS_MYCFL
+|        |  |  |  |  |  |  |     +--| (90)
+|        |  |  |  |  |  |  |        |     +----TPIS_MYCPN
+|        |  |  |  |  |  |  |        |  +--| (95)
+|        |  |  |  |  |  |  |        |  |  +----------------TPIS_UREPA
+|        |  |  |  |  |  |  |        +--| (92)
+|        |  |  |  |  |  |  |           +---------TPIS_MYCPE
+|        |  |  |  |  |  +--| (85)
+|        |  |  |  |  |     |  +------TPIS_AQUAE
+|        |  |  |  |  |     +--| (63)
+|        |  |  |  |  |        |           +--TPIS_CHLTR
+|        |  |  |  |  |        |     +-----| (100)
+|        |  |  |  |  |        |     |     +--TPIS_CHLMU
+|        |  |  |  |  |        |  +--| (97)
+|        |  |  |  |  |        |  |  +-----TPIS_CHLPN
+|        |  |  |  |  |        +--| (70)
+|        |  |  |  |  |           |         +--TPI2_RHIME
+|        |  |  |  |  |           +---------| (100)
+|        |  |  |  |  |                     +--TPI2_BRUME
+|        |  |  |  +--| (80)
+|        |  |  |     +--------TPIS_LEPIN
+|        |  +--| (65)
+|        |     |           +--TPI1_RHILO
+|        |     |        +--| (97)
+|        |     |        |  +--TPI1_RHIME
+|        |     |  +-----| (100)
+|        |     |  |     +--TPIS_BARHE
+|        |     +--| (86)
+|        |        +---------TPIS_NEIMA
+|     +--| (71)
+|     |  |  +-----1lyx_A
+|     |  +--| (69)
+|     |     |  +--------------TPI2_LISIN
+|     |     +--| (81)
+|     |        +----------------------------------------------1hg3_A
+|  +--| (99)
+|  |  +-----1m6j_A
++--| (98)
+|  +--TPIS_CAEEL
+|
++--TPIS_TAESO
+
+Tree in newick format:
+
+(1tim_A:0.3682419881,((((((((((1tmh_D:0.1099192575,((TPIS_BUCAI:0.3244161802,TPIS_BUCAP:0.2433725063)100:0.3353732705,(TPIS_CANBF:0.3933546904,TPIS_BUCBP:0.8150174900)95:0.1347552015)96:0.4259504060)87:0.0732384508,TPIS_PHOLL:0.0647496981)89:0.0739850193,TPIS_HAEDU:0.2032010150)89:0.0837144451,TPIS_VIBCH:0.2642534287)96:0.3192268443,(TPIS_XANAC:0.4967070299,(((TPIS_RALSO:0.2976547050,TPIS_BORBR:0.4936168989)98:0.0689752144,TPIS_NITEU:0.3476992614)94:0.1128991047,TPIS_COXBU:0.5587721247)88:0.0714449297)71:0.0831137919)90:0.0644073404,TPIS_SHEON:0.4917369974)91:0.0988430096,((TPIS_RHOBA:0.5613287170,(((TPIS_CHLTE:0.5406161332,TPIS_PORGI:0.6067208054)93:0.1358242334,(((TPIS_STRAW:0.2922924244,(TPIS_BIFLO:0.6711013009,TPIS_TROW8:1.5112855838)65:0.0680421365)100:0.4078738018,(((((TPIS_SYNY3:0.2134051669,TPIS_ANASP:0.1135728102)77:0.0496371592,TPIS_SYNEL:0.1712390983)87:0.1345828485,TPIS_GLOVI:0.4148050109)66:0.0852709753,(TPIS_SYNPX:0.1981480253,(TPIS_PROMA:0.1356895057,TPIS_PROMP:0.2485992641)93:0.0573752618)100:0.2822558591)100:0.4233363414,((TPIS_MYCPU:0.3133461105,(TPIS_MYCHR:0.2755135410,TPIS_MYCFL:0.6824410451)96:0.1783368517)99:0.1806371521,((TPIS_MYCPN:0.5067665922,TPIS_UREPA:1.5336444495)95:0.2913113694,TPIS_MYCPE:0.8758089179)92:0.2639349430)90:0.1457044384)76:0.0679142258)63:0.0356214706,(TPIS_AQUAE:0.6719358145,(((TPIS_CHLTR:0.1562462638,TPIS_CHLMU:0.1074529321)100:0.5405696048,TPIS_CHLPN:0.5616215426)97:0.2978350221,(TPI2_RHIME:0.2453493659,TPI2_BRUME:0.2105745171)100:0.9501654316)70:0.1106024598)63:0.0667967418)85:0.1094350735)68:0.0436000721,TPIS_LEPIN:0.8512645091)80:0.0552514084)71:0.0822678663,(((TPI1_RHILO:0.3211899286,TPI1_RHIME:0.3368815352)97:0.0903541060,TPIS_BARHE:0.3169870989)100:0.5999315626,TPIS_NEIMA:0.9123522258)86:0.1313249091)65:0.0119568977)81:0.1427695097,(1lyx_A:0.5415319422,(TPI2_LISIN:1.3290226129,1hg3_A:4.1603448456)81:0.2835565757)69:0.2391483312)71:0.2141883516,1m6j_A:0.5458923292)99:0.2445554524,TPIS_CAEEL:0.2733699843)98:0.0770887571,TPIS_TAESO:0.3406317192);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21040.649651
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---1tim_A
+|
+|                             +--1tmh_D
+|                          +--| (87)
+|                          |  |      +--TPIS_BUCAI
+|                          |  |   +--| (100)
+|                          |  |   |  +--TPIS_BUCAP
+|                          |  +---| (96)
+|                          |      |  +---TPIS_CANBF
+|                          |      +--| (95)
+|                          |         +--------TPIS_BUCBP
+|                       +--| (89)
+|                       |  +--TPIS_PHOLL
+|                    +--| (89)
+|                    |  +--TPIS_HAEDU
+|                 +--| (96)
+|                 |  +--TPIS_VIBCH
+|              +--| (90)
+|              |  |  +----TPIS_XANAC
+|              |  +--| (71)
+|              |     |        +--TPIS_RALSO
+|              |     |     +--| (98)
+|              |     |     |  +----TPIS_BORBR
+|              |     |  +--| (94)
+|              |     |  |  +--TPIS_NITEU
+|              |     +--| (88)
+|              |        +-----TPIS_COXBU
+|           +--| (91)
+|           |  +----TPIS_SHEON
+|        +--| (81)
+|        |  |     +-----TPIS_RHOBA
+|        |  |  +--| (71)
+|        |  |  |  |        +-----TPIS_CHLTE
+|        |  |  |  |     +--| (93)
+|        |  |  |  |     |  +-----TPIS_PORGI
+|        |  |  |  |  +--| (68)
+|        |  |  |  |  |  |         +--TPIS_STRAW
+|        |  |  |  |  |  |     +---| (100)
+|        |  |  |  |  |  |     |   |  +------TPIS_BIFLO
+|        |  |  |  |  |  |     |   +--| (65)
+|        |  |  |  |  |  |     |      +----------------TPIS_TROW8
+|        |  |  |  |  |  |  +--| (63)
+|        |  |  |  |  |  |  |  |               +--TPIS_SYNY3
+|        |  |  |  |  |  |  |  |            +--| (77)
+|        |  |  |  |  |  |  |  |            |  +--TPIS_ANASP
+|        |  |  |  |  |  |  |  |         +--| (87)
+|        |  |  |  |  |  |  |  |         |  +--TPIS_SYNEL
+|        |  |  |  |  |  |  |  |      +--| (66)
+|        |  |  |  |  |  |  |  |      |  +---TPIS_GLOVI
+|        |  |  |  |  |  |  |  |  +---| (100)
+|        |  |  |  |  |  |  |  |  |   |  +--TPIS_SYNPX
+|        |  |  |  |  |  |  |  |  |   +--| (100)
+|        |  |  |  |  |  |  |  |  |      |  +--TPIS_PROMA
+|        |  |  |  |  |  |  |  |  |      +--| (93)
+|        |  |  |  |  |  |  |  |  |         +--TPIS_PROMP
+|        |  |  |  |  |  |  |  +--| (76)
+|        |  |  |  |  |  |  |     |     +--TPIS_MYCPU
+|        |  |  |  |  |  |  |     |  +--| (99)
+|        |  |  |  |  |  |  |     |  |  |  +--TPIS_MYCHR
+|        |  |  |  |  |  |  |     |  |  +--| (96)
+|        |  |  |  |  |  |  |     |  |     +------TPIS_MYCFL
+|        |  |  |  |  |  |  |     +--| (90)
+|        |  |  |  |  |  |  |        |     +----TPIS_MYCPN
+|        |  |  |  |  |  |  |        |  +--| (95)
+|        |  |  |  |  |  |  |        |  |  +----------------TPIS_UREPA
+|        |  |  |  |  |  |  |        +--| (92)
+|        |  |  |  |  |  |  |           +---------TPIS_MYCPE
+|        |  |  |  |  |  +--| (85)
+|        |  |  |  |  |     |  +------TPIS_AQUAE
+|        |  |  |  |  |     +--| (63)
+|        |  |  |  |  |        |           +--TPIS_CHLTR
+|        |  |  |  |  |        |     +-----| (100)
+|        |  |  |  |  |        |     |     +--TPIS_CHLMU
+|        |  |  |  |  |        |  +--| (97)
+|        |  |  |  |  |        |  |  +-----TPIS_CHLPN
+|        |  |  |  |  |        +--| (70)
+|        |  |  |  |  |           |         +--TPI2_RHIME
+|        |  |  |  |  |           +---------| (100)
+|        |  |  |  |  |                     +--TPI2_BRUME
+|        |  |  |  +--| (80)
+|        |  |  |     +--------TPIS_LEPIN
+|        |  +--| (65)
+|        |     |           +--TPI1_RHILO
+|        |     |        +--| (97)
+|        |     |        |  +--TPI1_RHIME
+|        |     |  +-----| (100)
+|        |     |  |     +--TPIS_BARHE
+|        |     +--| (86)
+|        |        +---------TPIS_NEIMA
+|     +--| (71)
+|     |  |  +-----1lyx_A
+|     |  +--| (69)
+|     |     |  +--------------TPI2_LISIN
+|     |     +--| (81)
+|     |        +----------------------------------------------1hg3_A
+|  +--| (99)
+|  |  +-----1m6j_A
++--| (98)
+|  +--TPIS_CAEEL
+|
++--TPIS_TAESO
+
+
+Consensus tree in newick format: 
+
+(1tim_A:0.3681979679,((((((((((1tmh_D:0.1099320108,((TPIS_BUCAI:0.3243770697,TPIS_BUCAP:0.2433703308)100:0.3353344729,(TPIS_CANBF:0.3933146365,TPIS_BUCBP:0.8149414796)95:0.1347533297)96:0.4259211542)87:0.0731966137,TPIS_PHOLL:0.0647544274)89:0.0739736311,TPIS_HAEDU:0.2031867666)89:0.0837107343,TPIS_VIBCH:0.2642283825)96:0.3191998749,(TPIS_XANAC:0.4966549486,(((TPIS_RALSO:0.2976215782,TPIS_BORBR:0.4935700392)98:0.0689793479,TPIS_NITEU:0.3476594582)94:0.1128887523,TPIS_COXBU:0.5587211383)88:0.0714373054)71:0.0831099492)90:0.0644039543,TPIS_SHEON:0.4916749518)91:0.0988372465,((TPIS_RHOBA:0.5613024792,(((TPIS_CHLTE:0.5405414961,TPIS_PORGI:0.6066427922)93:0.1358301039,(((TPIS_STRAW:0.2921931259,(TPIS_BIFLO:0.6709402363,TPIS_TROW8:1.5110079314)65:0.0681681884)100:0.4078155262,(((((TPIS_SYNY3:0.2133717911,TPIS_ANASP:0.1135587471)77:0.0496214824,TPIS_SYNEL:0.1712234710)87:0.1345689912,TPIS_GLOVI:0.4147382477)66:0.0852657234,(TPIS_SYNPX:0.1980887693,(TPIS_PROMA:0.1356731641,TPIS_PROMP:0.2485587940)93:0.0573861230)100:0.2822135118)100:0.4232772977,((TPIS_MYCPU:0.3132935660,(TPIS_MYCHR:0.2754684795,TPIS_MYCFL:0.6823518063)96:0.1783343614)99:0.1806182023,((TPIS_MYCPN:0.5066383351,TPIS_UREPA:1.5334324836)95:0.2913360114,TPIS_MYCPE:0.8756590075)92:0.2639123751)90:0.1457457040)76:0.0679036447)63:0.0356157909,(TPIS_AQUAE:0.6719230098,(((TPIS_CHLTR:0.1555829296,TPIS_CHLMU:0.1078867677)100:0.5405662919,TPIS_CHLPN:0.5613625883)97:0.2981652830,(TPI2_RHIME:0.2453266632,TPI2_BRUME:0.2105472995)100:0.9502680921)70:0.1102597354)63:0.0667706506)85:0.1094101759)68:0.0435997279,TPIS_LEPIN:0.8512017226)80:0.0552428726)71:0.0822273067,(((TPI1_RHILO:0.3211610878,TPI1_RHIME:0.3368441127)97:0.0903508188,TPIS_BARHE:0.3169503011)100:0.5998616038,TPIS_NEIMA:0.9122396213)86:0.1313278207)65:0.0119618862)81:0.1427805285,(1lyx_A:0.5414639866,(TPI2_LISIN:1.3286455855,1hg3_A:4.1598819859)81:0.2838391860)69:0.2391195433)71:0.2141574194,1m6j_A:0.5458209639)99:0.2445371673,TPIS_CAEEL:0.2733390304)98:0.0770882013,TPIS_TAESO:0.3406035933);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB20006/BB20006.treefile -m "LG+G4{0.828462}" --length 336
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20006.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20006.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:28:20 2026
+Total CPU time used: 273.79972 seconds (0h:4m:33s)
+Total wall-clock time used: 824.507921 seconds (0h:13m:44s)
+

@@ -1,0 +1,338 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30020.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 56 sequences with 995 amino-acid sites
+Number of constant sites: 382 (= 38.392% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 382 (= 38.392% of all sites)
+Number of parsimony informative sites: 275
+Number of distinct site patterns: 669
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.1650
+
+ Category  Relative_rate  Proportion
+  1         0.3122         0.2500
+  2         0.6715         0.2500
+  3         1.0736         0.2500
+  4         1.9427         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16231.5318 (s.e. 741.8160)
+Unconstrained log-likelihood (without tree): -6030.2652
+Number of free parameters (#branches + #model parameters): 110
+Akaike information criterion (AIC) score: 32683.0636
+Corrected Akaike information criterion (AICc) score: 32710.6881
+Bayesian information criterion (BIC) score: 33222.3653
+
+Total tree length (sum of branch lengths): 42.2527
+Sum of internal branch lengths: 15.2197 (36.0207% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0010) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ubi_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ubi_
+|
+|          +------1iyf_A
+|       +--| (70)
+|       |  |  +-------DSK2_YEAST
+|       |  +--| (58)
+|       |     |                                            +--1i7h_A
+|       |     |                                         +--| (68)
+|       |     |                                         |  +--FER_PSEAE
+|       |     |                                      +--| (87)
+|       |     |                                      |  |     +--FER_BUCAI
+|       |     |                                      |  |  +--| (100)
+|       |     |                                      |  |  |  +--FER_BUCAP
+|       |     |                                      |  +--| (100)
+|       |     |                                      |     +--FER_BUCBP
+|       |     |                                   +--| (91)
+|       |     |                                   |  +--FER_HAEIN
+|       |     |                                +--| (77)
+|       |     |                                |  |  +--------FER6_RHOCA
+|       |     |                                |  +--| (87)
+|       |     |                                |     |     +---ETP1_SCHPO
+|       |     |                                |     |  +--| (77)
+|       |     |                                |     |  |  +----ADRX_YEAST
+|       |     |                                |     +--| (88)
+|       |     |                                |        +-----ADXH_DROME
+|       |     |                        +-------| (99)
+|       |     |                        |       +----------FER5_AQUAE
+|       |     |                     +--| (58)
+|       |     |                     |  +-----------1jq4_A
+|       |     |                  +--| (55)
+|       |     |                  |  |  +-----FER2_SYNP6
+|       |     |                  |  +--| (65)
+|       |     |                  |     |                             +--1awd_
+|       |     |                  |     |                          +--| (52)
+|       |     |                  |     |                          |  +--FER_MARPO
+|       |     |                  |     |                       +--| (56)
+|       |     |                  |     |                       |  |  +--FER1_DUNSA
+|       |     |                  |     |                       |  +--| (64)
+|       |     |                  |     |                       |     +--FER_RHOPL
+|       |     |                  |     |                    +--| (60)
+|       |     |                  |     |                    |  +--FER_PERBI
+|       |     |                  |     |                 +--| (77)
+|       |     |                  |     |                 |  |     +--FER_LEUGL
+|       |     |                  |     |                 |  |  +--| (90)
+|       |     |                  |     |                 |  |  |  +--FER_SOLLY
+|       |     |                  |     |                 |  +--| (62)
+|       |     |                  |     |                 |     |  +--FER_GLEJA
+|       |     |                  |     |                 |     +--| (39)
+|       |     |                  |     |                 |        +--FER_EUGVI
+|       |     |                  |     |              +--| (56)
+|       |     |                  |     |              |  |  +--FER_ODOSI
+|       |     |                  |     |              |  +--| (97)
+|       |     |                  |     |              |     +--FER_BUMFI
+|       |     |                  |     |           +--| (47)
+|       |     |                  |     |           |  +--FER1_CYAPA
+|       |     |                  |     |        +--| (75)
+|       |     |                  |     |        |  |  +--FER3_CYACA
+|       |     |                  |     |        |  +--| (83)
+|       |     |                  |     |        |     |     +--FER1_CYACA
+|       |     |                  |     |        |     |  +--| (99)
+|       |     |                  |     |        |     |  |  +--FER2_CYACA
+|       |     |                  |     |        |     +--| (56)
+|       |     |                  |     |        |        +--FER_PORPU
+|       |     |                  |     |     +--| (66)
+|       |     |                  |     |     |  |  +--FER1_ANASP
+|       |     |                  |     |     |  +--| (69)
+|       |     |                  |     |     |     +--FER_APHSA
+|       |     |                  |     |  +--| (92)
+|       |     |                  |     |  |  +--FER_SYNEL
+|       |     |                  |     +--| (97)
+|       |     |                  |        +--FER1_RAPSA
+|       |     |            +-----| (78)
+|       |     |            |     |     +----RFBI_SALTY
+|       |     |            |     |  +--| (93)
+|       |     |            |     |  |  +--ASCD_YERPE
+|       |     |            |     +--| (78)
+|       |     |            |        +-----------YCBX_ECOLI
+|       |     +------------| (100)
+|       |                  |            +--2pia_
+|       |                  |        +---| (99)
+|       |                  |        |   +--PHT2_PSEPU
+|       |                  |     +--| (87)
+|       |                  |     |  |  +----POBB_PSEPS
+|       |                  |     |  +--| (95)
+|       |                  |     |     +-----YEAX_ECOLI
+|       |                  +-----| (95)
+|       |                        |  +--VANB_PSESP
+|       |                        +--| (100)
+|       |                           +--VANB_PSEPU
+|   +---| (94)
+|   |   |            +--1a5r_
+|   |   +------------| (100)
+|   |                |        +---SMT3_ARATH
+|   |                |     +--| (96)
+|   |                |     |  |  +--SMT3_SCHPO
+|   |                |     |  +--| (94)
+|   |                |     |     +----SMT3_YEAST
+|   |                |  +--| (93)
+|   |                |  |  +---SM31_HUMAN
+|   |                +--| (85)
+|   |                   +--SMT3_CAEEL
++---| (73)
+|   |     +--UBL1_SCHPO
+|   |  +--| (99)
+|   |  |  +--NED8_HUMAN
+|   +**| (75)
+|      +--RUB3_ARATH
+|
+|  +-------------------1lm8_B
++--| (70)
+   +--UBIL_NPVAC
+
+Tree in newick format:
+
+(1ubi_:0.0073076113,(((1iyf_A:1.0142842324,(DSK2_YEAST:1.1255075601,(((((((((1i7h_A:0.0955518204,FER_PSEAE:0.1692992641)68:0.0674837254,((FER_BUCAI:0.2438489528,FER_BUCAP:0.1515941559)100:0.1899719443,FER_BUCBP:0.3400041659)100:0.3435908792)87:0.0700754890,FER_HAEIN:0.3924268748)91:0.3917745162,(FER6_RHOCA:1.1418810598,((ETP1_SCHPO:0.5947418053,ADRX_YEAST:0.7259587362)77:0.2794251874,ADXH_DROME:0.8109967507)88:0.2284132782)87:0.3080142439)77:0.3857982986,FER5_AQUAE:1.4818459892)99:1.0746491680,1jq4_A:1.5701033737)58:0.3130159850,(FER2_SYNP6:0.7645825572,((((((((((1awd_:0.0850556206,FER_MARPO:0.3166329780)52:0.0491751154,(FER1_DUNSA:0.2016977903,FER_RHOPL:0.3867390434)64:0.0239705138)56:0.0532850081,FER_PERBI:0.4588426914)60:0.0664517247,((FER_LEUGL:0.2904777014,FER_SOLLY:0.1788639997)90:0.1745739866,(FER_GLEJA:0.3257923530,FER_EUGVI:0.2254209727)39:0.0133118838)62:0.0435072985)77:0.1270834741,(FER_ODOSI:0.2315694884,FER_BUMFI:0.1873500243)97:0.0896620762)56:0.0282753429,FER1_CYAPA:0.1579376869)47:0.0416404104,(FER3_CYACA:0.1315084323,((FER1_CYACA:0.1026209737,FER2_CYACA:0.1818377776)99:0.0698598407,FER_PORPU:0.3286608747)56:0.0473690232)83:0.0923941048)75:0.0937466102,(FER1_ANASP:0.1104767224,FER_APHSA:0.3494250977)69:0.0421644659)66:0.1104420267,FER_SYNEL:0.1634994530)92:0.1388886737,FER1_RAPSA:0.2534365663)97:0.1679426916)65:0.2111395998)55:0.2276826030,((RFBI_SALTY:0.6821196926,ASCD_YERPE:0.3136210974)93:0.4733732401,YCBX_ECOLI:1.5816220582)78:0.4189475929)78:0.8352760404,(((2pia_:0.3273093441,PHT2_PSEPU:0.3686941217)99:0.5201443333,(POBB_PSEPS:0.7023863201,YEAX_ECOLI:0.8414371339)95:0.2041612671)87:0.1645589293,(VANB_PSESP:0.3719662502,VANB_PSEPU:0.3083271605)100:0.3143760543)95:0.8853238416)100:1.7509808410)58:0.0232116944)70:0.3221745875,(1a5r_:0.2249844725,(((SMT3_ARATH:0.6202298228,(SMT3_SCHPO:0.4181374764,SMT3_YEAST:0.6548614516)94:0.0972773599)96:0.1573444858,SM31_HUMAN:0.5705084852)93:0.1885584930,SMT3_CAEEL:0.4873128920)85:0.1089301104)100:1.7054664420)94:0.5826160667,((UBL1_SCHPO:0.1345354254,NED8_HUMAN:0.1783452917)99:0.1848190802,RUB3_ARATH:0.2428871161)75:0.0000020103)73:0.5531856498,(1lm8_B:2.5642067206,UBIL_NPVAC:0.1416617943)70:0.1642121082);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16231.597514
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ubi_
+|
+|          +-------1iyf_A
+|       +--| (70)
+|       |  |  +-------DSK2_YEAST
+|       |  +--| (58)
+|       |     |                                            +--1i7h_A
+|       |     |                                         +--| (68)
+|       |     |                                         |  +--FER_PSEAE
+|       |     |                                      +--| (87)
+|       |     |                                      |  |     +--FER_BUCAI
+|       |     |                                      |  |  +--| (100)
+|       |     |                                      |  |  |  +--FER_BUCAP
+|       |     |                                      |  +--| (100)
+|       |     |                                      |     +--FER_BUCBP
+|       |     |                                   +--| (91)
+|       |     |                                   |  +--FER_HAEIN
+|       |     |                                +--| (77)
+|       |     |                                |  |  +-------FER6_RHOCA
+|       |     |                                |  +--| (87)
+|       |     |                                |     |     +---ETP1_SCHPO
+|       |     |                                |     |  +--| (77)
+|       |     |                                |     |  |  +----ADRX_YEAST
+|       |     |                                |     +--| (88)
+|       |     |                                |        +-----ADXH_DROME
+|       |     |                        +-------| (99)
+|       |     |                        |       +----------FER5_AQUAE
+|       |     |                     +--| (58)
+|       |     |                     |  +-----------1jq4_A
+|       |     |                  +--| (55)
+|       |     |                  |  |  +-----FER2_SYNP6
+|       |     |                  |  +--| (65)
+|       |     |                  |     |                             +--1awd_
+|       |     |                  |     |                          +--| (52)
+|       |     |                  |     |                          |  +--FER_MARPO
+|       |     |                  |     |                       +--| (56)
+|       |     |                  |     |                       |  |  +--FER1_DUNSA
+|       |     |                  |     |                       |  +--| (64)
+|       |     |                  |     |                       |     +--FER_RHOPL
+|       |     |                  |     |                    +--| (60)
+|       |     |                  |     |                    |  +--FER_PERBI
+|       |     |                  |     |                 +--| (77)
+|       |     |                  |     |                 |  |        +--FER_LEUGL
+|       |     |                  |     |                 |  |     +--| (90)
+|       |     |                  |     |                 |  |     |  +--FER_SOLLY
+|       |     |                  |     |                 |  |  +--| (40)
+|       |     |                  |     |                 |  |  |  +--FER_GLEJA
+|       |     |                  |     |                 |  +--| (62)
+|       |     |                  |     |                 |     +--FER_EUGVI
+|       |     |                  |     |              +--| (56)
+|       |     |                  |     |              |  |  +--FER_ODOSI
+|       |     |                  |     |              |  +--| (97)
+|       |     |                  |     |              |     +--FER_BUMFI
+|       |     |                  |     |           +--| (47)
+|       |     |                  |     |           |  +--FER1_CYAPA
+|       |     |                  |     |        +--| (75)
+|       |     |                  |     |        |  |  +--FER3_CYACA
+|       |     |                  |     |        |  +--| (83)
+|       |     |                  |     |        |     |     +--FER1_CYACA
+|       |     |                  |     |        |     |  +--| (99)
+|       |     |                  |     |        |     |  |  +--FER2_CYACA
+|       |     |                  |     |        |     +--| (56)
+|       |     |                  |     |        |        +--FER_PORPU
+|       |     |                  |     |     +--| (66)
+|       |     |                  |     |     |  |  +--FER1_ANASP
+|       |     |                  |     |     |  +--| (69)
+|       |     |                  |     |     |     +--FER_APHSA
+|       |     |                  |     |  +--| (92)
+|       |     |                  |     |  |  +--FER_SYNEL
+|       |     |                  |     +--| (97)
+|       |     |                  |        +--FER1_RAPSA
+|       |     |            +-----| (78)
+|       |     |            |     |     +----RFBI_SALTY
+|       |     |            |     |  +--| (93)
+|       |     |            |     |  |  +--ASCD_YERPE
+|       |     |            |     +--| (78)
+|       |     |            |        +-----------YCBX_ECOLI
+|       |     +------------| (100)
+|       |                  |            +--2pia_
+|       |                  |        +---| (99)
+|       |                  |        |   +--PHT2_PSEPU
+|       |                  |     +--| (87)
+|       |                  |     |  |  +----POBB_PSEPS
+|       |                  |     |  +--| (95)
+|       |                  |     |     +-----YEAX_ECOLI
+|       |                  +-----| (95)
+|       |                        |  +--VANB_PSESP
+|       |                        +--| (100)
+|       |                           +--VANB_PSEPU
+|   +---| (94)
+|   |   |            +--1a5r_
+|   |   +------------| (100)
+|   |                |        +---SMT3_ARATH
+|   |                |     +--| (96)
+|   |                |     |  |  +--SMT3_SCHPO
+|   |                |     |  +--| (94)
+|   |                |     |     +----SMT3_YEAST
+|   |                |  +--| (93)
+|   |                |  |  +---SM31_HUMAN
+|   |                +--| (85)
+|   |                   +--SMT3_CAEEL
++---| (73)
+|   |     +--UBL1_SCHPO
+|   |  +--| (99)
+|   |  |  +--NED8_HUMAN
+|   +--| (75)
+|      +--RUB3_ARATH
+|
+|  +-------------------1lm8_B
++--| (70)
+   +--UBIL_NPVAC
+
+
+Consensus tree in newick format: 
+
+(1ubi_:0.0071745172,(((1iyf_A:1.0138564396,(DSK2_YEAST:1.1195438213,(((((((((1i7h_A:0.0955378778,FER_PSEAE:0.1692273844)68:0.0673575365,((FER_BUCAI:0.2437797841,FER_BUCAP:0.1515980783)100:0.1897432688,FER_BUCBP:0.3396739960)100:0.3437957910)87:0.0699958548,FER_HAEIN:0.3922652813)91:0.3914379389,(FER6_RHOCA:1.1396649870,((ETP1_SCHPO:0.5941381169,ADRX_YEAST:0.7251327393)77:0.2799277230,ADXH_DROME:0.8101805283)88:0.2286906023)87:0.3073940004)77:0.3802460250,FER5_AQUAE:1.4891580144)99:1.0779349457,1jq4_A:1.5698312587)58:0.3140326785,(FER2_SYNP6:0.7631902350,((((((((((1awd_:0.0847284955,FER_MARPO:0.3170081716)52:0.0495265359,(FER1_DUNSA:0.2025200016,FER_RHOPL:0.3871480359)64:0.0223220268)56:0.0527555647,FER_PERBI:0.4592118377)60:0.0676973309,(((FER_LEUGL:0.2819330005,FER_SOLLY:0.1864559522)90:0.1518024253,FER_GLEJA:0.3185849349)40:0.0303133212,FER_EUGVI:0.2367316873)62:0.0438969385)77:0.1258608738,(FER_ODOSI:0.2315814308,FER_BUMFI:0.1872584692)97:0.0897444714)56:0.0280463269,FER1_CYAPA:0.1581557594)47:0.0415351234,(FER3_CYACA:0.1315383484,((FER1_CYACA:0.1026360203,FER2_CYACA:0.1817823315)99:0.0698614868,FER_PORPU:0.3285472274)56:0.0473735312)83:0.0921145529)75:0.0938561274,(FER1_ANASP:0.1105461713,FER_APHSA:0.3493777844)69:0.0421551987)66:0.1102692404,FER_SYNEL:0.1635413876)92:0.1393366226,FER1_RAPSA:0.2525108608)97:0.1679284934)65:0.2086727972)55:0.2278401284,((RFBI_SALTY:0.6808927279,ASCD_YERPE:0.3147832670)93:0.4736940303,YCBX_ECOLI:1.5753572655)78:0.4227564286)78:0.8414457410,(((2pia_:0.3273817222,PHT2_PSEPU:0.3683459306)99:0.5204824504,(POBB_PSEPS:0.7025237203,YEAX_ECOLI:0.8416238364)95:0.2032264705)87:0.1662231610,(VANB_PSESP:0.3721746472,VANB_PSEPU:0.3079731293)100:0.3128505882)95:0.8805569685)100:1.7398945900)58:0.0254380210)70:0.3211872055,(1a5r_:0.2252355460,(((SMT3_ARATH:0.6193717727,(SMT3_SCHPO:0.4177930412,SMT3_YEAST:0.6542557183)94:0.0971236579)96:0.1572306967,SM31_HUMAN:0.5696048457)93:0.1883942576,SMT3_CAEEL:0.4867656184)85:0.1086098519)100:1.7034310003)94:0.5815060026,((UBL1_SCHPO:0.1343545072,NED8_HUMAN:0.1780593279)99:0.1845086959,RUB3_ARATH:0.2425581576)75:0.0000020849)73:0.5522035306,(1lm8_B:2.5548572043,UBIL_NPVAC:0.1409847390)70:0.1646381753);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30020/BB30020.treefile -m "LG+G4{2.16501}" --length 995
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30020.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30020.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:03:20 2026
+Total CPU time used: 436.334627 seconds (0h:7m:16s)
+Total wall-clock time used: 437.3787398 seconds (0h:7m:17s)
+

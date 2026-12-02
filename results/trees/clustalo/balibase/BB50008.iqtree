@@ -1,0 +1,215 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50008.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 26 sequences with 805 amino-acid sites
+Number of constant sites: 395 (= 49.0683% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 395 (= 49.0683% of all sites)
+Number of parsimony informative sites: 331
+Number of distinct site patterns: 472
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0229
+
+ Category  Relative_rate  Proportion
+  1         0.1415         0.2500
+  2         0.4835         0.2500
+  3         1.0037         0.2500
+  4         2.3713         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15012.2653 (s.e. 557.4684)
+Unconstrained log-likelihood (without tree): -4386.1414
+Number of free parameters (#branches + #model parameters): 50
+Akaike information criterion (AIC) score: 30124.5307
+Corrected Akaike information criterion (AICc) score: 30131.2946
+Bayesian information criterion (BIC) score: 30359.0728
+
+Total tree length (sum of branch lengths): 22.8371
+Sum of internal branch lengths: 8.7366 (38.2563% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1cpj_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1cpj_A
+|
++--CATB_CHICK
+|
+|                +--CYS1_OSTOS
+|             +--| (91)
+|             |  +----CYS1_HAECO
+|          +--| (98)
+|          |  +--CYS3_OSTOS
+|       +--| (61)
+|       |  |                +----CAL2_GIALA
+|       |  |           +----| (99)
+|       |  |           |    +------CAL1_GIALA
+|       |  +-----------| (100)
+|       |              |                                +------1ppn_
+|       |              |                           +----| (100)
+|       |              |                           |    +--1yal_
+|       |              |                        +--| (68)
+|       |              |                        |  |  +---1iwd_A
+|       |              |                        |  +--| (77)
+|       |              |                        |     +----1aec_
+|       |              |                     +--| (72)
+|       |              |                     |  +---1cqd_A
+|       |              |                 +---| (100)
+|       |              |                 |   +---1s4v_A
+|       |              |              +--| (95)
+|       |              |              |  |     +-----1atk_
+|       |              |              |  |  +--| (81)
+|       |              |              |  |  |  +-----------ACP1_ENTHI
+|       |              |              |  +--| (96)
+|       |              |              |     |  +-----CYS7_DICDI
+|       |              |              |     +--| (99)
+|       |              |              |        +--CYS2_DICDI
+|       |              +--------------| (100)
+|       |                             |        +-------CPR1_DROME
+|       |                             |     +--| (75)
+|       |                             |     |  +-------CATL_SCHMA
+|       |                             |  +--| (50)
+|       |                             |  |  +---------------CATV_NPVAP
+|       |                             +--| (90)
+|       |                                +--------CYSP_PEA
+|    +--| (81)
+|    |  |     +--CPR4_CAEEL
+|    |  |  +--| (92)
+|    |  |  |  +--CPR5_CAEEL
+|    |  +--| (60)
+|    |     +----CYS1_CAEEL
++----| (100)
+     |      +--CYSP_SCHMA
+     +------| (100)
+            +--CYSP_SCHJA
+
+Tree in newick format:
+
+(1cpj_A:0.1338407732,CATB_CHICK:0.3031534355,(((((CYS1_OSTOS:0.3599626054,CYS1_HAECO:0.5083882343)91:0.1508781552,CYS3_OSTOS:0.2483170661)98:0.3130140642,((CAL2_GIALA:0.5130536749,CAL1_GIALA:0.7301606467)99:0.5102286967,((((((1ppn_:0.7289882323,1yal_:0.3790826950)100:0.5664196855,(1iwd_A:0.4370634677,1aec_:0.5432842379)77:0.1037690334)68:0.0619991358,1cqd_A:0.4617483529)72:0.0639517331,1s4v_A:0.4162414271)100:0.4403711699,((1atk_:0.6026912507,ACP1_ENTHI:1.2393340208)81:0.1950478597,(CYS7_DICDI:0.5947347287,CYS2_DICDI:0.2744401356)99:0.3262168281)96:0.3218548053)95:0.2660725499,(((CPR1_DROME:0.8348451693,CATL_SCHMA:0.8513543465)75:0.1438451671,CATV_NPVAP:1.5929118790)50:0.1741416393,CYSP_PEA:0.8736922061)90:0.2758854365)100:1.5066509800)100:1.1934456410)61:0.2624303413,((CPR4_CAEEL:0.3131747558,CPR5_CAEEL:0.2852308650)92:0.2741057758,CYS1_CAEEL:0.5187863343)60:0.2109006799)81:0.2056548888,(CYSP_SCHMA:0.1920141255,CYSP_SCHJA:0.1639808570)100:0.6799042359)100:0.4898404356);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15012.265474
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1cpj_A
+|
++--CATB_CHICK
+|
+|                +--CYS1_OSTOS
+|             +--| (91)
+|             |  +----CYS1_HAECO
+|          +--| (98)
+|          |  +--CYS3_OSTOS
+|       +--| (61)
+|       |  |                +----CAL2_GIALA
+|       |  |           +----| (99)
+|       |  |           |    +------CAL1_GIALA
+|       |  +-----------| (100)
+|       |              |                                +------1ppn_
+|       |              |                           +----| (100)
+|       |              |                           |    +--1yal_
+|       |              |                        +--| (68)
+|       |              |                        |  |  +---1iwd_A
+|       |              |                        |  +--| (77)
+|       |              |                        |     +----1aec_
+|       |              |                     +--| (72)
+|       |              |                     |  +---1cqd_A
+|       |              |                 +---| (100)
+|       |              |                 |   +---1s4v_A
+|       |              |              +--| (95)
+|       |              |              |  |     +-----1atk_
+|       |              |              |  |  +--| (81)
+|       |              |              |  |  |  +-----------ACP1_ENTHI
+|       |              |              |  +--| (96)
+|       |              |              |     |  +-----CYS7_DICDI
+|       |              |              |     +--| (99)
+|       |              |              |        +--CYS2_DICDI
+|       |              +--------------| (100)
+|       |                             |        +-------CPR1_DROME
+|       |                             |     +--| (75)
+|       |                             |     |  +-------CATL_SCHMA
+|       |                             |  +--| (50)
+|       |                             |  |  +---------------CATV_NPVAP
+|       |                             +--| (90)
+|       |                                +--------CYSP_PEA
+|    +--| (81)
+|    |  |     +--CPR4_CAEEL
+|    |  |  +--| (92)
+|    |  |  |  +--CPR5_CAEEL
+|    |  +--| (60)
+|    |     +----CYS1_CAEEL
++----| (100)
+     |      +--CYSP_SCHMA
+     +------| (100)
+            +--CYSP_SCHJA
+
+
+Consensus tree in newick format: 
+
+(1cpj_A:0.1338598956,CATB_CHICK:0.3029454268,(((((CYS1_OSTOS:0.3598451845,CYS1_HAECO:0.5079784400)91:0.1507452204,CYS3_OSTOS:0.2482110150)98:0.3133399717,((CAL2_GIALA:0.5132787095,CAL1_GIALA:0.7292333573)99:0.5101343141,((((((1ppn_:0.7282663557,1yal_:0.3785544296)100:0.5655401308,(1iwd_A:0.4364924811,1aec_:0.5424679964)77:0.1039268236)68:0.0617967876,1cqd_A:0.4608550253)72:0.0648326151,1s4v_A:0.4151305517)100:0.4399264410,((1atk_:0.6020325789,ACP1_ENTHI:1.2378052520)81:0.1953933764,(CYS7_DICDI:0.5945244731,CYS2_DICDI:0.2740604257)99:0.3258566960)96:0.3217276701)95:0.2658767368,(((CPR1_DROME:0.8341153896,CATL_SCHMA:0.8507818167)75:0.1438932545,CATV_NPVAP:1.5915316080)50:0.1741750908,CYSP_PEA:0.8728579769)90:0.2755516259)100:1.5055033434)100:1.1922606527)61:0.2620011872,((CPR4_CAEEL:0.3130552482,CPR5_CAEEL:0.2850608164)92:0.2739405462,CYS1_CAEEL:0.5184601105)60:0.2108790283)81:0.2056006574,(CYSP_SCHMA:0.1920381223,CYSP_SCHJA:0.1638484058)100:0.6796310884)100:0.4896076417);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB50008/BB50008.treefile -m "LG+G4{1.02289}" --length 805
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50008.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50008.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 02:13:29 2026
+Total CPU time used: 83.394851 seconds (0h:1m:23s)
+Total wall-clock time used: 83.28013992 seconds (0h:1m:23s)
+

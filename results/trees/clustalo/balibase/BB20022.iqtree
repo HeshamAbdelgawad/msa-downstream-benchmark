@@ -1,0 +1,343 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20022.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 58 sequences with 496 amino-acid sites
+Number of constant sites: 45 (= 9.07258% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 45 (= 9.07258% of all sites)
+Number of parsimony informative sites: 383
+Number of distinct site patterns: 488
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.7871
+
+ Category  Relative_rate  Proportion
+  1         0.2665         0.2500
+  2         0.6303         0.2500
+  3         1.0636         0.2500
+  4         2.0396         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31814.3300 (s.e. 936.7870)
+Unconstrained log-likelihood (without tree): -3066.3248
+Number of free parameters (#branches + #model parameters): 114
+Akaike information criterion (AIC) score: 63856.6599
+Corrected Akaike information criterion (AICc) score: 63925.4788
+Bayesian information criterion (BIC) score: 64336.2096
+
+Total tree length (sum of branch lengths): 37.3353
+Sum of internal branch lengths: 11.3166 (30.3107% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1h2b_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----------1h2b_A
+|
+|                         +-----1f8f_A
+|              +----------| (100)
+|              |          +------XYLB_PSEPU
+|        +-----| (99)
+|        |     |  +----------------FADH_AMYME
+|        |     +--| (93)
+|        |        |         +---FADH_CANMA
+|        |        |      +--| (100)
+|        |        |      |  +----FAH1_SCHPO
+|        |        +------| (100)
+|        |               |     +--ADH2_STRCA
+|        |               |  +--| (97)
+|        |               |  |  +----ADHP_RABIT
+|        |               +--| (100)
+|        |                  |  +-----ADH4_RANPE
+|        |                  +--| (98)
+|        |                     |     +--ADH1_NAJNA
+|        |                     |  +--| (97)
+|        |                     |  |  +--ADHB_UROHA
+|        |                     +--| (99)
+|        |                        +---ADHA_GEOBU
+|     +--| (96)
+|     |  |  +--------------------ADH_ALCEU
+|     |  +--| (97)
+|     |     |              +----TDH_PYRAB
+|     |     |     +--------| (100)
+|     |     |     |        +-------TDH_THETN
+|     |     |  +--| (99)
+|     |     |  |  +------------------DHSO_BACHD
+|     |     +--| (99)
+|     |        |  +-------------------Y053_HAEIN
+|     |        +--| (97)
+|     |           |    +------DHSO_BACSU
+|     |           +----| (100)
+|     |                +------------------XYLD_MORMO
++-----| (100)
+|     |             +------------ADH2_EMENI
+|     |        +----| (100)
+|     |        |    |                   +--ADH1_CAEEL
+|     |        |    |         +---------| (100)
+|     |        |    |         |         +--ADH2_CAEEL
+|     |        |    |      +--| (87)
+|     |        |    |      |  |              +----ADH5_YEAST
+|     |        |    |      |  |           +--| (90)
+|     |        |    |      |  |           |  +--ADH1_KLULA
+|     |        |    |      |  |        +--| (56)
+|     |        |    |      |  |        |  +--ADH3_YEAST
+|     |        |    |      |  |     +--| (100)
+|     |        |    |      |  |     |  +--ADH4_KLULA
+|     |        |    |      |  |  +--| (76)
+|     |        |    |      |  |  |  +--ADH2_PICST
+|     |        |    |      |  +--| (100)
+|     |        |    |      |     |  +--ADH1_CANAL
+|     |        |    |      |     +--| (75)
+|     |        |    |      |        +--ADH1_PICST
+|     |        |    |  +---| (97)
+|     |        |    |  |   |  +--ADH1_ASPFL
+|     |        |    |  |   +--| (97)
+|     |        |    |  |      +--ADH1_NEUCR
+|     |        |    +--| (96)
+|     |        |       +----ADH_SCHPO
+|     |     +--| (95)
+|     |     |  |  +------ADHA_RHIME
+|     |     |  +--| (81)
+|     |     |     |                +--ADHP_ECOLI
+|     |     |     |     +----------| (100)
+|     |     |     |     |          +--ADH1_ZYMMO
+|     |     |     |  +--| (89)
+|     |     |     |  |  +--ADH1_BACST
+|     |     |     +--| (100)
+|     |     |        +--ADH2_BACST
+|     |  +--| (55)
+|     |  |  |           +---------------YJGB_ECOLI
+|     |  |  +-----------| (95)
+|     |  |              |                    +--MTD_PETCR
+|     |  |              |                 +--| (100)
+|     |  |              |                 |  +--MTD_APIGR
+|     |  |              |              +--| (94)
+|     |  |              |              |  |     +--MTD_FRAAN
+|     |  |              |              |  |  +--| (90)
+|     |  |              |              |  |  |  +---MTD1_ARATH
+|     |  |              |              |  +--| (94)
+|     |  |              |              |     +--MTD_MESCR
+|     |  |              |           +--| (100)
+|     |  |              |           |  |  +--MTD1_STYHU
+|     |  |              |           |  +--| (100)
+|     |  |              |           |     +--MTDH_ARATH
+|     |  |              |       +---| (98)
+|     |  |              |       |   |            +--CADH_MEDSA
+|     |  |              |       |   |         +--| (73)
+|     |  |              |       |   |         |  |  +--CAD1_ARACO
+|     |  |              |       |   |         |  +--| (83)
+|     |  |              |       |   |         |     |  +--CAD2_ARATH
+|     |  |              |       |   |         |     +--| (97)
+|     |  |              |       |   |         |        +--CAD1_ARATH
+|     |  |              |       |   |      +--| (83)
+|     |  |              |       |   |      |  +--CAD1_EUCGU
+|     |  |              |       |   |   +--| (100)
+|     |  |              |       |   |   |  +--CADH_LOLPR
+|     |  |              |       |   +---| (100)
+|     |  |              |       |       +--CAD2_PICAB
+|     |  |              |    +--| (74)
+|     |  |              |    |  +-------ADHC_MYCTU
+|     |  |              +----| (99)
+|     |  |                   +-------YAHK_ECOLI
+|     +--| (44)
+|        |           +-------------------------------------1vj1_A
+|        |     +-----| (93)
+|        |     |     +-------------------------------1gu7_A
+|        +-----| (56)
+|              +-------------------------------------------1o89_A
+|
++------------ADH_SULSO
+
+Tree in newick format:
+
+(1h2b_A:0.6555511431,((((1f8f_A:0.3986600642,XYLB_PSEPU:0.4270461397)100:0.6681024561,(FADH_AMYME:1.0357004947,((FADH_CANMA:0.2526895664,FAH1_SCHPO:0.2938635905)100:0.2164984699,((ADH2_STRCA:0.1501905415,ADHP_RABIT:0.3104839220)97:0.0997763833,(ADH4_RANPE:0.3993068850,((ADH1_NAJNA:0.1209391936,ADHB_UROHA:0.1671228006)97:0.0608330776,ADHA_GEOBU:0.2756847230)99:0.0861644757)98:0.1297933479)100:0.2235742029)100:0.4272740678)93:0.1694483243)99:0.4057352859,(ADH_ALCEU:1.2369229917,(((TDH_PYRAB:0.3437525865,TDH_THETN:0.4686448740)100:0.5293143594,DHSO_BACHD:1.1127113601)99:0.1420724185,(Y053_HAEIN:1.2045223717,(DHSO_BACSU:0.4216643578,XYLD_MORMO:1.1490210228)100:0.3324521623)97:0.1122123170)99:0.1982954115)97:0.1379903495)96:0.2262496989,((((ADH2_EMENI:0.8099270152,((((ADH1_CAEEL:0.1459153976,ADH2_CAEEL:0.2299043458)100:0.6213041251,(((((ADH5_YEAST:0.2977507021,ADH1_KLULA:0.1051383322)90:0.0676993204,ADH3_YEAST:0.1244625238)56:0.0312777314,ADH4_KLULA:0.1405121919)100:0.1254935671,ADH2_PICST:0.1152190765)76:0.0345981077,(ADH1_CANAL:0.1552726325,ADH1_PICST:0.1158764057)75:0.0250489962)100:0.1097414919)87:0.1011508840,(ADH1_ASPFL:0.1801967392,ADH1_NEUCR:0.1580554334)97:0.1327403187)97:0.2635222000,ADH_SCHPO:0.3328878171)96:0.1458293668)100:0.2961288047,(ADHA_RHIME:0.4560391826,(((ADHP_ECOLI:0.1414291653,ADH1_ZYMMO:0.1261957764)100:0.6527950604,ADH1_BACST:0.1296294986)89:0.0771581491,ADH2_BACST:0.2115406320)100:0.1998102758)81:0.1341202926)95:0.1795627854,(YJGB_ECOLI:0.9713758577,((((((MTD_PETCR:0.1105606141,MTD_APIGR:0.1992015719)100:0.0862056693,((MTD_FRAAN:0.1131804007,MTD1_ARATH:0.2585086499)90:0.0333517630,MTD_MESCR:0.1854759185)94:0.0611883657)94:0.0960015799,(MTD1_STYHU:0.1860962845,MTDH_ARATH:0.1473591450)100:0.1485505602)100:0.1608675598,((((CADH_MEDSA:0.1457118255,(CAD1_ARACO:0.0748128209,(CAD2_ARATH:0.1352370791,CAD1_ARATH:0.1284978083)97:0.0434979464)83:0.0228704870)73:0.0198076463,CAD1_EUCGU:0.1500105721)83:0.0378257068,CADH_LOLPR:0.1697055053)100:0.1552611873,CAD2_PICAB:0.1266714956)100:0.2925026490)98:0.2422882660,ADHC_MYCTU:0.4778996525)74:0.1251663269,YAHK_ECOLI:0.5139978789)99:0.3040099393)95:0.7505744527)55:0.1190229649,((1vj1_A:2.2574442041,1gu7_A:1.8821196492)93:0.4096005263,1o89_A:2.5876240773)56:0.3571772217)44:0.0860530246)100:0.4010163226,ADH_SULSO:0.7967677052);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31814.329532
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------1h2b_A
+|
+|                         +-----1f8f_A
+|              +----------| (100)
+|              |          +------XYLB_PSEPU
+|        +-----| (99)
+|        |     |  +----------------FADH_AMYME
+|        |     +--| (93)
+|        |        |         +---FADH_CANMA
+|        |        |      +--| (100)
+|        |        |      |  +----FAH1_SCHPO
+|        |        +------| (100)
+|        |               |     +--ADH2_STRCA
+|        |               |  +--| (97)
+|        |               |  |  +----ADHP_RABIT
+|        |               +--| (100)
+|        |                  |  +-----ADH4_RANPE
+|        |                  +--| (98)
+|        |                     |     +--ADH1_NAJNA
+|        |                     |  +--| (97)
+|        |                     |  |  +--ADHB_UROHA
+|        |                     +--| (99)
+|        |                        +---ADHA_GEOBU
+|     +--| (96)
+|     |  |  +--------------------ADH_ALCEU
+|     |  +--| (97)
+|     |     |              +----TDH_PYRAB
+|     |     |     +--------| (100)
+|     |     |     |        +-------TDH_THETN
+|     |     |  +--| (99)
+|     |     |  |  +------------------DHSO_BACHD
+|     |     +--| (99)
+|     |        |  +-------------------Y053_HAEIN
+|     |        +--| (97)
+|     |           |    +------DHSO_BACSU
+|     |           +----| (100)
+|     |                +------------------XYLD_MORMO
++-----| (100)
+|     |             +------------ADH2_EMENI
+|     |        +----| (100)
+|     |        |    |                   +--ADH1_CAEEL
+|     |        |    |         +---------| (100)
+|     |        |    |         |         +--ADH2_CAEEL
+|     |        |    |      +--| (87)
+|     |        |    |      |  |              +----ADH5_YEAST
+|     |        |    |      |  |           +--| (90)
+|     |        |    |      |  |           |  +--ADH1_KLULA
+|     |        |    |      |  |        +--| (56)
+|     |        |    |      |  |        |  +--ADH3_YEAST
+|     |        |    |      |  |     +--| (100)
+|     |        |    |      |  |     |  +--ADH4_KLULA
+|     |        |    |      |  |  +--| (76)
+|     |        |    |      |  |  |  +--ADH2_PICST
+|     |        |    |      |  +--| (100)
+|     |        |    |      |     |  +--ADH1_CANAL
+|     |        |    |      |     +--| (75)
+|     |        |    |      |        +--ADH1_PICST
+|     |        |    |  +---| (97)
+|     |        |    |  |   |  +--ADH1_ASPFL
+|     |        |    |  |   +--| (97)
+|     |        |    |  |      +--ADH1_NEUCR
+|     |        |    +--| (96)
+|     |        |       +----ADH_SCHPO
+|     |     +--| (95)
+|     |     |  |  +------ADHA_RHIME
+|     |     |  +--| (81)
+|     |     |     |                +--ADHP_ECOLI
+|     |     |     |     +----------| (100)
+|     |     |     |     |          +--ADH1_ZYMMO
+|     |     |     |  +--| (89)
+|     |     |     |  |  +--ADH1_BACST
+|     |     |     +--| (100)
+|     |     |        +--ADH2_BACST
+|     |  +--| (55)
+|     |  |  |           +---------------YJGB_ECOLI
+|     |  |  +-----------| (95)
+|     |  |              |                    +--MTD_PETCR
+|     |  |              |                 +--| (100)
+|     |  |              |                 |  +--MTD_APIGR
+|     |  |              |              +--| (94)
+|     |  |              |              |  |     +--MTD_FRAAN
+|     |  |              |              |  |  +--| (90)
+|     |  |              |              |  |  |  +---MTD1_ARATH
+|     |  |              |              |  +--| (94)
+|     |  |              |              |     +--MTD_MESCR
+|     |  |              |           +--| (100)
+|     |  |              |           |  |  +--MTD1_STYHU
+|     |  |              |           |  +--| (100)
+|     |  |              |           |     +--MTDH_ARATH
+|     |  |              |       +---| (98)
+|     |  |              |       |   |            +--CADH_MEDSA
+|     |  |              |       |   |         +--| (73)
+|     |  |              |       |   |         |  |  +--CAD1_ARACO
+|     |  |              |       |   |         |  +--| (83)
+|     |  |              |       |   |         |     |  +--CAD2_ARATH
+|     |  |              |       |   |         |     +--| (97)
+|     |  |              |       |   |         |        +--CAD1_ARATH
+|     |  |              |       |   |      +--| (83)
+|     |  |              |       |   |      |  +--CAD1_EUCGU
+|     |  |              |       |   |   +--| (100)
+|     |  |              |       |   |   |  +--CADH_LOLPR
+|     |  |              |       |   +---| (100)
+|     |  |              |       |       +--CAD2_PICAB
+|     |  |              |    +--| (74)
+|     |  |              |    |  +-------ADHC_MYCTU
+|     |  |              +----| (99)
+|     |  |                   +-------YAHK_ECOLI
+|     +--| (44)
+|        |           +-------------------------------------1vj1_A
+|        |     +-----| (93)
+|        |     |     +-------------------------------1gu7_A
+|        +-----| (56)
+|              +-------------------------------------------1o89_A
+|
++------------ADH_SULSO
+
+
+Consensus tree in newick format: 
+
+(1h2b_A:0.6558213916,((((1f8f_A:0.3987904027,XYLB_PSEPU:0.4272371562)100:0.6683552530,(FADH_AMYME:1.0361170784,((FADH_CANMA:0.2527725188,FAH1_SCHPO:0.2939829557)100:0.2165531486,((ADH2_STRCA:0.1502321014,ADHP_RABIT:0.3106067779)97:0.0998085329,(ADH4_RANPE:0.3994612615,((ADH1_NAJNA:0.1209771564,ADHB_UROHA:0.1671821864)97:0.0608551721,ADHA_GEOBU:0.2757831378)99:0.0861881892)98:0.1298400179)100:0.2236701917)100:0.4274445612)93:0.1695094801)99:0.4058742482,(ADH_ALCEU:1.2374993502,(((TDH_PYRAB:0.3438592574,TDH_THETN:0.4688779483)100:0.5295921658,DHSO_BACHD:1.1132489255)99:0.1420638829,(Y053_HAEIN:1.2050462741,(DHSO_BACSU:0.4218289331,XYLD_MORMO:1.1495467796)100:0.3326342430)97:0.1121942348)99:0.1984167656)97:0.1380213801)96:0.2263554915,((((ADH2_EMENI:0.8105122953,((((ADH1_CAEEL:0.1460060814,ADH2_CAEEL:0.2300784242)100:0.6218168907,(((((ADH5_YEAST:0.2980028696,ADH1_KLULA:0.1052071924)90:0.0677577838,ADH3_YEAST:0.1245332220)56:0.0313105899,ADH4_KLULA:0.1406255942)100:0.1255829410,ADH2_PICST:0.1152945455)76:0.0346322304,(ADH1_CANAL:0.1553920937,ADH1_PICST:0.1159619771)75:0.0250625734)100:0.1097662141)87:0.1012233428,(ADH1_ASPFL:0.1803356559,ADH1_NEUCR:0.1581472901)97:0.1328239064)97:0.2636480392,ADH_SCHPO:0.3331417947)96:0.1458135331)100:0.2963426750,(ADHA_RHIME:0.4563103244,(((ADHP_ECOLI:0.1415228861,ADH1_ZYMMO:0.1262607774)100:0.6531761365,ADH1_BACST:0.1296914465)89:0.0772077027,ADH2_BACST:0.2116432060)100:0.1999242301)81:0.1342001677)95:0.1796372219,(YJGB_ECOLI:0.9717727261,((((((MTD_PETCR:0.1105947219,MTD_APIGR:0.1992785129)100:0.0862262855,((MTD_FRAAN:0.1132186787,MTD1_ARATH:0.2586038963)90:0.0333627873,MTD_MESCR:0.1855433591)94:0.0612099257)94:0.0960364618,(MTD1_STYHU:0.1861598858,MTDH_ARATH:0.1474167885)100:0.1485947198)100:0.1608790169,((((CADH_MEDSA:0.1457467215,(CAD1_ARACO:0.0748288033,(CAD2_ARATH:0.1352706001,CAD1_ARATH:0.1285290466)97:0.0435027630)83:0.0228759778)73:0.0198140268,CAD1_EUCGU:0.1500444505)83:0.0378448724,CADH_LOLPR:0.1697438379)100:0.1553290131,CAD2_PICAB:0.1266759220)100:0.2926449935)98:0.2424534391,ADHC_MYCTU:0.4780688879)74:0.1252670667,YAHK_ECOLI:0.5141283799)99:0.3043052749)95:0.7508078348)55:0.1190691496,((1vj1_A:2.2587142817,1gu7_A:1.8831470010)93:0.4096333059,1o89_A:2.5890800585)56:0.3571297364)44:0.0860887677)100:0.4011678070,ADH_SULSO:0.7971422157);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB20022/BB20022.treefile -m "LG+G4{1.78711}" --length 496
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20022.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20022.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 00:02:16 2026
+Total CPU time used: 190.643209 seconds (0h:3m:10s)
+Total wall-clock time used: 191.6110651 seconds (0h:3m:11s)
+

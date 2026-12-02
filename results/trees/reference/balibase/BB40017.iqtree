@@ -1,0 +1,282 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40017.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 42 sequences with 693 amino-acid sites
+Number of constant sites: 53 (= 7.64791% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 53 (= 7.64791% of all sites)
+Number of parsimony informative sites: 296
+Number of distinct site patterns: 661
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9337
+
+ Category  Relative_rate  Proportion
+  1         0.1236         0.2500
+  2         0.4559         0.2500
+  3         0.9881         0.2500
+  4         2.4325         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21029.6625 (s.e. 735.4183)
+Unconstrained log-likelihood (without tree): -4471.9257
+Number of free parameters (#branches + #model parameters): 82
+Akaike information criterion (AIC) score: 42223.3250
+Corrected Akaike information criterion (AICc) score: 42245.6397
+Bayesian information criterion (BIC) score: 42595.6895
+
+Total tree length (sum of branch lengths): 126.6831
+Sum of internal branch lengths: 40.2574 (31.7781% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0014) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a7x_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1a7x_A
+|
+|                            +-----1fd9_A
+|                        +---| (99)
+|                        |   +---MIP_COXBU
+|                     +--| (33)
+|                     |  |           +--1q6h_A
+|                     |  |        +--| (100)
+|                     |  |        |  |  +--FKBA_BUCAI
+|                     |  |        |  +--| (100)
+|                     |  |        |     +--FKBA_BUCAP
+|                     |  |     +--| (74)
+|                     |  |     |  +-----FKBY_HAEIN
+|                     |  |  +--| (55)
+|                     |  |  |  +--FKBA_AERHY
+|                     |  +--| (59)
+|                     |     |  +----FKBB_ECOLI
+|                     |     +--| (62)
+|                     |        +-----------------------FKBZ_PSEAE
+|                  +--| (85)
+|                  |  +----------1jvw_A
+|              +---| (83)
+|              |   |             +--MIP_CHLPN
+|              |   +-------------| (100)
+|              |                 +--MIP_CHLMU
+|           +**| (5)
+|           |  |  +----FKBP_NEUCR
+|           |  +--| (25)
+|           |     |                          +------------1hxv_A
+|           |     +--------------------------| (100)
+|           |                                |      +------------TIG_SYNP7
+|           |                                +------| (68)
+|           |                                       |  +----------TIG_RHILO
+|           |                                       +--| (65)
+|           |                                          +--------1l1p_A
+|        +--| (41)
+|        |  |  +-----FKBP_NEIMA
+|        |  +--| (66)
+|        |     |          +--FKBP_STRCH
+|        |     |  +-------| (99)
+|        |     |  |       +-------FKBP_CORGL
+|        |     +--| (66)
+|        |        |     +---------FKB3_ARATH
+|        |        |  +--| (62)
+|        |        |  |  +--------------------FKB2_ARATH
+|        |        +--| (50)
+|        |           |        +------FKB4_DROME
+|        |           |     +--| (98)
+|        |           |     |  +------FKB4_SPOFR
+|        |           +-----| (98)
+|        |                 |    +---FKB4_SCHPO
+|        |                 +----| (100)
+|        |                      |  +----FKB3_YEAST
+|        |                      +--| (96)
+|        |                         +-------FKBH_SCHPO
+|     +--| (91)
+|     |  |    +----FKB2_NEUCR
+|     |  +----| (81)
+|     |       |            +----FKB2_HUMAN
+|     |       |         +--| (90)
+|     |       |         |  +-----------------FK11_HUMAN
+|     |       |     +---| (96)
+|     |       |     |   |  +--FKB2_VICFA
+|     |       |     |   +--| (94)
+|     |       |     |      |  +--FK22_ARATH
+|     |       |     |      +--| (96)
+|     |       |     |         +--FK21_ARATH
+|     |       |  +--| (59)
+|     |       |  |  +-----FKB2_YEAST
+|     |       +--| (92)
+|     |          +----------------FK14_HUMAN
+|  +--| (91)
+|  |  |                +-----------------------------------FKB4_HUMAN
+|  |  |     +----------| (97)
+|  |  |     |          +---------------FKB6_HUMAN
+|  |  +-----| (97)
+|  |        +-----1r9h_A
++--| (100)
+|  |  +--1yat_
+|  +--| (91)
+|     +--FKBP_SCHPO
+|
++--FKB1_DROME
+
+Tree in newick format:
+
+(1a7x_A:0.6557039157,(((((((((1fd9_A:1.5686059488,MIP_COXBU:1.0398948134)99:1.0677266400,((((1q6h_A:0.8791439279,(FKBA_BUCAI:0.5628415377,FKBA_BUCAP:0.8250248403)100:0.8541231712)100:0.9790261757,FKBY_HAEIN:1.6425986951)74:0.5042133394,FKBA_AERHY:0.6623871811)55:0.8795681702,(FKBB_ECOLI:1.3944695505,FKBZ_PSEAE:6.1656008099)62:0.4025212291)59:0.9072309422)33:0.0824671246,1jvw_A:2.7849102942)85:0.7999375818,(MIP_CHLPN:0.5661193857,MIP_CHLMU:0.4716518810)100:3.5960132000)83:1.0996039320,(FKBP_NEUCR:1.2881691403,(1hxv_A:3.3590108392,(TIG_SYNP7:3.4801322808,(TIG_RHILO:2.8829179710,1l1p_A:2.4162522904)65:0.3035583881)68:1.8840747900)100:6.9904860670)25:0.3119706155)5:0.0000020681,(FKBP_NEIMA:1.7334102399,((FKBP_STRCH:1.0079386089,FKBP_CORGL:2.2590410578)99:2.0235252070,((FKB3_ARATH:2.7199303223,FKB2_ARATH:5.3979106076)62:0.5439732192,((FKB4_DROME:1.8207522278,FKB4_SPOFR:1.9253942706)98:0.5818233862,(FKB4_SCHPO:1.1957846407,(FKB3_YEAST:1.4541659089,FKBH_SCHPO:2.0701407852)96:0.2848340224)100:1.4010834150)98:1.5461904220)50:0.1548248493)66:0.3106687387)66:0.4461762314)41:0.4102799344,(FKB2_NEUCR:1.4735939139,((((FKB2_HUMAN:1.3934570840,FK11_HUMAN:4.7470508128)90:0.3952300915,(FKB2_VICFA:0.2975814640,(FK22_ARATH:0.4900948842,FK21_ARATH:0.6011528017)96:0.3863225445)94:0.8543560832)96:1.0350753810,FKB2_YEAST:1.5252529263)59:0.3139987491,FK14_HUMAN:4.3818717463)92:0.4713249208)81:1.4088808230)91:0.7886735312,((FKB4_HUMAN:9.1199740111,FKB6_HUMAN:4.1965365343)97:2.8193911080,1r9h_A:1.7329324564)97:1.7262056610)91:0.5113864480,(1yat_:0.8078925956,FKBP_SCHPO:0.9068908676)91:0.4077405128)100:0.7729600412,FKB1_DROME:0.5214219123);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21029.867190
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1a7x_A
+|
+|                               +-----1fd9_A
+|                           +---| (99)
+|                           |   +---MIP_COXBU
+|                        +--| (33)
+|                        |  |           +--1q6h_A
+|                        |  |        +--| (100)
+|                        |  |        |  |  +--FKBA_BUCAI
+|                        |  |        |  +--| (100)
+|                        |  |        |     +--FKBA_BUCAP
+|                        |  |     +--| (74)
+|                        |  |     |  +-----FKBY_HAEIN
+|                        |  |  +--| (55)
+|                        |  |  |  +--FKBA_AERHY
+|                        |  +--| (59)
+|                        |     |  +----FKBB_ECOLI
+|                        |     +--| (62)
+|                        |        +-----------------------FKBZ_PSEAE
+|                     +--| (85)
+|                     |  +----------1jvw_A
+|                 +---| (83)
+|                 |   |             +--MIP_CHLPN
+|                 |   +-------------| (100)
+|                 |                 +--MIP_CHLMU
+|              +--| (37)
+|              |  |  +-----FKBP_NEIMA
+|              |  +--| (66)
+|              |     |          +---FKBP_STRCH
+|              |     |  +-------| (99)
+|              |     |  |       +--------FKBP_CORGL
+|              |     +--| (66)
+|              |        |     +---------FKB3_ARATH
+|              |        |  +--| (62)
+|              |        |  |  +--------------------FKB2_ARATH
+|              |        +--| (50)
+|              |           |        +------FKB4_DROME
+|              |           |     +--| (98)
+|              |           |     |  +------FKB4_SPOFR
+|              |           +-----| (98)
+|              |                 |    +---FKB4_SCHPO
+|              |                 +----| (100)
+|              |                      |  +----FKB3_YEAST
+|              |                      +--| (96)
+|              |                         +-------FKBH_SCHPO
+|           +--| (27)
+|           |  +-----FKBP_NEUCR
+|        +--| (41)
+|        |  |                           +------------1hxv_A
+|        |  +---------------------------| (100)
+|        |                              |      +-------------TIG_SYNP7
+|        |                              +------| (68)
+|        |                                     |  +----------TIG_RHILO
+|        |                                     +--| (65)
+|        |                                        +--------1l1p_A
+|     +--| (91)
+|     |  |    +----FKB2_NEUCR
+|     |  +----| (81)
+|     |       |            +----FKB2_HUMAN
+|     |       |         +--| (90)
+|     |       |         |  +-----------------FK11_HUMAN
+|     |       |     +---| (96)
+|     |       |     |   |  +--FKB2_VICFA
+|     |       |     |   +--| (94)
+|     |       |     |      |  +--FK22_ARATH
+|     |       |     |      +--| (96)
+|     |       |     |         +--FK21_ARATH
+|     |       |  +--| (59)
+|     |       |  |  +-----FKB2_YEAST
+|     |       +--| (92)
+|     |          +----------------FK14_HUMAN
+|  +--| (91)
+|  |  |                +-----------------------------------FKB4_HUMAN
+|  |  |     +----------| (97)
+|  |  |     |          +---------------FKB6_HUMAN
+|  |  +-----| (97)
+|  |        +-----1r9h_A
++--| (100)
+|  |  +--1yat_
+|  +--| (91)
+|     +--FKBP_SCHPO
+|
++--FKB1_DROME
+
+
+Consensus tree in newick format: 
+
+(1a7x_A:0.6555724288,((((((((((1fd9_A:1.5703970629,MIP_COXBU:1.0410846641)99:1.0687724480,((((1q6h_A:0.8805657626,(FKBA_BUCAI:0.5632902814,FKBA_BUCAP:0.8263335488)100:0.8547360715)100:0.9800360431,FKBY_HAEIN:1.6442573364)74:0.5038140164,FKBA_AERHY:0.6641582519)55:0.8778924961,(FKBB_ECOLI:1.3909245966,FKBZ_PSEAE:6.1660680173)62:0.4114253065)59:0.9077480141)33:0.0816044235,1jvw_A:2.7882512352)85:0.8029755436,(MIP_CHLPN:0.5647816043,MIP_CHLMU:0.4748560096)100:3.5945596001)83:1.1046280962,(FKBP_NEIMA:1.7375963685,((FKBP_STRCH:1.0064787306,FKBP_CORGL:2.2682468922)99:2.0293875422,((FKB3_ARATH:2.7297968258,FKB2_ARATH:5.3976051393)62:0.5371815692,((FKB4_DROME:1.8220022503,FKB4_SPOFR:1.9265435756)98:0.5820326179,(FKB4_SCHPO:1.1962452458,(FKB3_YEAST:1.4547230676,FKBH_SCHPO:2.0714414823)96:0.2852161805)100:1.4010554560)98:1.5450771644)50:0.1557570827)66:0.3102986611)66:0.4435062235)37:0.0000026342,FKBP_NEUCR:1.5979163987)27:0.0000021594,(1hxv_A:3.4702791569,(TIG_SYNP7:3.5340678393,(TIG_RHILO:2.8808062771,1l1p_A:2.4172353004)65:0.2649928863)68:1.8203276101)100:7.2248468973)41:0.4083179934,(FKB2_NEUCR:1.4713761194,((((FKB2_HUMAN:1.3959327425,FK11_HUMAN:4.7447878514)90:0.3938754629,(FKB2_VICFA:0.2975173687,(FK22_ARATH:0.4904636263,FK21_ARATH:0.6017246586)96:0.3867726532)94:0.8556086969)96:1.0350828318,FKB2_YEAST:1.5283087454)59:0.3133486433,FK14_HUMAN:4.3866133137)92:0.4731266533)81:1.4095184643)91:0.7913480355,((FKB4_HUMAN:9.1140413658,FKB6_HUMAN:4.1960891502)97:2.8126789489,1r9h_A:1.7398674336)97:1.7255258090)91:0.5100012927,(1yat_:0.8086591979,FKBP_SCHPO:0.9073151548)91:0.4075477881)100:0.7725772592,FKB1_DROME:0.5221188150);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB40017/BB40017.treefile -m "LG+G4{0.933749}" --length 693
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40017.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40017.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 20:38:17 2026
+Total CPU time used: 438.590271 seconds (0h:7m:18s)
+Total wall-clock time used: 439.631309 seconds (0h:7m:19s)
+

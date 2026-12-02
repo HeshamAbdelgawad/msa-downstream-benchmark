@@ -1,0 +1,163 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50002.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 13 sequences with 1141 amino-acid sites
+Number of constant sites: 309 (= 27.0815% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 309 (= 27.0815% of all sites)
+Number of parsimony informative sites: 287
+Number of distinct site patterns: 922
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.9651
+
+ Category  Relative_rate  Proportion
+  1         0.2891         0.2500
+  2         0.6513         0.2500
+  3         1.0691         0.2500
+  4         1.9906         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13161.8374 (s.e. 274.1755)
+Unconstrained log-likelihood (without tree): -7537.3780
+Number of free parameters (#branches + #model parameters): 24
+Akaike information criterion (AIC) score: 26371.6749
+Corrected Akaike information criterion (AICc) score: 26372.7501
+Bayesian information criterion (BIC) score: 26492.6267
+
+Total tree length (sum of branch lengths): 24.7239
+Sum of internal branch lengths: 6.2796 (25.3989% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ega_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------1ega_A
+|
++----------1mky_A
+|
+|  +-------------1rfl_A
++--| (62)
+   |     +-------------1lnz_A
+   |  +--| (59)
+   |  |  |                       +---------1kjz_A
+   |  |  |                    +--| (48)
+   |  |  |                    |  |    +--1f60_A
+   |  |  |                    |  +----| (93)
+   |  |  |                    |       +-----------------------1cp2_A
+   |  |  |             +------| (98)
+   |  |  |             |      |    +--1aip_A
+   |  |  |             |      +----| (100)
+   |  |  |             |           +**1EFT_
+   |  |  |  +----------| (100)
+   |  |  |  |          |   +-------1n0u_A
+   |  |  |  |          +---| (95)
+   |  |  |  |              +---------1dar_
+   |  |  +--| (80)
+   |  |     +---------1g7r_A
+   +--| (66)
+      +----------------1TAG_
+
+Tree in newick format:
+
+(1ega_A:1.2459811435,1mky_A:1.5528256311,(1rfl_A:1.9500007592,((1lnz_A:1.9701951110,((((1kjz_A:1.3963322667,(1f60_A:0.3945238181,1cp2_A:3.3970585735)93:0.7308969298)48:0.1209686969,(1aip_A:0.0259987083,1EFT_:0.0000021773)100:0.7942422773)98:1.0275050400,(1n0u_A:1.2012514701,1dar_:1.4783477850)95:0.6332398705)100:1.5513402430,1g7r_A:1.3972635968)80:0.5328022813)59:0.2648121653,1TAG_:2.4344802596)66:0.4100904194)62:0.2137012465);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13161.837344
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------1ega_A
+|
++----------1mky_A
+|
+|  +-------------1rfl_A
++--| (62)
+   |     +-------------1lnz_A
+   |  +--| (59)
+   |  |  |                       +---------1kjz_A
+   |  |  |                    +--| (48)
+   |  |  |                    |  |    +--1f60_A
+   |  |  |                    |  +----| (93)
+   |  |  |                    |       +-----------------------1cp2_A
+   |  |  |             +------| (98)
+   |  |  |             |      |    +--1aip_A
+   |  |  |             |      +----| (100)
+   |  |  |             |           +--1EFT_
+   |  |  |  +----------| (100)
+   |  |  |  |          |   +-------1n0u_A
+   |  |  |  |          +---| (95)
+   |  |  |  |              +---------1dar_
+   |  |  +--| (80)
+   |  |     +---------1g7r_A
+   +--| (66)
+      +----------------1TAG_
+
+
+Consensus tree in newick format: 
+
+(1ega_A:1.2462042822,1mky_A:1.5526464433,(1rfl_A:1.9499658559,((1lnz_A:1.9703321965,((((1kjz_A:1.3959293506,(1f60_A:0.3929790022,1cp2_A:3.3967958142)93:0.7320508112)48:0.1209917943,(1aip_A:0.0259927436,1EFT_:0.0000020263)100:0.7940785308)98:1.0275318174,(1n0u_A:1.2013697424,1dar_:1.4778876042)95:0.6333613360)100:1.5514422759,1g7r_A:1.3970655493)80:0.5341722557)59:0.2638557764,1TAG_:2.4341208119)66:0.4105921516)62:0.2137172543);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB50002/BB50002.treefile -m "LG+G4{1.96515}" --length 1141
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50002.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB50002.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 02:07:38 2026
+Total CPU time used: 69.688537 seconds (0h:1m:9s)
+Total wall-clock time used: 70.25754595 seconds (0h:1m:10s)
+

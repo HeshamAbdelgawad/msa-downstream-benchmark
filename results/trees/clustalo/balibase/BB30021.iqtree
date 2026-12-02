@@ -1,0 +1,671 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30021.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 140 sequences with 646 amino-acid sites
+Number of constant sites: 152 (= 23.5294% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 152 (= 23.5294% of all sites)
+Number of parsimony informative sites: 348
+Number of distinct site patterns: 559
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4829
+
+ Category  Relative_rate  Proportion
+  1         0.2227         0.2500
+  2         0.5857         0.2500
+  3         1.0494         0.2500
+  4         2.1423         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -48641.5258 (s.e. 2384.1814)
+Unconstrained log-likelihood (without tree): -4008.6247
+Number of free parameters (#branches + #model parameters): 278
+Akaike information criterion (AIC) score: 97839.0516
+Corrected Akaike information criterion (AICc) score: 98261.7328
+Bayesian information criterion (BIC) score: 99081.9339
+
+Total tree length (sum of branch lengths): 86.9836
+Sum of internal branch lengths: 32.2457 (37.0710% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '4tmk_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--4tmk_A
+|
+|                                   +--KTHY_THETN
+|                                +--| (99)
+|                                |  +---KTHY_CHLTE
+|                             +--| (89)
+|                             |  |  +--KTHY_THEMA
+|                             |  +--| (89)
+|                             |     +--KTHY_AQUAE
+|                          +--| (64)
+|                          |  |  +------KTHY_RICCN
+|                          |  +--| (66)
+|                          |     |           +--KTHY_METAC
+|                          |     |        +--| (100)
+|                          |     |        |  +---KTHY_HALN1
+|                          |     |     +--| (91)
+|                          |     |     |  +----KTHY_PYRAE
+|                          |     |  +--| (78)
+|                          |     |  |  |           +--KTHY_PYRHO
+|                          |     |  |  |        +--| (100)
+|                          |     |  |  |        |  +--KTHY_PYRAB
+|                          |     |  |  |     +--| (100)
+|                          |     |  |  |     |  +--KTHY_PYRFU
+|                          |     |  |  |  +--| (66)
+|                          |     |  |  |  |  |  +---KTHY_ARCFU
+|                          |     |  |  |  |  +--| (73)
+|                          |     |  |  |  |     +-----KTHY_XANAC
+|                          |     |  |  +--| (75)
+|                          |     |  |     +-----KTH1_SULTO
+|                          |     +--| (65)
+|                          |        |       +--KTHY_MYCGE
+|                          |        |  +----| (100)
+|                          |        |  |    +--KTHY_MYCPN
+|                          |        +--| (98)
+|                          |           +----KTHY_MYCPU
+|                       +--| (67)
+|                       |  +----KTHY_ANASP
+|                    +--| (73)
+|                    |  |        +--KTHY_LACLA
+|                    |  |     +--| (94)
+|                    |  |     |  |  +--KTHY_STRP3
+|                    |  |     |  +--| (94)
+|                    |  |     |     +--KTHY_STRPN
+|                    |  |  +--| (95)
+|                    |  |  |  +--KTHY_LACPL
+|                    |  +--| (100)
+|                    |     |        +--KTHY_BACSU
+|                    |     |     +--| (100)
+|                    |     |     |  +--KTHY_BACHD
+|                    |     |  +--| (96)
+|                    |     |  |  |  +--KTHY_STAEP
+|                    |     |  |  +--| (100)
+|                    |     |  |     +--KTHY_STAAM
+|                    |     +--| (97)
+|                    |        +---KTHY_LISIN
+|                 +--| (60)
+|                 |  |     +--KTHY_CHLMU
+|                 |  |  +--| (100)
+|                 |  |  |  +--KTHY_CHLTR
+|                 |  +--| (100)
+|                 |     |  +--KTHY_CHLCV
+|                 |     +--| (99)
+|                 |        +--KTHY_CHLPN
+|              +--| (60)
+|              |  +--KTHY_DEIRA
+|           +--| (87)
+|           |  |                                                                        +--1bif_
+|           |  |                                                                     +--| (96)
+|           |  |                                                                     |  |  +--F261_BOVIN
+|           |  |                                                                     |  +--| (100)
+|           |  |                                                                     |     +--F26L_CHICK
+|           |  |                                                                  +--| (66)
+|           |  |                                                                  |  +--F263_BOVIN
+|           |  |                                                               +--| (94)
+|           |  |                                                               |  +--F262_BOVIN
+|           |  |                                                            +--| (69)
+|           |  |                                                            |  +--F26_CAEEL
+|           |  |                                   +------------------------| (100)
+|           |  |                                   |                        +--F26_YEAST
+|           |  |                                +--| (63)
+|           |  |                                |  +**KAD_CAUCR
+|           |  |                             +--| (65)
+|           |  |                             |  |        +--KAD_RHIME
+|           |  |                             |  |     +--| (97)
+|           |  |                             |  |     |  +--KAD_BRUME
+|           |  |                             |  |  +--| (100)
+|           |  |                             |  |  |  +--KAD_AGRT5
+|           |  |                             |  +--| (99)
+|           |  |                             |     +--KAD_RHILO
+|           |  |                          +--| (52)
+|           |  |                          |  |  +--KAD_XANAC
+|           |  |                          |  +--| (100)
+|           |  |                          |     +--KAD_XYLFA
+|           |  |                       +--| (59)
+|           |  |                       |  |           +--KAD_COREF
+|           |  |                       |  |        +--| (99)
+|           |  |                       |  |        |  +--KAD_MYCLE
+|           |  |                       |  |     +--| (94)
+|           |  |                       |  |     |  |  +--KAD_MICLU
+|           |  |                       |  |     |  +--| (99)
+|           |  |                       |  |     |     +--KAD_BIFLO
+|           |  |                       |  |  +--| (58)
+|           |  |                       |  |  |  |        +--KAD1_SYNY3
+|           |  |                       |  |  |  |     +--| (89)
+|           |  |                       |  |  |  |     |  +--KAD1_ANASP
+|           |  |                       |  |  |  |  +--| (94)
+|           |  |                       |  |  |  |  |  +--KAD_SYNP6
+|           |  |                       |  |  |  +--| (69)
+|           |  |                       |  |  |     +--KAD_LEPIN
+|           |  |                       |  +--| (85)
+|           |  |                       |     |  +--KAD_SYNEL
+|           |  |                       |     +--| (73)
+|           |  |                       |        |  +--KAD2_ANASP
+|           |  |                       |        +--| (100)
+|           |  |                       |           +--KAD2_SYNY3
+|           |  |                    +--| (72)
+|           |  |                    |  +--KAD_DEIRA
+|           |  |                 +--| (67)
+|           |  |                 |  |        +--1uky_
+|           |  |                 |  |     +--| (100)
+|           |  |                 |  |     |  +--UMPK_SCHPO
+|           |  |                 |  |  +--| (100)
+|           |  |                 |  |  |  |     +--KCY_DICDI
+|           |  |                 |  |  |  |  +--| (100)
+|           |  |                 |  |  |  |  |  +--KCY_HUMAN
+|           |  |                 |  |  |  +--| (99)
+|           |  |                 |  |  |     |  +--UMPK_ARATH
+|           |  |                 |  |  |     +--| (100)
+|           |  |                 |  |  |        +--KAD_PRUAR
+|           |  |                 |  +--| (100)
+|           |  |                 |     |           +--KAD_CYPCA
+|           |  |                 |     |        +--| (100)
+|           |  |                 |     |        |  +--KAD1_BOVIN
+|           |  |                 |     |     +--| (100)
+|           |  |                 |     |     |  +--KAD5_HUMAN
+|           |  |                 |     |  +--| (98)
+|           |  |                 |     |  |  +--KAD1_CAEEL
+|           |  |                 |     +--| (98)
+|           |  |                 |        +--KAD_SCHMA
+|           |  |              +--| (64)
+|           |  |              |  +----KAD_ENTHI
+|           |  |      +-------| (100)
+|           |  |      |       |    +--KAD_CAMJE
+|           |  |      |       +----| (100)
+|           |  |      |            +--KAD_HELPJ
+|           |  +------| (99)
+|           |         |                  +--1gky_
+|           |         |               +--| (100)
+|           |         |               |  +--KGUA_SCHPO
+|           |         |            +--| (84)
+|           |         |            |  +----KGUA_CHLMU
+|           |         |         +--| (66)
+|           |         |         |  |           +--KGUA_SYNY3
+|           |         |         |  |        +--| (73)
+|           |         |         |  |        |  +---KGUA_DEIRA
+|           |         |         |  |     +--| (26)
+|           |         |         |  |     |  |           +--KGUA_THETN
+|           |         |         |  |     |  |        +--| (96)
+|           |         |         |  |     |  |        |  |  +--KGUA_CLOPE
+|           |         |         |  |     |  |        |  +--| (100)
+|           |         |         |  |     |  |        |     |  +--KGUA_CLOTE
+|           |         |         |  |     |  |        |     +--| (100)
+|           |         |         |  |     |  |        |        +--KGUA_CLOAB
+|           |         |         |  |     |  |     +--| (56)
+|           |         |         |  |     |  |     |  |  +--KGUA_BACHD
+|           |         |         |  |     |  |     |  +--| (100)
+|           |         |         |  |     |  |     |     |  +--KGUA_BACSU
+|           |         |         |  |     |  |     |     +--| (89)
+|           |         |         |  |     |  |     |        |        +--KGUA_LISIN
+|           |         |         |  |     |  |     |        |     +--| (98)
+|           |         |         |  |     |  |     |        |     |  |     +--KGUA_LACLA
+|           |         |         |  |     |  |     |        |     |  |  +--| (100)
+|           |         |         |  |     |  |     |        |     |  |  |  +--KGUA_STRA3
+|           |         |         |  |     |  |     |        |     |  +--| (100)
+|           |         |         |  |     |  |     |        |     |     +--KGUA_LACPL
+|           |         |         |  |     |  |     |        |  +--| (85)
+|           |         |         |  |     |  |     |        |  |  +--KGUA_OCEIH
+|           |         |         |  |     |  |     |        +--| (86)
+|           |         |         |  |     |  |     |           +--KGUA_STAAM
+|           |         |         |  |     |  |  +--| (33)
+|           |         |         |  |     |  |  |  |  +---KGUA_RICCN
+|           |         |         |  |     |  |  |  +--| (62)
+|           |         |         |  |     |  |  |     |  +--KGUA_MYCGA
+|           |         |         |  |     |  |  |     +--| (88)
+|           |         |         |  |     |  |  |        |  +--KGUA_MYCGE
+|           |         |         |  |     |  |  |        +--| (100)
+|           |         |         |  |     |  |  |           +--KGUA_MYCPN
+|           |         |         |  |     |  +--| (56)
+|           |         |         |  |     |     +----KGUA_UREPA
+|           |         |         |  |  +--| (20)
+|           |         |         |  |  |  |     +--KGUA_STRCO
+|           |         |         |  |  |  |  +--| (100)
+|           |         |         |  |  |  |  |  |     +--KGUA_MYCLE
+|           |         |         |  |  |  |  |  |  +--| (100)
+|           |         |         |  |  |  |  |  |  |  +--KGUA_MYCTU
+|           |         |         |  |  |  |  |  +--| (100)
+|           |         |         |  |  |  |  |     +--KGUA_CORGL
+|           |         |         |  |  |  +--| (38)
+|           |         |         |  |  |     +---KGUA_FUSNN
+|           |         |         |  +--| (64)
+|           |         |         |     +----KGUA_THEMA
+|           |         |      +--| (59)
+|           |         |      |  |  +--KGUA_HELPJ
+|           |         |      |  +--| (100)
+|           |         |      |     +--KGUA_CAMJE
+|           |         +------| (100)
+|           |                |     +--KGUA_NEIMA
+|           |                |  +--| (56)
+|           |                |  |  |           +--KGUA_PSEAE
+|           |                |  |  |        +--| (100)
+|           |                |  |  |        |  +--KGUA_PSESM
+|           |                |  |  |     +--| (100)
+|           |                |  |  |     |  +--KGUA_PSEPK
+|           |                |  |  |  +--| (71)
+|           |                |  |  |  |  |  +--KGUA_RALSO
+|           |                |  |  |  |  +--| (100)
+|           |                |  |  |  |     |  +--KGUA_XANAC
+|           |                |  |  |  |     +--| (100)
+|           |                |  |  |  |        +--KGUA_XYLFA
+|           |                |  |  +--| (99)
+|           |                |  |     |  +--KGUA_HAEIN
+|           |                |  |     +--| (81)
+|           |                |  |        |  +--KGUA_VIBCH
+|           |                |  |        +--| (63)
+|           |                |  |           |     +--KGUA_ECO57
+|           |                |  |           |  +--| (99)
+|           |                |  |           |  |  |  +--KGUA_BUCAI
+|           |                |  |           |  |  +--| (100)
+|           |                |  |           |  |     +--KGUA_BUCBP
+|           |                |  |           +--| (80)
+|           |                |  |              +--KGUA_SHEON
+|           |                +--| (65)
+|           |                   |        +--KGUA_RHIME
+|           |                   |     +--| (100)
+|           |                   |     |  |  +--KGUA_AGRT5
+|           |                   |     |  +--| (49)
+|           |                   |     |     |  +--KGUA_RHILO
+|           |                   |     |     +--| (96)
+|           |                   |     |        +--KGUA_BRUME
+|           |                   |  +--| (98)
+|           |                   |  |  +--KGUA_BRAJA
+|           |                   +--| (79)
+|           |                      +--KGUA_CAUCR
+|        +--| (96)
+|        |  |  +--KTHY_CAUCR
+|        |  +--| (100)
+|        |     |  +--KTHY_BRUME
+|        |     +--| (100)
+|        |        |     +--KTHY_AGRT5
+|        |        |  +--| (100)
+|        |        |  |  +--KTHY_RHIME
+|        |        +--| (97)
+|        |           +--KTHY_RHILO
+|     +--| (100)
+|     |  |     +--KTHY_PSESM
+|     |  |  +--| (100)
+|     |  |  |  +--KTHY_PSEAE
+|     |  +--| (98)
+|     |     |  +--KTHY_RALSO
+|     |     +--| (100)
+|     |        +--KTHY_NEIMA
+|  +--| (51)
+|  |  |     +--KTHY_VIBCH
+|  |  |  +--| (100)
+|  |  |  |  +--KTHY_VIBPA
+|  |  +--| (96)
+|  |     |  +--KTHY_HAEIN
+|  |     +--| (100)
+|  |        +--KTHY_PASMU
++--| (97)
+|  |  +--KTHY_WIGBR
+|  +--| (100)
+|     |  +--KTHY_BUCBP
+|     +--| (100)
+|        |  +--KTHY_BUCAI
+|        +--| (100)
+|           +--KTHY_BUCAP
+|
++--KTHY_YERPE
+
+Tree in newick format:
+
+(4tmk_A:0.3496107403,((((((((((((KTHY_THETN:0.4934278896,KTHY_CHLTE:0.6966091461)99:0.1349404833,(KTHY_THEMA:0.6106670132,KTHY_AQUAE:0.6089591511)89:0.0888252322)89:0.0624629041,(KTHY_RICCN:1.2213988386,((((KTHY_METAC:0.5393996123,KTHY_HALN1:0.8053753565)100:0.4735272423,KTHY_PYRAE:0.9454400373)91:0.1126961405,((((KTHY_PYRHO:0.1257829306,KTHY_PYRAB:0.1170112749)100:0.1919921205,KTHY_PYRFU:0.1875661897)100:0.3437233478,(KTHY_ARCFU:0.6812961553,KTHY_XANAC:1.1605765244)73:0.2663754610)66:0.0840060369,KTH1_SULTO:1.1231798275)75:0.0679655299)78:0.3567814171,((KTHY_MYCGE:0.2861747162,KTHY_MYCPN:0.3341031342)100:0.8632996069,KTHY_MYCPU:0.9675384933)98:0.2347611293)65:0.0796330857)66:0.0692630384)64:0.0810437871,KTHY_ANASP:0.8890098614)67:0.0979685003,(((KTHY_LACLA:0.3720315187,(KTHY_STRP3:0.3745367326,KTHY_STRPN:0.3434447696)94:0.1465823390)94:0.1178905399,KTHY_LACPL:0.5943094932)95:0.0813628972,(((KTHY_BACSU:0.4518891950,KTHY_BACHD:0.3244178053)100:0.1036376877,(KTHY_STAEP:0.1788305277,KTHY_STAAM:0.1906175462)100:0.3620323721)96:0.0723395811,KTHY_LISIN:0.7637960583)97:0.1007435437)100:0.3367674955)73:0.1111802159,((KTHY_CHLMU:0.1124905563,KTHY_CHLTR:0.1344558171)100:0.2822076432,(KTHY_CHLCV:0.2032023622,KTHY_CHLPN:0.4403579943)99:0.1091859849)100:0.6096065032)60:0.1282147263,KTHY_DEIRA:0.6410651387)60:0.0474007431,((((((((((((((1bif_:0.1495293318,(F261_BOVIN:0.1033298798,F26L_CHICK:0.1541095694)100:0.0652756609)96:0.1261526244,F263_BOVIN:0.1881965640)66:0.0237956300,F262_BOVIN:0.2404103820)94:0.2758155333,F26_CAEEL:0.6462323262)69:0.2659462445,F26_YEAST:0.5524269132)100:4.2104705420,KAD_CAUCR:0.0000026594)63:0.4254564363,(((KAD_RHIME:0.1418405134,KAD_BRUME:0.1522622365)97:0.0559967064,KAD_AGRT5:0.1652156319)100:0.1398412460,KAD_RHILO:0.2896239070)99:0.1768047293)65:0.2597934436,(KAD_XANAC:0.1214753100,KAD_XYLFA:0.2232399524)100:0.3003082405)52:0.0439185262,((((KAD_COREF:0.3372614278,KAD_MYCLE:0.5476757705)99:0.2150700948,(KAD_MICLU:0.4602578154,KAD_BIFLO:0.5651102066)99:0.1021294413)94:0.0784807473,(((KAD1_SYNY3:0.5410292448,KAD1_ANASP:0.3373318886)89:0.0907979061,KAD_SYNP6:0.3206323335)94:0.1644237284,KAD_LEPIN:0.5560691716)69:0.1435518126)58:0.0706261870,(KAD_SYNEL:0.6389522904,(KAD2_ANASP:0.4815283104,KAD2_SYNY3:0.4451968789)100:0.4655684139)73:0.1480695714)85:0.0342707384)59:0.1244380508,KAD_DEIRA:0.6018110843)72:0.1967059652,(((1uky_:0.3532172499,UMPK_SCHPO:0.5567982886)100:0.1238679837,((KCY_DICDI:0.4778674412,KCY_HUMAN:0.4563841677)100:0.0733753692,(UMPK_ARATH:0.2184816308,KAD_PRUAR:0.4878753257)100:0.2160927937)99:0.1509653527)100:0.3378396504,((((KAD_CYPCA:0.2221332002,KAD1_BOVIN:0.1432728342)100:0.0803481760,KAD5_HUMAN:0.5360955681)100:0.2042010260,KAD1_CAEEL:0.3552837289)98:0.1066783780,KAD_SCHMA:0.5264440142)98:0.1054111697)100:0.5456402653)67:0.2096919505,KAD_ENTHI:0.8834270704)64:0.0465443577,(KAD_CAMJE:0.2021924103,KAD_HELPJ:0.4319132002)100:0.9728776233)100:1.4211259740,(((((1gky_:0.3805911393,KGUA_SCHPO:0.5623308306)100:0.2407910412,KGUA_CHLMU:0.9409621319)84:0.1125177506,((((KGUA_SYNY3:0.6003244979,KGUA_DEIRA:0.8194868066)73:0.0524834085,((((KGUA_THETN:0.1993816391,(KGUA_CLOPE:0.1627605110,(KGUA_CLOTE:0.1781659360,KGUA_CLOAB:0.1622369600)100:0.0840625114)100:0.1826849561)96:0.2009920384,(KGUA_BACHD:0.2568923571,(KGUA_BACSU:0.2040155446,(((KGUA_LISIN:0.2427939703,((KGUA_LACLA:0.1042286058,KGUA_STRA3:0.1880209236)100:0.1429970811,KGUA_LACPL:0.3387726331)100:0.1339715294)98:0.1203673008,KGUA_OCEIH:0.2760632596)85:0.0080764830,KGUA_STAAM:0.3340155627)86:0.0534821496)89:0.1005111225)100:0.2474136540)56:0.1317210166,(KGUA_RICCN:0.7438232168,(KGUA_MYCGA:0.5888305371,(KGUA_MYCGE:0.1751846036,KGUA_MYCPN:0.2748724513)100:0.5392181256)88:0.1108301550)62:0.1555321743)33:0.0667004125,KGUA_UREPA:0.8471859117)56:0.1185982873)26:0.0848178157,((KGUA_STRCO:0.5656346555,((KGUA_MYCLE:0.1941257190,KGUA_MYCTU:0.0899360670)100:0.3105202777,KGUA_CORGL:0.4941512406)100:0.2132048101)100:0.2444930126,KGUA_FUSNN:0.7416289642)38:0.1427034625)20:0.0264628624,KGUA_THEMA:0.9202619447)64:0.0518567225)66:0.0743873098,(KGUA_HELPJ:0.5701857311,KGUA_CAMJE:0.5422416794)100:0.4497125313)59:0.0931479769,((KGUA_NEIMA:0.5933229367,((((KGUA_PSEAE:0.1537606174,KGUA_PSESM:0.1914146692)100:0.1141365640,KGUA_PSEPK:0.1862705391)100:0.1286394056,(KGUA_RALSO:0.5278886495,(KGUA_XANAC:0.0830251337,KGUA_XYLFA:0.1316775842)100:0.2449007654)100:0.1805076075)71:0.0728918948,(KGUA_HAEIN:0.3158214085,(KGUA_VIBCH:0.2757512568,((KGUA_ECO57:0.1105816192,(KGUA_BUCAI:0.2634222641,KGUA_BUCBP:0.2560535855)100:0.2437470488)99:0.0863459607,KGUA_SHEON:0.3260635899)80:0.0538363605)63:0.0354163155)81:0.0799786042)99:0.1644775542)56:0.0769241136,(((KGUA_RHIME:0.1568502260,(KGUA_AGRT5:0.1717362105,(KGUA_RHILO:0.1927502917,KGUA_BRUME:0.2909988785)96:0.0613116163)49:0.0380898957)100:0.2415270456,KGUA_BRAJA:0.4440555188)98:0.1374745833,KGUA_CAUCR:0.6365667923)79:0.1707237732)65:0.0822285955)100:1.2949586070)99:1.2490330010)87:0.0684713512,(KTHY_CAUCR:0.3271807948,(KTHY_BRUME:0.3388481700,((KTHY_AGRT5:0.2545814933,KTHY_RHIME:0.2317629513)100:0.1603470102,KTHY_RHILO:0.3510406642)97:0.0990760834)100:0.3465122731)100:0.3066975378)96:0.0815087829,((KTHY_PSESM:0.0916942890,KTHY_PSEAE:0.1720069495)100:0.2028718170,(KTHY_RALSO:0.3859442231,KTHY_NEIMA:0.6063599431)100:0.2920918410)98:0.2752685883)100:0.6672646727,((KTHY_VIBCH:0.1617738415,KTHY_VIBPA:0.1735278939)100:0.1793470035,(KTHY_HAEIN:0.1197815261,KTHY_PASMU:0.2262117997)100:0.2136957482)96:0.0687825290)51:0.0606220002,(KTHY_WIGBR:0.2413766834,(KTHY_BUCBP:0.4953128691,(KTHY_BUCAI:0.1765422121,KTHY_BUCAP:0.2060531619)100:0.1972210603)100:0.4078365867)100:0.2786681246)97:0.0711901498,KTHY_YERPE:0.0901083641);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -48642.461490
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--4tmk_A
+|
+|                                   +--KTHY_THETN
+|                                +--| (99)
+|                                |  +---KTHY_CHLTE
+|                             +--| (89)
+|                             |  |  +--KTHY_THEMA
+|                             |  +--| (89)
+|                             |     +--KTHY_AQUAE
+|                          +--| (64)
+|                          |  |  +------KTHY_RICCN
+|                          |  +--| (66)
+|                          |     |           +--KTHY_METAC
+|                          |     |        +--| (100)
+|                          |     |        |  +---KTHY_HALN1
+|                          |     |     +--| (91)
+|                          |     |     |  +----KTHY_PYRAE
+|                          |     |  +--| (78)
+|                          |     |  |  |           +--KTHY_PYRHO
+|                          |     |  |  |        +--| (100)
+|                          |     |  |  |        |  +--KTHY_PYRAB
+|                          |     |  |  |     +--| (100)
+|                          |     |  |  |     |  +--KTHY_PYRFU
+|                          |     |  |  |  +--| (66)
+|                          |     |  |  |  |  |  +---KTHY_ARCFU
+|                          |     |  |  |  |  +--| (73)
+|                          |     |  |  |  |     +-----KTHY_XANAC
+|                          |     |  |  +--| (75)
+|                          |     |  |     +-----KTH1_SULTO
+|                          |     +--| (65)
+|                          |        |       +--KTHY_MYCGE
+|                          |        |  +----| (100)
+|                          |        |  |    +--KTHY_MYCPN
+|                          |        +--| (98)
+|                          |           +----KTHY_MYCPU
+|                       +--| (67)
+|                       |  +----KTHY_ANASP
+|                    +--| (73)
+|                    |  |        +--KTHY_LACLA
+|                    |  |     +--| (94)
+|                    |  |     |  |  +--KTHY_STRP3
+|                    |  |     |  +--| (94)
+|                    |  |     |     +--KTHY_STRPN
+|                    |  |  +--| (95)
+|                    |  |  |  +--KTHY_LACPL
+|                    |  +--| (100)
+|                    |     |        +--KTHY_BACSU
+|                    |     |     +--| (100)
+|                    |     |     |  +--KTHY_BACHD
+|                    |     |  +--| (96)
+|                    |     |  |  |  +--KTHY_STAEP
+|                    |     |  |  +--| (100)
+|                    |     |  |     +--KTHY_STAAM
+|                    |     +--| (97)
+|                    |        +---KTHY_LISIN
+|                 +--| (60)
+|                 |  |     +--KTHY_CHLMU
+|                 |  |  +--| (100)
+|                 |  |  |  +--KTHY_CHLTR
+|                 |  +--| (100)
+|                 |     |  +--KTHY_CHLCV
+|                 |     +--| (99)
+|                 |        +--KTHY_CHLPN
+|              +--| (60)
+|              |  +--KTHY_DEIRA
+|           +--| (87)
+|           |  |                                                                        +--1bif_
+|           |  |                                                                     +--| (96)
+|           |  |                                                                     |  |  +--F261_BOVIN
+|           |  |                                                                     |  +--| (100)
+|           |  |                                                                     |     +--F26L_CHICK
+|           |  |                                                                  +--| (66)
+|           |  |                                                                  |  +--F263_BOVIN
+|           |  |                                                               +--| (94)
+|           |  |                                                               |  +--F262_BOVIN
+|           |  |                                                            +--| (69)
+|           |  |                                                            |  +--F26_CAEEL
+|           |  |                                   +------------------------| (100)
+|           |  |                                   |                        +--F26_YEAST
+|           |  |                                +--| (63)
+|           |  |                                |  +--KAD_CAUCR
+|           |  |                             +--| (65)
+|           |  |                             |  |        +--KAD_RHIME
+|           |  |                             |  |     +--| (97)
+|           |  |                             |  |     |  +--KAD_BRUME
+|           |  |                             |  |  +--| (100)
+|           |  |                             |  |  |  +--KAD_AGRT5
+|           |  |                             |  +--| (99)
+|           |  |                             |     +--KAD_RHILO
+|           |  |                          +--| (52)
+|           |  |                          |  |  +--KAD_XANAC
+|           |  |                          |  +--| (100)
+|           |  |                          |     +--KAD_XYLFA
+|           |  |                       +--| (59)
+|           |  |                       |  |           +--KAD_COREF
+|           |  |                       |  |        +--| (99)
+|           |  |                       |  |        |  +--KAD_MYCLE
+|           |  |                       |  |     +--| (94)
+|           |  |                       |  |     |  |  +--KAD_MICLU
+|           |  |                       |  |     |  +--| (99)
+|           |  |                       |  |     |     +--KAD_BIFLO
+|           |  |                       |  |  +--| (58)
+|           |  |                       |  |  |  |        +--KAD1_SYNY3
+|           |  |                       |  |  |  |     +--| (89)
+|           |  |                       |  |  |  |     |  +--KAD1_ANASP
+|           |  |                       |  |  |  |  +--| (94)
+|           |  |                       |  |  |  |  |  +--KAD_SYNP6
+|           |  |                       |  |  |  +--| (69)
+|           |  |                       |  |  |     +--KAD_LEPIN
+|           |  |                       |  +--| (85)
+|           |  |                       |     |  +--KAD_SYNEL
+|           |  |                       |     +--| (73)
+|           |  |                       |        |  +--KAD2_ANASP
+|           |  |                       |        +--| (100)
+|           |  |                       |           +--KAD2_SYNY3
+|           |  |                    +--| (72)
+|           |  |                    |  +--KAD_DEIRA
+|           |  |                 +--| (67)
+|           |  |                 |  |        +--1uky_
+|           |  |                 |  |     +--| (100)
+|           |  |                 |  |     |  +--UMPK_SCHPO
+|           |  |                 |  |  +--| (100)
+|           |  |                 |  |  |  |     +--KCY_DICDI
+|           |  |                 |  |  |  |  +--| (100)
+|           |  |                 |  |  |  |  |  +--KCY_HUMAN
+|           |  |                 |  |  |  +--| (99)
+|           |  |                 |  |  |     |  +--UMPK_ARATH
+|           |  |                 |  |  |     +--| (100)
+|           |  |                 |  |  |        +--KAD_PRUAR
+|           |  |                 |  +--| (100)
+|           |  |                 |     |           +--KAD_CYPCA
+|           |  |                 |     |        +--| (100)
+|           |  |                 |     |        |  +--KAD1_BOVIN
+|           |  |                 |     |     +--| (100)
+|           |  |                 |     |     |  +--KAD5_HUMAN
+|           |  |                 |     |  +--| (98)
+|           |  |                 |     |  |  +--KAD1_CAEEL
+|           |  |                 |     +--| (98)
+|           |  |                 |        +--KAD_SCHMA
+|           |  |              +--| (64)
+|           |  |              |  +----KAD_ENTHI
+|           |  |      +-------| (100)
+|           |  |      |       |    +--KAD_CAMJE
+|           |  |      |       +----| (100)
+|           |  |      |            +--KAD_HELPJ
+|           |  +------| (99)
+|           |         |                  +--1gky_
+|           |         |               +--| (100)
+|           |         |               |  +--KGUA_SCHPO
+|           |         |            +--| (84)
+|           |         |            |  +----KGUA_CHLMU
+|           |         |         +--| (66)
+|           |         |         |  |        +--KGUA_SYNY3
+|           |         |         |  |     +--| (73)
+|           |         |         |  |     |  +---KGUA_DEIRA
+|           |         |         |  |  +--| (49)
+|           |         |         |  |  |  |  +--KGUA_STRCO
+|           |         |         |  |  |  +--| (100)
+|           |         |         |  |  |     |     +--KGUA_MYCLE
+|           |         |         |  |  |     |  +--| (100)
+|           |         |         |  |  |     |  |  +--KGUA_MYCTU
+|           |         |         |  |  |     +--| (100)
+|           |         |         |  |  |        +--KGUA_CORGL
+|           |         |         |  +--| (64)
+|           |         |         |     |              +--KGUA_THETN
+|           |         |         |     |           +--| (96)
+|           |         |         |     |           |  |  +--KGUA_CLOPE
+|           |         |         |     |           |  +--| (100)
+|           |         |         |     |           |     |  +--KGUA_CLOTE
+|           |         |         |     |           |     +--| (100)
+|           |         |         |     |           |        +--KGUA_CLOAB
+|           |         |         |     |        +--| (56)
+|           |         |         |     |        |  |  +--KGUA_BACHD
+|           |         |         |     |        |  +--| (100)
+|           |         |         |     |        |     |  +--KGUA_BACSU
+|           |         |         |     |        |     +--| (89)
+|           |         |         |     |        |        |        +--KGUA_LISIN
+|           |         |         |     |        |        |     +--| (98)
+|           |         |         |     |        |        |     |  |     +--KGUA_LACLA
+|           |         |         |     |        |        |     |  |  +--| (100)
+|           |         |         |     |        |        |     |  |  |  +--KGUA_STRA3
+|           |         |         |     |        |        |     |  +--| (100)
+|           |         |         |     |        |        |     |     +--KGUA_LACPL
+|           |         |         |     |        |        |  +--| (85)
+|           |         |         |     |        |        |  |  +--KGUA_OCEIH
+|           |         |         |     |        |        +--| (86)
+|           |         |         |     |        |           +--KGUA_STAAM
+|           |         |         |     |     +--| (33)
+|           |         |         |     |     |  |  +---KGUA_RICCN
+|           |         |         |     |     |  +--| (62)
+|           |         |         |     |     |     |  +--KGUA_MYCGA
+|           |         |         |     |     |     +--| (88)
+|           |         |         |     |     |        |  +--KGUA_MYCGE
+|           |         |         |     |     |        +--| (100)
+|           |         |         |     |     |           +--KGUA_MYCPN
+|           |         |         |     |  +--| (56)
+|           |         |         |     |  |  +----KGUA_UREPA
+|           |         |         |     +--| (40)
+|           |         |         |        |  +---KGUA_FUSNN
+|           |         |         |        +--| (40)
+|           |         |         |           +---KGUA_THEMA
+|           |         |      +--| (59)
+|           |         |      |  |  +--KGUA_HELPJ
+|           |         |      |  +--| (100)
+|           |         |      |     +--KGUA_CAMJE
+|           |         +------| (100)
+|           |                |     +--KGUA_NEIMA
+|           |                |  +--| (56)
+|           |                |  |  |           +--KGUA_PSEAE
+|           |                |  |  |        +--| (100)
+|           |                |  |  |        |  +--KGUA_PSESM
+|           |                |  |  |     +--| (100)
+|           |                |  |  |     |  +--KGUA_PSEPK
+|           |                |  |  |  +--| (71)
+|           |                |  |  |  |  |  +--KGUA_RALSO
+|           |                |  |  |  |  +--| (100)
+|           |                |  |  |  |     |  +--KGUA_XANAC
+|           |                |  |  |  |     +--| (100)
+|           |                |  |  |  |        +--KGUA_XYLFA
+|           |                |  |  +--| (99)
+|           |                |  |     |  +--KGUA_HAEIN
+|           |                |  |     +--| (81)
+|           |                |  |        |  +--KGUA_VIBCH
+|           |                |  |        +--| (63)
+|           |                |  |           |     +--KGUA_ECO57
+|           |                |  |           |  +--| (99)
+|           |                |  |           |  |  |  +--KGUA_BUCAI
+|           |                |  |           |  |  +--| (100)
+|           |                |  |           |  |     +--KGUA_BUCBP
+|           |                |  |           +--| (80)
+|           |                |  |              +--KGUA_SHEON
+|           |                +--| (65)
+|           |                   |        +--KGUA_RHIME
+|           |                   |     +--| (100)
+|           |                   |     |  |  +--KGUA_AGRT5
+|           |                   |     |  +--| (49)
+|           |                   |     |     |  +--KGUA_RHILO
+|           |                   |     |     +--| (96)
+|           |                   |     |        +--KGUA_BRUME
+|           |                   |  +--| (98)
+|           |                   |  |  +--KGUA_BRAJA
+|           |                   +--| (79)
+|           |                      +--KGUA_CAUCR
+|        +--| (96)
+|        |  |  +--KTHY_CAUCR
+|        |  +--| (100)
+|        |     |  +--KTHY_BRUME
+|        |     +--| (100)
+|        |        |     +--KTHY_AGRT5
+|        |        |  +--| (100)
+|        |        |  |  +--KTHY_RHIME
+|        |        +--| (97)
+|        |           +--KTHY_RHILO
+|     +--| (100)
+|     |  |     +--KTHY_PSESM
+|     |  |  +--| (100)
+|     |  |  |  +--KTHY_PSEAE
+|     |  +--| (98)
+|     |     |  +--KTHY_RALSO
+|     |     +--| (100)
+|     |        +--KTHY_NEIMA
+|  +--| (51)
+|  |  |     +--KTHY_VIBCH
+|  |  |  +--| (100)
+|  |  |  |  +--KTHY_VIBPA
+|  |  +--| (96)
+|  |     |  +--KTHY_HAEIN
+|  |     +--| (100)
+|  |        +--KTHY_PASMU
++--| (97)
+|  |  +--KTHY_WIGBR
+|  +--| (100)
+|     |  +--KTHY_BUCBP
+|     +--| (100)
+|        |  +--KTHY_BUCAI
+|        +--| (100)
+|           +--KTHY_BUCAP
+|
++--KTHY_YERPE
+
+
+Consensus tree in newick format: 
+
+(4tmk_A:0.3506232550,((((((((((((KTHY_THETN:0.4947917808,KTHY_CHLTE:0.6990083239)99:0.1352934314,(KTHY_THEMA:0.6125802076,KTHY_AQUAE:0.6099469939)89:0.0891773576)89:0.0627685672,(KTHY_RICCN:1.2207861871,((((KTHY_METAC:0.5402576875,KTHY_HALN1:0.8074547857)100:0.4740562326,KTHY_PYRAE:0.9470204845)91:0.1131073693,((((KTHY_PYRHO:0.1259839533,KTHY_PYRAB:0.1172388828)100:0.1920088862,KTHY_PYRFU:0.1883004241)100:0.3445514102,(KTHY_ARCFU:0.6826321384,KTHY_XANAC:1.1637574724)73:0.2662118553)66:0.0840561859,KTH1_SULTO:1.1245486972)75:0.0683426707)78:0.3571193869,((KTHY_MYCGE:0.2870056730,KTHY_MYCPN:0.3352319239)100:0.8620746970,KTHY_MYCPU:0.9718708117)98:0.2338562182)65:0.0798747019)66:0.0694048236)64:0.0810162636,KTHY_ANASP:0.8904728696)67:0.0975261691,(((KTHY_LACLA:0.3726214505,(KTHY_STRP3:0.3758297006,KTHY_STRPN:0.3441744684)94:0.1472769578)94:0.1185967855,KTHY_LACPL:0.5958631459)95:0.0814727162,(((KTHY_BACSU:0.4516720070,KTHY_BACHD:0.3261985979)100:0.1039869339,(KTHY_STAEP:0.1792557820,KTHY_STAAM:0.1912227858)100:0.3635473502)96:0.0723463846,KTHY_LISIN:0.7656525749)97:0.1002084574)100:0.3366768988)73:0.1114975352,((KTHY_CHLMU:0.1128000050,KTHY_CHLTR:0.1348479865)100:0.2831081715,(KTHY_CHLCV:0.2037542753,KTHY_CHLPN:0.4414373811)99:0.1091763934)100:0.6118933974)60:0.1282088791,KTHY_DEIRA:0.6420759060)60:0.0468526762,((((((((((((((1bif_:0.1497536269,(F261_BOVIN:0.1034239505,F26L_CHICK:0.1542897139)100:0.0653621931)96:0.1262752543,F263_BOVIN:0.1884114380)66:0.0239519242,F262_BOVIN:0.2405866794)94:0.2760982824,F26_CAEEL:0.6469063188)69:0.2713221594,F26_YEAST:0.5475640650)100:4.2107222163,KAD_CAUCR:0.0000028724)63:0.4263887297,(((KAD_RHIME:0.1422952852,KAD_BRUME:0.1525842769)97:0.0558828378,KAD_AGRT5:0.1656704650)100:0.1398561017,KAD_RHILO:0.2904475982)99:0.1770571870)65:0.2607440293,(KAD_XANAC:0.1218621715,KAD_XYLFA:0.2237043389)100:0.3010466422)52:0.0439554426,((((KAD_COREF:0.3380131104,KAD_MYCLE:0.5489196895)99:0.2158277399,(KAD_MICLU:0.4616819140,KAD_BIFLO:0.5663682901)99:0.1024866369)94:0.0785988225,(((KAD1_SYNY3:0.5423543093,KAD1_ANASP:0.3382473937)89:0.0910809309,KAD_SYNP6:0.3213735204)94:0.1646827585,KAD_LEPIN:0.5574185586)69:0.1443506248)58:0.0708404446,(KAD_SYNEL:0.6402596619,(KAD2_ANASP:0.4825731725,KAD2_SYNY3:0.4465865116)100:0.4668670063)73:0.1483907425)85:0.0343835269)59:0.1251453744,KAD_DEIRA:0.6026882983)72:0.1976463209,(((1uky_:0.3537300981,UMPK_SCHPO:0.5576548785)100:0.1240525184,((KCY_DICDI:0.4783414056,KCY_HUMAN:0.4573637257)100:0.0737288322,(UMPK_ARATH:0.2188263776,KAD_PRUAR:0.4887329359)100:0.2164110356)99:0.1514668306)100:0.3384994450,((((KAD_CYPCA:0.2227361367,KAD1_BOVIN:0.1433980366)100:0.0805973588,KAD5_HUMAN:0.5368988717)100:0.2046851922,KAD1_CAEEL:0.3556934684)98:0.1068218021,KAD_SCHMA:0.5276875171)98:0.1053421243)100:0.5468804596)67:0.2086810487,KAD_ENTHI:0.8873228367)64:0.0406930179,(KAD_CAMJE:0.2031403346,KAD_HELPJ:0.4324690388)100:0.9816087111)100:1.4486303874,(((((1gky_:0.3723096805,KGUA_SCHPO:0.5779828151)100:0.2335085549,KGUA_CHLMU:0.9550835486)84:0.1041384783,(((KGUA_SYNY3:0.5990158369,KGUA_DEIRA:0.7616839438)73:0.0689798558,(KGUA_STRCO:0.5425944640,((KGUA_MYCLE:0.1989679906,KGUA_MYCTU:0.0857086518)100:0.3241021961,KGUA_CORGL:0.4822091660)100:0.2246838422)100:0.2928608976)49:0.0878147916,(((((KGUA_THETN:0.2011169375,(KGUA_CLOPE:0.1625280875,(KGUA_CLOTE:0.1784198127,KGUA_CLOAB:0.1628213630)100:0.0848958771)100:0.1843642059)96:0.1681651636,(KGUA_BACHD:0.2549523696,(KGUA_BACSU:0.2041394575,(((KGUA_LISIN:0.2431270358,((KGUA_LACLA:0.1043516492,KGUA_STRA3:0.1887745461)100:0.1439778497,KGUA_LACPL:0.3393036423)100:0.1340942458)98:0.1205606215,KGUA_OCEIH:0.2773414557)85:0.0081053750,KGUA_STAAM:0.3342625738)86:0.0540086471)89:0.1001986894)100:0.2859578558)56:0.1376679963,(KGUA_RICCN:0.7097808121,(KGUA_MYCGA:0.6044319741,(KGUA_MYCGE:0.1786150419,KGUA_MYCPN:0.2718436214)100:0.5248071053)88:0.1377147094)62:0.1568040808)33:0.0656158668,KGUA_UREPA:0.8764237561)56:0.0617037446,(KGUA_FUSNN:0.7726565441,KGUA_THEMA:0.8212015786)40:0.1495839310)40:0.1106220521)64:0.0608262406)66:0.0902122142,(KGUA_HELPJ:0.5929062802,KGUA_CAMJE:0.5202158640)100:0.4705918518)59:0.0701785773,((KGUA_NEIMA:0.5970572233,((((KGUA_PSEAE:0.1541663507,KGUA_PSESM:0.1921014500)100:0.1150715738,KGUA_PSEPK:0.1861044549)100:0.1287160362,(KGUA_RALSO:0.5286863370,(KGUA_XANAC:0.0832922293,KGUA_XYLFA:0.1321580080)100:0.2461439089)100:0.1823001095)71:0.0775351637,(KGUA_HAEIN:0.3180044137,(KGUA_VIBCH:0.2772630717,((KGUA_ECO57:0.1107266392,(KGUA_BUCAI:0.2642404752,KGUA_BUCBP:0.2569446277)100:0.2448916732)99:0.0875504128,KGUA_SHEON:0.3259230556)80:0.0525946916)63:0.0347700215)81:0.0765901425)99:0.1611420469)56:0.0803185219,(((KGUA_RHIME:0.1570770895,(KGUA_AGRT5:0.1724500234,(KGUA_RHILO:0.1935622873,KGUA_BRUME:0.2916946459)96:0.0616874516)49:0.0387096753)100:0.2367893668,KGUA_BRAJA:0.4524499433)98:0.1352151748,KGUA_CAUCR:0.6385023595)79:0.1718554940)65:0.0828787393)100:1.3037716225)99:1.2433069028)87:0.0693239993,(KTHY_CAUCR:0.3289639818,(KTHY_BRUME:0.3392802595,((KTHY_AGRT5:0.2553061506,KTHY_RHIME:0.2326674759)100:0.1610812670,KTHY_RHILO:0.3518699548)97:0.0992162032)100:0.3465293397)100:0.3061597700)96:0.0823960033,((KTHY_PSESM:0.0922166736,KTHY_PSEAE:0.1722213139)100:0.2030919551,(KTHY_RALSO:0.3872717642,KTHY_NEIMA:0.6075500384)100:0.2927992672)98:0.2749056201)100:0.6678704030,((KTHY_VIBCH:0.1621377332,KTHY_VIBPA:0.1740631720)100:0.1797323296,(KTHY_HAEIN:0.1201113562,KTHY_PASMU:0.2267413028)100:0.2140959504)96:0.0692329318)51:0.0607720731,(KTHY_WIGBR:0.2420049212,(KTHY_BUCBP:0.4960429250,(KTHY_BUCAI:0.1769397682,KTHY_BUCAP:0.2066792955)100:0.1979087585)100:0.4085704557)100:0.2790717000)97:0.0714204274,KTHY_YERPE:0.0903181082);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB30021/BB30021.treefile -m "LG+G4{1.48285}" --length 646
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30021.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB30021.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 01:41:17 2026
+Total CPU time used: 2705.33133 seconds (0h:45m:5s)
+Total wall-clock time used: 2709.172284 seconds (0h:45m:9s)
+

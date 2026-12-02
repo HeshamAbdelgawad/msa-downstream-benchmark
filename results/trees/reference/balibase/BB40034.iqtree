@@ -1,0 +1,247 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40034.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 34 sequences with 939 amino-acid sites
+Number of constant sites: 200 (= 21.2993% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 200 (= 21.2993% of all sites)
+Number of parsimony informative sites: 374
+Number of distinct site patterns: 752
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.7936
+
+ Category  Relative_rate  Proportion
+  1         0.2673         0.2500
+  2         0.6311         0.2500
+  3         1.0638         0.2500
+  4         2.0377         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24631.6833 (s.e. 833.1973)
+Unconstrained log-likelihood (without tree): -5938.5793
+Number of free parameters (#branches + #model parameters): 66
+Akaike information criterion (AIC) score: 49395.3665
+Corrected Akaike information criterion (AICc) score: 49405.5087
+Bayesian information criterion (BIC) score: 49715.1243
+
+Total tree length (sum of branch lengths): 40.6234
+Sum of internal branch lengths: 16.8359 (41.4438% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'DIN7_YEAST' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--DIN7_YEAST
+|
++--EXO1_YEAST
+|
+|     +----EXO1_SCHPO
++-----| (100)
+      |                         +--FEN_ARCFU
+      |                      +--| (58)
+      |                      |  +--1b43_A
+      |                   +--| (48)
+      |                   |  |           +--FEN_PYRAE
+      |                   |  |        +--| (61)
+      |                   |  |        |  +--FEN_METKA
+      |                   |  |     +--| (37)
+      |                   |  |     |  +--FEN_AERPE
+      |                   |  |  +--| (25)
+      |                   |  |  |  |     +--FEN_SULSO
+      |                   |  |  |  |  +--| (100)
+      |                   |  |  |  |  |  +--FEN_SULTO
+      |                   |  |  |  +--| (42)
+      |                   |  |  |     |   +--FEN1_HUMAN
+      |                   |  |  |     +---| (100)
+      |                   |  |  |         |  +--RAD2_SCHPO
+      |                   |  |  |         +--| (98)
+      |                   |  |  |            +--RA27_YEAST
+      |                   |  +--| (47)
+      |                   |     |                          +--EX9_ECOLI
+      |                   |     |                     +----| (100)
+      |                   |     |                     |    +--EX9_VIBCH
+      |                   |     |                  +--| (64)
+      |                   |     |                  |  |  +--------------1exn_A
+      |                   |     |                  |  +--| (84)
+      |                   |     |                  |     +---EX53_MYCPU
+      |                   |     +------------------| (100)
+      |                   |                        |           +--EX53_BUCAI
+      |                   |                        |        +--| (100)
+      |                   |                        |        |  +--EX53_BUCAP
+      |                   |                        |     +--| (100)
+      |                   |                        |     |  +--EX53_BUCBP
+      |                   |                        |  +--| (73)
+      |                   |                        |  |  +---EX53_AQUAE
+      |                   |                        +--| (42)
+      |                   |                           |        +--EX53_MYCPN
+      |                   |                           |     +--| (100)
+      |                   |                           |     |  +--EX53_MYCGE
+      |                   |                           |  +--| (100)
+      |                   |                           |  |  +--EX53_UREPA
+      |                   |                           +--| (38)
+      |                   |                              |     +---EX53_BACSU
+      |                   |                              |  +--| (84)
+      |                   |                              |  |  +-----EX53_BACHD
+      |                   |                              +--| (43)
+      |                   |                                 |     +--EX53_STRCO
+      |                   |                                 |  +--| (100)
+      |                   |                                 |  |  +--EX53_MYCTU
+      |                   |                                 +--| (43)
+      |                   |                                    +------1bgx_T
+      |                +--| (48)
+      |                |  |     +--FEN_METAC
+      |                |  |  +--| (41)
+      |                |  |  |  +-----FEN_HALN1
+      |                |  +--| (42)
+      |                |     +--FEN_METTH
+      |             +--| (50)
+      |             |  +--1a76_
+      +-------------| (100)
+                    +--FEN_THEAC
+
+Tree in newick format:
+
+(DIN7_YEAST:0.3642884807,EXO1_YEAST:0.7233872895,(EXO1_SCHPO:1.2199957942,(((((FEN_ARCFU:0.4569277093,1b43_A:0.2910052635)58:0.0711912176,((((FEN_PYRAE:0.4581893840,FEN_METKA:0.4852946976)61:0.0674892954,FEN_AERPE:0.4946149006)37:0.0839370102,((FEN_SULSO:0.1565013709,FEN_SULTO:0.1970319788)100:0.3438773209,(FEN1_HUMAN:0.3332713040,(RAD2_SCHPO:0.4087105790,RA27_YEAST:0.3581731847)98:0.1350888602)100:0.9256811810)42:0.0926534333)25:0.0109787088,(((EX9_ECOLI:0.5276622348,EX9_VIBCH:0.7215373861)100:1.2041625350,(1exn_A:3.4154108429,EX53_MYCPU:0.9061430169)84:0.3644139886)64:0.1037510001,((((EX53_BUCAI:0.3183393240,EX53_BUCAP:0.2395386582)100:0.3486978411,EX53_BUCBP:0.7075265294)100:0.4972326893,EX53_AQUAE:0.9784856003)73:0.1817883520,(((EX53_MYCPN:0.2458592790,EX53_MYCGE:0.2493798399)100:0.5148930260,EX53_UREPA:0.7587840642)100:0.6761671566,((EX53_BACSU:0.9698242481,EX53_BACHD:1.3069115083)84:0.2088882373,((EX53_STRCO:0.5667259307,EX53_MYCTU:0.5270356022)100:0.8380739342,1bgx_T:1.6884336836)43:0.4015975540)43:0.1965700089)38:0.1558304489)42:0.1985651305)100:4.1581612140)47:0.0804107918)48:0.1505131314,((FEN_METAC:0.3643395578,FEN_HALN1:1.5029504016)41:0.0826733368,FEN_METTH:0.5277079484)42:0.1131489016)48:0.0978435959,1a76_:0.7087137617)50:0.1319944879,FEN_THEAC:0.6088345674)100:3.0890379010)100:1.3105555010);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24633.512532
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--DIN7_YEAST
+|
++--EXO1_YEAST
+|
+|     +----EXO1_SCHPO
++-----| (100)
+      |                         +--FEN_ARCFU
+      |                      +--| (58)
+      |                      |  +--1b43_A
+      |                   +--| (48)
+      |                   |  |           +--FEN_PYRAE
+      |                   |  |        +--| (61)
+      |                   |  |        |  +--FEN_METKA
+      |                   |  |     +--| (37)
+      |                   |  |     |  +--FEN_AERPE
+      |                   |  |  +--| (25)
+      |                   |  |  |  |     +--FEN_SULSO
+      |                   |  |  |  |  +--| (100)
+      |                   |  |  |  |  |  +--FEN_SULTO
+      |                   |  |  |  +--| (42)
+      |                   |  |  |     |   +--FEN1_HUMAN
+      |                   |  |  |     +---| (100)
+      |                   |  |  |         |  +--RAD2_SCHPO
+      |                   |  |  |         +--| (98)
+      |                   |  |  |            +--RA27_YEAST
+      |                   |  +--| (47)
+      |                   |     |                          +--EX9_ECOLI
+      |                   |     |                     +----| (100)
+      |                   |     |                     |    +--EX9_VIBCH
+      |                   |     |                  +--| (64)
+      |                   |     |                  |  |  +--------------1exn_A
+      |                   |     |                  |  +--| (84)
+      |                   |     |                  |     +---EX53_MYCPU
+      |                   |     +------------------| (100)
+      |                   |                        |           +--EX53_BUCAI
+      |                   |                        |        +--| (100)
+      |                   |                        |        |  +--EX53_BUCAP
+      |                   |                        |     +--| (100)
+      |                   |                        |     |  +--EX53_BUCBP
+      |                   |                        |  +--| (73)
+      |                   |                        |  |  +---EX53_AQUAE
+      |                   |                        +--| (42)
+      |                   |                           |           +--EX53_MYCPN
+      |                   |                           |        +--| (100)
+      |                   |                           |        |  +--EX53_MYCGE
+      |                   |                           |     +--| (100)
+      |                   |                           |     |  +--EX53_UREPA
+      |                   |                           |  +--| (48)
+      |                   |                           |  |  |     +---EX53_BACSU
+      |                   |                           |  |  |  +--| (84)
+      |                   |                           |  |  |  |  +-----EX53_BACHD
+      |                   |                           |  |  +--| (52)
+      |                   |                           |  |     |    +--EX53_STRCO
+      |                   |                           |  |     +----| (100)
+      |                   |                           |  |          +--EX53_MYCTU
+      |                   |                           +--| (38)
+      |                   |                              +--------1bgx_T
+      |                +--| (48)
+      |                |  |     +--FEN_METAC
+      |                |  |  +--| (41)
+      |                |  |  |  +-----FEN_HALN1
+      |                |  +--| (42)
+      |                |     +--FEN_METTH
+      |             +--| (50)
+      |             |  +--1a76_
+      +-------------| (100)
+                    +--FEN_THEAC
+
+
+Consensus tree in newick format: 
+
+(DIN7_YEAST:0.3610762699,EXO1_YEAST:0.7250233885,(EXO1_SCHPO:1.2096985828,(((((FEN_ARCFU:0.4557596508,1b43_A:0.2906607244)58:0.0709849297,((((FEN_PYRAE:0.4572150165,FEN_METKA:0.4842818432)61:0.0673228011,FEN_AERPE:0.4933621621)37:0.0835579941,((FEN_SULSO:0.1561330210,FEN_SULTO:0.1966623756)100:0.3430273945,(FEN1_HUMAN:0.3328246106,(RAD2_SCHPO:0.4073518448,RA27_YEAST:0.3574215572)98:0.1345769803)100:0.9225486951)42:0.0924558905)25:0.0093791518,(((EX9_ECOLI:0.5188911510,EX9_VIBCH:0.7271556470)100:1.1936982099,(1exn_A:3.3740108739,EX53_MYCPU:0.9153440470)84:0.3761469765)64:0.1155010406,((((EX53_BUCAI:0.3187443402,EX53_BUCAP:0.2367940909)100:0.3341982599,EX53_BUCBP:0.7168867438)100:0.5344998876,EX53_AQUAE:0.9564684163)73:0.1883418919,((((EX53_MYCPN:0.2428394599,EX53_MYCGE:0.2514744495)100:0.4987218139,EX53_UREPA:0.7727241614)100:0.6855695750,((EX53_BACSU:0.9636230927,EX53_BACHD:1.3037034019)84:0.1710918629,(EX53_STRCO:0.5858841712,EX53_MYCTU:0.5099979701)100:1.1262287701)52:0.1993459311)48:0.1499490149,1bgx_T:1.9592994310)38:0.0731410663)42:0.1575691194)100:4.1887831249)47:0.0822930175)48:0.1504719191,((FEN_METAC:0.3633199683,FEN_HALN1:1.4991607489)41:0.0824896594,FEN_METTH:0.5269717703)42:0.1130471485)48:0.0968872420,1a76_:0.7086871077)50:0.1352281883,FEN_THEAC:0.6050569802)100:3.1076893604)100:1.3139058755);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB40034/BB40034.treefile -m "LG+G4{1.79362}" --length 939
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40034.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB40034.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 20:55:13 2026
+Total CPU time used: 631.969489 seconds (0h:10m:31s)
+Total wall-clock time used: 632.7113791 seconds (0h:10m:32s)
+

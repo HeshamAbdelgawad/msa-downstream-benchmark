@@ -1,0 +1,183 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12026.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 18 sequences with 433 amino-acid sites
+Number of constant sites: 162 (= 37.4134% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 162 (= 37.4134% of all sites)
+Number of parsimony informative sites: 231
+Number of distinct site patterns: 315
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8014
+
+ Category  Relative_rate  Proportion
+  1         0.0959         0.2500
+  2         0.4077         0.2500
+  3         0.9574         0.2500
+  4         2.5391         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9958.7479 (s.e. 387.5706)
+Unconstrained log-likelihood (without tree): -2350.3916
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 19985.4957
+Corrected Akaike information criterion (AICc) score: 19991.4756
+Bayesian information criterion (BIC) score: 20123.9008
+
+Total tree length (sum of branch lengths): 19.9380
+Sum of internal branch lengths: 2.5434 (12.7564% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a53_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------------1a53_
+|
+|                 +-------------------------1vc4_A
+|              +--| (43)
+|              |  |    +---------------------TRC1_STRCO
+|              |  +----| (62)
+|              |       +-----------------------------TRPC_HALVO
+|           +--| (44)
+|           |  |                         +--------------------TRPC_BACAA
+|           |  |              +----------| (99)
+|           |  |              |          +-----------------------TRPC_STAAC
+|           |  |           +--| (74)
+|           |  |           |  +--------------------TRPC_AQUAE
+|           |  |        +--| (40)
+|           |  |        |  +---------------------------------1jcm_P
+|           |  |     +--| (23)
+|           |  |     |  +------------------------------TRPC_BACTN
+|           |  |  +--| (36)
+|           |  |  |  |     +---------------------------TRPC_PSEAE
+|           |  |  |  +-----| (78)
+|           |  |  |        +-----------------------TRPC_ARATH
+|           |  +--| (60)
+|           |     |    +---------------------TRPC_CLOAB
+|           |     +----| (64)
+|           |          +----------------------------TRPC_LACPL
+|        +--| (88)
+|        |  +------------------------------TRPC_METJA
++--------| (94)
+|        |   +------------------------------------1i4n_A
+|        +---| (71)
+|            +----------------------TRPC_METTM
+|
+|           +--------------------------------TRPC_PYRAE
++-----------| (97)
+            +----------------------------------TRPC_AERPE
+
+Tree in newick format:
+
+(1a53_:0.9413572100,((((1vc4_A:0.9058166393,(TRC1_STRCO:0.7753317838,TRPC_HALVO:1.0425562427)62:0.1761456272)43:0.1257334914,((((((TRPC_BACAA:0.7378176492,TRPC_STAAC:0.8335301926)99:0.3780471769,TRPC_AQUAE:0.7548177204)74:0.1348105912,1jcm_P:1.1839597161)40:0.0392077116,TRPC_BACTN:1.0821746692)23:0.0434970547,(TRPC_PSEAE:0.9686772447,TRPC_ARATH:0.8500374428)78:0.2310732622)36:0.0457702494,(TRPC_CLOAB:0.7658161848,TRPC_LACPL:1.0196622487)64:0.1882273434)60:0.0797386635)44:0.0480146558,TRPC_METJA:1.0773548291)88:0.1269517346,(1i4n_A:1.2734260158,TRPC_METTM:0.8056558687)71:0.1583796922)94:0.3291494432,(TRPC_PYRAE:1.1527887124,TRPC_AERPE:1.2238210330)97:0.4386268416);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9958.747368
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------------1a53_
+|
+|                 +-------------------------1vc4_A
+|              +--| (43)
+|              |  |    +---------------------TRC1_STRCO
+|              |  +----| (62)
+|              |       +-----------------------------TRPC_HALVO
+|           +--| (44)
+|           |  |                         +--------------------TRPC_BACAA
+|           |  |              +----------| (99)
+|           |  |              |          +-----------------------TRPC_STAAC
+|           |  |           +--| (74)
+|           |  |           |  +---------------------TRPC_AQUAE
+|           |  |        +--| (40)
+|           |  |        |  +---------------------------------1jcm_P
+|           |  |     +--| (23)
+|           |  |     |  +------------------------------TRPC_BACTN
+|           |  |  +--| (36)
+|           |  |  |  |     +---------------------------TRPC_PSEAE
+|           |  |  |  +-----| (78)
+|           |  |  |        +-----------------------TRPC_ARATH
+|           |  +--| (60)
+|           |     |    +---------------------TRPC_CLOAB
+|           |     +----| (64)
+|           |          +----------------------------TRPC_LACPL
+|        +--| (88)
+|        |  +------------------------------TRPC_METJA
++--------| (94)
+|        |   +------------------------------------1i4n_A
+|        +---| (71)
+|            +----------------------TRPC_METTM
+|
+|           +--------------------------------TRPC_PYRAE
++-----------| (97)
+            +----------------------------------TRPC_AERPE
+
+
+Consensus tree in newick format: 
+
+(1a53_:0.9421305496,((((1vc4_A:0.9066173108,(TRC1_STRCO:0.7761479790,TRPC_HALVO:1.0435545307)62:0.1762805836)43:0.1258085237,((((((TRPC_BACAA:0.7386842354,TRPC_STAAC:0.8345513242)99:0.3785944294,TRPC_AQUAE:0.7559987234)74:0.1345880706,1jcm_P:1.1850104541)40:0.0393161162,TRPC_BACTN:1.0832655544)23:0.0435518469,(TRPC_PSEAE:0.9695998827,TRPC_ARATH:0.8508391960)78:0.2312727221)36:0.0458374639,(TRPC_CLOAB:0.7665045648,TRPC_LACPL:1.0205725223)64:0.1884232617)60:0.0798131861)44:0.0480432252,TRPC_METJA:1.0783625076)88:0.1270704215,(1i4n_A:1.2746709001,TRPC_METTM:0.8064297278)71:0.1583603994)94:0.3292795709,(TRPC_PYRAE:1.1538534808,TRPC_AERPE:1.2247969061)97:0.4387228760);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB12026/BB12026.treefile -m "LG+G4{0.80144}" --length 433
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12026.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB12026.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 23:42:57 2026
+Total CPU time used: 56.320499 seconds (0h:0m:56s)
+Total wall-clock time used: 56.85398602 seconds (0h:0m:56s)
+

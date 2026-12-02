@@ -1,0 +1,331 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40041.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 55 sequences with 2790 amino-acid sites
+Number of constant sites: 717 (= 25.6989% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 717 (= 25.6989% of all sites)
+Number of parsimony informative sites: 770
+Number of distinct site patterns: 2122
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.4330
+
+ Category  Relative_rate  Proportion
+  1         0.3400         0.2500
+  2         0.6944         0.2500
+  3         1.0778         0.2500
+  4         1.8878         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -39475.9096 (s.e. 925.8204)
+Unconstrained log-likelihood (without tree): -20623.4558
+Number of free parameters (#branches + #model parameters): 108
+Akaike information criterion (AIC) score: 79167.8192
+Corrected Akaike information criterion (AICc) score: 79176.6010
+Bayesian information criterion (BIC) score: 79808.6693
+
+Total tree length (sum of branch lengths): 56.8576
+Sum of internal branch lengths: 22.6805 (39.8900% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1blu_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1blu_
+|
+|  +---1rgv_A
++--| (82)
+|  |     +--FER2_CHLLI
+|  |  +--| (74)
+|  |  |  |                                                   +--1bc6_
+|  |  |  |                                                +--| (47)
+|  |  |  |                                                |  |         +--1a6l_
+|  |  |  |                                                |  |     +---| (71)
+|  |  |  |                                                |  |     |   +-------------FER_DESGI
+|  |  |  |                                                |  |  +--| (24)
+|  |  |  |                                                |  |  |  +--FER_STRGR
+|  |  |  |                                                |  +--| (51)
+|  |  |  |                                                |     +--FER_THETH
+|  |  |  |                                             +--| (71)
+|  |  |  |                                             |  +--FER_ALIAC
+|  |  |  |                                          +--| (60)
+|  |  |  |                                          |  +-------YCXI_PORPU
+|  |  |  |                                      +---| (88)
+|  |  |  |                                      |   +---FPRB_MYCTU
+|  |  |  |                                   +--| (53)
+|  |  |  |                                   |  |      +---RNFB_RHOCA
+|  |  |  |                                   |  +------| (99)
+|  |  |  |                                   |         |        +--RNFB_VIBPA
+|  |  |  |                                   |         |     +--| (95)
+|  |  |  |                                   |         |     |  +--RNFB_PASMU
+|  |  |  |                                   |         |  +--| (94)
+|  |  |  |                                   |         |  |  |      +--RNFB_BUCAI
+|  |  |  |                                   |         |  |  |   +--| (97)
+|  |  |  |                                   |         |  |  |   |  +--RNFB_BUCAP
+|  |  |  |                                   |         |  |  +---| (100)
+|  |  |  |                                   |         |  |      +--RNFB_BUCBP
+|  |  |  |                                   |         +--| (96)
+|  |  |  |                                   |            |  +--RNFB_ECO57
+|  |  |  |                                   |            +--| (90)
+|  |  |  |                                   |               +--RNFB_YERPE
+|  |  |  |                                +--| (52)
+|  |  |  |                                |  |           +--1b0p_A
+|  |  |  |                                |  |        +--| (91)
+|  |  |  |                                |  |        |  +--PNO_EUGGR
+|  |  |  |                                |  +--------| (100)
+|  |  |  |                                |           +--PNO_CRYPV
+|  |  |  |                             +--| (49)
+|  |  |  |                             |  |           +--DPYD_CAEEL
+|  |  |  |                             |  +-----------| (100)
+|  |  |  |                             |              +-------YEIA_ECOLI
+|  |  |  |                          +--| (73)
+|  |  |  |                          |  |     +---FER_ENTHI
+|  |  |  |                          |  |  +--| (93)
+|  |  |  |                          |  |  |  +-----FER4_METJA
+|  |  |  |                          |  +--| (71)
+|  |  |  |                          |     +--------FER2_METJA
+|  |  |  |                       +--| (60)
+|  |  |  |                       |  |     +-----FER8_METJA
+|  |  |  |                       |  |  +--| (91)
+|  |  |  |                       |  |  |  +------FER9_METJA
+|  |  |  |                       |  +--| (72)
+|  |  |  |                       |     |    +--AEGA_ECOLI
+|  |  |  |                       |     +----| (100)
+|  |  |  |                       |          +--YGFT_ECOLI
+|  |  |  |                    +--| (68)
+|  |  |  |                    |  |              +--1e08_A
+|  |  |  |                    |  |          +---| (100)
+|  |  |  |                    |  |          |   +--PHFL_DESVO
+|  |  |  |                    |  +----------| (100)
+|  |  |  |                    |             +---PHF1_CLOPA
+|  |  |  |                 +--| (32)
+|  |  |  |                 |  |             +--FRHG_METJA
+|  |  |  |                 |  |  +----------| (100)
+|  |  |  |                 |  |  |          +--FRHG_METVO
+|  |  |  |                 |  +--| (63)
+|  |  |  |                 |     +-----------RNFC_VIBCH
+|  |  |  |              +--| (42)
+|  |  |  |              |  |            +--NARH_BACSU
+|  |  |  |              |  |  +---------| (100)
+|  |  |  |              |  |  |         +--1q16_B
+|  |  |  |              |  +--| (37)
+|  |  |  |              |     +--------Y208_METJA
+|  |  |  |           +--| (73)
+|  |  |  |           |  +--------HDRA_METAC
+|  |  |  |        +--| (90)
+|  |  |  |        |  |     +----Y514_METJA
+|  |  |  |        |  |  +--| (83)
+|  |  |  |        |  |  |  +------FER2_THEAC
+|  |  |  |        |  +--| (59)
+|  |  |  |        |     |   +--FER_METBA
+|  |  |  |        |     +---| (74)
+|  |  |  |        |         |  +--HYCF_ECOLI
+|  |  |  |        |         +--| (98)
+|  |  |  |        |            +---HYFH_ECOLI
+|  |  |  |     +--| (81)
+|  |  |  |     |  +--1clf_
+|  |  |  |  +--| (85)
+|  |  |  |  |  +--FER_CLOSP
+|  |  |  +--| (91)
+|  |  |     +-----------NUOI_RHOCA
+|  +--| (82)
+|     |        +--FDXN_BRAJA
+|     |     +--| (68)
+|     |     |  |  +--FDXN_RHISN
+|     |     |  +--| (77)
+|     |     |     +---------FDXN_ANASP
+|     |  +--| (83)
+|     |  |  +------FERN_AZOVI
+|     +--| (79)
+|        +-----FDXN_AZOCH
+|
++--YFHL_ECOLI
+
+Tree in newick format:
+
+(1blu_:0.2052042851,(1rgv_A:0.5678182187,((FER2_CHLLI:0.4320837982,(((((((((((((((((1bc6_:0.0902284613,(((1a6l_:0.2901287606,FER_DESGI:1.9684638135)71:0.5649089864,FER_STRGR:0.5149263628)24:0.1238766602,FER_THETH:0.3362201593)51:0.1722359989)47:0.0810603133,FER_ALIAC:0.2495496429)71:0.4047435026,YCXI_PORPU:1.2030737786)60:0.2073573289,FPRB_MYCTU:0.6565864233)88:0.5811081008,(RNFB_RHOCA:0.6588819193,(((RNFB_VIBPA:0.1769483206,RNFB_PASMU:0.3672438980)95:0.0712352011,((RNFB_BUCAI:0.2889320112,RNFB_BUCAP:0.2140010086)97:0.2599445216,RNFB_BUCBP:0.5087720437)100:0.6824466095)94:0.0691181442,(RNFB_ECO57:0.2241622385,RNFB_YERPE:0.1460446957)90:0.1139688780)96:0.4724552095)99:1.0002872320)53:0.4344700361,((1b0p_A:0.4071496999,PNO_EUGGR:0.5380934838)91:0.1405105161,PNO_CRYPV:0.5143672920)100:1.3562661620)52:0.3110149847,(DPYD_CAEEL:0.3639876579,YEIA_ECOLI:1.1621282502)100:1.7471106030)49:0.1645735135,((FER_ENTHI:0.6407756364,FER4_METJA:0.9423241906)93:0.2682277239,FER2_METJA:1.3289578101)71:0.3983060832)73:0.5246158793,((FER8_METJA:0.9383857928,FER9_METJA:1.0767848658)91:0.3099414448,(AEGA_ECOLI:0.3789452570,YGFT_ECOLI:0.3936611357)100:0.8020626819)72:0.2828164831)60:0.1934988750,((1e08_A:0.1483566014,PHFL_DESVO:0.1283686574)100:0.6075970872,PHF1_CLOPA:0.6910950316)100:1.5831851340)68:0.5213245883,((FRHG_METJA:0.2085833951,FRHG_METVO:0.3097911189)100:1.6281146650,RNFC_VIBCH:1.6803914529)63:0.2878496721)32:0.1126603692,((NARH_BACSU:0.3959985860,1q16_B:0.2102186077)100:1.4203058140,Y208_METJA:1.3590191449)37:0.4986214492)42:0.1642453683,HDRA_METAC:1.2952894828)73:0.4946274411,((Y514_METJA:0.7236212419,FER2_THEAC:0.9928853234)83:0.3396418473,(FER_METBA:0.3049568105,(HYCF_ECOLI:0.4066860023,HYFH_ECOLI:0.6557730346)98:0.4962528224)74:0.6132310432)59:0.2254536913)90:0.4802873727,1clf_:0.1462905299)81:0.2119050519,FER_CLOSP:0.1711726156)85:0.1181879131,NUOI_RHOCA:1.7526877789)91:0.1650508180)74:0.0968960375,(((FDXN_BRAJA:0.4684423976,(FDXN_RHISN:0.3964838534,FDXN_ANASP:1.5166339520)77:0.1038529501)68:0.0595030045,FERN_AZOVI:1.0934033070)83:0.2806478582,FDXN_AZOCH:0.8758655075)79:0.2010896417)82:0.1678411977)82:0.0640016358,YFHL_ECOLI:0.4602481304);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -39475.911662
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1blu_
+|
+|  +---1rgv_A
++--| (82)
+|  |     +--FER2_CHLLI
+|  |  +--| (74)
+|  |  |  |                                                   +--1bc6_
+|  |  |  |                                                +--| (47)
+|  |  |  |                                                |  |         +--1a6l_
+|  |  |  |                                                |  |     +---| (71)
+|  |  |  |                                                |  |     |   +-------------FER_DESGI
+|  |  |  |                                                |  |  +--| (34)
+|  |  |  |                                                |  |  |  +--FER_THETH
+|  |  |  |                                                |  +--| (51)
+|  |  |  |                                                |     +---FER_STRGR
+|  |  |  |                                             +--| (71)
+|  |  |  |                                             |  +--FER_ALIAC
+|  |  |  |                                          +--| (60)
+|  |  |  |                                          |  +-------YCXI_PORPU
+|  |  |  |                                      +---| (88)
+|  |  |  |                                      |   +---FPRB_MYCTU
+|  |  |  |                                   +--| (53)
+|  |  |  |                                   |  |      +---RNFB_RHOCA
+|  |  |  |                                   |  +------| (99)
+|  |  |  |                                   |         |        +--RNFB_VIBPA
+|  |  |  |                                   |         |     +--| (95)
+|  |  |  |                                   |         |     |  +--RNFB_PASMU
+|  |  |  |                                   |         |  +--| (94)
+|  |  |  |                                   |         |  |  |      +--RNFB_BUCAI
+|  |  |  |                                   |         |  |  |   +--| (97)
+|  |  |  |                                   |         |  |  |   |  +--RNFB_BUCAP
+|  |  |  |                                   |         |  |  +---| (100)
+|  |  |  |                                   |         |  |      +--RNFB_BUCBP
+|  |  |  |                                   |         +--| (96)
+|  |  |  |                                   |            |  +--RNFB_ECO57
+|  |  |  |                                   |            +--| (90)
+|  |  |  |                                   |               +--RNFB_YERPE
+|  |  |  |                                +--| (52)
+|  |  |  |                                |  |           +--1b0p_A
+|  |  |  |                                |  |        +--| (91)
+|  |  |  |                                |  |        |  +--PNO_EUGGR
+|  |  |  |                                |  +--------| (100)
+|  |  |  |                                |           +--PNO_CRYPV
+|  |  |  |                             +--| (49)
+|  |  |  |                             |  |           +--DPYD_CAEEL
+|  |  |  |                             |  +-----------| (100)
+|  |  |  |                             |              +-------YEIA_ECOLI
+|  |  |  |                          +--| (73)
+|  |  |  |                          |  |     +---FER_ENTHI
+|  |  |  |                          |  |  +--| (93)
+|  |  |  |                          |  |  |  +-----FER4_METJA
+|  |  |  |                          |  +--| (71)
+|  |  |  |                          |     +--------FER2_METJA
+|  |  |  |                       +--| (60)
+|  |  |  |                       |  |     +-----FER8_METJA
+|  |  |  |                       |  |  +--| (91)
+|  |  |  |                       |  |  |  +------FER9_METJA
+|  |  |  |                       |  +--| (72)
+|  |  |  |                       |     |    +--AEGA_ECOLI
+|  |  |  |                       |     +----| (100)
+|  |  |  |                       |          +--YGFT_ECOLI
+|  |  |  |                    +--| (68)
+|  |  |  |                    |  |              +--1e08_A
+|  |  |  |                    |  |          +---| (100)
+|  |  |  |                    |  |          |   +--PHFL_DESVO
+|  |  |  |                    |  +----------| (100)
+|  |  |  |                    |             +----PHF1_CLOPA
+|  |  |  |                 +--| (32)
+|  |  |  |                 |  |             +--FRHG_METJA
+|  |  |  |                 |  |  +----------| (100)
+|  |  |  |                 |  |  |          +--FRHG_METVO
+|  |  |  |                 |  +--| (63)
+|  |  |  |                 |     +-----------RNFC_VIBCH
+|  |  |  |              +--| (42)
+|  |  |  |              |  |            +--NARH_BACSU
+|  |  |  |              |  |  +---------| (100)
+|  |  |  |              |  |  |         +--1q16_B
+|  |  |  |              |  +--| (37)
+|  |  |  |              |     +--------Y208_METJA
+|  |  |  |           +--| (73)
+|  |  |  |           |  +--------HDRA_METAC
+|  |  |  |        +--| (90)
+|  |  |  |        |  |     +----Y514_METJA
+|  |  |  |        |  |  +--| (83)
+|  |  |  |        |  |  |  +------FER2_THEAC
+|  |  |  |        |  +--| (59)
+|  |  |  |        |     |   +--FER_METBA
+|  |  |  |        |     +---| (74)
+|  |  |  |        |         |  +--HYCF_ECOLI
+|  |  |  |        |         +--| (98)
+|  |  |  |        |            +---HYFH_ECOLI
+|  |  |  |     +--| (81)
+|  |  |  |     |  +--1clf_
+|  |  |  |  +--| (85)
+|  |  |  |  |  +--FER_CLOSP
+|  |  |  +--| (91)
+|  |  |     +-----------NUOI_RHOCA
+|  +--| (82)
+|     |        +--FDXN_BRAJA
+|     |     +--| (68)
+|     |     |  |  +--FDXN_RHISN
+|     |     |  +--| (77)
+|     |     |     +---------FDXN_ANASP
+|     |  +--| (83)
+|     |  |  +------FERN_AZOVI
+|     +--| (79)
+|        +-----FDXN_AZOCH
+|
++--YFHL_ECOLI
+
+
+Consensus tree in newick format: 
+
+(1blu_:0.2048999695,(1rgv_A:0.5669906776,((FER2_CHLLI:0.4312460277,(((((((((((((((((1bc6_:0.0886919673,(((1a6l_:0.3016448827,FER_DESGI:1.9572846199)71:0.5726590683,FER_THETH:0.2918668337)34:0.0582246356,FER_STRGR:0.6073369567)51:0.1727016978)47:0.0841345787,FER_ALIAC:0.2481343585)71:0.4123047686,YCXI_PORPU:1.1975938671)60:0.2146551823,FPRB_MYCTU:0.6583015569)88:0.5834263081,(RNFB_RHOCA:0.6595885816,(((RNFB_VIBPA:0.1768798205,RNFB_PASMU:0.3671964814)95:0.0712761897,((RNFB_BUCAI:0.2885623406,RNFB_BUCAP:0.2138709431)97:0.2597372855,RNFB_BUCBP:0.5082291447)100:0.6815722824)94:0.0690850178,(RNFB_ECO57:0.2241231276,RNFB_YERPE:0.1460034939)90:0.1139114875)96:0.4720037853)99:1.0072965776)53:0.4315999684,((1b0p_A:0.4070622362,PNO_EUGGR:0.5382010462)91:0.1413606865,PNO_CRYPV:0.5131542861)100:1.3581904814)52:0.3086280332,(DPYD_CAEEL:0.3669475192,YEIA_ECOLI:1.1589526148)100:1.7429807702)49:0.1664364701,((FER_ENTHI:0.6409803873,FER4_METJA:0.9421489501)93:0.2652370788,FER2_METJA:1.3291052976)71:0.3984653685)73:0.5247717849,((FER8_METJA:0.9368090764,FER9_METJA:1.0795438415)91:0.3084992584,(AEGA_ECOLI:0.3789721308,YGFT_ECOLI:0.3937436828)100:0.8036717120)72:0.2832451680)60:0.1931941858,((1e08_A:0.1483887039,PHFL_DESVO:0.1285368808)100:0.6072429222,PHF1_CLOPA:0.6916527599)100:1.5837377728)68:0.5216675881,((FRHG_METJA:0.2102281161,FRHG_METVO:0.3082136645)100:1.6261984630,RNFC_VIBCH:1.6781842737)63:0.2898957852)32:0.1128110358,((NARH_BACSU:0.3963409092,1q16_B:0.2099295906)100:1.4225964792,Y208_METJA:1.3609822670)37:0.4967137565)42:0.1645247102,HDRA_METAC:1.2958594860)73:0.4952944079,((Y514_METJA:0.7230637325,FER2_THEAC:0.9904478947)83:0.3407993506,(FER_METBA:0.3041206996,(HYCF_ECOLI:0.4058359437,HYFH_ECOLI:0.6567349246)98:0.4978651259)74:0.6104841222)59:0.2257881016)90:0.4790558874,1clf_:0.1457038503)81:0.2121860863,FER_CLOSP:0.1706360132)85:0.1178563328,NUOI_RHOCA:1.7523258755)91:0.1645347322)74:0.0977291704,(((FDXN_BRAJA:0.4675809180,(FDXN_RHISN:0.3956912240,FDXN_ANASP:1.5099784058)77:0.1038166796)68:0.0559773647,FERN_AZOVI:1.0933509248)83:0.2832451033,FDXN_AZOCH:0.8749610090)79:0.2016684154)82:0.1665428887)82:0.0640042965,YFHL_ECOLI:0.4597347800);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB40041/BB40041.treefile -m "LG+G4{2.43297}" --length 2790
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40041.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB40041.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 02:26:32 2026
+Total CPU time used: 1896.600169 seconds (0h:31m:36s)
+Total wall-clock time used: 1901.85358 seconds (0h:31m:41s)
+

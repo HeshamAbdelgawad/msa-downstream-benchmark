@@ -1,0 +1,324 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20021.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 53 sequences with 1242 amino-acid sites
+Number of constant sites: 303 (= 24.3961% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 303 (= 24.3961% of all sites)
+Number of parsimony informative sites: 695
+Number of distinct site patterns: 1038
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8065
+
+ Category  Relative_rate  Proportion
+  1         0.0969         0.2500
+  2         0.4097         0.2500
+  3         0.9587         0.2500
+  4         2.5346         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -54738.0335 (s.e. 1445.9100)
+Unconstrained log-likelihood (without tree): -8375.2833
+Number of free parameters (#branches + #model parameters): 104
+Akaike information criterion (AIC) score: 109684.0671
+Corrected Akaike information criterion (AICc) score: 109703.2755
+Bayesian information criterion (BIC) score: 110217.0128
+
+Total tree length (sum of branch lengths): 69.2635
+Sum of internal branch lengths: 22.1450 (31.9720% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1m7x_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1m7x_A
+|
+|              +--GLGB_RHILO
+|           +--| (100)
+|           |  |  +--GLGB_RHIME
+|           |  +--| (100)
+|           |     +--GLGB_AGRT5
+|        +--| (86)
+|        |  |        +--GLB1_XANAC
+|        |  |     +--| (77)
+|        |  |     |  +--GLGB_RALSO
+|        |  |  +--| (98)
+|        |  |  |  +--GLB2_XANAC
+|        |  +--| (100)
+|        |     |  +--GLGB_PSEAE
+|        |     +--| (100)
+|        |        |  +--GLGB_PSEPK
+|        |        +--| (99)
+|        |           +--GLGB_PSESM
+|     +--| (92)
+|     |  |                    +--GLGB_AQUAE
+|     |  |                 +--| (100)
+|     |  |                 |  +--GLGB_RHOMR
+|     |  |              +--| (59)
+|     |  |              |  |  +--GLGB_DEIRA
+|     |  |              |  +--| (84)
+|     |  |              |     |     +--GLGB_CHLCV
+|     |  |              |     |  +--| (99)
+|     |  |              |     |  |  +--GLGB_CHLPN
+|     |  |              |     +--| (100)
+|     |  |              |        +--GLGB_CHLMU
+|     |  |           +--| (26)
+|     |  |           |  |     +--GLGB_SYNP7
+|     |  |           |  |  +--| (100)
+|     |  |           |  |  |  |  +--GLGB_ANASP
+|     |  |           |  |  |  +--| (100)
+|     |  |           |  |  |     +--GLGB_SYNY3
+|     |  |           |  +--| (54)
+|     |  |           |     |     +--GLGB_OCEIH
+|     |  |           |     |  +--| (97)
+|     |  |           |     |  |  |        +--GLB1_CLOPE
+|     |  |           |     |  |  |     +--| (100)
+|     |  |           |     |  |  |     |  +--GLB2_CLOPE
+|     |  |           |     |  |  |  +--| (52)
+|     |  |           |     |  |  |  |  |     +--GLGB_LACPL
+|     |  |           |     |  |  |  |  |  +--| (100)
+|     |  |           |     |  |  |  |  |  |  |     +--GLGB_STRMU
+|     |  |           |     |  |  |  |  |  |  |  +--| (99)
+|     |  |           |     |  |  |  |  |  |  |  |  +--GLGB_STRPN
+|     |  |           |     |  |  |  |  |  |  +--| (100)
+|     |  |           |     |  |  |  |  |  |     +--GLGB_STRA3
+|     |  |           |     |  |  |  |  +--| (54)
+|     |  |           |     |  |  |  |     +--GLGB_FUSNN
+|     |  |           |     |  |  +--| (91)
+|     |  |           |     |  |     |           +--GLGB_BACST
+|     |  |           |     |  |     |        +--| (99)
+|     |  |           |     |  |     |        |  +--GLGB_BACCL
+|     |  |           |     |  |     |     +--| (99)
+|     |  |           |     |  |     |     |  +--GLGB_BACSU
+|     |  |           |     |  |     |  +--| (89)
+|     |  |           |     |  |     |  |  +--GLGB_BACAA
+|     |  |           |     |  |     +--| (54)
+|     |  |           |     |  |        |          +-------------1eh9_A
+|     |  |           |     |  |        +----------| (100)
+|     |  |           |     |  |                   |           +------------------1bag_
+|     |  |           |     |  |                   +-----------| (100)
+|     |  |           |     |  |                               |      +------------------------1jdc_
+|     |  |           |     |  |                               +------| (99)
+|     |  |           |     |  |                                      +---------1pam_A
+|     |  |           |     +--| (82)
+|     |  |           |        +--GLGB_BUTFI
+|     |  |        +--| (73)
+|     |  |        |  +--GLGB_NITEU
+|     |  |     +--| (94)
+|     |  |     |  |        +--GLGB_MYCBO
+|     |  |     |  |     +--| (100)
+|     |  |     |  |     |  |  +--GLGB_COREF
+|     |  |     |  |     |  +--| (100)
+|     |  |     |  |     |     +--GLGB_CORGL
+|     |  |     |  |  +--| (92)
+|     |  |     |  |  |  |     +--GLGB_STRAU
+|     |  |     |  |  |  |  +--| (98)
+|     |  |     |  |  |  |  |  |  +--GLGB_STRAW
+|     |  |     |  |  |  |  |  +--| (100)
+|     |  |     |  |  |  |  |     +--GLB1_STRCO
+|     |  |     |  |  |  +--| (100)
+|     |  |     |  |  |     +--GLB2_STRCO
+|     |  |     |  +--| (100)
+|     |  |     |     +--GLGB_BIFLO
+|     |  |  +--| (73)
+|     |  |  |  |  +--GLGB_VIBCH
+|     |  |  |  +--| (100)
+|     |  |  |     +--GLGB_VIBPA
+|     |  +--| (75)
+|     |     +--GLGB_SHEON
+|  +--| (100)
+|  |  +--GLGB_BRAJA
++--| (100)
+|  |  +--GLGB_HAEIN
+|  +--| (100)
+|     +--GLGB_NEIDE
+|
+|  +--GLGB_ERWCH
++--| (99)
+   +--GLGB_YERPE
+
+Tree in newick format:
+
+(1m7x_A:0.2744683459,(((((GLGB_RHILO:0.2164971241,(GLGB_RHIME:0.1666084764,GLGB_AGRT5:0.2241309342)100:0.1446869987)100:0.4239542494,(((GLB1_XANAC:0.4740744457,GLGB_RALSO:0.3633136323)77:0.0815614160,GLB2_XANAC:0.6463146857)98:0.0905125420,(GLGB_PSEAE:0.3481800942,(GLGB_PSEPK:0.2073260828,GLGB_PSESM:0.2682692324)99:0.1084381089)100:0.2337060204)100:0.1976554646)86:0.0662411700,(((((((GLGB_AQUAE:0.4139704797,GLGB_RHOMR:0.6414891261)100:0.1708119513,(GLGB_DEIRA:1.0310298472,((GLGB_CHLCV:0.2536321741,GLGB_CHLPN:0.2674331234)99:0.1115708512,GLGB_CHLMU:0.3590601849)100:0.7146977281)84:0.1731146656)59:0.0945118118,((GLGB_SYNP7:0.1632016551,(GLGB_ANASP:0.1531168571,GLGB_SYNY3:0.2013436386)100:0.0900333623)100:0.5665679563,((GLGB_OCEIH:0.7619632787,(((GLB1_CLOPE:0.3626129723,GLB2_CLOPE:0.5156055076)100:0.4865923353,((GLGB_LACPL:0.7498522356,((GLGB_STRMU:0.1206025055,GLGB_STRPN:0.2819621336)99:0.1311199363,GLGB_STRA3:0.1914445106)100:0.5919431564)100:0.5140408068,GLGB_FUSNN:1.0179809807)54:0.1517900445)52:0.1180707454,((((GLGB_BACST:0.1605768595,GLGB_BACCL:0.1937758820)99:0.1337848826,GLGB_BACSU:0.5635591662)99:0.1346419251,GLGB_BACAA:0.4205231042)89:0.0924981807,(1eh9_A:5.8319043347,(1bag_:7.9165925052,(1jdc_:9.9999987863,1pam_A:4.0945036912)99:2.9056705690)100:4.7961749200)100:4.4959083290)54:0.2711124666)91:0.1186134721)97:0.1979626343,GLGB_BUTFI:1.0678175247)82:0.1481640312)54:0.1351543749)26:0.0643206050,GLGB_NITEU:0.9189709232)73:0.1158557638,(((GLGB_MYCBO:0.4234259252,(GLGB_COREF:0.1564622673,GLGB_CORGL:0.1570781554)100:0.4831549324)100:0.1904287645,((GLGB_STRAU:0.2717741491,(GLGB_STRAW:0.1718077712,GLB1_STRCO:0.1682598186)100:0.0899621585)98:0.0872929131,GLB2_STRCO:0.2170892847)100:0.3014208186)92:0.1267509899,GLGB_BIFLO:0.6767531387)100:0.2393861973)94:0.0717993271,(GLGB_VIBCH:0.1802257308,GLGB_VIBPA:0.1677819160)100:0.9695102952)73:0.0457021050,GLGB_SHEON:0.8394894173)75:0.0201964763)92:0.1040414139,GLGB_BRAJA:0.6157777686)100:0.2649287261,(GLGB_HAEIN:0.3108279042,GLGB_NEIDE:0.4595973839)100:0.1086883361)100:0.0714692286,(GLGB_ERWCH:0.2344158910,GLGB_YERPE:0.2240738174)99:0.0987460439);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -54738.031528
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1m7x_A
+|
+|              +--GLGB_RHILO
+|           +--| (100)
+|           |  |  +--GLGB_RHIME
+|           |  +--| (100)
+|           |     +--GLGB_AGRT5
+|        +--| (86)
+|        |  |        +--GLB1_XANAC
+|        |  |     +--| (77)
+|        |  |     |  +--GLGB_RALSO
+|        |  |  +--| (98)
+|        |  |  |  +--GLB2_XANAC
+|        |  +--| (100)
+|        |     |  +--GLGB_PSEAE
+|        |     +--| (100)
+|        |        |  +--GLGB_PSEPK
+|        |        +--| (99)
+|        |           +--GLGB_PSESM
+|     +--| (92)
+|     |  |                    +--GLGB_AQUAE
+|     |  |                 +--| (100)
+|     |  |                 |  +--GLGB_RHOMR
+|     |  |              +--| (59)
+|     |  |              |  |  +--GLGB_DEIRA
+|     |  |              |  +--| (84)
+|     |  |              |     |     +--GLGB_CHLCV
+|     |  |              |     |  +--| (99)
+|     |  |              |     |  |  +--GLGB_CHLPN
+|     |  |              |     +--| (100)
+|     |  |              |        +--GLGB_CHLMU
+|     |  |           +--| (26)
+|     |  |           |  |     +--GLGB_SYNP7
+|     |  |           |  |  +--| (100)
+|     |  |           |  |  |  |  +--GLGB_ANASP
+|     |  |           |  |  |  +--| (100)
+|     |  |           |  |  |     +--GLGB_SYNY3
+|     |  |           |  +--| (54)
+|     |  |           |     |     +--GLGB_OCEIH
+|     |  |           |     |  +--| (97)
+|     |  |           |     |  |  |        +--GLB1_CLOPE
+|     |  |           |     |  |  |     +--| (100)
+|     |  |           |     |  |  |     |  +--GLB2_CLOPE
+|     |  |           |     |  |  |  +--| (52)
+|     |  |           |     |  |  |  |  |     +--GLGB_LACPL
+|     |  |           |     |  |  |  |  |  +--| (100)
+|     |  |           |     |  |  |  |  |  |  |     +--GLGB_STRMU
+|     |  |           |     |  |  |  |  |  |  |  +--| (99)
+|     |  |           |     |  |  |  |  |  |  |  |  +--GLGB_STRPN
+|     |  |           |     |  |  |  |  |  |  +--| (100)
+|     |  |           |     |  |  |  |  |  |     +--GLGB_STRA3
+|     |  |           |     |  |  |  |  +--| (54)
+|     |  |           |     |  |  |  |     +--GLGB_FUSNN
+|     |  |           |     |  |  +--| (91)
+|     |  |           |     |  |     |           +--GLGB_BACST
+|     |  |           |     |  |     |        +--| (99)
+|     |  |           |     |  |     |        |  +--GLGB_BACCL
+|     |  |           |     |  |     |     +--| (99)
+|     |  |           |     |  |     |     |  +--GLGB_BACSU
+|     |  |           |     |  |     |  +--| (89)
+|     |  |           |     |  |     |  |  +--GLGB_BACAA
+|     |  |           |     |  |     +--| (54)
+|     |  |           |     |  |        |          +-------------1eh9_A
+|     |  |           |     |  |        +----------| (100)
+|     |  |           |     |  |                   |           +------------------1bag_
+|     |  |           |     |  |                   +-----------| (100)
+|     |  |           |     |  |                               |      +------------------------1jdc_
+|     |  |           |     |  |                               +------| (99)
+|     |  |           |     |  |                                      +---------1pam_A
+|     |  |           |     +--| (82)
+|     |  |           |        +--GLGB_BUTFI
+|     |  |        +--| (73)
+|     |  |        |  +--GLGB_NITEU
+|     |  |     +--| (94)
+|     |  |     |  |        +--GLGB_MYCBO
+|     |  |     |  |     +--| (100)
+|     |  |     |  |     |  |  +--GLGB_COREF
+|     |  |     |  |     |  +--| (100)
+|     |  |     |  |     |     +--GLGB_CORGL
+|     |  |     |  |  +--| (92)
+|     |  |     |  |  |  |     +--GLGB_STRAU
+|     |  |     |  |  |  |  +--| (98)
+|     |  |     |  |  |  |  |  |  +--GLGB_STRAW
+|     |  |     |  |  |  |  |  +--| (100)
+|     |  |     |  |  |  |  |     +--GLB1_STRCO
+|     |  |     |  |  |  +--| (100)
+|     |  |     |  |  |     +--GLB2_STRCO
+|     |  |     |  +--| (100)
+|     |  |     |     +--GLGB_BIFLO
+|     |  |  +--| (73)
+|     |  |  |  |  +--GLGB_VIBCH
+|     |  |  |  +--| (100)
+|     |  |  |     +--GLGB_VIBPA
+|     |  +--| (75)
+|     |     +--GLGB_SHEON
+|  +--| (100)
+|  |  +--GLGB_BRAJA
++--| (100)
+|  |  +--GLGB_HAEIN
+|  +--| (100)
+|     +--GLGB_NEIDE
+|
+|  +--GLGB_ERWCH
++--| (99)
+   +--GLGB_YERPE
+
+
+Consensus tree in newick format: 
+
+(1m7x_A:0.2743774635,(((((GLGB_RHILO:0.2164322083,(GLGB_RHIME:0.1665640505,GLGB_AGRT5:0.2240523654)100:0.1446424432)100:0.4238007460,(((GLB1_XANAC:0.4739004441,GLGB_RALSO:0.3632007614)77:0.0815481109,GLB2_XANAC:0.6460568893)98:0.0904724493,(GLGB_PSEAE:0.3480537415,(GLGB_PSEPK:0.2072639475,GLGB_PSESM:0.2681805587)99:0.1084125344)100:0.2336308971)100:0.1975814042)86:0.0662298160,(((((((GLGB_AQUAE:0.4138206916,GLGB_RHOMR:0.6411599810)100:0.1707103126,(GLGB_DEIRA:1.0305833719,((GLGB_CHLCV:0.2535351465,GLGB_CHLPN:0.2673349765)99:0.1115257348,GLGB_CHLMU:0.3589173519)100:0.7143390838)84:0.1730985932)59:0.0944982611,((GLGB_SYNP7:0.1631570040,(GLGB_ANASP:0.1530686865,GLGB_SYNY3:0.2012695305)100:0.0899946700)100:0.5663032168,((GLGB_OCEIH:0.7615037586,(((GLB1_CLOPE:0.3625503752,GLB2_CLOPE:0.5152482647)100:0.4863167176,((GLGB_LACPL:0.7493452235,((GLGB_STRMU:0.1205368362,GLGB_STRPN:0.2818394159)99:0.1311188618,GLGB_STRA3:0.1913085744)100:0.5917745222)100:0.5138012734,GLGB_FUSNN:1.0175547375)54:0.1516354018)52:0.1183437465,((((GLGB_BACST:0.1604728333,GLGB_BACCL:0.1937268391)99:0.1337321209,GLGB_BACSU:0.5632534463)99:0.1347579908,GLGB_BACAA:0.4202810423)89:0.1070803853,(1eh9_A:5.8055886809,(1bag_:7.9127056488,(1jdc_:9.9999986853,1pam_A:4.0916412368)99:2.9103019428)100:4.8088400515)100:4.4962723436)54:0.2540673315)91:0.1188784392)97:0.1979812654,GLGB_BUTFI:1.0673185039)82:0.1481001224)54:0.1351523377)26:0.0643148363,GLGB_NITEU:0.9186048806)73:0.1157817390,(((GLGB_MYCBO:0.4232860481,(GLGB_COREF:0.1564295800,GLGB_CORGL:0.1570120514)100:0.4829513508)100:0.1903776895,((GLGB_STRAU:0.2716872269,(GLGB_STRAW:0.1717612730,GLB1_STRCO:0.1682065542)100:0.0899321240)98:0.0872605540,GLB2_STRCO:0.2170279293)100:0.3013018035)92:0.1267123764,GLGB_BIFLO:0.6764772427)100:0.2392884211)94:0.0717808080,(GLGB_VIBCH:0.1802078113,GLGB_VIBPA:0.1676930682)100:0.9691614425)73:0.0456790566,GLGB_SHEON:0.8391670937)75:0.0201877913)92:0.1040236604,GLGB_BRAJA:0.6155440793)100:0.2648319082,(GLGB_HAEIN:0.3107253338,GLGB_NEIDE:0.4594496300)100:0.1086598481)100:0.0714502136,(GLGB_ERWCH:0.2343476557,GLGB_YERPE:0.2240039316)99:0.0987121497);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/balibase/work/BB20021/BB20021.treefile -m "LG+G4{0.806529}" --length 1242
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20021.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/balibase/ref/BB20021.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 15:55:13 2026
+Total CPU time used: 584.501695 seconds (0h:9m:44s)
+Total wall-clock time used: 614.455687 seconds (0h:10m:14s)
+

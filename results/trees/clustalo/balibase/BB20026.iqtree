@@ -1,0 +1,239 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20026.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 32 sequences with 1226 amino-acid sites
+Number of constant sites: 164 (= 13.3768% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 164 (= 13.3768% of all sites)
+Number of parsimony informative sites: 816
+Number of distinct site patterns: 1151
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9775
+
+ Category  Relative_rate  Proportion
+  1         0.1325         0.2500
+  2         0.4699         0.2500
+  3         0.9962         0.2500
+  4         2.4015         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -37663.7872 (s.e. 789.2785)
+Unconstrained log-likelihood (without tree): -8591.5746
+Number of free parameters (#branches + #model parameters): 62
+Akaike information criterion (AIC) score: 75451.5744
+Corrected Akaike information criterion (AICc) score: 75458.2915
+Bayesian information criterion (BIC) score: 75768.4882
+
+Total tree length (sum of branch lengths): 35.1310
+Sum of internal branch lengths: 8.9247 (25.4041% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1bgx_T' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1bgx_T
+|
+|                                  +---EX9_ECOLI
+|                       +----------| (100)
+|                       |          +------EX9_VIBCH
+|                    +--| (65)
+|                    |  +----------------------------------------1b43_A
+|                 +--| (62)
+|                 |  |  +--------DPO1_TREPA
+|                 |  +--| (92)
+|                 |     +---------DPO1_BORBU
+|              +--| (32)
+|              |  |            +------EX53_BUCBP
+|              |  |        +---| (99)
+|              |  |        |   |   +--EX53_BUCAI
+|              |  |        |   +---| (100)
+|              |  |        |       +--EX53_BUCAP
+|              |  |     +--| (100)
+|              |  |     |  +---DPO1_HAEIN
+|              |  |  +--| (68)
+|              |  |  |  |  +------DPO1_RHILE
+|              |  |  |  +--| (99)
+|              |  |  |     +----------DPO1_RICFE
+|              |  +--| (73)
+|              |     +---------EX53_AQUAE
+|           +--| (69)
+|           |  |  +---------------EX53_MYCPU
+|           |  +--| (45)
+|           |     |  +--------------DPO1_HELPJ
+|           |     +--| (44)
+|           |        +-----------------------------1exn_A
+|        +--| (99)
+|        |  |                     +-------EX53_UREPA
+|        |  |              +------| (100)
+|        |  |              |      |     +--EX53_MYCPN
+|        |  |              |      +-----| (100)
+|        |  |              |            +--EX53_MYCGE
+|        |  |           +--| (48)
+|        |  |           |  |   +---------EX53_BACSU
+|        |  |           |  +---| (92)
+|        |  |           |      +----------------EX53_BACHD
+|        |  |        +--| (42)
+|        |  |        |  +-------DPO1_ANATH
+|        |  |     +--| (43)
+|        |  |     |  |       +--DPO1_LACLA
+|        |  |     |  |  +----| (100)
+|        |  |     |  |  |    +--DPO1_STRPN
+|        |  |     |  +--| (100)
+|        |  |     |     +---DPO1_BACSU
+|        |  |  +--| (61)
+|        |  |  |  |    +-------DPO1_MYCLE
+|        |  |  |  +----| (98)
+|        |  |  |       |         +-----EX53_STRCO
+|        |  |  |       +---------| (100)
+|        |  |  |                 +----EX53_MYCTU
+|        |  +--| (48)
+|        |     +-----------DPO1_SYNY3
+|   +----| (100)
+|   |    +--------DPO1_CHLAU
++---| (100)
+|   +-------DPO1_DEIRA
+|
++--DPO1_THEFI
+
+Tree in newick format:
+
+(1bgx_T:0.1670443623,((((((((EX9_ECOLI:0.3831382178,EX9_VIBCH:0.6914425053)100:0.9859453564,1b43_A:3.5811322861)65:0.2212232723,(DPO1_TREPA:0.8651660250,DPO1_BORBU:0.9249378998)92:0.1475106716)62:0.1890895412,((((EX53_BUCBP:0.6915995225,(EX53_BUCAI:0.2845448392,EX53_BUCAP:0.2397640837)100:0.4152752928)99:0.3622553941,DPO1_HAEIN:0.4232421949)100:0.3144083645,(DPO1_RHILE:0.6578477256,DPO1_RICFE:1.0080155500)99:0.1971623439)68:0.0701984033,EX53_AQUAE:0.9315930427)73:0.0727843159)32:0.0620000314,(EX53_MYCPU:1.4454395885,(DPO1_HELPJ:1.3756955894,1exn_A:2.6824244370)44:0.3204345133)45:0.1734238772)69:0.0920490865,((((((EX53_UREPA:0.6975785427,(EX53_MYCPN:0.2259764974,EX53_MYCGE:0.2412585741)100:0.5919708259)100:0.6260187276,(EX53_BACSU:0.9246118635,EX53_BACHD:1.4923015605)92:0.3594964590)48:0.1589324362,DPO1_ANATH:0.7614192138)42:0.0539339923,((DPO1_LACLA:0.2516441789,DPO1_STRPN:0.2784980181)100:0.4717493598,DPO1_BACSU:0.4230568856)100:0.3066130092)43:0.1003425757,(DPO1_MYCLE:0.7302602187,(EX53_STRCO:0.5473396608,EX53_MYCTU:0.4928375775)100:0.8954666565)98:0.4780759458)61:0.1168790306,DPO1_SYNY3:1.0832225351)48:0.0562497168)99:0.2580851053,DPO1_CHLAU:0.8046049576)100:0.4610494209,DPO1_DEIRA:0.7359558302)100:0.3660803549,DPO1_THEFI:0.1627274508);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -37663.786291
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1bgx_T
+|
+|                                  +---EX9_ECOLI
+|                       +----------| (100)
+|                       |          +------EX9_VIBCH
+|                    +--| (65)
+|                    |  +----------------------------------------1b43_A
+|                 +--| (62)
+|                 |  |  +--------DPO1_TREPA
+|                 |  +--| (92)
+|                 |     +---------DPO1_BORBU
+|              +--| (32)
+|              |  |            +------EX53_BUCBP
+|              |  |        +---| (99)
+|              |  |        |   |   +--EX53_BUCAI
+|              |  |        |   +---| (100)
+|              |  |        |       +--EX53_BUCAP
+|              |  |     +--| (100)
+|              |  |     |  +---DPO1_HAEIN
+|              |  |  +--| (68)
+|              |  |  |  |  +------DPO1_RHILE
+|              |  |  |  +--| (99)
+|              |  |  |     +----------DPO1_RICFE
+|              |  +--| (73)
+|              |     +---------EX53_AQUAE
+|           +--| (69)
+|           |  |  +---------------EX53_MYCPU
+|           |  +--| (45)
+|           |     |  +--------------DPO1_HELPJ
+|           |     +--| (44)
+|           |        +-----------------------------1exn_A
+|        +--| (99)
+|        |  |                     +-------EX53_UREPA
+|        |  |              +------| (100)
+|        |  |              |      |     +--EX53_MYCPN
+|        |  |              |      +-----| (100)
+|        |  |              |            +--EX53_MYCGE
+|        |  |           +--| (48)
+|        |  |           |  |   +---------EX53_BACSU
+|        |  |           |  +---| (92)
+|        |  |           |      +----------------EX53_BACHD
+|        |  |        +--| (42)
+|        |  |        |  +-------DPO1_ANATH
+|        |  |     +--| (43)
+|        |  |     |  |       +--DPO1_LACLA
+|        |  |     |  |  +----| (100)
+|        |  |     |  |  |    +--DPO1_STRPN
+|        |  |     |  +--| (100)
+|        |  |     |     +---DPO1_BACSU
+|        |  |  +--| (61)
+|        |  |  |  |    +-------DPO1_MYCLE
+|        |  |  |  +----| (98)
+|        |  |  |       |         +-----EX53_STRCO
+|        |  |  |       +---------| (100)
+|        |  |  |                 +----EX53_MYCTU
+|        |  +--| (48)
+|        |     +-----------DPO1_SYNY3
+|   +----| (100)
+|   |    +--------DPO1_CHLAU
++---| (100)
+|   +-------DPO1_DEIRA
+|
++--DPO1_THEFI
+
+
+Consensus tree in newick format: 
+
+(1bgx_T:0.1670568423,((((((((EX9_ECOLI:0.3832615926,EX9_VIBCH:0.6916762616)100:0.9864350599,1b43_A:3.5824685147)65:0.2211322847,(DPO1_TREPA:0.8654405833,DPO1_BORBU:0.9252187956)92:0.1475077286)62:0.1891455291,((((EX53_BUCBP:0.6918273104,(EX53_BUCAI:0.2846255514,EX53_BUCAP:0.2398558853)100:0.4154221998)99:0.3622828603,DPO1_HAEIN:0.4234378052)100:0.3144367448,(DPO1_RHILE:0.6580297691,DPO1_RICFE:1.0083258349)99:0.1971970704)68:0.0702219345,EX53_AQUAE:0.9318902465)73:0.0727673153)32:0.0620267066,(EX53_MYCPU:1.4482420817,(DPO1_HELPJ:1.3653029526,1exn_A:2.6775133873)44:0.3350852093)45:0.1700643107)69:0.0920755832,((((((EX53_UREPA:0.6978782513,(EX53_MYCPN:0.2259083278,EX53_MYCGE:0.2414436675)100:0.5921265291)100:0.6261757946,(EX53_BACSU:0.9248768283,EX53_BACHD:1.4928610292)92:0.3596520369)48:0.1590106352,DPO1_ANATH:0.7617147033)42:0.0538740396,((DPO1_LACLA:0.2516861394,DPO1_STRPN:0.2785899601)100:0.4719002843,DPO1_BACSU:0.4231618169)100:0.3067020531)43:0.1003389927,(DPO1_MYCLE:0.7311720792,(EX53_STRCO:0.5475044968,EX53_MYCTU:0.4930032412)100:0.8958955342)98:0.4773490691)61:0.1169444547,DPO1_SYNY3:1.0835120482)48:0.0562571981)99:0.2581491007,DPO1_CHLAU:0.8048460351)100:0.4611390297,DPO1_DEIRA:0.7360837773)100:0.3662303886,DPO1_THEFI:0.1627902029);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/balibase/work/BB20026/BB20026.treefile -m "LG+G4{0.977546}" --length 1226
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20026.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/balibase/BB20026.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  1 00:07:26 2026
+Total CPU time used: 309.207897 seconds (0h:5m:9s)
+Total wall-clock time used: 310.276659 seconds (0h:5m:10s)
+
