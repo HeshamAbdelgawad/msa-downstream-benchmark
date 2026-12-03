@@ -1,0 +1,38 @@
+/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (6.0.0.post1)/charset_normalizer (3.5.3) doesn't match a supported version!
+  warnings.warn(
+/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Some weights of EsmForProteinFolding were not initialized from the model checkpoint at facebook/esmfold_v1 and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Traceback (most recent call last):
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 775, in convert_to_tensors
+    tensor = as_tensor(value)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 737, in as_tensor
+    return torch.tensor(value)
+RuntimeError: Could not infer dtype of NoneType
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 226, in <module>
+    main()
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 222, in main
+    {"plan": do_plan, "fold": do_fold, "assemble": do_assemble}[args.mode](args)
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 131, in do_fold
+    enc = tok([seq], return_tensors="pt", add_special_tokens=False)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 3016, in __call__
+    encodings = self._call_one(text=text, text_pair=text_pair, **all_kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 3104, in _call_one
+    return self.batch_encode_plus(
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 3306, in batch_encode_plus
+    return self._batch_encode_plus(
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils.py", line 889, in _batch_encode_plus
+    batch_outputs = self._batch_prepare_for_model(
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils.py", line 976, in _batch_prepare_for_model
+    batch_outputs = BatchEncoding(batch_outputs, tensor_type=return_tensors)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 240, in __init__
+    self.convert_to_tensors(tensor_type=tensor_type, prepend_batch_axis=prepend_batch_axis)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 791, in convert_to_tensors
+    raise ValueError(
+ValueError: Unable to create tensor, you should probably activate truncation and/or padding with 'padding=True' 'truncation=True' to have batched tensors with the same length. Perhaps your features (`input_ids` in this case) have excessive nesting (inputs type `list` where type `int` is expected).
+srun: error: tron60: task 0: Exited with exit code 1

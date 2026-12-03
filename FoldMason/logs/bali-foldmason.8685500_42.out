@@ -1,0 +1,109 @@
+BB12006: aligning 4 structures on tron07.umiacs.umd.edu
+easy-msa /fs/classhomes/awang136/bali-work/structures/BB12006/1al2_ad.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1bbt_ac.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1bev_ac.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1mec_ac.pdb /fs/classhomes/awang136/bali-work/msa/BB12006 /scratch0/awang136/foldmason/8687838 --threads 4 --report-mode 0 
+
+MMseqs Version:                      	4bd8b8d8c20d439b52ff8a3fccc50a3aba2be286
+Use GPU                              	0
+Path to ProstT5                      	
+Chain name mode                      	0
+Model name mode                      	0
+Createdb extraction mode             	0
+Interface distance threshold         	8
+Write mapping file                   	0
+Mask b-factor threshold              	0
+Coord store mode                     	2
+Write lookup file                    	1
+Input format                         	0
+File Inclusion Regex                 	.*
+File Exclusion Regex                 	^$
+Threads                              	4
+Verbosity                            	3
+Global sequence weighting            	true
+Match ratio                          	0.9
+Filter MSA                           	1
+Select N most diverse seqs           	5
+Minimum score per column             	-20
+Gap open cost                        	aa:25,nucl:25
+Gap extension cost                   	aa:2,nucl:2
+Mask profile                         	1
+Pseudo count mode                    	0
+Input Newick guide tree              	
+Recompute scores                     	false
+Substitution matrix                  	aa:3di.out,nucl:3di.out
+Max sequence length                  	65535
+Total refinement iterations          	0
+AA matrix bit factor                 	1.1
+3Di matrix bit factor                	2.1
+LDDT pair threshold                  	0
+Fast mode, disable neighbor score    	false
+Compositional bias                   	1
+Random number generator seed         	-1
+Normalise LDDT by no. scoring columns	false
+PSSM score bias                      	-0.6
+Neighborhood score decay constant    	3.84098
+Neighborhood score multiplier        	13
+Neighborhood angstrom cutoff         	45
+Neighborhood score low pass threshold	0.02
+All-vs-all SW gap open cost          	9
+All-vs-all SW gap extension cost     	8
+                                     	
+                                     	true
+Pre-cluster structures               	false
+Report mode                          	0
+
+createdb /fs/classhomes/awang136/bali-work/structures/BB12006/1al2_ad.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1bbt_ac.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1bev_ac.pdb /fs/classhomes/awang136/bali-work/structures/BB12006/1mec_ac.pdb /scratch0/awang136/foldmason/8687838/12214655884114082192/structures --gpu 0 --chain-name-mode 0 --model-name-mode 0 --db-extraction-mode 0 --distance-threshold 8 --write-mapping 0 --mask-bfactor-threshold 0 --coord-store-mode 2 --write-lookup 1 --input-format 0 --file-include '.*' --file-exclude '^$' --threads 4 -v 3 
+
+Output file: /scratch0/awang136/foldmason/8687838/12214655884114082192/structures
+[=================================================================] 4 0s 0ms
+Time for merging to structures_ss: 0h 0m 0s 0ms
+Time for merging to structures_h: 0h 0m 0s 0ms
+Time for merging to structures_ca: 0h 0m 0s 0ms
+Time for merging to structures: 0h 0m 0s 0ms
+Ignore 0 out of 4.
+Too short: 0, incorrect: 0, not proteins: 0.
+Time for processing: 0h 0m 0s 40ms
+structuremsa /scratch0/awang136/foldmason/8687838/12214655884114082192/structures /fs/classhomes/awang136/bali-work/msa/BB12006 --wg 1 --match-ratio 0.9 --score-bias 4.6 --filter-msa 1 --diff 5 --qsc -20 --gap-open aa:25,nucl:25 --gap-extend aa:2,nucl:2 --mask-profile 1 --pseudo-cnt-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --recompute-scores 0 --sub-mat 'aa:3di.out,nucl:3di.out' --threads 4 --max-seq-len 65535 --refine-iters 0 --bitfactor-aa 1.1 --bitfactor-3di 2.1 --pair-threshold 0 --fast 0 --comp-bias-corr 1 -v 3 --refine-seed -1 --only-scoring-cols 0 --score-bias-pssm -0.6 --nb-sigma 3.84098 --nb-multiplier 13 --nb-ang-cut 45 --nb-low-cut 0.02 --sw-gap-open 9 --sw-gap-extend 8 
+
+Got databases
+Got substitution matrices
+Initialised MSAs, Sequence objects
+Set up tiny substitution matrices
+Performing initial all vs all alignments
+Generating guide tree
+Optimising merge order
+Writing guide tree to: /fs/classhomes/awang136/bali-work/msa/BB12006.nw
+Begin progressive alignment
+Time for merging to BB12006_aa.fa: 0h 0m 0s 35ms
+Time for merging to BB12006_3di.fa: 0h 0m 0s 38ms
+Time for processing: 0h 0m 0s 197ms
+rmdb /scratch0/awang136/foldmason/8687838/12214655884114082192/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /scratch0/awang136/foldmason/8687838/12214655884114082192/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /scratch0/awang136/foldmason/8687838/12214655884114082192/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /scratch0/awang136/foldmason/8687838/12214655884114082192/query_ca -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /scratch0/awang136/foldmason/8687838/12214655884114082192/query_ss -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+-rw-r--r--. 1 awang136 awang136 1016 Dec  2 04:49 /fs/classhomes/awang136/bali-work/msa/BB12006_3di.fa
+-rw-r--r--. 1 awang136 awang136 1016 Dec  2 04:49 /fs/classhomes/awang136/bali-work/msa/BB12006_aa.fa
+msa2lddt /scratch0/awang136/foldmason/8687838/db /fs/classhomes/awang136/bali-work/msa/BB12006_aa.fa --threads 4 
+
+MMseqs Version:                      	4bd8b8d8c20d439b52ff8a3fccc50a3aba2be286
+LDDT pair threshold                  	0
+Threads                              	4
+Input Newick guide tree              	
+Verbosity                            	3
+                                     	
+                                     	true
+Normalise LDDT by no. scoring columns	false
+
+Average MSA LDDT: 0.834746
+Columns considered: 244/244
+Column scores: 0.666667,0.936288,0.919961,0.893726,0.826770,0.833063,0.792551,0.810069,0.756656,0.849083,0.777247,0.677148,0.707324,0.674940,0.696572,0.632623,0.696812,0.719825,0.738614,0.759334,0.705690,0.785173,0.759287,0.776024,0.716543,0.805521,0.841770,0.844837,0.843542,0.895032,0.852367,0.837736,0.817598,0.822482,0.871099,0.819021,0.788346,0.872221,0.868425,0.851055,0.894238,0.896533,0.928133,0.900568,0.917892,0.926216,0.903603,0.902500,0.807729,0.790236,0.785668,0.804568,0.801562,0.832932,0.748950,0.718367,0.682940,0.501721,0.473921,0.517822,0.518717,0.578154,0.404255,0.551622,0.587070,0.578563,0.651127,0.798070,0.843991,0.840390,0.837628,0.835238,0.853472,0.796933,0.787099,0.784253,0.707570,0.768645,0.781596,0.814142,0.800569,0.897063,0.905579,0.915543,0.923630,0.909275,0.898624,0.889142,0.903789,0.857064,0.739838,0.594545,0.750028,0.819462,0.826611,0.882920,0.823418,0.813010,0.881798,0.924956,0.939910,0.906440,0.907367,0.920161,0.918509,0.908895,0.928077,0.934467,0.925166,0.933269,0.946464,0.957122,0.973076,0.964490,0.958096,0.954985,0.955178,0.948779,0.950706,0.949344,0.937912,0.918923,0.897699,0.897256,0.888676,0.857137,0.883385,0.857104,0.886604,0.941172,0.949194,0.961072,0.962841,0.970860,0.977930,0.967972,0.964624,0.932210,0.924495,0.947904,0.931111,0.903732,0.944851,0.908458,0.946998,0.948057,0.961441,0.973296,0.973493,0.961224,0.976329,0.974991,0.974651,0.967532,0.967104,0.969206,0.969348,0.956348,0.918678,0.900707,0.930388,0.962485,0.948050,0.941168,0.943451,0.942678,0.959295,0.960620,0.968023,0.965427,0.956642,0.965369,0.951475,0.919082,0.943909,0.952166,0.951178,0.930595,0.921737,0.906380,0.854556,0.799152,0.647904,0.000000,0.000000,0.587960,0.633612,0.661709,0.698624,0.765688,0.761712,0.817435,0.916493,0.929857,0.941423,0.952515,0.951034,0.948659,0.947362,0.905477,0.900362,0.889741,0.837313,0.855278,0.856806,0.820778,0.761738,0.819403,0.826870,0.823818,0.818735,0.811554,0.817218,0.789687,0.860980,0.923741,0.929366,0.938661,0.940877,0.958727,0.948439,0.953040,0.949789,0.936557,0.970321,0.969475,0.970170,0.961737,0.958249,0.966218,0.956376,0.940334,0.924922,0.875550,0.724414,0.808802,0.630000,0.590131,0.568615,0.579155,0.589443,0.000000,0.000000,0.000000
+Time for processing: 0h 0m 0s 2ms

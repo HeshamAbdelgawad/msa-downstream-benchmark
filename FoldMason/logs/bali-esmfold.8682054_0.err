@@ -1,0 +1,37 @@
+/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.8.0) or chardet (6.0.0.post1)/charset_normalizer (3.5.3) doesn't match a supported version!
+  warnings.warn(
+/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Some weights of EsmForProteinFolding were not initialized from the model checkpoint at facebook/esmfold_v1 and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Traceback (most recent call last):
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 226, in <module>
+    main()
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 222, in main
+    {"plan": do_plan, "fold": do_fold, "assemble": do_assemble}[args.mode](args)
+  File "/fs/classhomes/awang136/bali-struct/esmfold_fold.py", line 135, in do_fold
+    out = model(**enc, **kw)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/models/esm/modeling_esmfold.py", line 2156, in forward
+    structure: dict = self.trunk(s_s_0, s_z_0, aa, position_ids, attention_mask, no_recycles=num_recycles)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/models/esm/modeling_esmfold.py", line 1965, in forward
+    structure = self.structure_module(
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/models/esm/modeling_esmfold.py", line 1797, in forward
+    all_frames_to_global = self.torsion_angles_to_frames(backb_to_global, angles, aatype)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/models/esm/modeling_esmfold.py", line 1873, in torsion_angles_to_frames
+    self._init_residue_constants(alpha.dtype, alpha.device)
+  File "/fs/classhomes/awang136/envs/STARC/lib/python3.10/site-packages/transformers/models/esm/modeling_esmfold.py", line 1841, in _init_residue_constants
+    torch.tensor(
+RuntimeError: Could not infer dtype of numpy.int64
+srun: error: tron47: task 0: Exited with exit code 1
