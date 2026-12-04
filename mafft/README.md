@@ -12,32 +12,30 @@ This folder examines the project question: **Does improved multiple sequence ali
 | [scores/tree/](scores/tree/) | Original [tree metrics](scores/tree/tree_metrics.csv) and [issues](scores/tree/tree_issues.csv). |
 | [datasets/](datasets/) | Per dataset: bundled `inputs/`, original `reference_alignments/` (FASTA despite `.aln` extension), and prepared `reference_alignments_iqtree/`. |
 | [reference_trees/](reference_trees/) | Per dataset: comparison `topologies/` and reference-alignment `iqtree_runs/`, including bootstrap replicates. |
-| [scripts/summarize_results.py](scripts/summarize_results.py) | Portable audit and summary of existing results; does not run alignment, tree inference or FastSP. |
 | [scores/summary/](scores/summary/) | Regenerated summary statistics, correlations, joined scores, coverage, audit, inventory and input hashes. |
-| [provenance/](provenance/) | Text snapshots of original evaluation scripts, submission scripts and provenance evidence recovered from the neighboring `msa-project` archive. [sources.csv](provenance/sources.csv) records original paths and SHA-256 hashes. |
 
-The earlier archive's [README](provenance/archive.README.txt) is retained for context. Its `logs/`, `metadata/` and `scripts/slurm/` paths describe that archive, not directories bundled here. The parent project's README describes a different experimental arm and is unchanged.
+The parent project's README describes a different experimental arm. The methods below were established by inspecting original evaluation scripts and metadata in the neighboring `msa-project` archive, together with the logs retained here. Evaluation scripts and provenance snapshots are not bundled in this folder.
 
 ## Methods and provenance
 
 ### Sources and software
 
-The inputs and reference alignments are byte-identical to those bundled in the ARIES repository checkout, and the four raw score/issue CSVs match the original MAFFT evaluation outputs. ARIES is a **data source here**, not an evaluated alignment method. Repository revisions were recorded in [repository_commits.txt](provenance/repository_commits.txt):
+The inputs and reference alignments are byte-identical to those bundled in the ARIES repository checkout, and the four raw score/issue CSVs match the original MAFFT evaluation outputs. ARIES is a **data source here**, not an evaluated alignment method. Repository revisions recorded in the source archive were:
 
 | Component | Evidence |
 | --- | --- |
-| BAliBASE/HOMSTRAD inputs and reference alignments | `Singh-Lab/ARIES`, commit `891571bd9d2e435d25c98d7694511f954b6866f7`; original paths `datasets/{BAliBASE,HOMSTRAD}/{inputs,reference_outputs}/`. See [dataset documentation](provenance/ARIES_datasets.README.txt). |
+| BAliBASE/HOMSTRAD inputs and reference alignments | `Singh-Lab/ARIES`, commit `891571bd9d2e435d25c98d7694511f954b6866f7`; original paths `datasets/{BAliBASE,HOMSTRAD}/{inputs,reference_outputs}/`. |
 | BAliBASE reference topologies | `ali-nayeem/mammle`, commit `22230f5e2d7a3d3b3fe0ac52efa6a29fd7dbe3bd`; `dataset/bb3/reference/**/<family>.msf_tfa_tt1`, copied to `.nwk`. |
 | MAFFT | Experiment label `MAFFT-auto` (intended automatic strategy selection). The original MAFFT invocation, exact flags beyond that intended setting, thread count and software version were **not recovered** from the available scripts, logs or metadata. No complete MAFFT command is asserted here. |
 | IQ-TREE | **3.1.4**, Linux x86 64-bit, build dated September 29, 2026, recorded consistently in all 702 evaluated-family estimated/reference run logs. |
-| FastSP | `smirarab/FastSP`, commit `146c4096d2ec96c1227188b3aed18d09440bf4c9`; [source](provenance/FastSP.java.txt) declares **1.7.1**. A separate run-time version banner was not retained in the scoring output inspected. |
-| Java used for scoring | OpenJDK **17.0.21.1**, recorded in the [scoring job's stderr](provenance/java_version.log.txt). |
+| FastSP | `smirarab/FastSP`, commit `146c4096d2ec96c1227188b3aed18d09440bf4c9`; the inspected source declares **1.7.1**. A separate run-time version banner was not retained in the scoring output inspected. |
+| Java used for scoring | OpenJDK **17.0.21.1**, recorded in the source archive's scoring-job stderr. |
 
-The MAMMLE [upstream README](provenance/MAMMLE.README.txt) describes its reference-tree procedure as RAxML 8.2.11 with `-f a -m PROTGAMMAAUTO -p 1234 -x 1234 -#100` (plus input, output and thread arguments). This is upstream documentation, not a recovered per-family RAxML run log. Its example MAFFT command/version is also not evidence of the MAFFT invocation used for this folder. The bundled BAliBASE families cover RV11, RV12, RV20, RV30, RV40 and RV50; an independent HOMSTRAD release/download date is not recorded here.
+The inspected MAMMLE upstream README describes its reference-tree procedure as RAxML 8.2.11 with `-f a -m PROTGAMMAAUTO -p 1234 -x 1234 -#100` (plus input, output and thread arguments). This is upstream documentation, not a recovered per-family RAxML run log. Its example MAFFT command/version is also not evidence of the MAFFT invocation used for this folder. The bundled BAliBASE families cover RV11, RV12, RV20, RV30, RV40 and RV50; an independent HOMSTRAD release/download date is not recorded here.
 
 ### Alignment scoring and preprocessing
 
-The original [MSA evaluation script](provenance/evaluate_msas.py.txt) reads aligned FASTA, rejects duplicate IDs and unequal aligned lengths, and verifies identical sequence-ID sets and ungapped residue contents between reference and estimate. It uppercases sequences and replaces each `.`, `/` and `*` with `-`, preserving alignment columns. In HOMSTRAD these include chain-break (`/`) and PIR terminator (`*`) markers. The bundled references contain 2,010 `*` characters and one `/` (in `igV`), with no dots; BAliBASE references contain none of these three markers. The code nevertheless handles dots explicitly.
+The original MSA evaluation script reads aligned FASTA, rejects duplicate IDs and unequal aligned lengths, and verifies identical sequence-ID sets and ungapped residue contents between reference and estimate. It uppercases sequences and replaces each `.`, `/` and `*` with `-`, preserving alignment columns. In HOMSTRAD these include chain-break (`/`) and PIR terminator (`*`) markers. The bundled references contain 2,010 `*` characters and one `/` (in `igV`), with no dots; BAliBASE references contain none of these three markers. The code nevertheless handles dots explicitly.
 
 The bundled HOMSTRAD input for `igV` still contains `/`, whereas its MAFFT alignment does not. The exact handling of that marker before/during the original MAFFT run is not documented; after removing non-residue markers, input, reference and MAFFT residue strings agree for every family. Do not infer a particular MAFFT flag from this observation.
 
@@ -56,7 +54,7 @@ Scoring uses the **whole bundled reference alignment**, with no separate BAliBAS
 
 ### Tree inference and reference construction
 
-The [estimated-tree submission scripts](provenance/run_iqtree_parallel.sbatch.txt), [reference/evaluation script](provenance/evaluate_phylogenies.py.txt) and retained logs establish this command template:
+The original estimated-tree submission scripts, reference/evaluation script and retained logs establish this command template:
 
 ```bash
 iqtree3 -s <alignment.fasta> -st AA -m LG+G4 -B 1000 -bnni \
@@ -74,7 +72,7 @@ Both types of reference tree are **estimated benchmarks, not known evolutionary 
 
 ### Tree metrics
 
-The [implementation](provenance/evaluate_phylogenies.py.txt) compares nontrivial **unrooted bipartitions**, canonicalized independently of root placement. Let `R` and `E` be reference and estimated split sets, `FN = |R − E|`, and `FP = |E − R|`:
+The inspected tree-evaluation implementation compares nontrivial **unrooted bipartitions**, canonicalized independently of root placement. Let `R` and `E` be reference and estimated split sets, `FN = |R − E|`, and `FP = |E − R|`:
 
 ```text
 normalized RF = (FN + FP) / (|R| + |E|)
@@ -101,7 +99,7 @@ The audit found no duplicate `(dataset, family)` keys in either score table or e
 
 There are 219 `.treefile` files in `trees/BAliBASE/`: 218 evaluated families plus the extra `BB11001_bioconda_test` run prefix and its sidecars. That test run has no score row and is not counted as a family. HOMSTRAD has 133 estimated trees; reference topologies and reference runs number 218 and 133 respectively. Retained evaluated-family IQ-TREE logs all contain completion markers. Historical Slurm cancellation messages in the source archive do not represent missing final evaluated-family outputs.
 
-The tree-score verification also checked the saved split counts and reference-support-weighted FN against the retained topologies and reference bootstrap replicates, without rerunning inference. Summary statistics and all 12 correlations were independently checked against NumPy/SciPy. See [audit.csv](scores/summary/audit.csv), [file_inventory.csv](scores/summary/file_inventory.csv) and [coverage.csv](scores/summary/coverage.csv) for the portable summary audit outputs.
+The tree-score verification also checked the saved split counts and reference-support-weighted FN against the retained topologies and reference bootstrap replicates, without rerunning inference. Summary statistics and all 12 correlations were independently checked against NumPy/SciPy. See [audit.csv](scores/summary/audit.csv), [file_inventory.csv](scores/summary/file_inventory.csv) and [coverage.csv](scores/summary/coverage.csv) for the saved audit outputs.
 
 ## Results by dataset
 
@@ -129,7 +127,7 @@ Each family has equal weight. Standard deviations below are **sample SDs** (`n �
 
 ## Alignment–tree associations
 
-Spearman correlations are Pearson correlations of average ranks, accounting for ties. Each metric pair uses only families with both finite measurements. There are 218 such families for every BAliBASE pair and 133 for every HOMSTRAD pair; the 438 excluded HOMSTRAD families never enter these correlations. The reusable script reports undefined correlations for constant ranks or fewer than two valid pairs; none is undefined here. Negative correlations mean higher alignment scores are associated with lower tree errors.
+Spearman correlations are Pearson correlations of average ranks, accounting for ties. Each metric pair uses only families with both finite measurements. There are 218 such families for every BAliBASE pair and 133 for every HOMSTRAD pair; the 438 excluded HOMSTRAD families never enter these correlations. Correlations are undefined for constant ranks or fewer than two valid pairs; none is undefined here. Negative correlations mean higher alignment scores are associated with lower tree errors.
 
 | Dataset | MSA score | Tree error | Paired n | Spearman ρ |
 | --- | --- | --- | --- | --- |
@@ -157,22 +155,14 @@ In BAliBASE, associations range from about −0.30 to −0.43; in HOMSTRAD, from
 - This folder contains no results for other alignment methods. It cannot establish whether protein language model methods outperform MAFFT. No pooled cross-dataset headline or causal claim is warranted.
 - The missing MAFFT invocation/version, undocumented initial handling of the `igV` slash marker, and missing standalone HOMSTRAD release metadata limit full pipeline reproducibility. Original FastSP work directories, upstream repositories and executable binaries are not bundled.
 
-## Reproduce the summaries
+## Summary calculation procedure
 
-From this folder:
+The derived CSVs remain available in [scores/summary/](scores/summary/). No summary or evaluation scripts are bundled. To reproduce the numerical tables from the raw CSVs in another analysis tool:
 
-```bash
-python3 scripts/summarize_results.py
-```
+1. Read `scores/alignment/msa_metrics.csv` and `scores/tree/tree_metrics.csv`. Check that `(dataset, family)` is unique in each table, and inspect the corresponding issue files. Keep BAliBASE and HOMSTRAD separate.
+2. For each dataset and metric, give every family equal weight and calculate the number of finite observations, mean, median, sample SD (`n − 1` denominator), Q1 and Q3 using linear interpolation at `(n − 1)p`, and IQR (`Q3 − Q1`). Count missing and nonfinite values separately and omit them from these calculations without imputation.
+3. Among families with defined normalized RF, count exact zeros and divide by the number of defined observations to obtain the zero-RF percentage.
+4. Join the score tables one-to-one on both `dataset` and `family`. For each of the six alignment-score/tree-error pairs per dataset, retain only observations with both values finite. Calculate Spearman correlation as the Pearson correlation of average ranks, using average ranks for ties. Report the pair count and mark correlations undefined when either variable is constant or fewer than two pairs remain.
+5. Compare the results with [metric_summary.csv](scores/summary/metric_summary.csv), [coverage.csv](scores/summary/coverage.csv), [correlations.csv](scores/summary/correlations.csv) and [joined_scores.csv](scores/summary/joined_scores.csv). These calculations require no MAFFT, IQ-TREE or FastSP reruns.
 
-The script requires only **Python 3.8+ and its standard library**; no additional packages are needed. It locates the archive relative to its own file, checks the CSVs and bundled alignment files, verifies the RF formula from saved counts, regenerates seven CSV tables under `scores/summary/`, and prints the coverage, metric and correlation Markdown tables used above. It never invokes MAFFT, IQ-TREE, FastSP or the original evaluation scripts, and does not modify source results or the README. It reports undefined statistics as `undefined` in Markdown and empty numeric CSV fields (correlations also include a status field). Missing and nonfinite metric values are counted, omitted from descriptive statistics, and omitted pairwise for correlations; no imputation is used. Duplicate score/issue keys or inconsistent files cause an error.
-
-To use a different archive or output location:
-
-```bash
-python3 scripts/summarize_results.py --root /path/to/mafft --output /tmp/mafft-summary
-```
-
-The generated [input_hashes.csv](scores/summary/input_hashes.csv) fingerprints the four source score/issue CSVs. The separate verification of bootstrap-derived weights described above was a read-only audit of saved trees using the existing Biopython environment; the lightweight summary script does not reparse bootstrap trees or recompute raw scores. NumPy/SciPy were used only for independent numerical verification, not as summary-script dependencies.
-
-Original evaluation scripts are preserved as `.txt` evidence because some execute immediately and retain absolute Nexus paths. Inspect and adapt paths before any intentional full-pipeline reuse; they are not the commands for reproducing these summary tables.
+The saved [input_hashes.csv](scores/summary/input_hashes.csv) fingerprints the four source score/issue CSVs. The separate verification of bootstrap-derived weights described above was a read-only audit of saved trees using Biopython. NumPy/SciPy were used for independent numerical verification. Those checks are recorded here as completed validation, rather than as bundled executable workflows.
