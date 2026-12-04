@@ -1,0 +1,238 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40030.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 32 sequences with 818 amino-acid sites
+Number of constant sites: 225 (= 27.5061% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 225 (= 27.5061% of all sites)
+Number of parsimony informative sites: 340
+Number of distinct site patterns: 639
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9140
+
+ Category  Relative_rate  Proportion
+  1         0.1195         0.2500
+  2         0.4493         0.2500
+  3         0.9841         0.2500
+  4         2.4471         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -22029.2284 (s.e. 749.3681)
+Unconstrained log-likelihood (without tree): -5012.8206
+Number of free parameters (#branches + #model parameters): 62
+Akaike information criterion (AIC) score: 44182.4568
+Corrected Akaike information criterion (AICc) score: 44192.8038
+Bayesian information criterion (BIC) score: 44474.2822
+
+Total tree length (sum of branch lengths): 42.7054
+Sum of internal branch lengths: 14.7602 (34.5629% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1cpj_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1cpj_A
+|
++--CATB_CHICK
+|
+|          +----------------------TNAG_HUMAN
++----------| (100)
+           |             +--------CATC_SCHMA
+           |      +------| (100)
+           |      |      +--------1jqp_A
+           |   +--| (93)
+           |   |  |      +-----1nb3_A
+           |   |  +------| (100)
+           |   |         |               +------1m6d_A
+           |   |         |           +---| (96)
+           |   |         |           |   +----CPR1_DROME
+           |   |         |        +--| (69)
+           |   |         |        |  |         +-----CYS1_LEIPI
+           |   |         |        |  |      +--| (56)
+           |   |         |        |  |      |  +----CYSP_TRYBB
+           |   |         |        |  |  +---| (100)
+           |   |         |        |  |  |   +-----CYS2_LEIPI
+           |   |         |        |  +--| (58)
+           |   |         |        |     +----CYS1_DICDI
+           |   |         |     +--| (42)
+           |   |         |     |  |  +----------------------CYSP_THEPA
+           |   |         |     |  +--| (66)
+           |   |         |     |     |     +--ORYA_ORYSA
+           |   |         |     |     |  +--| (55)
+           |   |         |     |     |  |  +-------CPR2_ARATH
+           |   |         |     |     +--| (93)
+           |   |         |     |        |      +--PAP3_CARPA
+           |   |         |     |        +------| (100)
+           |   |         |     |               +--PAP4_CARPA
+           |   |         |  +--| (70)
+           |   |         |  |  |     +--CATL_CHICK
+           |   |         |  |  |  +--| (86)
+           |   |         |  |  |  |  |     +--CATJ_MOUSE
+           |   |         |  |  |  |  |  +--| (83)
+           |   |         |  |  |  |  |  |  |  +--CATR_MOUSE
+           |   |         |  |  |  |  |  |  +--| (49)
+           |   |         |  |  |  |  |  |     +--CATQ_RAT
+           |   |         |  |  |  |  +--| (100)
+           |   |         |  |  |  |     +--CATM_MOUSE
+           |   |         |  |  +--| (79)
+           |   |         |  |     |        +---1glo_A
+           |   |         |  |     |     +--| (62)
+           |   |         |  |     |     |  +---------CATL_BRUPA
+           |   |         |  |     |  +--| (37)
+           |   |         |  |     |  |  |     +--CYS1_HOMAM
+           |   |         |  |     |  |  |  +--| (79)
+           |   |         |  |     |  |  |  |  +--CYS2_HOMAM
+           |   |         |  |     |  |  +--| (100)
+           |   |         |  |     |  |     +--CYS3_HOMAM
+           |   |         |  |     +--| (52)
+           |   |         |  |        |  +--CATL_SARPE
+           |   |         |  |        +--| (100)
+           |   |         |  |           +--CATL_DROME
+           |   |         +--| (85)
+           |   |            +--------ACP1_ENTHI
+           +---| (96)
+               |       +--CAL2_GIALA
+               +-------| (100)
+                       +-----CAL1_GIALA
+
+Tree in newick format:
+
+(1cpj_A:0.1872135267,CATB_CHICK:0.3151311295,(TNAG_HUMAN:3.6243902047,(((CATC_SCHMA:1.5229337549,1jqp_A:1.4486467823)100:1.1906801750,(1nb3_A:0.9800246216,(((((1m6d_A:1.2205085509,CPR1_DROME:0.8295562426)96:0.7414245778,(((CYS1_LEIPI:0.9707921521,CYSP_TRYBB:0.8994036956)56:0.2571851913,CYS2_LEIPI:0.9864421694)100:0.7640255314,CYS1_DICDI:0.8981051322)58:0.1734754416)69:0.4472594358,(CYSP_THEPA:3.6585459774,((ORYA_ORYSA:0.5588239236,CPR2_ARATH:1.2570541696)55:0.1695965592,(PAP3_CARPA:0.1455772916,PAP4_CARPA:0.1276913719)100:1.2012991190)93:0.3041812205)66:0.3717127921)42:0.1030320755,((CATL_CHICK:0.3482813000,((CATJ_MOUSE:0.4549890227,(CATR_MOUSE:0.2391016187,CATQ_RAT:0.3542043243)49:0.0939134631)83:0.1074523543,CATM_MOUSE:0.3733490627)100:0.6043557033)86:0.1854164385,(((1glo_A:0.7249021663,CATL_BRUPA:1.5710734896)62:0.2302633251,((CYS1_HOMAM:0.3142056807,CYS2_HOMAM:0.2639442802)79:0.0981688261,CYS3_HOMAM:0.2877305637)100:0.3944785304)37:0.0886049567,(CATL_SARPE:0.1459561266,CATL_DROME:0.1882054685)100:0.4425295420)52:0.1478675736)79:0.2593485555)70:0.2784446275,ACP1_ENTHI:1.5278480394)85:0.5105901699)100:1.1552163560)93:0.5851666186,(CAL2_GIALA:0.5401019532,CAL1_GIALA:0.9804228518)100:1.2986687950)96:0.7480524038)100:1.8078149810);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -22029.228549
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1cpj_A
+|
++--CATB_CHICK
+|
+|          +----------------------TNAG_HUMAN
++----------| (100)
+           |             +--------CATC_SCHMA
+           |      +------| (100)
+           |      |      +--------1jqp_A
+           |   +--| (93)
+           |   |  |      +-----1nb3_A
+           |   |  +------| (100)
+           |   |         |               +------1m6d_A
+           |   |         |           +---| (96)
+           |   |         |           |   +----CPR1_DROME
+           |   |         |        +--| (69)
+           |   |         |        |  |         +-----CYS1_LEIPI
+           |   |         |        |  |      +--| (56)
+           |   |         |        |  |      |  +----CYSP_TRYBB
+           |   |         |        |  |  +---| (100)
+           |   |         |        |  |  |   +-----CYS2_LEIPI
+           |   |         |        |  +--| (58)
+           |   |         |        |     +----CYS1_DICDI
+           |   |         |     +--| (42)
+           |   |         |     |  |  +----------------------CYSP_THEPA
+           |   |         |     |  +--| (66)
+           |   |         |     |     |     +--ORYA_ORYSA
+           |   |         |     |     |  +--| (55)
+           |   |         |     |     |  |  +-------CPR2_ARATH
+           |   |         |     |     +--| (93)
+           |   |         |     |        |      +--PAP3_CARPA
+           |   |         |     |        +------| (100)
+           |   |         |     |               +--PAP4_CARPA
+           |   |         |  +--| (70)
+           |   |         |  |  |     +--CATL_CHICK
+           |   |         |  |  |  +--| (86)
+           |   |         |  |  |  |  |     +--CATJ_MOUSE
+           |   |         |  |  |  |  |  +--| (83)
+           |   |         |  |  |  |  |  |  |  +--CATR_MOUSE
+           |   |         |  |  |  |  |  |  +--| (49)
+           |   |         |  |  |  |  |  |     +--CATQ_RAT
+           |   |         |  |  |  |  +--| (100)
+           |   |         |  |  |  |     +--CATM_MOUSE
+           |   |         |  |  +--| (79)
+           |   |         |  |     |        +---1glo_A
+           |   |         |  |     |     +--| (62)
+           |   |         |  |     |     |  +---------CATL_BRUPA
+           |   |         |  |     |  +--| (37)
+           |   |         |  |     |  |  |     +--CYS1_HOMAM
+           |   |         |  |     |  |  |  +--| (79)
+           |   |         |  |     |  |  |  |  +--CYS2_HOMAM
+           |   |         |  |     |  |  +--| (100)
+           |   |         |  |     |  |     +--CYS3_HOMAM
+           |   |         |  |     +--| (52)
+           |   |         |  |        |  +--CATL_SARPE
+           |   |         |  |        +--| (100)
+           |   |         |  |           +--CATL_DROME
+           |   |         +--| (85)
+           |   |            +--------ACP1_ENTHI
+           +---| (96)
+               |       +--CAL2_GIALA
+               +-------| (100)
+                       +-----CAL1_GIALA
+
+
+Consensus tree in newick format: 
+
+(1cpj_A:0.1877649101,CATB_CHICK:0.3146137988,(TNAG_HUMAN:3.6236153076,(((CATC_SCHMA:1.5229003024,1jqp_A:1.4482563835)100:1.1903894083,(1nb3_A:0.9796807837,(((((1m6d_A:1.2204021959,CPR1_DROME:0.8286565979)96:0.7418318490,(((CYS1_LEIPI:0.9704824258,CYSP_TRYBB:0.8989780146)56:0.2571973307,CYS2_LEIPI:0.9860251982)100:0.7636950827,CYS1_DICDI:0.8976859404)58:0.1735260496)69:0.4469756085,(CYSP_THEPA:3.6570218203,((ORYA_ORYSA:0.5587361635,CPR2_ARATH:1.2564839760)55:0.1695415711,(PAP3_CARPA:0.1456948727,PAP4_CARPA:0.1275449030)100:1.2007850183)93:0.3037792874)66:0.3721468835)42:0.1030191936,((CATL_CHICK:0.3481767731,((CATJ_MOUSE:0.4548579856,(CATR_MOUSE:0.2390607914,CATQ_RAT:0.3541054371)49:0.0939094706)83:0.1074106177,CATM_MOUSE:0.3733034059)100:0.6041987259)86:0.1854351461,(((1glo_A:0.7245293824,CATL_BRUPA:1.5704208746)62:0.2305092703,((CYS1_HOMAM:0.3141279706,CYS2_HOMAM:0.2638724891)79:0.0981469814,CYS3_HOMAM:0.2876727695)100:0.3942864482)37:0.0887307011,(CATL_SARPE:0.1458398888,CATL_DROME:0.1882412169)100:0.4423426082)52:0.1478099845)79:0.2591885791)70:0.2786076169,ACP1_ENTHI:1.5273205381)85:0.5105729674)100:1.1550744475)93:0.5851716860,(CAL2_GIALA:0.5404643997,CAL1_GIALA:0.9799543067)100:1.2982196760)96:0.7480085561)100:1.8074102193);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40030.treefile -m "LG+G4{0.913993}" --length 818
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40030.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40030.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:22:53 2026
+Total CPU time used: 350.125642 seconds (0h:5m:50s)
+Total wall-clock time used: 89.03651404 seconds (0h:1m:29s)
+

@@ -1,0 +1,51 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=8;
+TAXLABELS
+[1] '1bgl_A'
+[2] 'BGAL_THEMA'
+[3] 'BGA2_ECOLI'
+[4] 'BGAL_BACHD'
+[5] 'BGAL_STAXY'
+[6] 'BGAL_ACTPL'
+[7] 'BGAL_KLULA'
+[8] 'BGAL_ARTSP'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=8 nsplits=28;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 4,
+	96	 2 4,
+	100	 3,
+	100	 7,
+	100	 8,
+	85	 7 8,
+	58	 3 7 8,
+	100	 5,
+	100	 6,
+	100	 5 6,
+	89	 1 2 4,
+	100	 1,
+	41	 1 2 3 4,
+	14	 3 7,
+	9	 1 5 6,
+	0	 1 2 4 8,
+	0	 1 8,
+	2	 1 4 5 6,
+	0	 2 3,
+	3	 1 4,
+	0	 1 3,
+	0	 2 3 4,
+	0	 3 5 6,
+	0	 1 2,
+	0	 4 5 6,
+	0	 3 8,
+	0	 2 4 8,
+;
+END; [Splits]
+

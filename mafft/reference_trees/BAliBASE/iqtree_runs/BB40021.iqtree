@@ -1,0 +1,210 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40021.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 25 sequences with 925 amino-acid sites
+Number of constant sites: 260 (= 28.1081% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 260 (= 28.1081% of all sites)
+Number of parsimony informative sites: 335
+Number of distinct site patterns: 719
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7128
+
+ Category  Relative_rate  Proportion
+  1         0.0769         0.2500
+  2         0.3695         0.2500
+  3         0.9295         0.2500
+  4         2.6240         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20448.3903 (s.e. 599.1440)
+Unconstrained log-likelihood (without tree): -5803.7913
+Number of free parameters (#branches + #model parameters): 48
+Akaike information criterion (AIC) score: 40992.7807
+Corrected Akaike information criterion (AICc) score: 40998.1505
+Bayesian information criterion (BIC) score: 41224.6108
+
+Total tree length (sum of branch lengths): 61.8469
+Sum of internal branch lengths: 17.4074 (28.1459% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'CTRA_GADMO' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------CTRA_GADMO
+|
+|                     +--------------------TMS3_HUMAN
+|                  +--| (59)
+|                  |  +---------------TMS2_MOUSE
+|               +--| (38)
+|               |  +--------------------------KAL_HUMAN
+|            +--| (28)
+|            |  +----------------------TMS5_HUMAN
+|      +-----| (69)
+|      |     +------------------------HEPS_HUMAN
+|  +---| (60)
+|  |   |  +----------------------PSS8_HUMAN
+|  |   +--| (38)
+|  |      |            +------------------FA12_CAVPO
+|  |      +------------| (100)
+|  |                   +-----------------------HGFA_HUMAN
++--| (41)
+|  |    +---------------------------PLMN_BOVIN
+|  +----| (77)
+|       +------------TRYT_PIG
+|
+|               +-------------TRYP_ASTFL
+|           +---| (78)
+|           |   |               +--DER3_DERPT
+|           |   +---------------| (100)
+|           |                   +--DEF3_DERFA
+|        +--| (35)
+|        |  +-----------------------CTR1_PENVA
+|     +--| (47)
+|     |  |              +-------TRY5_AEDAE
+|     |  +--------------| (100)
+|     |                 +--------------TRY3_AEDAE
+|  +--| (61)
+|  |  |                     +-------------------------------GILX_HELHO
+|  |  |          +----------| (100)
+|  |  |          |          |        +----VSP3_BOTJA
+|  |  |          |          +--------| (100)
+|  |  |          |                   +--VSP1_AGKCO
+|  |  |  +-------| (71)
+|  |  |  |       +---------------------------CFAD_MOUSE
+|  |  +--| (73)
+|  |     |   +--TRY1_RAT
+|  |     +---| (99)
+|  |         +-----5ptp_
++--| (37)
+   |                              +--FA9_RAT
+   +------------------------------| (100)
+                                  +--FA9_BOVIN
+
+Tree in newick format:
+
+(CTRA_GADMO:2.3114652963,((((((TMS3_HUMAN:2.4204259662,TMS2_MOUSE:1.8591368797)59:0.4465543729,KAL_HUMAN:3.0836133806)38:0.2485939633,TMS5_HUMAN:2.5912069918)28:0.1230503855,HEPS_HUMAN:2.8299197130)69:0.6760411221,(PSS8_HUMAN:2.6203201003,(FA12_CAVPO:2.2347304137,HGFA_HUMAN:2.7236928284)100:1.5342440980)38:0.2855149749)60:0.5581727319,(PLMN_BOVIN:3.2153899726,TRYT_PIG:1.4744647019)77:0.6416605535)41:0.1896798195,(((((TRYP_ASTFL:1.5955963952,(DER3_DERPT:0.1719521605,DEF3_DERFA:0.3003984415)100:1.8944269210)78:0.5238618230,CTR1_PENVA:2.7776946594)35:0.1344548106,(TRY5_AEDAE:0.9142536159,TRY3_AEDAE:1.7756448887)100:1.7791535590)47:0.1430420338,(((GILX_HELHO:3.6289724374,(VSP3_BOTJA:0.5798753652,VSP1_AGKCO:0.2836209085)100:1.1160148630)100:1.2999828800,CFAD_MOUSE:3.1587295142)71:0.9006598073,(TRY1_RAT:0.3248617544,5ptp_:0.7784916531)99:0.5371134927)73:0.3684682594)61:0.3773711173,(FA9_RAT:0.4375390478,FA9_BOVIN:0.3475282618)100:3.4803145490)37:0.1490044537);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20448.553053
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------CTRA_GADMO
+|
+|                       +--------------------TMS3_HUMAN
+|                   +---| (59)
+|                   |   +---------------TMS2_MOUSE
+|                +--| (38)
+|                |  +--------------------------KAL_HUMAN
+|             +--| (28)
+|             |  +----------------------TMS5_HUMAN
+|       +-----| (69)
+|       |     +------------------------HEPS_HUMAN
+|  +----| (60)
+|  |    |  +----------------------PSS8_HUMAN
+|  |    +--| (38)
+|  |       |            +-------------------FA12_CAVPO
+|  |       +------------| (100)
+|  |                    +-----------------------HGFA_HUMAN
++--| (41)
+|  |    +---------------------------PLMN_BOVIN
+|  +----| (77)
+|       +------------TRYT_PIG
+|
+|               +-------------TRYP_ASTFL
+|           +---| (78)
+|           |   |               +--DER3_DERPT
+|           |   +---------------| (100)
+|           |                   +--DEF3_DERFA
+|        +--| (36)
+|        |  |             +-------TRY5_AEDAE
+|        |  +-------------| (100)
+|        |                +---------------TRY3_AEDAE
+|     +--| (47)
+|     |  +------------------------CTR1_PENVA
+|  +--| (61)
+|  |  |                     +-------------------------------GILX_HELHO
+|  |  |          +----------| (100)
+|  |  |          |          |         +----VSP3_BOTJA
+|  |  |          |          +---------| (100)
+|  |  |          |                    +--VSP1_AGKCO
+|  |  |  +-------| (71)
+|  |  |  |       +---------------------------CFAD_MOUSE
+|  |  +--| (73)
+|  |     |   +--TRY1_RAT
+|  |     +---| (99)
+|  |         +-----5ptp_
++--| (37)
+   |                              +--FA9_RAT
+   +------------------------------| (100)
+                                  +--FA9_BOVIN
+
+
+Consensus tree in newick format: 
+
+(CTRA_GADMO:2.3124319092,((((((TMS3_HUMAN:2.4331004803,TMS2_MOUSE:1.8561520524)59:0.4477705690,KAL_HUMAN:3.0998457119)38:0.2496420443,TMS5_HUMAN:2.6001069111)28:0.1212788155,HEPS_HUMAN:2.8339304447)69:0.6961686664,(PSS8_HUMAN:2.6337359639,(FA12_CAVPO:2.2454669923,HGFA_HUMAN:2.7230994001)100:1.5228744240)38:0.2756628247)60:0.5634706021,(PLMN_BOVIN:3.2161079358,TRYT_PIG:1.4793759722)77:0.6333133685)41:0.1922920807,(((((TRYP_ASTFL:1.5992664043,(DER3_DERPT:0.1736507101,DEF3_DERFA:0.2991653556)100:1.8463144246)78:0.4471574636,(TRY5_AEDAE:0.8917259324,TRY3_AEDAE:1.7950128283)100:1.6123470522)36:0.3435469662,CTR1_PENVA:2.8687407858)47:0.1182665192,(((GILX_HELHO:3.6278347012,(VSP3_BOTJA:0.5806843587,VSP1_AGKCO:0.2820147475)100:1.1307154740)100:1.2903337570,CFAD_MOUSE:3.1632924129)71:0.9001994581,(TRY1_RAT:0.3284664447,5ptp_:0.7760016389)99:0.5216774510)73:0.3635004239)61:0.3637576836,(FA9_RAT:0.4306693377,FA9_BOVIN:0.3562090186)100:3.4891747260)37:0.1403147220);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40021.treefile -m "LG+G4{0.712802}" --length 925
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40021.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40021.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:19:48 2026
+Total CPU time used: 383.395272 seconds (0h:6m:23s)
+Total wall-clock time used: 97.74120784 seconds (0h:1m:37s)
+

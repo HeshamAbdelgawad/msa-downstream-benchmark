@@ -1,0 +1,198 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40023.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 22 sequences with 8200 amino-acid sites
+Number of constant sites: 6554 (= 79.9268% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 6554 (= 79.9268% of all sites)
+Number of parsimony informative sites: 583
+Number of distinct site patterns: 1765
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.0363
+
+ Category  Relative_rate  Proportion
+  1         0.2976         0.2500
+  2         0.6588         0.2500
+  3         1.0709         0.2500
+  4         1.9727         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -53177.0939 (s.e. 971.8455)
+Unconstrained log-likelihood (without tree): -37730.3584
+Number of free parameters (#branches + #model parameters): 42
+Akaike information criterion (AIC) score: 106438.1877
+Corrected Akaike information criterion (AICc) score: 106438.6305
+Bayesian information criterion (BIC) score: 106732.6871
+
+Total tree length (sum of branch lengths): 23.9857
+Sum of internal branch lengths: 6.2844 (26.2005% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1lci_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1lci_
+|
+|  +---LUCI_PHOPE
++--| (99)
+|  |                                                +-------1amu_A
+|  |                                             +--| (97)
+|  |                                             |  +--------PKSJ_BACSU
+|  |                                          +--| (95)
+|  |                                          |  +---------------ACVS_STRCL
+|  |                                       +--| (80)
+|  |                                       |  |  +--------------ENTF_ECO57
+|  |                                       |  +--| (82)
+|  |                                       |     +----------------LYS2_SCHPO
+|  |                                    +--| (75)
+|  |                                    |  +--------------------DLTA_BACSU
+|  |                              +-----| (100)
+|  |                              |     +--------------ANGR_VIBAN
+|  |                           +--| (87)
+|  |                           |  +------------------------ACS1_RHIME
+|  |                        +--| (94)
+|  |                        |  +-----------------1t5d_X
+|  |                     +--| (48)
+|  |                     |  |            +------FAT2_YEAST
+|  |                     |  +------------| (100)
+|  |                     |               +------FAT2_SCHPO
+|  |                  +--| (82)
+|  |                  |  |             +-----1ult_A
+|  |                  |  |  +----------| (100)
+|  |                  |  |  |          +--------ALKK_PSEOL
+|  |                  |  +--| (58)
+|  |                  |     |  +------------YDID_ECOLI
+|  |                  |     +--| (99)
+|  |                  |        |         +----1md9_A
+|  |                  |        +---------| (100)
+|  |                  |                  +-------ENTE_ECO57
+|  |               +--| (81)
+|  |               |  +-----------------CAIC_ECO57
+|  +---------------| (100)
+|                  |  +---------LCFA_BACSU
+|                  +--| (94)
+|                     +---------LCFA_ECO57
+|
++---LUCI_LUCCR
+
+Tree in newick format:
+
+(1lci_:0.1939052907,(LUCI_PHOPE:0.2997836649,(((((((((((1amu_A:0.6089186188,PKSJ_BACSU:0.6633305554)97:0.1795397245,ACVS_STRCL:1.1091168447)95:0.1801126934,(ENTF_ECO57:1.0415203938,LYS2_SCHPO:1.1721332043)82:0.2054836782)80:0.1225086055,DLTA_BACSU:1.4401782595)75:0.0857154166,ANGR_VIBAN:1.0313732989)100:0.4528850956,ACS1_RHIME:1.7652630952)87:0.1184478518,1t5d_X:1.2639588895)94:0.2317476181,(FAT2_YEAST:0.5206666394,FAT2_SCHPO:0.4860123209)100:0.8939980216)48:0.0725137492,((1ult_A:0.4760562898,ALKK_PSEOL:0.6810562253)100:0.7993777594,(YDID_ECOLI:0.9521918432,(1md9_A:0.4042440455,ENTE_ECO57:0.5973907712)100:0.6865771880)99:0.2713670389)58:0.1490739741)82:0.2008885910,CAIC_ECO57:1.2904288368)81:0.1675795451,(LCFA_BACSU:0.7009103744,LCFA_ECO57:0.7235751085)94:0.1841007672)100:1.1111308610)99:0.1713166675,LUCI_LUCCR:0.2792812982);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -53177.093885
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1lci_
+|
+|  +---LUCI_PHOPE
++--| (99)
+|  |                                                +-------1amu_A
+|  |                                             +--| (97)
+|  |                                             |  +--------PKSJ_BACSU
+|  |                                          +--| (95)
+|  |                                          |  +---------------ACVS_STRCL
+|  |                                       +--| (80)
+|  |                                       |  |  +--------------ENTF_ECO57
+|  |                                       |  +--| (82)
+|  |                                       |     +----------------LYS2_SCHPO
+|  |                                    +--| (75)
+|  |                                    |  +--------------------DLTA_BACSU
+|  |                              +-----| (100)
+|  |                              |     +--------------ANGR_VIBAN
+|  |                           +--| (87)
+|  |                           |  +------------------------ACS1_RHIME
+|  |                        +--| (94)
+|  |                        |  +-----------------1t5d_X
+|  |                     +--| (48)
+|  |                     |  |            +------FAT2_YEAST
+|  |                     |  +------------| (100)
+|  |                     |               +------FAT2_SCHPO
+|  |                  +--| (82)
+|  |                  |  |             +-----1ult_A
+|  |                  |  |  +----------| (100)
+|  |                  |  |  |          +--------ALKK_PSEOL
+|  |                  |  +--| (58)
+|  |                  |     |  +------------YDID_ECOLI
+|  |                  |     +--| (99)
+|  |                  |        |         +----1md9_A
+|  |                  |        +---------| (100)
+|  |                  |                  +-------ENTE_ECO57
+|  |               +--| (81)
+|  |               |  +-----------------CAIC_ECO57
+|  +---------------| (100)
+|                  |  +---------LCFA_BACSU
+|                  +--| (94)
+|                     +---------LCFA_ECO57
+|
++---LUCI_LUCCR
+
+
+Consensus tree in newick format: 
+
+(1lci_:0.1939027080,(LUCI_PHOPE:0.2997616738,(((((((((((1amu_A:0.6091031957,PKSJ_BACSU:0.6631536555)97:0.1795103421,ACVS_STRCL:1.1093226857)95:0.1803011600,(ENTF_ECO57:1.0416728856,LYS2_SCHPO:1.1723303356)82:0.2053194873)80:0.1225398753,DLTA_BACSU:1.4404750140)75:0.0856001632,ANGR_VIBAN:1.0315350007)100:0.4528321386,ACS1_RHIME:1.7654946587)87:0.1184637733,1t5d_X:1.2641345474)94:0.2318095498,(FAT2_YEAST:0.5205333036,FAT2_SCHPO:0.4861571349)100:0.8941178084)48:0.0724903834,((1ult_A:0.4759914585,ALKK_PSEOL:0.6811652035)100:0.7995161274,(YDID_ECOLI:0.9522584560,(1md9_A:0.4043084863,ENTE_ECO57:0.5973406639)100:0.6866250972)99:0.2713225475)58:0.1490805126)82:0.2008890786,CAIC_ECO57:1.2905013969)81:0.1675953793,(LCFA_BACSU:0.7009083702,LCFA_ECO57:0.7236399882)94:0.1840805819)100:1.1111968961)99:0.1713409473,LUCI_LUCCR:0.2792965509);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40023.treefile -m "LG+G4{2.03628}" --length 8200
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40023.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40023.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:18:24 2026
+Total CPU time used: 660.581155 seconds (0h:11m:0s)
+Total wall-clock time used: 166.9350772 seconds (0h:2m:46s)
+

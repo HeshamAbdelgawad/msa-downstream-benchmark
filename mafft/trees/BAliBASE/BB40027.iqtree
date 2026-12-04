@@ -1,0 +1,242 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40027.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 33 sequences with 4116 amino-acid sites
+Number of constant sites: 1775 (= 43.1244% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1775 (= 43.1244% of all sites)
+Number of parsimony informative sites: 590
+Number of distinct site patterns: 2216
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.3555
+
+ Category  Relative_rate  Proportion
+  1         0.3323         0.2500
+  2         0.6882         0.2500
+  3         1.0768         0.2500
+  4         1.9027         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -45386.8245 (s.e. 1041.1101)
+Unconstrained log-likelihood (without tree): -27612.1766
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 90901.6489
+Corrected Akaike information criterion (AICc) score: 90903.7027
+Bayesian information criterion (BIC) score: 91306.2977
+
+Total tree length (sum of branch lengths): 33.8539
+Sum of internal branch lengths: 12.6032 (37.2282% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1h2b_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------1h2b_A
+|
+|                  +------------1vj0_A
+|            +-----| (99)
+|            |     +---------------FDEH_PSEPU
+|         +--| (84)
+|         |  |     +-------------FADH_AMYME
+|         |  +-----| (99)
+|         |        |      +-----1f8f_A
+|         |        +------| (100)
+|         |               +----XYLB_PSEPU
+|      +--| (45)
+|      |  |                       +------------------YMN1_YEAST
+|      |  |              +--------| (100)
+|      |  |              |        |  +-------------1vj1_A
+|      |  |              |        +--| (93)
+|      |  |              |           |  +-------YNCB_ECOLI
+|      |  |              |           +--| (83)
+|      |  |              |              |  +-----------P1_ARATH
+|      |  |              |              +--| (50)
+|      |  |              |                 |       +--LB4D_HUMAN
+|      |  |              |                 +-------| (100)
+|      |  |              |                         +--LB4D_RABIT
+|      |  |           +--| (57)
+|      |  |           |  |                      +-----1gu7_A
+|      |  |           |  |                 +----| (98)
+|      |  |           |  |                 |    +-------------MRF1_YEAST
+|      |  |           |  +-----------------| (100)
+|      |  |           |                    +---------MRF1_SCHPO
+|      |  |        +--| (73)
+|      |  |        |  +-------------QOR_LEIAM
+|      |  |     +--| (55)
+|      |  |     |  +-------------------------1o89_A
+|      |  |  +--| (49)
+|      |  |  |  |                 +---------MCAS_MYCBO
+|      |  |  |  |           +-----| (100)
+|      |  |  |  |           |     +----------ERY2_SACER
+|      |  |  |  |     +-----| (100)
+|      |  |  |  |     |     |            +---FAS_CHICK
+|      |  |  |  |     |     +------------| (100)
+|      |  |  |  |     |                  +---FAS_HUMAN
+|      |  |  |  |  +--| (73)
+|      |  |  |  |  |  +-------------1iyz_A
+|      |  |  |  +--| (53)
+|      |  |  |     |             +---VAT1_HUMAN
+|      |  |  |     +-------------| (100)
+|      |  |  |                   +------VAT1_TORCA
+|      |  +--| (94)
+|      |     |                         +---ZDH1_STAAM
+|      |     |     +-------------------| (100)
+|      |     |     |                   +--ZDH1_STAEP
+|      |     |  +--| (48)
+|      |     |  |  |           +----1qor_A
+|      |     |  |  |    +------| (100)
+|      |     |  |  |    |      +----QOR_PSEAE
+|      |     |  |  +----| (99)
+|      |     |  |       +-------------QOR_YEAST
+|      |     +--| (52)
+|      |        |            +--QOR_BOVIN
+|      |        +------------| (100)
+|      |                     +--QOR_MOUSE
++------| (100)
+|      +----------------------XYLD_MORMO
+|
++----------ADH_SULSO
+
+Tree in newick format:
+
+(1h2b_A:0.6603951671,((((1vj0_A:0.8907959715,FDEH_PSEPU:1.0626754319)99:0.4331373666,(FADH_AMYME:0.9616185191,(1f8f_A:0.4169317994,XYLB_PSEPU:0.3533896849)100:0.4869885218)99:0.4119533286)84:0.1999797410,((((((YMN1_YEAST:1.2595084835,(1vj1_A:0.9139333713,(YNCB_ECOLI:0.5700218908,(P1_ARATH:0.8094276963,(LB4D_HUMAN:0.1590149305,LB4D_RABIT:0.1233761241)100:0.5610977173)50:0.1272033513)83:0.2428130460)93:0.2384481753)100:0.5984678216,((1gu7_A:0.4155842764,MRF1_YEAST:0.9066753814)98:0.3262246945,MRF1_SCHPO:0.7029036551)100:1.1767955330)57:0.1622347541,QOR_LEIAM:0.9637767668)73:0.2491970902,1o89_A:1.7125111181)55:0.1654965279,((((MCAS_MYCBO:0.6869577736,ERY2_SACER:0.7291600316)100:0.4069922344,(FAS_CHICK:0.2732036789,FAS_HUMAN:0.2694890345)100:0.8789039631)100:0.4415018547,1iyz_A:0.9331577200)73:0.1318284435,(VAT1_HUMAN:0.2753537103,VAT1_TORCA:0.5124673612)100:0.9563502650)53:0.1986353653)49:0.1116505704,(((ZDH1_STAAM:0.3079261842,ZDH1_STAEP:0.2154159822)100:1.3313575920,((1qor_A:0.3525004035,QOR_PSEAE:0.3806611059)100:0.4683564114,QOR_YEAST:0.9419288782)99:0.3652866889)48:0.1051442200,(QOR_BOVIN:0.0929251589,QOR_MOUSE:0.1598082671)100:0.8867118856)52:0.1698350412)94:0.2099275092)45:0.0651725289,XYLD_MORMO:1.5058939145)100:0.4955200834,ADH_SULSO:0.7313179578);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -45386.824297
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---------1h2b_A
+|
+|                  +------------1vj0_A
+|            +-----| (99)
+|            |     +---------------FDEH_PSEPU
+|         +--| (84)
+|         |  |     +-------------FADH_AMYME
+|         |  +-----| (99)
+|         |        |      +-----1f8f_A
+|         |        +------| (100)
+|         |               +----XYLB_PSEPU
+|      +--| (45)
+|      |  |                       +------------------YMN1_YEAST
+|      |  |              +--------| (100)
+|      |  |              |        |  +-------------1vj1_A
+|      |  |              |        +--| (93)
+|      |  |              |           |  +-------YNCB_ECOLI
+|      |  |              |           +--| (83)
+|      |  |              |              |  +-----------P1_ARATH
+|      |  |              |              +--| (50)
+|      |  |              |                 |       +--LB4D_HUMAN
+|      |  |              |                 +-------| (100)
+|      |  |              |                         +--LB4D_RABIT
+|      |  |           +--| (57)
+|      |  |           |  |                      +-----1gu7_A
+|      |  |           |  |                 +----| (98)
+|      |  |           |  |                 |    +-------------MRF1_YEAST
+|      |  |           |  +-----------------| (100)
+|      |  |           |                    +---------MRF1_SCHPO
+|      |  |        +--| (73)
+|      |  |        |  +-------------QOR_LEIAM
+|      |  |     +--| (55)
+|      |  |     |  +-------------------------1o89_A
+|      |  |  +--| (49)
+|      |  |  |  |                 +---------MCAS_MYCBO
+|      |  |  |  |           +-----| (100)
+|      |  |  |  |           |     +----------ERY2_SACER
+|      |  |  |  |     +-----| (100)
+|      |  |  |  |     |     |            +---FAS_CHICK
+|      |  |  |  |     |     +------------| (100)
+|      |  |  |  |     |                  +---FAS_HUMAN
+|      |  |  |  |  +--| (73)
+|      |  |  |  |  |  +-------------1iyz_A
+|      |  |  |  +--| (53)
+|      |  |  |     |             +---VAT1_HUMAN
+|      |  |  |     +-------------| (100)
+|      |  |  |                   +------VAT1_TORCA
+|      |  +--| (94)
+|      |     |                         +---ZDH1_STAAM
+|      |     |     +-------------------| (100)
+|      |     |     |                   +--ZDH1_STAEP
+|      |     |  +--| (48)
+|      |     |  |  |           +----1qor_A
+|      |     |  |  |    +------| (100)
+|      |     |  |  |    |      +----QOR_PSEAE
+|      |     |  |  +----| (99)
+|      |     |  |       +-------------QOR_YEAST
+|      |     +--| (52)
+|      |        |            +--QOR_BOVIN
+|      |        +------------| (100)
+|      |                     +--QOR_MOUSE
++------| (100)
+|      +----------------------XYLD_MORMO
+|
++----------ADH_SULSO
+
+
+Consensus tree in newick format: 
+
+(1h2b_A:0.6604074689,((((1vj0_A:0.8907614285,FDEH_PSEPU:1.0627187356)99:0.4331215239,(FADH_AMYME:0.9616379855,(1f8f_A:0.4169613438,XYLB_PSEPU:0.3533709998)100:0.4869878093)99:0.4120064257)84:0.1999794239,((((((YMN1_YEAST:1.2594000401,(1vj1_A:0.9140193629,(YNCB_ECOLI:0.5700970227,(P1_ARATH:0.8093883572,(LB4D_HUMAN:0.1590169093,LB4D_RABIT:0.1233713939)100:0.5611165933)50:0.1271393951)83:0.2427413351)93:0.2385094472)100:0.5984304761,((1gu7_A:0.4155778498,MRF1_YEAST:0.9067024550)98:0.3263024569,MRF1_SCHPO:0.7028018758)100:1.1767514556)57:0.1622524773,QOR_LEIAM:0.9637031444)73:0.2492546260,1o89_A:1.7127279539)55:0.1653580776,((((MCAS_MYCBO:0.6868318314,ERY2_SACER:0.7292039116)100:0.4096838966,(FAS_CHICK:0.2730736547,FAS_HUMAN:0.2695886368)100:0.8768519243)100:0.4408025366,1iyz_A:0.9333534185)73:0.1319392179,(VAT1_HUMAN:0.2755694415,VAT1_TORCA:0.5122263255)100:0.9566084618)53:0.1984327871)49:0.1116757883,(((ZDH1_STAAM:0.3077592970,ZDH1_STAEP:0.2155341935)100:1.3313298325,((1qor_A:0.3525183686,QOR_PSEAE:0.3806456131)100:0.4683434217,QOR_YEAST:0.9419636375)99:0.3652985356)48:0.1051517966,(QOR_BOVIN:0.0929883486,QOR_MOUSE:0.1597325328)100:0.8867235295)52:0.1698456668)94:0.2099220687)45:0.0651825091,XYLD_MORMO:1.5059141252)100:0.4955058432,ADH_SULSO:0.7313091740);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40027.treefile -m "LG+G4{2.35554}" --length 4116
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40027.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40027.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:22:57 2026
+Total CPU time used: 1391.108186 seconds (0h:23m:11s)
+Total wall-clock time used: 352.0154231 seconds (0h:5m:52s)
+

@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB50014.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 30 sequences with 1151 amino-acid sites
+Number of constant sites: 336 (= 29.192% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 336 (= 29.192% of all sites)
+Number of parsimony informative sites: 564
+Number of distinct site patterns: 858
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9812
+
+ Category  Relative_rate  Proportion
+  1         0.1332         0.2500
+  2         0.4710         0.2500
+  3         0.9968         0.2500
+  4         2.3990         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31811.3882 (s.e. 874.6864)
+Unconstrained log-likelihood (without tree): -7389.4254
+Number of free parameters (#branches + #model parameters): 58
+Akaike information criterion (AIC) score: 63738.7764
+Corrected Akaike information criterion (AICc) score: 63745.0438
+Bayesian information criterion (BIC) score: 64031.5828
+
+Total tree length (sum of branch lengths): 35.9861
+Sum of internal branch lengths: 11.3841 (31.6347% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1acj_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1acj_
+|
+|      +---------------1dx4_A
+|  +---| (96)
+|  |   |                           +--1akn_
+|  |   |        +------------------| (100)
+|  |   |        |                  |  +--CEL_MOUSE
+|  |   |        |                  +--| (70)
+|  |   |        |                     +--CEL_HUMAN
+|  |   |    +---| (47)
+|  |   |    |   |                        +--------------1cle_A
+|  |   |    |   +------------------------| (100)
+|  |   |    |                            +------LIP1_GEOCN
+|  |   +----| (98)
+|  |        |  +------------------NLG3_HUMAN
+|  |        +--| (47)
+|  |           |     +-------------------------EST1_CAEBR
+|  |           |  +--| (55)
+|  |           |  |  |        +-------------------ESTE_MYZPE
+|  |           |  |  |     +--| (48)
+|  |           |  |  |     |  +-------------------------------EST1_CULPI
+|  |           |  |  |  +--| (65)
+|  |           |  |  |  |  +--------------------------ESTJ_HELVI
+|  |           |  |  +--| (89)
+|  |           |  |     +------------------------EST2_CAEEL
+|  |           +--| (27)
+|  |              |                 +-----SASB_ANAPL
+|  |              |              +--| (76)
+|  |              |              |  |        +--1k4y_A
+|  |              |              |  |     +--| (76)
+|  |              |              |  |     |  |        +--ES22_MOUSE
+|  |              |              |  |     |  |     +--| (65)
+|  |              |              |  |     |  |     |  +--EST4_RAT
+|  |              |              |  |     |  |  +--| (62)
+|  |              |              |  |     |  |  |  +--EST1_RAT
+|  |              |              |  |     |  +--| (72)
+|  |              |              |  |     |     +--ES10_RAT
+|  |              |              |  +-----| (100)
+|  |              |              |        +--EST1_PIG
+|  |              |           +--| (66)
+|  |              |           |  |     +--EST2_RABIT
+|  |              |           |  +-----| (100)
+|  |              |           |        +---EST1_MESAU
+|  |              |  +--------| (100)
+|  |              |  |        +---------ESTM_MOUSE
+|  |              +--| (17)
+|  |                 |                      +----CRYS_DICDI
+|  |                 |   +------------------| (100)
+|  |                 |   |                  +-------D2_DICDI
+|  |                 +---| (35)
+|  |                     |     +----------1c7i_A
+|  |                     +-----| (92)
+|  |                           +---------------------------PCD_ARTOX
++--| (100)
+|  +-----ACES_CHICK
+|
+|  +--ACES_BRARE
++--| (100)
+   +--ACES_ELEEL
+
+Tree in newick format:
+
+(1acj_:0.2983194708,((1dx4_A:1.3592062890,(((1akn_:0.0480357360,(CEL_MOUSE:0.1566450846,CEL_HUMAN:0.1434970442)70:0.1209352641)100:1.6182772780,(1cle_A:1.2914692279,LIP1_GEOCN:0.6107637517)100:2.1077062930)47:0.3437416041,(NLG3_HUMAN:1.5777657135,((EST1_CAEBR:2.1332278516,(((ESTE_MYZPE:1.6611906305,EST1_CULPI:2.6782053716)48:0.1314342092,ESTJ_HELVI:2.1997083905)65:0.2757436954,EST2_CAEEL:2.0527570359)89:0.3195939390)55:0.2325002311,((((SASB_ANAPL:0.5190363587,((1k4y_A:0.1655963112,(((ES22_MOUSE:0.1703228039,EST4_RAT:0.2575948971)65:0.0507853182,EST1_RAT:0.2414588141)62:0.0498445938,ES10_RAT:0.1409033248)72:0.0536362159)76:0.0573335586,EST1_PIG:0.1375509521)100:0.5319934645)76:0.1266916750,(EST2_RABIT:0.2244544589,EST1_MESAU:0.4031912140)100:0.5097313667)66:0.1596426703,ESTM_MOUSE:0.8929039386)100:0.7369347318,((CRYS_DICDI:0.4468611696,D2_DICDI:0.7029006593)100:1.5725320520,(1c7i_A:0.9730821381,PCD_ARTOX:2.3441945920)92:0.5187035324)35:0.3528941143)17:0.1446696773)27:0.0688352164)47:0.2631295989)98:0.4120826420)96:0.3334889399,ACES_CHICK:0.5177651789)100:0.1569408034,(ACES_BRARE:0.1294050411,ACES_ELEEL:0.1239835243)100:0.1342965666);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31811.387003
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1acj_
+|
+|      +---------------1dx4_A
+|  +---| (96)
+|  |   |                           +--1akn_
+|  |   |        +------------------| (100)
+|  |   |        |                  |  +--CEL_MOUSE
+|  |   |        |                  +--| (70)
+|  |   |        |                     +--CEL_HUMAN
+|  |   |    +---| (47)
+|  |   |    |   |                        +--------------1cle_A
+|  |   |    |   +------------------------| (100)
+|  |   |    |                            +------LIP1_GEOCN
+|  |   +----| (98)
+|  |        |  +------------------NLG3_HUMAN
+|  |        +--| (47)
+|  |           |     +-------------------------EST1_CAEBR
+|  |           |  +--| (55)
+|  |           |  |  |        +-------------------ESTE_MYZPE
+|  |           |  |  |     +--| (48)
+|  |           |  |  |     |  +-------------------------------EST1_CULPI
+|  |           |  |  |  +--| (65)
+|  |           |  |  |  |  +--------------------------ESTJ_HELVI
+|  |           |  |  +--| (89)
+|  |           |  |     +------------------------EST2_CAEEL
+|  |           +--| (27)
+|  |              |                 +-----SASB_ANAPL
+|  |              |              +--| (76)
+|  |              |              |  |        +--1k4y_A
+|  |              |              |  |     +--| (76)
+|  |              |              |  |     |  |        +--ES22_MOUSE
+|  |              |              |  |     |  |     +--| (65)
+|  |              |              |  |     |  |     |  +--EST4_RAT
+|  |              |              |  |     |  |  +--| (62)
+|  |              |              |  |     |  |  |  +--EST1_RAT
+|  |              |              |  |     |  +--| (72)
+|  |              |              |  |     |     +--ES10_RAT
+|  |              |              |  +-----| (100)
+|  |              |              |        +--EST1_PIG
+|  |              |           +--| (66)
+|  |              |           |  |     +--EST2_RABIT
+|  |              |           |  +-----| (100)
+|  |              |           |        +---EST1_MESAU
+|  |              |  +--------| (100)
+|  |              |  |        +---------ESTM_MOUSE
+|  |              +--| (17)
+|  |                 |                      +----CRYS_DICDI
+|  |                 |   +------------------| (100)
+|  |                 |   |                  +-------D2_DICDI
+|  |                 +---| (35)
+|  |                     |     +----------1c7i_A
+|  |                     +-----| (92)
+|  |                           +---------------------------PCD_ARTOX
++--| (100)
+|  +-----ACES_CHICK
+|
+|  +--ACES_BRARE
++--| (100)
+   +--ACES_ELEEL
+
+
+Consensus tree in newick format: 
+
+(1acj_:0.2981123681,((1dx4_A:1.3583801499,(((1akn_:0.0467666737,(CEL_MOUSE:0.1565444376,CEL_HUMAN:0.1433937973)70:0.1219737782)100:1.6163968484,(1cle_A:1.2917094919,LIP1_GEOCN:0.6094096345)100:2.1060576012)47:0.3450176734,(NLG3_HUMAN:1.5763981827,((EST1_CAEBR:2.1310293292,(((ESTE_MYZPE:1.6596037396,EST1_CULPI:2.6757455902)48:0.1316693345,ESTJ_HELVI:2.1977143110)65:0.2756921323,EST2_CAEEL:2.0507290179)89:0.3192278944)55:0.2326466057,((((SASB_ANAPL:0.5184542040,((1k4y_A:0.1654057310,(((ES22_MOUSE:0.1701424022,EST4_RAT:0.2573029356)65:0.0507550663,EST1_RAT:0.2411845966)62:0.0497962132,ES10_RAT:0.1407451446)72:0.0536057638)76:0.0573588875,EST1_PIG:0.1373490265)100:0.5314372917)76:0.1267587509,(EST2_RABIT:0.2243455917,EST1_MESAU:0.4026988241)100:0.5090734682)66:0.1596245264,ESTM_MOUSE:0.8918972315)100:0.7362653376,((CRYS_DICDI:0.4467868956,D2_DICDI:0.7020317335)100:1.5708548025,(1c7i_A:0.9719404475,PCD_ARTOX:2.3420118282)92:0.5185229904)35:0.3528620331)17:0.1444817717)27:0.0688446534)47:0.2633367050)98:0.4115255896)96:0.3331354857,ACES_CHICK:0.5175028018)100:0.1567898742,(ACES_BRARE:0.1293643653,ACES_ELEEL:0.1238956765)100:0.1342094899);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB50014.treefile -m "LG+G4{0.981202}" --length 1151
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50014.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50014.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:35:31 2026
+Total CPU time used: 438.923409 seconds (0h:7m:18s)
+Total wall-clock time used: 111.375725 seconds (0h:1m:51s)
+

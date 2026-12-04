@@ -1,0 +1,302 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40044.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 47 sequences with 508 amino-acid sites
+Number of constant sites: 82 (= 16.1417% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 82 (= 16.1417% of all sites)
+Number of parsimony informative sites: 211
+Number of distinct site patterns: 465
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8766
+
+ Category  Relative_rate  Proportion
+  1         0.1117         0.2500
+  2         0.4363         0.2500
+  3         0.9761         0.2500
+  4         2.4759         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16899.2420 (s.e. 752.7147)
+Unconstrained log-likelihood (without tree): -3089.5359
+Number of free parameters (#branches + #model parameters): 92
+Akaike information criterion (AIC) score: 33982.4841
+Corrected Akaike information criterion (AICc) score: 34023.7178
+Bayesian information criterion (BIC) score: 34371.6884
+
+Total tree length (sum of branch lengths): 142.9541
+Sum of internal branch lengths: 33.4742 (23.4161% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0020) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1a8l_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------------------1a8l_
+|
+|                  +-------------------2trc_P
+|               +--| (21)
+|               |  |                             +--------------TXN4_HUMAN
+|               |  |                       +-----| (81)
+|               |  |                       |     |   +----1mek_
+|               |  |                       |     +---| (87)
+|               |  |                       |         +------------------MPD1_YEAST
+|               |  |                    +--| (34)
+|               |  |                    |  |                 +--1thx_
+|               |  |                    |  |              +--| (98)
+|               |  |                    |  |              |  +--THI2_SYNY3
+|               |  |                    |  |           +--| (69)
+|               |  |                    |  |           |  +---------------TXLA_SYNP7
+|               |  |                    |  |        +--| (71)
+|               |  |                    |  |        |  +--------THI1_CHLTE
+|               |  |                    |  |     +--| (49)
+|               |  |                    |  |     |  |        +--THIM_CHLRE
+|               |  |                    |  |     |  |     +--| (88)
+|               |  |                    |  |     |  |     |  |        +--THIM_PEA
+|               |  |                    |  |     |  |     |  |     +--| (72)
+|               |  |                    |  |     |  |     |  |     |  |  +--THIM_ORYSA
+|               |  |                    |  |     |  |     |  |     |  +--| (100)
+|               |  |                    |  |     |  |     |  |     |     |  +--THIM_MAIZE
+|               |  |                    |  |     |  |     |  |     |     +--| (75)
+|               |  |                    |  |     |  |     |  |     |        +--THIM_WHEAT
+|               |  |                    |  |     |  |     |  |  +--| (51)
+|               |  |                    |  |     |  |     |  |  |  |  +--THIM_SPIOL
+|               |  |                    |  |     |  |     |  |  |  +**| (17)
+|               |  |                    |  |     |  |     |  |  |     +-------THM3_ARATH
+|               |  |                    |  |     |  |     |  +--| (79)
+|               |  |                    |  |     |  |     |     |  +--THM4_ARATH
+|               |  |                    |  |     |  |     |     +--| (64)
+|               |  |                    |  |     |  |     |        |  +--THIM_BRANA
+|               |  |                    |  |     |  |     |        +--| (100)
+|               |  |                    |  |     |  |     |           +--THM2_ARATH
+|               |  |                    |  |     |  |  +--| (55)
+|               |  |                    |  |     |  |  |  +--THIO_PORPU
+|               |  |                    |  |     |  +--| (79)
+|               |  |                    |  |     |     +--THIO_CYACA
+|               |  |                    |  |  +--| (42)
+|               |  |                    |  |  |  |  +--THI1_CORNE
+|               |  |                    |  |  |  +--| (32)
+|               |  |                    |  |  |     |     +--THIO_MYCTU
+|               |  |                    |  |  |     |  +--| (56)
+|               |  |                    |  |  |     |  |  |  +------THI1_SYNY3
+|               |  |                    |  |  |     |  |  +--| (40)
+|               |  |                    |  |  |     |  |     +-------THIO_CHLMU
+|               |  |                    |  |  |     +--| (59)
+|               |  |                    |  |  |        +--THIO_ALIAC
+|               |  |                    |  +--| (49)
+|               |  |                    |     |  +---THI2_ECOLI
+|               |  |                    |     +--| (94)
+|               |  |                    |        +-----THI3_CORNE
+|               |  |                 +--| (21)
+|               |  |                 |  |  +--THIO_MYCGA
+|               |  |                 |  +--| (68)
+|               |  |                 |     +--------THIO_MYCGE
+|               |  |              +--| (36)
+|               |  |              |  |    +------THI2_CAEEL
+|               |  |              |  +----| (98)
+|               |  |              |       +--THI2_BOVIN
+|               |  |           +--| (27)
+|               |  |           |  |           +--1erv_
+|               |  |           |  |        +--| (79)
+|               |  |           |  |        |  +--THIO_CHICK
+|               |  |           |  |     +--| (95)
+|               |  |           |  |     |  +--------TXNL_HUMAN
+|               |  |           |  |  +--| (39)
+|               |  |           |  |  |  |  +----THH1_ARATH
+|               |  |           |  |  |  +--| (68)
+|               |  |           |  |  |     +---------THIF_MESCR
+|               |  |           |  +--| (33)
+|               |  |           |     +-----THIT_DROME
+|               |  |        +--| (43)
+|               |  |        |  |  +----------THIO_NEUCR
+|               |  |        |  +--| (32)
+|               |  |        |     +----THIO_COPCM
+|               |  |     +--| (40)
+|               |  |     |  +------THIO_ECHGR
+|               |  |  +--| (39)
+|               |  |  |  +---TRX3_YEAST
+|               |  +--| (37)
+|               |     +--------1r26_A
+|          +----| (44)
+|          |    |          +--YE04_YEAST
+|          |    +----------| (100)
+|          |               +----YD98_YEAST
++----------| (69)
+|          +--------TXL2_HUMAN
+|
++----------------------------YBM4_YEAST
+
+Tree in newick format:
+
+(1a8l_:8.2744016947,(((2trc_P:6.8813527773,(((((((((TXN4_HUMAN:5.2558035126,(1mek_:1.7706197595,MPD1_YEAST:6.6365133146)87:1.3859290690)81:2.1525328870,((((((1thx_:1.3089175797,THI2_SYNY3:1.0256555164)98:1.0589662940,TXLA_SYNP7:5.5423468381)69:0.2437353924,THI1_CHLTE:3.2106783316)71:0.6177751806,(((THIM_CHLRE:0.9672097253,(((THIM_PEA:0.6343932898,(THIM_ORYSA:0.1828921485,(THIM_MAIZE:0.5330742858,THIM_WHEAT:0.4587183410)75:0.2694755759)100:0.9013934153)72:0.2443608035,(THIM_SPIOL:0.6518184435,THM3_ARATH:2.7498975123)17:0.0000027985)51:0.2890711912,(THM4_ARATH:1.2660593760,(THIM_BRANA:0.4516667265,THM2_ARATH:0.6632054994)100:0.6826910324)64:0.1898569183)79:0.3644584926)88:0.7348057243,THIO_PORPU:0.5456384557)55:0.1989250476,THIO_CYACA:0.5107110215)79:0.5748579563)49:0.3839822052,(THI1_CORNE:1.2372077693,((THIO_MYCTU:0.7076340811,(THI1_SYNY3:2.3719428376,THIO_CHLMU:2.8312545051)40:0.3118315565)56:0.4648456855,THIO_ALIAC:0.9419822452)59:0.6595510078)32:0.3264174020)42:0.2132075823,(THI2_ECOLI:1.3438112269,THI3_CORNE:2.1448654399)94:1.0361910890)49:0.5711241633)34:0.6946533398,(THIO_MYCGA:1.2102101377,THIO_MYCGE:3.0619560832)68:0.7224587456)21:0.2700862698,(THI2_CAEEL:2.4297513635,THI2_BOVIN:0.7065016231)98:1.9416401720)36:0.4966153210,((((1erv_:0.4643525089,THIO_CHICK:0.7289473038)79:0.1711272139,TXNL_HUMAN:3.2512398432)95:1.2937331550,(THH1_ARATH:1.8383789842,THIF_MESCR:3.6549226757)68:0.9663887855)39:0.2148966592,THIT_DROME:2.2128875301)33:0.1949853803)27:0.5403480233,(THIO_NEUCR:3.9137021242,THIO_COPCM:1.8404981901)32:0.2807024506)43:0.6485549457,THIO_ECHGR:2.4393706279)40:0.4094563291,TRX3_YEAST:1.5063542251)39:0.8158913517,1r26_A:3.0993134475)37:0.2352385425)21:0.1990993050,(YE04_YEAST:1.1896662617,YD98_YEAST:1.8073816866)100:3.9137654780)44:1.7812872950,TXL2_HUMAN:3.0241696983)69:3.8073181060,YBM4_YEAST:9.9999982585);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16900.024829
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------------1a8l_
+|
+|              +--------------------2trc_P
+|          +---| (44)
+|          |   |                             +--------------TXN4_HUMAN
+|          |   |                       +-----| (81)
+|          |   |                       |     |   +----1mek_
+|          |   |                       |     +---| (87)
+|          |   |                       |         +-------------------MPD1_YEAST
+|          |   |                    +--| (34)
+|          |   |                    |  |                 +--1thx_
+|          |   |                    |  |              +--| (98)
+|          |   |                    |  |              |  +--THI2_SYNY3
+|          |   |                    |  |           +--| (69)
+|          |   |                    |  |           |  +---------------TXLA_SYNP7
+|          |   |                    |  |        +--| (71)
+|          |   |                    |  |        |  +--------THI1_CHLTE
+|          |   |                    |  |     +--| (49)
+|          |   |                    |  |     |  |        +--THIM_CHLRE
+|          |   |                    |  |     |  |     +--| (88)
+|          |   |                    |  |     |  |     |  |           +--THIM_PEA
+|          |   |                    |  |     |  |     |  |        +--| (72)
+|          |   |                    |  |     |  |     |  |        |  |  +--THIM_ORYSA
+|          |   |                    |  |     |  |     |  |        |  +--| (100)
+|          |   |                    |  |     |  |     |  |        |     |  +--THIM_MAIZE
+|          |   |                    |  |     |  |     |  |        |     +--| (75)
+|          |   |                    |  |     |  |     |  |        |        +--THIM_WHEAT
+|          |   |                    |  |     |  |     |  |     +--| (33)
+|          |   |                    |  |     |  |     |  |     |  +--THIM_SPIOL
+|          |   |                    |  |     |  |     |  |  +--| (51)
+|          |   |                    |  |     |  |     |  |  |  +-------THM3_ARATH
+|          |   |                    |  |     |  |     |  +--| (79)
+|          |   |                    |  |     |  |     |     |  +--THM4_ARATH
+|          |   |                    |  |     |  |     |     +--| (64)
+|          |   |                    |  |     |  |     |        |  +--THIM_BRANA
+|          |   |                    |  |     |  |     |        +--| (100)
+|          |   |                    |  |     |  |     |           +--THM2_ARATH
+|          |   |                    |  |     |  |  +--| (55)
+|          |   |                    |  |     |  |  |  +--THIO_PORPU
+|          |   |                    |  |     |  +--| (79)
+|          |   |                    |  |     |     +--THIO_CYACA
+|          |   |                    |  |  +--| (42)
+|          |   |                    |  |  |  |  +--THI1_CORNE
+|          |   |                    |  |  |  +--| (32)
+|          |   |                    |  |  |     |     +--THIO_MYCTU
+|          |   |                    |  |  |     |  +--| (56)
+|          |   |                    |  |  |     |  |  |  +------THI1_SYNY3
+|          |   |                    |  |  |     |  |  +--| (40)
+|          |   |                    |  |  |     |  |     +-------THIO_CHLMU
+|          |   |                    |  |  |     +--| (59)
+|          |   |                    |  |  |        +--THIO_ALIAC
+|          |   |                    |  +--| (49)
+|          |   |                    |     |  +---THI2_ECOLI
+|          |   |                    |     +--| (94)
+|          |   |                    |        +-----THI3_CORNE
+|          |   |                 +--| (21)
+|          |   |                 |  |  +--THIO_MYCGA
+|          |   |                 |  +--| (68)
+|          |   |                 |     +--------THIO_MYCGE
+|          |   |              +--| (36)
+|          |   |              |  |     +------THI2_CAEEL
+|          |   |              |  +-----| (98)
+|          |   |              |        +--THI2_BOVIN
+|          |   |           +--| (27)
+|          |   |           |  |           +--1erv_
+|          |   |           |  |        +--| (79)
+|          |   |           |  |        |  +--THIO_CHICK
+|          |   |           |  |     +--| (95)
+|          |   |           |  |     |  +--------TXNL_HUMAN
+|          |   |           |  |  +--| (39)
+|          |   |           |  |  |  |  +----THH1_ARATH
+|          |   |           |  |  |  +--| (68)
+|          |   |           |  |  |     +----------THIF_MESCR
+|          |   |           |  +--| (33)
+|          |   |           |     +-----THIT_DROME
+|          |   |        +--| (43)
+|          |   |        |  |  +----------THIO_NEUCR
+|          |   |        |  +--| (32)
+|          |   |        |     +----THIO_COPCM
+|          |   |     +--| (40)
+|          |   |     |  +------THIO_ECHGR
+|          |   |  +--| (37)
+|          |   |  |  |  +---------1r26_A
+|          |   |  |  +--| (39)
+|          |   |  |     +--TRX3_YEAST
+|          |   +--| (29)
+|          |      |           +--YE04_YEAST
+|          |      +-----------| (100)
+|          |                  +----YD98_YEAST
++----------| (69)
+|          +-------TXL2_HUMAN
+|
++-----------------------------YBM4_YEAST
+
+
+Consensus tree in newick format: 
+
+(1a8l_:8.4937442800,((2trc_P:6.9334147761,(((((((((TXN4_HUMAN:5.2036231539,(1mek_:1.7482916025,MPD1_YEAST:6.5983109780)87:1.3591762465)81:2.1759684058,((((((1thx_:1.3003765951,THI2_SYNY3:1.0224932263)98:1.0347291807,TXLA_SYNP7:5.5030127572)69:0.2596723840,THI1_CHLTE:3.1603861885)71:0.6178681471,(((THIM_CHLRE:0.9567660817,((((THIM_PEA:0.6310550528,(THIM_ORYSA:0.1832230457,(THIM_MAIZE:0.5302086435,THIM_WHEAT:0.4562202942)75:0.2676168593)100:0.8938337442)72:0.2431447729,THIM_SPIOL:0.6483008789)33:0.0000028950,THM3_ARATH:2.7198999868)51:0.2862899289,(THM4_ARATH:1.2602778287,(THIM_BRANA:0.4482476323,THM2_ARATH:0.6608660036)100:0.6751469596)64:0.1896466051)79:0.3629316005)88:0.7285252428,THIO_PORPU:0.5408063203)55:0.1966781595,THIO_CYACA:0.5069366299)79:0.5911792048)49:0.3329829915,(THI1_CORNE:1.2167045400,((THIO_MYCTU:0.6981625412,(THI1_SYNY3:2.3445220911,THIO_CHLMU:2.7912270541)40:0.3034551931)56:0.4586241569,THIO_ALIAC:0.9344055438)59:0.6506610795)32:0.3551128049)42:0.2122772147,(THI2_ECOLI:1.3273841713,THI3_CORNE:2.1332792975)94:1.0358103787)49:0.5694908876)34:0.6715879217,(THIO_MYCGA:1.2165332654,THIO_MYCGE:3.0252403204)68:0.6884347369)21:0.2629338569,(THI2_CAEEL:2.4184219575,THI2_BOVIN:0.6898134946)98:1.9577608782)36:0.4905780044,((((1erv_:0.4638149852,THIO_CHICK:0.7213058177)79:0.2070202189,TXNL_HUMAN:3.1906455409)95:1.2388878339,(THH1_ARATH:1.8388175497,THIF_MESCR:3.6097764739)68:0.9080046331)39:0.2505332671,THIT_DROME:2.1785763299)33:0.1998462898)27:0.5042116986,(THIO_NEUCR:3.8882873941,THIO_COPCM:1.8219571990)32:0.3075331069)43:0.6307466679,THIO_ECHGR:2.4077600029)40:0.2806602654,(1r26_A:3.4068764991,TRX3_YEAST:1.2253203990)39:0.5459040805)37:1.1809962523,(YE04_YEAST:1.2133159245,YD98_YEAST:1.7600714433)100:3.9990376916)29:0.0000021825)44:1.6113804274,TXL2_HUMAN:2.7886712867)69:3.7967429181,YBM4_YEAST:9.9999986847);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40044.treefile -m "LG+G4{0.876647}" --length 508
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40044.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40044.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:29:27 2026
+Total CPU time used: 763.000468 seconds (0h:12m:43s)
+Total wall-clock time used: 193.753154 seconds (0h:3m:13s)
+

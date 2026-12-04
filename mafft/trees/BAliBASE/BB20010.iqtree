@@ -1,0 +1,226 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20010.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 29 sequences with 1446 amino-acid sites
+Number of constant sites: 262 (= 18.1189% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 262 (= 18.1189% of all sites)
+Number of parsimony informative sites: 980
+Number of distinct site patterns: 1349
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8643
+
+ Category  Relative_rate  Proportion
+  1         0.1092         0.2500
+  2         0.4318         0.2500
+  3         0.9733         0.2500
+  4         2.4857         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -42814.2138 (s.e. 868.5103)
+Unconstrained log-likelihood (without tree): -10338.0283
+Number of free parameters (#branches + #model parameters): 56
+Akaike information criterion (AIC) score: 85740.4275
+Corrected Akaike information criterion (AICc) score: 85745.0236
+Bayesian information criterion (BIC) score: 86035.9147
+
+Total tree length (sum of branch lengths): 17.4736
+Sum of internal branch lengths: 4.1962 (24.0147% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ciy_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ciy_
+|
+|           +--C1JA_BACTU
+|        +--| (99)
+|        |  |                          +--1dlc_
+|        |  |                       +--| (99)
+|        |  |                       |  +--C3CA_BACTK
+|        |  |                   +---| (100)
+|        |  |                   |   +--C3BA_BACTO
+|        |  |                +--| (57)
+|        |  |                |  |  +-----------CJAA_BACTJ
+|        |  |                |  +--| (77)
+|        |  |                |     +------------------------------------1i5p_A
+|        |  |             +--| (40)
+|        |  |             |  +------------CQAA_BACTF
+|        |  |          +--| (86)
+|        |  |          |  |     +--------C8CA_BACTP
+|        |  |          |  |  +--| (70)
+|        |  |          |  |  |  |  +--C8AA_BACUK
+|        |  |          |  |  |  +--| (100)
+|        |  |          |  |  |     +----C8BA_BACUK
+|        |  |          |  +--| (56)
+|        |  |          |     |        +--C9CA_BACTO
+|        |  |          |     |     +--| (92)
+|        |  |          |     |     |  |  +--C9EA_BACTA
+|        |  |          |     |     |  +--| (38)
+|        |  |          |     |     |     +--C9DA_BACTP
+|        |  |          |     +-----| (100)
+|        |  |          |           +--------C9AA_BACTG
+|        |  |     +----| (100)
+|        |  |     |    +---------C7AA_BACTU
+|        |  |  +--| (75)
+|        |  |  |  +--C1IA_BACTK
+|        |  +--| (100)
+|        |     |     +--C1BC_BACTM
+|        |     |  +--| (99)
+|        |     |  |  +--C1BA_BACTK
+|        |     +--| (86)
+|        |        +--C1KA_BACTM
+|     +--| (36)
+|     |  |  +--C1GA_BACTU
+|     |  +--| (100)
+|     |     +--C1GB_BACTZ
+|  +--| (30)
+|  |  |     +--C1HA_BACTU
+|  |  |  +--| (77)
+|  |  |  |  +--C1DA_BACTA
+|  |  +--| (59)
+|  |     |  +--C1CA_BACTE
+|  |     +--| (67)
+|  |        |  +--C1EA_BACTX
+|  |        +--| (100)
+|  |           +--C1EB_BACTA
++--| (100)
+|  +--C1FA_BACTA
+|
++--C1AC_BACTK
+
+Tree in newick format:
+
+(1ciy_:0.0884899457,((((C1JA_BACTU:0.2997500233,((((((((1dlc_:0.0663494194,C3CA_BACTK:0.1918715913)99:0.0748566659,C3BA_BACTO:0.2350029092)100:0.3929322615,(CJAA_BACTJ:1.0809746403,1i5p_A:3.2665413800)77:0.2684618120)57:0.0976509721,CQAA_BACTF:1.2057350405)40:0.0696741180,((C8CA_BACTP:0.7856172095,(C8AA_BACUK:0.2696567916,C8BA_BACUK:0.4357040688)100:0.1958748205)70:0.1186614900,((C9CA_BACTO:0.2093162397,(C9EA_BACTA:0.3054358375,C9DA_BACTP:0.2898903755)38:0.0639983723)92:0.0744137028,C9AA_BACTG:0.7915708733)100:0.5265208464)56:0.1368004758)86:0.1809987913,C7AA_BACTU:0.9324292349)100:0.5039680478,C1IA_BACTK:0.2043677409)75:0.1078018699,((C1BC_BACTM:0.1457868780,C1BA_BACTK:0.1802296268)99:0.0788857852,C1KA_BACTM:0.3443435235)86:0.0479136032)100:0.3391279395)99:0.1124896720,(C1GA_BACTU:0.1938206491,C1GB_BACTZ:0.2060333262)100:0.1012776338)36:0.0535355100,((C1HA_BACTU:0.2822447022,C1DA_BACTA:0.2014128286)77:0.1037502009,(C1CA_BACTE:0.2724664318,(C1EA_BACTX:0.0608393084,C1EB_BACTA:0.2724026605)100:0.1726696842)67:0.0908881770)59:0.0653547727)30:0.0339376533,C1FA_BACTA:0.3103641299)100:0.1837813425,C1AC_BACTK:0.1486877670);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -42814.653764
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ciy_
+|
+|           +--C1JA_BACTU
+|        +--| (99)
+|        |  |                          +--1dlc_
+|        |  |                       +--| (99)
+|        |  |                       |  +--C3CA_BACTK
+|        |  |                   +---| (100)
+|        |  |                   |   +--C3BA_BACTO
+|        |  |                +--| (57)
+|        |  |                |  |  +-----------CJAA_BACTJ
+|        |  |                |  +--| (77)
+|        |  |                |     +------------------------------------1i5p_A
+|        |  |             +--| (40)
+|        |  |             |  +------------CQAA_BACTF
+|        |  |          +--| (86)
+|        |  |          |  |     +-------C8CA_BACTP
+|        |  |          |  |  +--| (70)
+|        |  |          |  |  |  |  +--C8AA_BACUK
+|        |  |          |  |  |  +--| (100)
+|        |  |          |  |  |     +----C8BA_BACUK
+|        |  |          |  +--| (56)
+|        |  |          |     |           +--C9CA_BACTO
+|        |  |          |     |        +--| (42)
+|        |  |          |     |        |  +--C9DA_BACTP
+|        |  |          |     |     +--| (92)
+|        |  |          |     |     |  +--C9EA_BACTA
+|        |  |          |     +-----| (100)
+|        |  |          |           +-------C9AA_BACTG
+|        |  |     +----| (100)
+|        |  |     |    +---------C7AA_BACTU
+|        |  |  +--| (75)
+|        |  |  |  +--C1IA_BACTK
+|        |  +--| (100)
+|        |     |     +--C1BC_BACTM
+|        |     |  +--| (99)
+|        |     |  |  +--C1BA_BACTK
+|        |     +--| (86)
+|        |        +--C1KA_BACTM
+|     +--| (36)
+|     |  |  +--C1GA_BACTU
+|     |  +--| (100)
+|     |     +--C1GB_BACTZ
+|  +--| (30)
+|  |  |     +--C1HA_BACTU
+|  |  |  +--| (77)
+|  |  |  |  +--C1DA_BACTA
+|  |  +--| (59)
+|  |     |  +--C1CA_BACTE
+|  |     +--| (67)
+|  |        |  +--C1EA_BACTX
+|  |        +--| (100)
+|  |           +--C1EB_BACTA
++--| (100)
+|  +--C1FA_BACTA
+|
++--C1AC_BACTK
+
+
+Consensus tree in newick format: 
+
+(1ciy_:0.0880683025,((((C1JA_BACTU:0.2998489161,((((((((1dlc_:0.0653752849,C3CA_BACTK:0.1915927220)99:0.0745509749,C3BA_BACTO:0.2342382558)100:0.3957444797,(CJAA_BACTJ:1.0630603590,1i5p_A:3.2331319581)77:0.2765935327)57:0.0943950831,CQAA_BACTF:1.2073058207)40:0.0629823669,((C8CA_BACTP:0.7754243169,(C8AA_BACUK:0.2711848665,C8BA_BACUK:0.4338380789)100:0.2013222887)70:0.1156614726,(((C9CA_BACTO:0.2266310112,C9DA_BACTP:0.3011194810)42:0.0538319747,C9EA_BACTA:0.2927206073)92:0.0709928629,C9AA_BACTG:0.7669039414)100:0.5436704110)56:0.1386696386)86:0.1820391695,C7AA_BACTU:0.9244633204)100:0.5109480517,C1IA_BACTK:0.2027426597)75:0.1067864109,((C1BC_BACTM:0.1455103545,C1BA_BACTK:0.1800812033)99:0.0788428473,C1KA_BACTM:0.3437164770)86:0.0481257196)100:0.3390295644)99:0.1124300561,(C1GA_BACTU:0.1936980831,C1GB_BACTZ:0.2058596132)100:0.1013237004)36:0.0533383408,((C1HA_BACTU:0.2820555731,C1DA_BACTA:0.2011065713)77:0.1038093268,(C1CA_BACTE:0.2722603508,(C1EA_BACTX:0.0607637176,C1EB_BACTA:0.2721350748)100:0.1724175422)67:0.0909655225)59:0.0652615557)30:0.0339866735,C1FA_BACTA:0.3103852034)100:0.1835886862,C1AC_BACTK:0.1485398745);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20010.treefile -m "LG+G4{0.864348}" --length 1446
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20010.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20010.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:06:40 2026
+Total CPU time used: 756.95937 seconds (0h:12m:36s)
+Total wall-clock time used: 192.2516489 seconds (0h:3m:12s)
+

@@ -1,0 +1,286 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB30014.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 44 sequences with 331 amino-acid sites
+Number of constant sites: 51 (= 15.4079% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 51 (= 15.4079% of all sites)
+Number of parsimony informative sites: 236
+Number of distinct site patterns: 325
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.4139
+
+ Category  Relative_rate  Proportion
+  1         0.3381         0.2500
+  2         0.6929         0.2500
+  3         1.0776         0.2500
+  4         1.8914         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16141.2985 (s.e. 623.5139)
+Unconstrained log-likelihood (without tree): -1911.6602
+Number of free parameters (#branches + #model parameters): 86
+Akaike information criterion (AIC) score: 32454.5971
+Corrected Akaike information criterion (AICc) score: 32515.9250
+Bayesian information criterion (BIC) score: 32781.5793
+
+Total tree length (sum of branch lengths): 30.3649
+Sum of internal branch lengths: 11.4244 (37.6238% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ags_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ags_A
+|
+|  +--GTA1_BOVIN
++--| (76)
+|  |  +--GTA1_MOUSE
+|  +--| (68)
+|     +--GTA1_CAVPO
+|
+|        +--GTC1_RAT
+|     +--| (37)
+|     |  +--GTC_RABIT
+|  +--| (58)
+|  |  |           +--GTA3_RAT
+|  |  |        +--| (81)
+|  |  |        |  |                         +--1oe7_A
+|  |  |        |  |              +----------| (100)
+|  |  |        |  |              |          +--GT28_SCHJA
+|  |  |        |  |           +--| (80)
+|  |  |        |  |           |  |  +---------GTS_ANOGA
+|  |  |        |  |           |  +--| (97)
+|  |  |        |  |           |     +------GTS2_MANSE
+|  |  |        |  |        +--| (85)
+|  |  |        |  |        |  |           +----GTS1_ASCSU
+|  |  |        |  |        |  |        +--| (45)
+|  |  |        |  |        |  |        |  |     +----GTS3_CAEEL
+|  |  |        |  |        |  |        |  |  +--| (59)
+|  |  |        |  |        |  |        |  |  |  +----GTS2_CAEEL
+|  |  |        |  |        |  |        |  +--| (88)
+|  |  |        |  |        |  |        |     +-----GTS4_CAEEL
+|  |  |        |  |        |  |     +--| (74)
+|  |  |        |  |        |  |     |  |        +---GTS9_CAEEL
+|  |  |        |  |        |  |     |  |     +--| (88)
+|  |  |        |  |        |  |     |  |     |  +--GTS5_CAEEL
+|  |  |        |  |        |  |     |  |  +--| (100)
+|  |  |        |  |        |  |     |  |  |  +-----GTS6_CAEEL
+|  |  |        |  |        |  |     |  +--| (34)
+|  |  |        |  |        |  |     |     +-------------GT1_ONCVO
+|  |  |        |  |        |  |  +--| (75)
+|  |  |        |  |        |  |  |  +---------GTS1_CAEEL
+|  |  |        |  |        |  +--| (62)
+|  |  |        |  |        |     |        +--SC11_OMMSL
+|  |  |        |  |        |     +--------| (100)
+|  |  |        |  |        |              +---SC2_OCTDO
+|  |  |        |  +--------| (100)
+|  |  |        |           |  +-----------GTP1_BUFBU
+|  |  |        |           +--| (43)
+|  |  |        |              |                            +---1aw9_
+|  |  |        |              |                         +--| (77)
+|  |  |        |              |                         |  |     +---GTH4_MAIZE
+|  |  |        |              |                         |  |  +--| (82)
+|  |  |        |              |                         |  |  |  +--GTH1_MAIZE
+|  |  |        |              |                         |  +--| (99)
+|  |  |        |              |                         |     +---GTH1_WHEAT
+|  |  |        |              |                      +--| (55)
+|  |  |        |              |                      |  |     +--GTH6_ARATH
+|  |  |        |              |                      |  |  +--| (75)
+|  |  |        |              |                      |  |  |  +--GTH_SILCU
+|  |  |        |              |                      |  +--| (100)
+|  |  |        |              |                      |     |  +--GTH1_ARATH
+|  |  |        |              |                      |     +--| (100)
+|  |  |        |              |                      |        +--GTH4_ARATH
+|  |  |        |              |                   +--| (37)
+|  |  |        |              |                   |  +------------GTH5_ARATH
+|  |  |        |              |                +--| (50)
+|  |  |        |              |                |  +-----GTH3_ARATH
+|  |  |        |              |         +------| (96)
+|  |  |        |              |         |      +----GTH7_ARATH
+|  |  |        |              +---------| (100)
+|  |  |        |                        |                         +--1eem_A
+|  |  |        |                        |                      +--| (51)
+|  |  |        |                        |                      |  +----GTO2_HUMAN
+|  |  |        |                        |                +-----| (96)
+|  |  |        |                        |                |     +--GTO1_MOUSE
+|  |  |        |                        +----------------| (100)
+|  |  |        |                                         +--------------YKJ3_CAEEL
+|  |  |     +--| (69)
+|  |  |     |  +--GTA3_CHICK
+|  |  |  +--| (62)
+|  |  |  |  |  +--GTA1_ANTST
+|  |  |  |  +--| (91)
+|  |  |  |     +---GTA4_HUMAN
+|  |  +--| (99)
+|  |     |  +--GTA2_CHICK
+|  |     +--| (52)
+|  |        +--GTA1_CHICK
++--| (34)
+   +--GTA1_RABIT
+
+Tree in newick format:
+
+(1ags_A:0.0988746453,(GTA1_BOVIN:0.0728581243,(GTA1_MOUSE:0.1733612602,GTA1_CAVPO:0.2829874657)68:0.0585600817)76:0.0732394017,(((GTC1_RAT:0.1919595843,GTC_RABIT:0.1453606092)37:0.0228683128,((((GTA3_RAT:0.1671089089,((((1oe7_A:0.2704555369,GT28_SCHJA:0.0560201783)100:1.0279692360,(GTS_ANOGA:0.9164024844,GTS2_MANSE:0.6962911024)97:0.3183975254)80:0.2190537297,((((GTS1_ASCSU:0.4952036552,((GTS3_CAEEL:0.4975378033,GTS2_CAEEL:0.4603022940)59:0.1690751094,GTS4_CAEEL:0.6017421975)88:0.2269452407)45:0.0751104823,(((GTS9_CAEEL:0.3906115386,GTS5_CAEEL:0.2723119812)88:0.1460489861,GTS6_CAEEL:0.5475054568)100:0.3140257294,GT1_ONCVO:1.2980372388)34:0.0468799814)74:0.2323769330,GTS1_CAEEL:0.9632066022)75:0.1768405843,(SC11_OMMSL:0.2890123822,SC2_OCTDO:0.3767530006)100:0.8577230579)62:0.1156194228)85:0.3423199526,(GTP1_BUFBU:1.1233439088,((((((1aw9_:0.4170831911,((GTH4_MAIZE:0.4521577679,GTH1_MAIZE:0.3013204700)82:0.1675867307,GTH1_WHEAT:0.4470861388)99:0.2665161108)77:0.1453066540,((GTH6_ARATH:0.3241528490,GTH_SILCU:0.2633661813)75:0.0999756004,(GTH1_ARATH:0.1778762711,GTH4_ARATH:0.1779635568)100:0.1892739205)100:0.3194777323)55:0.0643938029,GTH5_ARATH:1.1939884043)37:0.1087212971,GTH3_ARATH:0.5963398200)50:0.1378161347,GTH7_ARATH:0.5305153053)96:0.7088366288,(((1eem_A:0.0868535620,GTO2_HUMAN:0.4778510718)51:0.0561369314,GTO1_MOUSE:0.2490577146)96:0.5756909047,YKJ3_CAEEL:1.4334977408)100:1.5692176970)100:0.9916558876)43:0.1417015134)100:0.8285208071)81:0.1095115247,GTA3_CHICK:0.1946426129)69:0.0630534394,(GTA1_ANTST:0.2844267519,GTA4_HUMAN:0.3809864598)91:0.0882041841)62:0.0531077053,(GTA2_CHICK:0.1612694889,GTA1_CHICK:0.2555065309)52:0.0524188237)99:0.1914983504)58:0.0486037877,GTA1_RABIT:0.1472466036)34:0.0241522594);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16141.594712
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ags_A
+|
+|  +--GTA1_BOVIN
++--| (76)
+|  |  +--GTA1_MOUSE
+|  +--| (68)
+|     +--GTA1_CAVPO
+|
+|        +--GTC1_RAT
+|     +--| (37)
+|     |  +--GTC_RABIT
+|  +--| (58)
+|  |  |           +--GTA3_RAT
+|  |  |        +--| (81)
+|  |  |        |  |                           +--1oe7_A
+|  |  |        |  |                +----------| (100)
+|  |  |        |  |                |          +--GT28_SCHJA
+|  |  |        |  |             +--| (80)
+|  |  |        |  |             |  |  +---------GTS_ANOGA
+|  |  |        |  |             |  +--| (97)
+|  |  |        |  |             |     +------GTS2_MANSE
+|  |  |        |  |          +--| (85)
+|  |  |        |  |          |  |           +----GTS1_ASCSU
+|  |  |        |  |          |  |        +--| (45)
+|  |  |        |  |          |  |        |  |     +----GTS3_CAEEL
+|  |  |        |  |          |  |        |  |  +--| (59)
+|  |  |        |  |          |  |        |  |  |  +----GTS2_CAEEL
+|  |  |        |  |          |  |        |  +--| (88)
+|  |  |        |  |          |  |        |     +-----GTS4_CAEEL
+|  |  |        |  |          |  |     +--| (74)
+|  |  |        |  |          |  |     |  |        +---GTS9_CAEEL
+|  |  |        |  |          |  |     |  |     +--| (88)
+|  |  |        |  |          |  |     |  |     |  +--GTS5_CAEEL
+|  |  |        |  |          |  |     |  |  +--| (100)
+|  |  |        |  |          |  |     |  |  |  +-----GTS6_CAEEL
+|  |  |        |  |          |  |     |  +--| (34)
+|  |  |        |  |          |  |     |     +-------------GT1_ONCVO
+|  |  |        |  |          |  |  +--| (75)
+|  |  |        |  |          |  |  |  +---------GTS1_CAEEL
+|  |  |        |  |          |  +--| (62)
+|  |  |        |  |          |     |        +--SC11_OMMSL
+|  |  |        |  |          |     +--------| (100)
+|  |  |        |  |          |              +---SC2_OCTDO
+|  |  |        |  |       +--| (55)
+|  |  |        |  |       |  |                              +---1aw9_
+|  |  |        |  |       |  |                           +--| (77)
+|  |  |        |  |       |  |                           |  |     +---GTH4_MAIZE
+|  |  |        |  |       |  |                           |  |  +--| (82)
+|  |  |        |  |       |  |                           |  |  |  +--GTH1_MAIZE
+|  |  |        |  |       |  |                           |  +--| (99)
+|  |  |        |  |       |  |                           |     +---GTH1_WHEAT
+|  |  |        |  |       |  |                        +--| (55)
+|  |  |        |  |       |  |                        |  |     +--GTH6_ARATH
+|  |  |        |  |       |  |                        |  |  +--| (75)
+|  |  |        |  |       |  |                        |  |  |  +--GTH_SILCU
+|  |  |        |  |       |  |                        |  +--| (100)
+|  |  |        |  |       |  |                        |     |  +--GTH1_ARATH
+|  |  |        |  |       |  |                        |     +--| (100)
+|  |  |        |  |       |  |                        |        +--GTH4_ARATH
+|  |  |        |  |       |  |                     +--| (37)
+|  |  |        |  |       |  |                     |  +------------GTH5_ARATH
+|  |  |        |  |       |  |                  +--| (50)
+|  |  |        |  |       |  |                  |  +-----GTH3_ARATH
+|  |  |        |  |       |  |          +-------| (96)
+|  |  |        |  |       |  |          |       +----GTH7_ARATH
+|  |  |        |  |       |  +----------| (100)
+|  |  |        |  |       |             |                        +--1eem_A
+|  |  |        |  |       |             |                     +--| (51)
+|  |  |        |  |       |             |                     |  +----GTO2_HUMAN
+|  |  |        |  |       |             |               +-----| (96)
+|  |  |        |  |       |             |               |     +--GTO1_MOUSE
+|  |  |        |  |       |             +---------------| (100)
+|  |  |        |  |       |                             +--------------YKJ3_CAEEL
+|  |  |        |  +-------| (100)
+|  |  |        |          +------------GTP1_BUFBU
+|  |  |     +--| (69)
+|  |  |     |  +--GTA3_CHICK
+|  |  |  +--| (62)
+|  |  |  |  |  +--GTA1_ANTST
+|  |  |  |  +--| (91)
+|  |  |  |     +---GTA4_HUMAN
+|  |  +--| (99)
+|  |     |  +--GTA2_CHICK
+|  |     +--| (52)
+|  |        +--GTA1_CHICK
++--| (34)
+   +--GTA1_RABIT
+
+
+Consensus tree in newick format: 
+
+(1ags_A:0.0989335833,(GTA1_BOVIN:0.0729399258,(GTA1_MOUSE:0.1735272036,GTA1_CAVPO:0.2833297387)68:0.0586304312)76:0.0733076972,(((GTC1_RAT:0.1922157386,GTC_RABIT:0.1455237297)37:0.0228337319,((((GTA3_RAT:0.1653886637,(((((1oe7_A:0.2667680711,GT28_SCHJA:0.0598831397)100:1.0327265474,(GTS_ANOGA:0.9215106939,GTS2_MANSE:0.6910792585)97:0.3188657002)80:0.2162915402,((((GTS1_ASCSU:0.4963290176,((GTS3_CAEEL:0.4986655701,GTS2_CAEEL:0.4605537539)59:0.1688732846,GTS4_CAEEL:0.6030195425)88:0.2263335466)45:0.0741138328,(((GTS9_CAEEL:0.3908364109,GTS5_CAEEL:0.2728303994)88:0.1462907323,GTS6_CAEEL:0.5477026074)100:0.3157003910,GT1_ONCVO:1.3005781361)34:0.0466532871)74:0.2325740846,GTS1_CAEEL:0.9642208999)75:0.1801677863,(SC11_OMMSL:0.2886418056,SC2_OCTDO:0.3780271220)100:0.8584528665)62:0.1197204007)85:0.2234107413,((((((1aw9_:0.4194043407,((GTH4_MAIZE:0.4524052820,GTH1_MAIZE:0.3016387736)82:0.1680912567,GTH1_WHEAT:0.4458180192)99:0.2657055002)77:0.1432639727,((GTH6_ARATH:0.3244960752,GTH_SILCU:0.2633698963)75:0.1004168429,(GTH1_ARATH:0.1780699694,GTH4_ARATH:0.1780354639)100:0.1888768904)100:0.3215067230)55:0.0666043416,GTH5_ARATH:1.1941091116)37:0.1080786055,GTH3_ARATH:0.5956698090)50:0.1357153971,GTH7_ARATH:0.5351649546)96:0.7645738306,(((1eem_A:0.0862898673,GTO2_HUMAN:0.4784597954)51:0.0548872681,GTO1_MOUSE:0.2510743445)96:0.6078365907,YKJ3_CAEEL:1.4005143661)100:1.4770937222)100:1.0760756991)55:0.2399045083,GTP1_BUFBU:1.1800226815)100:0.7476674071)81:0.1112266301,GTA3_CHICK:0.1947299293)69:0.0633443764,(GTA1_ANTST:0.2843851195,GTA4_HUMAN:0.3818501598)91:0.0882250368)62:0.0533214178,(GTA2_CHICK:0.1613930617,GTA1_CHICK:0.2557704133)52:0.0526450268)99:0.1918451860)58:0.0486567179,GTA1_RABIT:0.1473950335)34:0.0242892119);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB30014.treefile -m "LG+G4{2.41391}" --length 331
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB30014.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB30014.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:40:48 2026
+Total CPU time used: 481.533506 seconds (0h:8m:1s)
+Total wall-clock time used: 122.2097991 seconds (0h:2m:2s)
+

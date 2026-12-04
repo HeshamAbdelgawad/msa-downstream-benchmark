@@ -1,0 +1,231 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20024.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 30 sequences with 973 amino-acid sites
+Number of constant sites: 197 (= 20.2467% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 197 (= 20.2467% of all sites)
+Number of parsimony informative sites: 449
+Number of distinct site patterns: 813
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5626
+
+ Category  Relative_rate  Proportion
+  1         0.0455         0.2500
+  2         0.2908         0.2500
+  3         0.8609         0.2500
+  4         2.8028         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27022.2906 (s.e. 806.7817)
+Unconstrained log-likelihood (without tree): -6234.9244
+Number of free parameters (#branches + #model parameters): 58
+Akaike information criterion (AIC) score: 54160.5812
+Corrected Akaike information criterion (AICc) score: 54168.0692
+Bayesian information criterion (BIC) score: 54443.6435
+
+Total tree length (sum of branch lengths): 113.8931
+Sum of internal branch lengths: 51.0867 (44.8549% of tree length)
+
+WARNING: 3 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1au7_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---1au7_A
+|
+|              +--PO21_CHICK
+|           +--| (99)
+|           |  +--PO22_HUMAN
+|        +--| (89)
+|        |  |  +--PDM2_DROME
+|        |  +--| (89)
+|        |     +--PDM1_DROME
+|     +--| (97)
+|     |  +-----------HM18_CAEEL
+|  +--| (85)
+|  |  |                       +--POU1_XENLA
+|  |  |                    +--| (100)
+|  |  |                    |  +--ZP50_BRARE
+|  |  |                 +--| (90)
+|  |  |                 |  +--PO31_HUMAN
+|  |  |              +--| (45)
+|  |  |              |  +----POU1_DUGJA
+|  |  |           +--| (25)
+|  |  |           |  |  +--SGF3_BOMMO
+|  |  |           |  +--| (98)
+|  |  |           |     +--CF1A_DROME
+|  |  |        +--| (64)
+|  |  |        |  |        +--ZP47_BRARE
+|  |  |        |  |     +--| (100)
+|  |  |        |  |     |  +--PO3A_XENLA
+|  |  |        |  |  +--| (90)
+|  |  |        |  |  |  +--PO32_HUMAN
+|  |  |        |  +--| (23)
+|  |  |        |     |  +--PO33_HUMAN
+|  |  |        |     +--| (43)
+|  |  |        |        +--PO33_BRARE
+|  |  |     +--| (88)
+|  |  |     |  +--PO34_HUMAN
+|  |  |  +--| (60)
+|  |  |  |  |      +--PO51_BOVIN
+|  |  |  |  |  +---| (100)
+|  |  |  |  |  |   |    +--SPM1_HUMAN
+|  |  |  |  |  |   +----| (100)
+|  |  |  |  |  |        +--SPM1_MOUSE
+|  |  |  |  +--| (92)
+|  |  |  |     +---POU2_BRARE
+|  |  +--| (82)
+|  |     +---HM06_CAEEL
++--| (89)
+|  |           +----BR31_BRARE
+|  +-----------| (100)
+|              +--UN86_CAEEL
+|
+|                +**PO61_HUMAN
+|             +--| (87)
+|             |  +--POUC_BRARE
++-------------| (68)
+              |        +-----RPF1_HUMAN
+              +--------| (64)
+                       |                +----------------1a04_A
+                       +----------------| (100)
+                                        +----------------1neq_
+
+Tree in newick format:
+
+(1au7_A:2.7443952391,(((((PO21_CHICK:1.2062165776,PO22_HUMAN:1.0214438139)99:1.2635053090,(PDM2_DROME:2.0610804304,PDM1_DROME:1.1617859532)89:0.7118995634)89:0.7119585290,HM18_CAEEL:7.2232138336)97:1.6489944040,((((((((POU1_XENLA:0.0775689005,ZP50_BRARE:0.2107630880)100:0.6958998785,PO31_HUMAN:1.1989147378)90:0.2596982120,POU1_DUGJA:3.2972732551)45:0.3927714409,(SGF3_BOMMO:0.6902189112,CF1A_DROME:1.1247668694)98:0.6191314577)25:0.1854294147,(((ZP47_BRARE:0.1931278082,PO3A_XENLA:0.0767771600)100:0.4872666419,PO32_HUMAN:0.4452387976)90:0.3879057682,(PO33_HUMAN:1.1600950418,PO33_BRARE:1.0334437641)43:0.2822894718)23:0.1915166929)64:0.2337482749,PO34_HUMAN:0.9087635749)88:0.5603089484,((PO51_BOVIN:0.5722164371,(SPM1_HUMAN:0.9124710009,SPM1_MOUSE:0.3521209861)100:3.3359277450)100:2.5745031930,POU2_BRARE:2.4662114843)92:1.2020435660)60:0.2670262336,HM06_CAEEL:2.6676840169)82:0.6359771039)85:1.5268374180,(BR31_BRARE:2.8676757132,UN86_CAEEL:1.2237128746)100:6.6939007580)89:1.8292460650,((PO61_HUMAN:0.0000021585,POUC_BRARE:2.0110286240)87:0.9427776023,(RPF1_HUMAN:3.8982728977,(1a04_A:9.9999986145,1neq_:9.9999980597)100:9.9999981270)64:5.1869567950)68:8.2591334630);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27022.290064
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---1au7_A
+|
+|              +--PO21_CHICK
+|           +--| (99)
+|           |  +--PO22_HUMAN
+|        +--| (89)
+|        |  |  +--PDM2_DROME
+|        |  +--| (89)
+|        |     +--PDM1_DROME
+|     +--| (97)
+|     |  +-----------HM18_CAEEL
+|  +--| (85)
+|  |  |                       +--POU1_XENLA
+|  |  |                    +--| (100)
+|  |  |                    |  +--ZP50_BRARE
+|  |  |                 +--| (90)
+|  |  |                 |  +--PO31_HUMAN
+|  |  |              +--| (45)
+|  |  |              |  +----POU1_DUGJA
+|  |  |           +--| (25)
+|  |  |           |  |  +--SGF3_BOMMO
+|  |  |           |  +--| (98)
+|  |  |           |     +--CF1A_DROME
+|  |  |        +--| (64)
+|  |  |        |  |        +--ZP47_BRARE
+|  |  |        |  |     +--| (100)
+|  |  |        |  |     |  +--PO3A_XENLA
+|  |  |        |  |  +--| (90)
+|  |  |        |  |  |  +--PO32_HUMAN
+|  |  |        |  +--| (23)
+|  |  |        |     |  +--PO33_HUMAN
+|  |  |        |     +--| (43)
+|  |  |        |        +--PO33_BRARE
+|  |  |     +--| (88)
+|  |  |     |  +--PO34_HUMAN
+|  |  |  +--| (60)
+|  |  |  |  |      +--PO51_BOVIN
+|  |  |  |  |  +---| (100)
+|  |  |  |  |  |   |    +--SPM1_HUMAN
+|  |  |  |  |  |   +----| (100)
+|  |  |  |  |  |        +--SPM1_MOUSE
+|  |  |  |  +--| (92)
+|  |  |  |     +---POU2_BRARE
+|  |  +--| (82)
+|  |     +---HM06_CAEEL
++--| (89)
+|  |           +----BR31_BRARE
+|  +-----------| (100)
+|              +--UN86_CAEEL
+|
+|                +--PO61_HUMAN
+|             +--| (87)
+|             |  +--POUC_BRARE
++-------------| (68)
+              |        +------RPF1_HUMAN
+              +--------| (64)
+                       |                +----------------1a04_A
+                       +----------------| (100)
+                                        +----------------1neq_
+
+
+Consensus tree in newick format: 
+
+(1au7_A:2.7456439617,(((((PO21_CHICK:1.2061180682,PO22_HUMAN:1.0231902959)99:1.2631375544,(PDM2_DROME:2.0625282516,PDM1_DROME:1.1629106704)89:0.7136674964)89:0.7129071219,HM18_CAEEL:7.2300932427)97:1.6509979179,((((((((POU1_XENLA:0.0780704321,ZP50_BRARE:0.2107593344)100:0.6956808885,PO31_HUMAN:1.2015381303)90:0.2593721252,POU1_DUGJA:3.3037961090)45:0.3941341106,(SGF3_BOMMO:0.6906818280,CF1A_DROME:1.1269665338)98:0.6201210647)25:0.1855648723,(((ZP47_BRARE:0.1932689940,PO3A_XENLA:0.0768883459)100:0.4879494955,PO32_HUMAN:0.4456492810)90:0.3885886564,(PO33_HUMAN:1.1614546744,PO33_BRARE:1.0354355838)43:0.2821788543)23:0.1916993277)64:0.2335206590,PO34_HUMAN:0.9102007922)88:0.5598692810,((PO51_BOVIN:0.5717076206,(SPM1_HUMAN:0.9132329783,SPM1_MOUSE:0.3526617651)100:3.3409929902)100:2.5782567860,POU2_BRARE:2.4688483726)92:1.2027344840)60:0.2659207285,HM06_CAEEL:2.6735396860)82:0.6364189810)85:1.5237690220,(BR31_BRARE:2.8660438426,UN86_CAEEL:1.2276550802)100:6.7012860427)89:1.8287825549,((PO61_HUMAN:0.0000025546,POUC_BRARE:2.0123380568)87:0.9389192131,(RPF1_HUMAN:3.9129726341,(1a04_A:9.9999987859,1neq_:9.9999987933)100:9.9999984459)64:5.1691430964)68:8.2609765165);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20024.treefile -m "LG+G4{0.562563}" --length 973
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20024.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20024.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:42:58 2026
+Total CPU time used: 485.299469 seconds (0h:8m:5s)
+Total wall-clock time used: 123.498106 seconds (0h:2m:3s)
+

@@ -1,0 +1,218 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40035.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 27 sequences with 2769 amino-acid sites
+Number of constant sites: 786 (= 28.3857% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 786 (= 28.3857% of all sites)
+Number of parsimony informative sites: 800
+Number of distinct site patterns: 2215
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3412
+
+ Category  Relative_rate  Proportion
+  1         0.1997         0.2500
+  2         0.5598         0.2500
+  3         1.0396         0.2500
+  4         2.2009         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -44208.9517 (s.e. 848.4621)
+Unconstrained log-likelihood (without tree): -20659.4287
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 88521.9035
+Corrected Akaike information criterion (AICc) score: 88523.9329
+Bayesian information criterion (BIC) score: 88830.0681
+
+Total tree length (sum of branch lengths): 36.4714
+Sum of internal branch lengths: 9.1746 (25.1558% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ea7_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------1ea7_A
+|
+|      +------1st3_
+|  +---| (88)
+|  |   +-----1sbc_
++--| (34)
+|  |                                        +------PCK5_BRACL
+|  |                                     +--| (99)
+|  |                                     |  +------PAC4_HUMAN
+|  |                                  +--| (85)
+|  |                                  |  |  +--------FUR2_DROME
+|  |                                  |  +--| (94)
+|  |                                  |     +-----------BLI4_CAEEL
+|  |                              +---| (93)
+|  |                              |   |     +-------NEC1_HUMAN
+|  |                              |   |  +--| (56)
+|  |                              |   |  |  +------------NECA_HYDAT
+|  |                              |   +--| (51)
+|  |                              |      +---------FUR1_DROME
+|  |                 +------------| (100)
+|  |                 |            |  +-------------------KEX2_CANAL
+|  |                 |            +--| (74)
+|  |                 |               +----------PCK7_HUMAN
+|  |        +--------| (100)
+|  |        |        +-------------------------PRCA_ANASP
+|  |     +--| (28)
+|  |     |  |   +----------------------SUBF_BACSU
+|  |     |  +---| (47)
+|  |     |      +--------------------------------MS1P_CRIGR
+|  |  +--| (38)
+|  |  |  |           +---------PROA_VIBAL
+|  |  |  |       +---| (99)
+|  |  |  |       |   +------AQL1_THEAQ
+|  |  |  |    +--| (77)
+|  |  |  |    |  |              +-----PEPC_ASPNG
+|  |  |  |    |  |     +--------| (100)
+|  |  |  |    |  |     |        +------PRTB_YEAST
+|  |  |  |    |  |  +--| (91)
+|  |  |  |    |  |  |  |      +--ALP_CEPAC
+|  |  |  |    |  |  |  +------| (100)
+|  |  |  |    |  |  |         |  +----ALP_TRIHA
+|  |  |  |    |  |  |         +--| (85)
+|  |  |  |    |  |  |            +----ORYZ_ASPFU
+|  |  |  |    |  +--| (59)
+|  |  |  |    |     +------------------------YCT5_YEAST
+|  |  |  +----| (100)
+|  |  |       +---------------------PCK9_HUMAN
+|  +--| (44)
+|     +------------------HLY_HAL17
+|
+|               +-----ISP_PAEPO
++---------------| (100)
+                +-----ISP1_BACSU
+
+Tree in newick format:
+
+(1ea7_A:1.6200616700,((1st3_:0.5765623832,1sbc_:0.4839118135)88:0.3369442830,((((((((PCK5_BRACL:0.6067522204,PAC4_HUMAN:0.5934759090)99:0.2123342836,(FUR2_DROME:0.7337539592,BLI4_CAEEL:1.0172925252)94:0.1787032551)85:0.1713673371,((NEC1_HUMAN:0.6580743471,NECA_HYDAT:1.0850971265)56:0.1547362769,FUR1_DROME:0.8659018237)51:0.1258044419)93:0.3458490166,(KEX2_CANAL:1.6323170909,PCK7_HUMAN:0.9305065583)74:0.2383638456)100:1.0881691710,PRCA_ANASP:2.0558424393)100:0.7335344989,(SUBF_BACSU:1.8733471338,MS1P_CRIGR:2.6484830638)47:0.3726930585)28:0.1925792323,(((PROA_VIBAL:0.8381990569,AQL1_THEAQ:0.6087162360)99:0.3435117149,(((PEPC_ASPNG:0.4977102594,PRTB_YEAST:0.6131635056)100:0.7506047992,(ALP_CEPAC:0.2510921059,(ALP_TRIHA:0.3976655470,ORYZ_ASPFU:0.4067987310)85:0.1332488499)100:0.5935955575)91:0.2553897475,YCT5_YEAST:1.9853667537)59:0.1289865166)77:0.2150373734,PCK9_HUMAN:1.7755528837)100:0.4443784220)38:0.2698203874,HLY_HAL17:1.5183968878)44:0.3078892674)34:0.2708419418,(ISP_PAEPO:0.5125472239,ISP1_BACSU:0.5101181883)100:1.3102656720);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -44208.951177
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------1ea7_A
+|
+|      +------1st3_
+|  +---| (88)
+|  |   +-----1sbc_
++--| (34)
+|  |                                        +------PCK5_BRACL
+|  |                                     +--| (99)
+|  |                                     |  +------PAC4_HUMAN
+|  |                                  +--| (85)
+|  |                                  |  |  +--------FUR2_DROME
+|  |                                  |  +--| (94)
+|  |                                  |     +-----------BLI4_CAEEL
+|  |                              +---| (93)
+|  |                              |   |     +-------NEC1_HUMAN
+|  |                              |   |  +--| (56)
+|  |                              |   |  |  +------------NECA_HYDAT
+|  |                              |   +--| (51)
+|  |                              |      +---------FUR1_DROME
+|  |                 +------------| (100)
+|  |                 |            |  +-------------------KEX2_CANAL
+|  |                 |            +--| (74)
+|  |                 |               +----------PCK7_HUMAN
+|  |        +--------| (100)
+|  |        |        +-------------------------PRCA_ANASP
+|  |     +--| (28)
+|  |     |  |   +----------------------SUBF_BACSU
+|  |     |  +---| (47)
+|  |     |      +--------------------------------MS1P_CRIGR
+|  |  +--| (38)
+|  |  |  |           +---------PROA_VIBAL
+|  |  |  |       +---| (99)
+|  |  |  |       |   +------AQL1_THEAQ
+|  |  |  |    +--| (77)
+|  |  |  |    |  |              +-----PEPC_ASPNG
+|  |  |  |    |  |     +--------| (100)
+|  |  |  |    |  |     |        +------PRTB_YEAST
+|  |  |  |    |  |  +--| (91)
+|  |  |  |    |  |  |  |      +--ALP_CEPAC
+|  |  |  |    |  |  |  +------| (100)
+|  |  |  |    |  |  |         |  +----ALP_TRIHA
+|  |  |  |    |  |  |         +--| (85)
+|  |  |  |    |  |  |            +----ORYZ_ASPFU
+|  |  |  |    |  +--| (59)
+|  |  |  |    |     +------------------------YCT5_YEAST
+|  |  |  +----| (100)
+|  |  |       +---------------------PCK9_HUMAN
+|  +--| (44)
+|     +------------------HLY_HAL17
+|
+|               +-----ISP_PAEPO
++---------------| (100)
+                +-----ISP1_BACSU
+
+
+Consensus tree in newick format: 
+
+(1ea7_A:1.6185347741,((1st3_:0.5763572826,1sbc_:0.4834224950)88:0.3368141018,((((((((PCK5_BRACL:0.6063561906,PAC4_HUMAN:0.5928558195)99:0.2122361261,(FUR2_DROME:0.7332052817,BLI4_CAEEL:1.0162920852)94:0.1786566759)85:0.1713000884,((NEC1_HUMAN:0.6573951495,NECA_HYDAT:1.0840564339)56:0.1546407531,FUR1_DROME:0.8651151208)51:0.1258191539)93:0.3458559993,(KEX2_CANAL:1.6308504910,PCK7_HUMAN:0.9295910373)74:0.2382588218)100:1.0881753258,PRCA_ANASP:2.0540508764)100:0.7328242862,(SUBF_BACSU:1.8719049533,MS1P_CRIGR:2.6466485622)47:0.3733276862)28:0.1924326422,(((PROA_VIBAL:0.8380280793,AQL1_THEAQ:0.6082958444)99:0.3436138639,(((PEPC_ASPNG:0.4976605335,PRTB_YEAST:0.6129559077)100:0.7504059385,(ALP_CEPAC:0.2511753395,(ALP_TRIHA:0.3976415430,ORYZ_ASPFU:0.4066776820)85:0.1331655017)100:0.5933883863)91:0.2553164426,YCT5_YEAST:1.9845842471)59:0.1292008595)77:0.2148552628,PCK9_HUMAN:1.7747329890)100:0.4442771060)38:0.2701334962,HLY_HAL17:1.5172064022)44:0.3077912884)34:0.2713970013,(ISP_PAEPO:0.5131311154,ISP1_BACSU:0.5091808230)100:1.3090836569);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40035.treefile -m "LG+G4{1.34117}" --length 2769
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40035.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40035.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:27:45 2026
+Total CPU time used: 1246.500832 seconds (0h:20m:46s)
+Total wall-clock time used: 316.1837769 seconds (0h:5m:16s)
+

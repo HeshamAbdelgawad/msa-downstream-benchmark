@@ -1,0 +1,218 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20012.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 27 sequences with 978 amino-acid sites
+Number of constant sites: 183 (= 18.7117% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 183 (= 18.7117% of all sites)
+Number of parsimony informative sites: 413
+Number of distinct site patterns: 888
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1777
+
+ Category  Relative_rate  Proportion
+  1         0.1710         0.2500
+  2         0.5243         0.2500
+  3         1.0242         0.2500
+  4         2.2805         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19717.0129 (s.e. 544.5208)
+Unconstrained log-likelihood (without tree): -6554.1457
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 39538.0257
+Corrected Akaike information criterion (AICc) score: 39543.9846
+Bayesian information criterion (BIC) score: 39792.0722
+
+Total tree length (sum of branch lengths): 28.1872
+Sum of internal branch lengths: 9.3730 (33.2527% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1kjz_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1kjz_A
+|
+|           +--IF2G_METTH
+|        +--| (67)
+|        |  |     +--IF2G_ARCFU
+|        |  |  +--| (73)
+|        |  |  |  +---IF2G_HALHA
+|        |  +--| (54)
+|        |     +--IF2G_METAC
+|     +--| (43)
+|     |  |  +--IF2G_METKA
+|     |  +--| (24)
+|     |     +----IF2G_THEAC
+|  +--| (23)
+|  |  |  +--IF2G_METJA
+|  |  +--| (48)
+|  |     |   +-------IF2G_SPIVO
+|  |     +---| (100)
+|  |         |        +--IF2G_SCHPO
+|  |         |     +--| (99)
+|  |         |     |  +--IF2G_YEAST
+|  |         |  +--| (100)
+|  |         |  |  |  +--IF2G_HUMAN
+|  |         |  |  +--| (85)
+|  |         |  |     +--IF2G_DROME
+|  |         +--| (99)
+|  |            +---IF2G_ENCCU
++--| (52)
+|  +---IF2G_AERPE
+|
+|                         +--EFTU_SPIPL
+|                      +--| (63)
+|                      |  |     +--EFTU_LACPL
+|                      |  |  +--| (86)
+|                      |  |  |  +--EFTU_LACLA
+|                      |  +--| (44)
+|                      |     +---EFTU_YEAST
+|                   +--| (76)
+|                   |  +--EFT1_PASMU
+|         +---------| (100)
+|         |         +--EFTU_BRELN
++---------| (100)
+          |        +------SELB_MOOTH
+          |     +--| (95)
+          |     |  +-------SELB_DESBA
+          |  +--| (83)
+          |  |  +-----------SELB_ECOLI
+          +--| (61)
+             |                          +------------------1ega_A
+             |        +-----------------| (100)
+             |        |                 +------------------1mky_A
+             +--------| (87)
+                      +-----------------1g7r_A
+
+Tree in newick format:
+
+(1kjz_A:0.2472285696,((((IF2G_METTH:0.3217804815,((IF2G_ARCFU:0.3360852606,IF2G_HALHA:0.6094951240)73:0.0794747746,IF2G_METAC:0.4847383032)54:0.0557048482)67:0.0774001342,(IF2G_METKA:0.4256778173,IF2G_THEAC:0.7260176902)24:0.0420480068)43:0.0584689659,(IF2G_METJA:0.2363036415,(IF2G_SPIVO:1.1090581136,(((IF2G_SCHPO:0.1536569347,IF2G_YEAST:0.2354363163)99:0.1040802527,(IF2G_HUMAN:0.1308105843,IF2G_DROME:0.1550022087)85:0.0566955663)100:0.3870927903,IF2G_ENCCU:0.6156710398)99:0.2197879635)100:0.5352016585)48:0.1598293912)23:0.0946203194,IF2G_AERPE:0.6116227235)52:0.0644387408,((((EFTU_SPIPL:0.2770354740,((EFTU_LACPL:0.2045837069,EFTU_LACLA:0.1673823253)86:0.0891329981,EFTU_YEAST:0.5578100041)44:0.0317540825)63:0.0748041889,EFT1_PASMU:0.2105651323)76:0.1338411017,EFTU_BRELN:0.1356415270)100:1.2817267780,(((SELB_MOOTH:0.8957067988,SELB_DESBA:1.1022167986)95:0.3995545681,SELB_ECOLI:1.6047505946)83:0.4287521541,((1ega_A:2.4334130386,1mky_A:2.4656175169)100:2.2878926370,1g7r_A:2.3608676358)87:1.1638878560)61:0.2468256324)100:1.2999824270);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19717.325979
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1kjz_A
+|
+|              +--IF2G_METTH
+|           +--| (67)
+|           |  |     +--IF2G_ARCFU
+|           |  |  +--| (73)
+|           |  |  |  +---IF2G_HALHA
+|           |  +--| (54)
+|           |     +--IF2G_METAC
+|        +--| (29)
+|        |  +--IF2G_METKA
+|     +--| (43)
+|     |  +-----IF2G_THEAC
+|  +--| (23)
+|  |  |  +--IF2G_METJA
+|  |  +--| (48)
+|  |     |   +-------IF2G_SPIVO
+|  |     +---| (100)
+|  |         |        +--IF2G_SCHPO
+|  |         |     +--| (99)
+|  |         |     |  +--IF2G_YEAST
+|  |         |  +--| (100)
+|  |         |  |  |  +--IF2G_HUMAN
+|  |         |  |  +--| (85)
+|  |         |  |     +--IF2G_DROME
+|  |         +--| (99)
+|  |            +---IF2G_ENCCU
++--| (52)
+|  +---IF2G_AERPE
+|
+|                         +--EFTU_SPIPL
+|                      +--| (63)
+|                      |  |     +--EFTU_LACPL
+|                      |  |  +--| (86)
+|                      |  |  |  +--EFTU_LACLA
+|                      |  +--| (44)
+|                      |     +---EFTU_YEAST
+|                   +--| (76)
+|                   |  +--EFT1_PASMU
+|         +---------| (100)
+|         |         +--EFTU_BRELN
++---------| (100)
+          |        +------SELB_MOOTH
+          |     +--| (95)
+          |     |  +-------SELB_DESBA
+          |  +--| (83)
+          |  |  +-----------SELB_ECOLI
+          +--| (61)
+             |                          +------------------1ega_A
+             |        +-----------------| (100)
+             |        |                 +------------------1mky_A
+             +--------| (87)
+                      +-----------------1g7r_A
+
+
+Consensus tree in newick format: 
+
+(1kjz_A:0.2442827325,(((((IF2G_METTH:0.3248290551,((IF2G_ARCFU:0.3367436487,IF2G_HALHA:0.6108864245)73:0.0796002446,IF2G_METAC:0.4847326847)54:0.0555608103)67:0.0702922815,IF2G_METKA:0.4545387181)29:0.0319888954,IF2G_THEAC:0.7492541567)43:0.0441780485,(IF2G_METJA:0.2295291782,(IF2G_SPIVO:1.1071583118,(((IF2G_SCHPO:0.1537993928,IF2G_YEAST:0.2355543237)99:0.1042278588,(IF2G_HUMAN:0.1309623616,IF2G_DROME:0.1550893979)85:0.0566873480)100:0.3875595754,IF2G_ENCCU:0.6157870582)99:0.2261553492)100:0.5387601207)48:0.1647851505)23:0.0943141343,IF2G_AERPE:0.6167488701)52:0.0640460507,((((EFTU_SPIPL:0.2773162292,((EFTU_LACPL:0.2048381966,EFTU_LACLA:0.1675443735)86:0.0892080709,EFTU_YEAST:0.5584187829)44:0.0318634071)63:0.0748622770,EFT1_PASMU:0.2107648789)76:0.1339769319,EFTU_BRELN:0.1358263678)100:1.2832101503,(((SELB_MOOTH:0.8966523412,SELB_DESBA:1.1039834759)95:0.4006628902,SELB_ECOLI:1.6056898842)83:0.4295780321,((1ega_A:2.4442884332,1mky_A:2.4689297654)100:2.2948720253,1g7r_A:2.3631582562)87:1.1660283100)61:0.2475509274)100:1.3028662941);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20012.treefile -m "LG+G4{1.17771}" --length 978
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20012.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20012.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:05:57 2026
+Total CPU time used: 531.849026 seconds (0h:8m:51s)
+Total wall-clock time used: 134.8191228 seconds (0h:2m:14s)
+

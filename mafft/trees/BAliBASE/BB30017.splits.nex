@@ -1,0 +1,73 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=15;
+TAXLABELS
+[1] '1mrp_'
+[2] 'FBPA_NEIMA'
+[3] 'FBPA_SERMA'
+[4] '1atg_'
+[5] '1wod_'
+[6] 'MODA_AZOVI'
+[7] 'MODA_RHOCA'
+[8] '1pot_'
+[9] 'POT2_HAEIN'
+[10] 'POT1_HAEIN'
+[11] 'POTF_ECOLI'
+[12] '1sbp_'
+[13] 'CYSP_ECOLI'
+[14] 'SUBI_SYNP7'
+[15] 'SUBI_SYNY3'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=15 nsplits=43;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	100	 6,
+	91	 4 6,
+	100	 7,
+	100	 4 6 7,
+	100	 5,
+	100	 4 5 6 7,
+	100	 8,
+	100	 9,
+	33	 8 9,
+	100	 10,
+	96	 8 9 10,
+	100	 11,
+	100	 8 9 10 11,
+	100	 12,
+	100	 13,
+	100	 12 13,
+	100	 14,
+	26	 12 13 14,
+	100	 15,
+	100	 12 13 14 15,
+	52	 1 2 3 4 5 6 7,
+	100	 1 2 3,
+	99	 1 2,
+	100	 1,
+	7	 4 7,
+	68	 14 15,
+	34	 1 2 3 8 9 10 11,
+	67	 8 10,
+	14	 1 2 3 12 13 14 15,
+	6	 12 13 15,
+	3	 8 9 11,
+	2	 6 7,
+	0	 4 6 7 12 13 14 15,
+	1	 10 11,
+	1	 8 10 11,
+	0	 5 7,
+	0	 5 6 7,
+	1	 2 3,
+	0	 9 11,
+	0	 12 14 15,
+;
+END; [Splits]
+

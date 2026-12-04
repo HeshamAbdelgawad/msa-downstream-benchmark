@@ -1,0 +1,56 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=10;
+TAXLABELS
+[1] 'P1_1ajsa'
+[2] 'P1_2csta'
+[3] 'P1_1yaaa'
+[4] 'P1_1ama'
+[5] 'P1_1ay8a'
+[6] 'P1_1ars'
+[7] 'P1_3tata'
+[8] 'P1_1b8ga'
+[9] 'P1_1bjwa'
+[10] 'P1_1bw0a'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=10 nsplits=31;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	100	 5,
+	100	 8,
+	100	 9,
+	100	 10,
+	88	 9 10,
+	100	 8 9 10,
+	38	 5 8 9 10,
+	100	 6,
+	54	 1 2 3 4 7,
+	100	 7,
+	99	 1 2 3 4,
+	86	 1 2 3,
+	100	 1 2,
+	100	 1,
+	57	 5 6,
+	30	 7 8 9 10,
+	7	 8 10,
+	8	 3 4,
+	5	 8 9,
+	9	 5 6 7,
+	6	 1 2 4,
+	1	 4 8 9 10,
+	4	 6 7,
+	2	 6 8 9 10,
+	3	 1 2 3 4 5,
+	3	 1 2 3 4 6,
+	0	 5 7,
+	0	 3 5 6 7,
+;
+END; [Splits]
+

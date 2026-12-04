@@ -1,0 +1,206 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40029.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 24 sequences with 722 amino-acid sites
+Number of constant sites: 304 (= 42.1053% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 304 (= 42.1053% of all sites)
+Number of parsimony informative sites: 133
+Number of distinct site patterns: 416
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.3809
+
+ Category  Relative_rate  Proportion
+  1         0.3349         0.2500
+  2         0.6902         0.2500
+  3         1.0771         0.2500
+  4         1.8977         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7439.8970 (s.e. 316.7015)
+Unconstrained log-likelihood (without tree): -4040.9335
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 14971.7940
+Corrected Akaike information criterion (AICc) score: 14978.1999
+Bayesian information criterion (BIC) score: 15182.5672
+
+Total tree length (sum of branch lengths): 14.1034
+Sum of internal branch lengths: 5.7837 (41.0092% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aac_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---1aac_
+|
+|    +------AMCY_METEX
++----| (97)
+|    |                                         +----1adw_A
+|    |                                      +--| (52)
+|    |                                      |  +-----1paz_
+|    |                                   +--| (42)
+|    |                                   |  +--AZUP_ACHCY
+|    |                                +--| (64)
+|    |                                |  +--------------1pmy_
+|    |             +------------------| (100)
+|    |             |                  +---AZUP_RHILV
+|    |         +---| (48)
+|    |         |   |                +----1j5c_A
+|    |         |   |             +--| (60)
+|    |         |   |             |  +----PLAS_SYNP7
+|    |         |   |          +--| (44)
+|    |         |   |          |  +-----------1b3i_A
+|    |         |   |       +--| (72)
+|    |         |   |       |  +------1baw_A
+|    |         |   +-------| (84)
+|    |         |           |                         +--1ag6_
+|    |         |           |                      +--| (70)
+|    |         |           |                      |  |  +--PLAS_CUCSA
+|    |         |           |                      |  +--| (74)
+|    |         |           |                      |     +---PLAS_ARATH
+|    |         |           |                  +---| (95)
+|    |         |           |                  |   +---PLAS_FRIAG
+|    |         |           |              +---| (97)
+|    |         |           |              |   +--PLAS_DAUCA
+|    |         |           |           +--| (43)
+|    |         |           |           |  +----PLAS_PHYPA
+|    |         |           |      +----| (91)
+|    |         |           |      |    |  +----1iuz_
+|    |         |           |      |    +--| (56)
+|    |         |           |      |       +-------------------1kdi_
+|    |         |           |   +--| (43)
+|    |         |           |   |  +--PLAS_CHLFU
+|    |         |           +---| (87)
+|    |         |               +--PLAS_SCEOB
+|    +---------| (100)
+|              |                      +------NOSZ_ALCEU
+|              +----------------------| (100)
+|                                     +----------1fwx_A
+|
++------AMCY_PARVE
+
+Tree in newick format:
+
+(1aac_:0.2292163646,(AMCY_METEX:0.4190962648,((((((1adw_A:0.3160591070,1paz_:0.3399219213)52:0.1075919750,AZUP_ACHCY:0.1163581467)42:0.1182096984,1pmy_:0.8015164733)64:0.1843292650,AZUP_RHILV:0.2495305456)100:1.0589087490,((((1j5c_A:0.2671374349,PLAS_SYNP7:0.3117443126)60:0.0924253496,1b3i_A:0.6886424172)44:0.0351956489,1baw_A:0.4206062345)72:0.1674235797,(((((((1ag6_:0.0848302226,(PLAS_CUCSA:0.0935177866,PLAS_ARATH:0.2371255697)74:0.0442539626)70:0.0701136903,PLAS_FRIAG:0.2427936717)95:0.2585159867,PLAS_DAUCA:0.2051308599)97:0.2130802734,PLAS_PHYPA:0.3137150787)43:0.0721878075,(1iuz_:0.2902294474,1kdi_:1.1090195471)56:0.0296161961)91:0.2791932423,PLAS_CHLFU:0.0642155724)43:0.0539420461,PLAS_SCEOB:0.1817506154)87:0.2276526961)84:0.4482684608)48:0.2280627409,(NOSZ_ALCEU:0.3784233705,1fwx_A:0.5859717840)100:1.2762136260)100:0.5378917624)97:0.2806210361,AMCY_PARVE:0.3731694908);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7441.093882
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---1aac_
+|
+|    +------AMCY_METEX
++----| (97)
+|    |                                           +-----1adw_A
+|    |                                        +--| (52)
+|    |                                        |  +-----1paz_
+|    |                                     +--| (42)
+|    |                                     |  +--AZUP_ACHCY
+|    |                                  +--| (64)
+|    |                                  |  +--------------1pmy_
+|    |             +--------------------| (100)
+|    |             |                    +---AZUP_RHILV
+|    |          +--| (48)
+|    |          |  |                 +----1j5c_A
+|    |          |  |              +--| (60)
+|    |          |  |              |  +----PLAS_SYNP7
+|    |          |  |           +--| (44)
+|    |          |  |           |  +------------1b3i_A
+|    |          |  |        +--| (72)
+|    |          |  |        |  +------1baw_A
+|    |          |  +--------| (84)
+|    |          |           |                    +--1ag6_
+|    |          |           |                 +--| (70)
+|    |          |           |                 |  |  +--PLAS_CUCSA
+|    |          |           |                 |  +--| (74)
+|    |          |           |                 |     +---PLAS_ARATH
+|    |          |           |             +---| (95)
+|    |          |           |             |   +---PLAS_FRIAG
+|    |          |           |         +---| (97)
+|    |          |           |         |   +---PLAS_DAUCA
+|    |          |           |      +--| (43)
+|    |          |           |      |  +-----PLAS_PHYPA
+|    |          |           |  +---| (91)
+|    |          |           |  |   |  +----1iuz_
+|    |          |           |  |   +--| (56)
+|    |          |           |  |      +--------------------1kdi_
+|    |          |           +--| (87)
+|    |          |              |  +--PLAS_CHLFU
+|    |          |              +--| (44)
+|    |          |                 +--PLAS_SCEOB
+|    +----------| (100)
+|               |                       +------NOSZ_ALCEU
+|               +-----------------------| (100)
+|                                       +----------1fwx_A
+|
++------AMCY_PARVE
+
+
+Consensus tree in newick format: 
+
+(1aac_:0.2276082875,(AMCY_METEX:0.4117013715,((((((1adw_A:0.3164781795,1paz_:0.3389323992)52:0.1086661224,AZUP_ACHCY:0.1156719860)42:0.1146500490,1pmy_:0.8042000783)64:0.1818028770,AZUP_RHILV:0.2549643599)100:1.1198492034,((((1j5c_A:0.2747811524,PLAS_SYNP7:0.3007812693)60:0.0993170300,1b3i_A:0.6813931533)44:0.0334855563,1baw_A:0.4141338337)72:0.1856302553,((((((1ag6_:0.0857586938,(PLAS_CUCSA:0.0934059800,PLAS_ARATH:0.2348535229)74:0.0430505941)70:0.0699270302,PLAS_FRIAG:0.2448184537)95:0.2533348851,PLAS_DAUCA:0.2095940209)97:0.2107588970,PLAS_PHYPA:0.3192336123)43:0.0529831421,(1iuz_:0.2793790505,1kdi_:1.1190190631)56:0.0539195362)91:0.2414271647,(PLAS_CHLFU:0.0722399829,PLAS_SCEOB:0.2068328318)44:0.0777103982)87:0.1993852874)84:0.4712335300)48:0.1363193613,(NOSZ_ALCEU:0.3710176769,1fwx_A:0.5934726167)100:1.2679668218)100:0.5753301652)97:0.2888755730,AMCY_PARVE:0.3748854208);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40029.treefile -m "LG+G4{2.38094}" --length 722
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40029.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40029.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:19:32 2026
+Total CPU time used: 266.614413 seconds (0h:4m:26s)
+Total wall-clock time used: 67.52647901 seconds (0h:1m:7s)
+

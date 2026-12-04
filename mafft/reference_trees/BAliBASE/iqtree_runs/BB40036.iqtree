@@ -1,0 +1,227 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40036.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 29 sequences with 780 amino-acid sites
+Number of constant sites: 228 (= 29.2308% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 228 (= 29.2308% of all sites)
+Number of parsimony informative sites: 283
+Number of distinct site patterns: 634
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7495
+
+ Category  Relative_rate  Proportion
+  1         0.0848         0.2500
+  2         0.3860         0.2500
+  3         0.9419         0.2500
+  4         2.5873         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17396.7546 (s.e. 600.6203)
+Unconstrained log-likelihood (without tree): -4891.5633
+Number of free parameters (#branches + #model parameters): 56
+Akaike information criterion (AIC) score: 34905.5092
+Corrected Akaike information criterion (AICc) score: 34914.3391
+Bayesian information criterion (BIC) score: 35166.4296
+
+Total tree length (sum of branch lengths): 51.1528
+Sum of internal branch lengths: 11.3452 (22.1790% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1aiq_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1aiq_A
+|
+|                              +--1b02_A
+|                           +--| (88)
+|                           |  +----------TYSY_FUSNN
+|                        +--| (80)
+|                        |  |               +--TYSY_STRP8
+|                        |  +---------------| (100)
+|                        |                  +--TYSY_LACLA
+|                     +--| (93)
+|                     |  +--TYSY_CLOAB
+|                  +--| (67)
+|                  |  +--------------------------------------------DUHM_BPSP1
+|              +---| (90)
+|              |   +------------------TYSY_HAEIN
+|           +--| (27)
+|           |  |  +---1j3i_C
+|           |  +--| (68)
+|           |     +----DRTS_TOXGO
+|        +--| (32)
+|        |  +----DRTS_PARTE
+|     +--| (20)
+|     |  +--------1qzf_A
+|  +--| (85)
+|  |  |        +--1ci7_A
+|  |  |     +--| (85)
+|  |  |     |  |     +--TYSY_YEAST
+|  |  |     |  |  +--| (99)
+|  |  |     |  |  |  +--TYSY_CANAL
+|  |  |     |  +--| (82)
+|  |  |     |     |  +--TYSY_AGABI
+|  |  |     |     +--| (100)
+|  |  |     |        +--TYSY_CRYNE
+|  |  |  +--| (35)
+|  |  |  |  |              +--TYSY_HUMAN
+|  |  |  |  |           +--| (51)
+|  |  |  |  |           |  +--TYSY_VZVD
+|  |  |  |  |        +--| (77)
+|  |  |  |  |        |  |  +--TYSY_HSVE2
+|  |  |  |  |        |  +--| (66)
+|  |  |  |  |        |     +--TYSY_KSHV
+|  |  |  |  |     +--| (97)
+|  |  |  |  |     |  |  +--TYSY_HSVAT
+|  |  |  |  |     |  +--| (87)
+|  |  |  |  |     |     +---TYSY_ASCSU
+|  |  |  |  |  +--| (45)
+|  |  |  |  |  |  |  +--TYSY_DROME
+|  |  |  |  |  |  +--| (48)
+|  |  |  |  |  |     +----TYSY_ENCCU
+|  |  |  |  +--| (35)
+|  |  |  |     +----DRTS_TRYCR
+|  |  +--| (44)
+|  |     +---DRTS_SOYBN
++--| (77)
+|  +--------1tis_
+|
++----------TYSY_ZYMMO
+
+Tree in newick format:
+
+(1aiq_A:0.8513082242,((((((((((1b02_A:0.7169485305,TYSY_FUSNN:2.5179600959)88:0.6677960050,(TYSY_STRP8:0.5751372735,TYSY_LACLA:0.1825096957)100:3.7127567080)80:0.3594025643,TYSY_CLOAB:0.6708190310)93:0.6970601745,DUHM_BPSP1:9.9999988779)67:0.6361053087,TYSY_HAEIN:4.2877232647)90:0.8970167832,(1j3i_C:0.9039398324,DRTS_TOXGO:1.1536553159)68:0.4011791209)27:0.1575870560,DRTS_PARTE:1.2033222184)32:0.2691447754,1qzf_A:2.0396207746)20:0.1799074664,(((1ci7_A:0.7677676547,((TYSY_YEAST:0.3451829856,TYSY_CANAL:0.3852922495)99:0.2084447886,(TYSY_AGABI:0.5571020181,TYSY_CRYNE:0.4596048425)100:0.4100153642)82:0.0957254138)85:0.2285159528,(((((TYSY_HUMAN:0.2780148349,TYSY_VZVD:0.8341404988)51:0.0880009936,(TYSY_HSVE2:0.5118191155,TYSY_KSHV:0.7520394926)66:0.1582430003)77:0.1353600750,(TYSY_HSVAT:0.5543937089,TYSY_ASCSU:0.9092671215)87:0.1759409328)97:0.2432356676,(TYSY_DROME:0.5712221835,TYSY_ENCCU:1.2269854338)48:0.1017198137)45:0.0597070070,DRTS_TRYCR:1.1067190303)35:0.0908274813)35:0.1420790746,DRTS_SOYBN:0.9855295142)44:0.1639684825)85:0.7601926588,1tis_:2.0363816153)77:0.3052441085,TYSY_ZYMMO:2.4232383523);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17398.159192
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---1aiq_A
+|
+|                     +--1b02_A
+|                  +--| (88)
+|                  |  +-----------TYSY_FUSNN
+|               +--| (80)
+|               |  |                 +--TYSY_STRP8
+|               |  +-----------------| (100)
+|               |                    +--TYSY_LACLA
+|            +--| (93)
+|            |  +--TYSY_CLOAB
+|         +--| (67)
+|         |  +-------------------------------------------------DUHM_BPSP1
+|     +---| (90)
+|     |   +--------------------TYSY_HAEIN
+|  +--| (85)
+|  |  |              +--1ci7_A
+|  |  |           +--| (85)
+|  |  |           |  |     +--TYSY_YEAST
+|  |  |           |  |  +--| (99)
+|  |  |           |  |  |  +--TYSY_CANAL
+|  |  |           |  +--| (82)
+|  |  |           |     |  +--TYSY_AGABI
+|  |  |           |     +--| (100)
+|  |  |           |        +--TYSY_CRYNE
+|  |  |        +--| (36)
+|  |  |        |  +----DRTS_SOYBN
+|  |  |     +--| (44)
+|  |  |     |  |              +--TYSY_HUMAN
+|  |  |     |  |           +--| (51)
+|  |  |     |  |           |  +---TYSY_VZVD
+|  |  |     |  |        +--| (77)
+|  |  |     |  |        |  |  +--TYSY_HSVE2
+|  |  |     |  |        |  +--| (66)
+|  |  |     |  |        |     +--TYSY_KSHV
+|  |  |     |  |     +--| (97)
+|  |  |     |  |     |  |  +--TYSY_HSVAT
+|  |  |     |  |     |  +--| (87)
+|  |  |     |  |     |     +---TYSY_ASCSU
+|  |  |     |  |  +--| (45)
+|  |  |     |  |  |  |  +--TYSY_DROME
+|  |  |     |  |  |  +--| (48)
+|  |  |     |  |  |     +----TYSY_ENCCU
+|  |  |     |  +--| (35)
+|  |  |     |     +----DRTS_TRYCR
+|  |  |  +--| (19)
+|  |  |  |  |     +---1j3i_C
+|  |  |  |  |  +--| (68)
+|  |  |  |  |  |  +----DRTS_TOXGO
+|  |  |  |  +--| (31)
+|  |  |  |     +----DRTS_PARTE
+|  |  +--| (52)
+|  |     +--------1qzf_A
++--| (77)
+|  +---------1tis_
+|
++----------TYSY_ZYMMO
+
+
+Consensus tree in newick format: 
+
+(1aiq_A:0.9162373488,(((((((1b02_A:0.7165043014,TYSY_FUSNN:2.4292767747)88:0.5775820545,(TYSY_STRP8:0.5447387933,TYSY_LACLA:0.1938307664)100:3.6015089459)80:0.3193280422,TYSY_CLOAB:0.7541736453)93:0.6706573824,DUHM_BPSP1:9.9999985889)67:0.4626501341,TYSY_HAEIN:4.2310039097)90:0.8478471681,(((((1ci7_A:0.7461433992,((TYSY_YEAST:0.3417236411,TYSY_CANAL:0.3715529162)99:0.1983678395,(TYSY_AGABI:0.5413174616,TYSY_CRYNE:0.4483203070)100:0.4044417848)82:0.0965847083)85:0.1966720027,DRTS_SOYBN:1.0295631399)36:0.1053913848,(((((TYSY_HUMAN:0.2725168748,TYSY_VZVD:0.8118793844)51:0.0883680669,(TYSY_HSVE2:0.4949955645,TYSY_KSHV:0.7332887059)66:0.1535744217)77:0.1296580465,(TYSY_HSVAT:0.5354883227,TYSY_ASCSU:0.8876473478)87:0.1728267090)97:0.2353540659,(TYSY_DROME:0.5618675935,TYSY_ENCCU:1.1932031785)48:0.0967766206)45:0.0637785400,DRTS_TRYCR:1.1051898094)35:0.0365147713)44:0.3308391771,((1j3i_C:0.9373880172,DRTS_TOXGO:1.0665705023)68:0.5347441423,DRTS_PARTE:1.1814518256)31:0.3573166062)19:0.1300117296,1qzf_A:1.8515863002)52:0.3193082180)85:0.4501921638,1tis_:2.0073390790)77:0.2215628190,TYSY_ZYMMO:2.2276416804);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40036.treefile -m "LG+G4{0.749543}" --length 780
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40036.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40036.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:25:13 2026
+Total CPU time used: 547.195699 seconds (0h:9m:7s)
+Total wall-clock time used: 139.168273 seconds (0h:2m:19s)
+

@@ -1,0 +1,190 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/HOMSTRAD/toxin.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 20 sequences with 79 amino-acid sites
+Number of constant sites: 15 (= 18.9873% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 15 (= 18.9873% of all sites)
+Number of parsimony informative sites: 51
+Number of distinct site patterns: 72
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7724
+
+ Category  Relative_rate  Proportion
+  1         0.0897         0.2500
+  2         0.3958         0.2500
+  3         0.9490         0.2500
+  4         2.5655         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1905.1317 (s.e. 128.4289)
+Unconstrained log-likelihood (without tree): -328.5508
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 3886.2633
+Corrected Akaike information criterion (AICc) score: 3960.3633
+Bayesian information criterion (BIC) score: 3976.3023
+
+Total tree length (sum of branch lengths): 12.4594
+Sum of internal branch lengths: 4.9620 (39.8253% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1kbt' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--P1_1kbt
+|
+|  +**P1_2crt
++--| (54)
+|  |  +--P1_1tgxa
+|  +--| (53)
+|     |     +--P1_1kxia
+|     +-----| (87)
+|           |                               +------------P1_1tfs
+|           |                            +--| (93)
+|           |                            |  |  +-----------P1_1drs
+|           |                            |  +--| (86)
+|           |                            |     |  +**P1_1ntx
+|           |                            |     +--| (91)
+|           |                            |        +-----------------P1_1fas
+|           |                         +--| (88)
+|           |                         |  +--P1_1nxb
+|           |                      +--| (60)
+|           |                      |  |  +--P1_1nor
+|           |                      |  +--| (54)
+|           |                      |     +--P1_1cod
+|           |                 +----| (94)
+|           |                 |    +**P1_1nean
+|           +-----------------| (100)
+|                             |              +--P1_1txb
+|                             |           +--| (75)
+|                             |           |  +---P1_2ctx
+|                             |        +--| (90)
+|                             |        |  |  +----P1_1lsi
+|                             |        |  +--| (64)
+|                             |        |     +----------P1_2nbta
+|                             |     +--| (92)
+|                             |     |  +--P1_1ntn
+|                             +-----| (91)
+|                                   +--P1_2abxa
+|
+|  +--P1_2cdx
++--| (45)
+   +--P1_1cdta
+
+Tree in newick format:
+
+(P1_1kbt:0.0307015004,(P1_2crt:0.0000025940,(P1_1tgxa:0.1548165514,(P1_1kxia:0.2050493724,(((((P1_1tfs:1.1501974747,(P1_1drs:1.0182628267,(P1_1ntx:0.0000020458,P1_1fas:1.5749637191)91:0.1751965059)86:0.1156903495)93:0.1075296492,P1_1nxb:0.2888489814)88:0.1967839310,(P1_1nor:0.1161287755,P1_1cod:0.3209852118)54:0.0175181439)60:0.0499669205,P1_1nean:0.0000027269)94:0.4625318681,((((P1_1txb:0.0788674067,P1_2ctx:0.3397022104)75:0.1537657575,(P1_1lsi:0.4505891914,P1_2nbta:0.9454108785)64:0.0919042575)90:0.2514101731,P1_1ntn:0.1898235698)92:0.3192926040,P1_2abxa:0.3144446070)91:0.5808844797)100:1.5525265590)87:0.5313411068)53:0.1681905955)54:0.1217070961,(P1_2cdx:0.0891739509,P1_1cdta:0.2294333104)45:0.0657557373);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1905.131832
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_1kbt
+|
+|  +--P1_2crt
++--| (54)
+|  |  +--P1_1tgxa
+|  +--| (53)
+|     |     +--P1_1kxia
+|     +-----| (87)
+|           |                               +------------P1_1tfs
+|           |                            +--| (93)
+|           |                            |  |  +-----------P1_1drs
+|           |                            |  +--| (86)
+|           |                            |     |  +--P1_1ntx
+|           |                            |     +--| (91)
+|           |                            |        +-----------------P1_1fas
+|           |                         +--| (88)
+|           |                         |  +--P1_1nxb
+|           |                      +--| (60)
+|           |                      |  |  +--P1_1nor
+|           |                      |  +--| (54)
+|           |                      |     +--P1_1cod
+|           |                 +----| (94)
+|           |                 |    +--P1_1nean
+|           +-----------------| (100)
+|                             |              +--P1_1txb
+|                             |           +--| (75)
+|                             |           |  +---P1_2ctx
+|                             |        +--| (90)
+|                             |        |  |  +----P1_1lsi
+|                             |        |  +--| (64)
+|                             |        |     +----------P1_2nbta
+|                             |     +--| (92)
+|                             |     |  +--P1_1ntn
+|                             +-----| (91)
+|                                   +--P1_2abxa
+|
+|  +--P1_2cdx
++--| (45)
+   +--P1_1cdta
+
+
+Consensus tree in newick format: 
+
+(P1_1kbt:0.0306406127,(P1_2crt:0.0000026466,(P1_1tgxa:0.1543928900,(P1_1kxia:0.2059061392,(((((P1_1tfs:1.1474058331,(P1_1drs:1.0154350525,(P1_1ntx:0.0000020084,P1_1fas:1.5698418075)91:0.1749936932)86:0.1151487960)93:0.1074231932,P1_1nxb:0.2880823377)88:0.1962529720,(P1_1nor:0.1158254287,P1_1cod:0.3202303233)54:0.0175925279)60:0.0498048331,P1_1nean:0.0000026466)94:0.4609299007,((((P1_1txb:0.0788762837,P1_2ctx:0.3389579483)75:0.1534886417,(P1_1lsi:0.4495541282,P1_2nbta:0.9434319834)64:0.0919311522)90:0.2508988360,P1_1ntn:0.1894646939)92:0.3186561590,P1_2abxa:0.3139059873)91:0.5804388955)100:1.5481327119)87:0.5294058904)53:0.1680135194)54:0.1215039628,(P1_2cdx:0.0890097277,P1_1cdta:0.2290021939)45:0.0656919178);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/HOMSTRAD/toxin.treefile -m "LG+G4{0.772428}" --length 79
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/HOMSTRAD/toxin.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/HOMSTRAD/toxin.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:44:06 2026
+Total CPU time used: 87.484875 seconds (0h:1m:27s)
+Total wall-clock time used: 22.39930987 seconds (0h:0m:22s)
+

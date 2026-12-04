@@ -1,0 +1,214 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/HOMSTRAD/igvar-l.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 26 sequences with 122 amino-acid sites
+Number of constant sites: 23 (= 18.8525% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 23 (= 18.8525% of all sites)
+Number of parsimony informative sites: 87
+Number of distinct site patterns: 114
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7258
+
+ Category  Relative_rate  Proportion
+  1         0.0797         0.2500
+  2         0.3755         0.2500
+  3         0.9341         0.2500
+  4         2.6107         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3086.0836 (s.e. 186.5141)
+Unconstrained log-likelihood (without tree): -573.6139
+Number of free parameters (#branches + #model parameters): 50
+Akaike information criterion (AIC) score: 6272.1672
+Corrected Akaike information criterion (AICc) score: 6343.9982
+Bayesian information criterion (BIC) score: 6412.3683
+
+Total tree length (sum of branch lengths): 9.1236
+Sum of internal branch lengths: 4.2539 (46.6248% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_2fb4lv' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--P1_2fb4lv
+|
+|  +--P1_3bjllv
++--| (26)
+|  |  +---P1_2rhelv
+|  +--| (25)
+|     +------P1_7fablv
+|
+|   +-----P1_2mcglv
++---| (40)
+    |     +----------P1_8fablv
+    +-----| (83)
+          |                        +--P1_3hfllv
+          |                     +--| (78)
+          |                     |  +-------P1_2fbjlv
+          |                  +--| (92)
+          |                  |  +--P1_1baflv
+          +------------------| (100)
+                             |                   +---P1_1reilv
+                             |                +--| (63)
+                             |                |  +--P1_1igmlv
+                             |             +--| (75)
+                             |             |  +--P1_1dfblv
+                             |          +--| (41)
+                             |          |  |        +**P1_1fdllv
+                             |          |  |     +--| (100)
+                             |          |  |     |  +-----P1_1ar1lv
+                             |          |  |  +--| (94)
+                             |          |  |  |  +--P1_1bvka
+                             |          |  +--| (33)
+                             |          |     |      +--P1_6fablv
+                             |          |     +------| (99)
+                             |          |            +--P1_1mamlv
+                             |       +--| (44)
+                             |       |  |                +--P1_4fablv
+                             |       |  |     +----------| (100)
+                             |       |  |     |          +--P1_1igflv
+                             |       |  |  +--| (61)
+                             |       |  |  |  |     +--P1_1mcplv
+                             |       |  |  |  |  +--| (100)
+                             |       |  |  |  |  |  |  +--P1_1hillv
+                             |       |  |  |  |  |  +--| (97)
+                             |       |  |  |  |  |     +--P1_1bbdlv
+                             |       |  |  |  +--| (64)
+                             |       |  |  |     +--P1_1lvelv
+                             |       |  +--| (66)
+                             |       |     +----P1_1ncalv
+                             +-------| (91)
+                                     |  +-----P1_1jhllv
+                                     +--| (51)
+                                        +---------P1_3hfmlv
+
+Tree in newick format:
+
+(P1_2fb4lv:0.1468284586,(P1_3bjllv:0.1049774815,(P1_2rhelv:0.2167171380,P1_7fablv:0.3452405303)25:0.0978005741)26:0.0780259103,(P1_2mcglv:0.3044970018,(P1_8fablv:0.5363730142,(((P1_3hfllv:0.0356408241,P1_2fbjlv:0.3946453399)78:0.0838799108,P1_1baflv:0.1281453253)92:0.1300077814,(((((P1_1reilv:0.1864539704,P1_1igmlv:0.0720791033)63:0.1140249716,P1_1dfblv:0.1325094428)75:0.1230687394,(((P1_1fdllv:0.0000028306,P1_1ar1lv:0.2946379443)100:0.1771842080,P1_1bvka:0.0573392554)94:0.1514437434,(P1_6fablv:0.1219747832,P1_1mamlv:0.1077777511)99:0.3251318400)33:0.0518843549)41:0.0278199942,(((P1_4fablv:0.0510118441,P1_1igflv:0.1581209615)100:0.5319322910,((P1_1mcplv:0.0355682639,(P1_1hillv:0.0653648649,P1_1bbdlv:0.1097887156)97:0.0679479794)100:0.1237996607,P1_1lvelv:0.1818323048)64:0.0475255039)61:0.0546356839,P1_1ncalv:0.2643481291)66:0.1673093001)44:0.0617354029,(P1_1jhllv:0.3183870772,P1_3hfmlv:0.4994883598)51:0.0714157563)91:0.3657571043)100:0.8981481792)83:0.3131772586)40:0.1902158178);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3087.814582
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_2fb4lv
+|
+|  +--P1_3bjllv
++--| (36)
+|  |  +----P1_2rhelv
+|  +--| (41)
+|     |  +---P1_7fablv
+|     +--| (56)
+|        |      +-----------P1_8fablv
+|        +------| (83)
+|               |                       +--P1_3hfllv
+|               |                    +--| (78)
+|               |                    |  +-------P1_2fbjlv
+|               |                 +--| (92)
+|               |                 |  +--P1_1baflv
+|               +-----------------| (100)
+|                                 |                    +---P1_1reilv
+|                                 |                 +--| (63)
+|                                 |                 |  +--P1_1igmlv
+|                                 |              +--| (75)
+|                                 |              |  +--P1_1dfblv
+|                                 |           +--| (37)
+|                                 |           |  |       +--P1_1fdllv
+|                                 |           |  |   +---| (100)
+|                                 |           |  |   |   +-----P1_1ar1lv
+|                                 |           |  +---| (94)
+|                                 |           |      +--P1_1bvka
+|                                 |        +--| (41)
+|                                 |        |  |      +--P1_6fablv
+|                                 |        |  +------| (99)
+|                                 |        |         +--P1_1mamlv
+|                                 |     +--| (44)
+|                                 |     |  |                +--P1_4fablv
+|                                 |     |  |     +----------| (100)
+|                                 |     |  |     |          +--P1_1igflv
+|                                 |     |  |  +--| (61)
+|                                 |     |  |  |  |     +--P1_1mcplv
+|                                 |     |  |  |  |  +--| (100)
+|                                 |     |  |  |  |  |  |  +--P1_1hillv
+|                                 |     |  |  |  |  |  +--| (97)
+|                                 |     |  |  |  |  |     +--P1_1bbdlv
+|                                 |     |  |  |  +--| (64)
+|                                 |     |  |  |     +---P1_1lvelv
+|                                 |     |  +--| (66)
+|                                 |     |     +----P1_1ncalv
+|                                 +-----| (91)
+|                                       |  +------P1_1jhllv
+|                                       +--| (51)
+|                                          +---------P1_3hfmlv
+|
++----------P1_2mcglv
+
+
+Consensus tree in newick format: 
+
+(P1_2fb4lv:0.1327112535,(P1_3bjllv:0.1133610837,(P1_2rhelv:0.2256575031,(P1_7fablv:0.2169196703,(P1_8fablv:0.5245689554,(((P1_3hfllv:0.0332348732,P1_2fbjlv:0.3802193097)78:0.0800327709,P1_1baflv:0.1220263105)92:0.1579116610,((((((P1_1reilv:0.1750622798,P1_1igmlv:0.0713375970)63:0.1012819632,P1_1dfblv:0.1357821609)75:0.1193604088,((P1_1fdllv:0.0000025489,P1_1ar1lv:0.2821437315)100:0.1789558226,P1_1bvka:0.0465003637)94:0.1822826245)37:0.0135109247,(P1_6fablv:0.1172291244,P1_1mamlv:0.1022811730)99:0.3319989187)41:0.0320964391,(((P1_4fablv:0.0503670324,P1_1igflv:0.1493767805)100:0.5070286762,((P1_1mcplv:0.0339578534,(P1_1hillv:0.0628055251,P1_1bbdlv:0.1052663090)97:0.0651327244)100:0.1162750184,P1_1lvelv:0.1764055443)64:0.0457396668)61:0.0579895885,P1_1ncalv:0.2460382306)66:0.1569924786)44:0.0580434112,(P1_1jhllv:0.3080422535,P1_3hfmlv:0.4775190603)51:0.0775583010)91:0.3011269279)100:0.7922937199)83:0.3050697933)56:0.1147974183)41:0.0899580396)36:0.0720251455,P1_2mcglv:0.4801748029);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/HOMSTRAD/igvar-l.treefile -m "LG+G4{0.725839}" --length 122
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/HOMSTRAD/igvar-l.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/HOMSTRAD/igvar-l.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:52:38 2026
+Total CPU time used: 166.37433 seconds (0h:2m:46s)
+Total wall-clock time used: 42.34292507 seconds (0h:0m:42s)
+

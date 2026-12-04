@@ -1,0 +1,40 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=8;
+TAXLABELS
+[1] 'P1_1hdgo'
+[2] 'P1_1gd1o'
+[3] 'P1_1cero'
+[4] 'P1_1gypa'
+[5] 'P1_1ggao'
+[6] 'P1_3gpdr'
+[7] 'P1_1gpdg'
+[8] 'P1_1gado'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=8 nsplits=17;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 4,
+	100	 5,
+	100	 4 5,
+	100	 6,
+	100	 7,
+	89	 6 7,
+	100	 8,
+	95	 6 7 8,
+	100	 1 2 3,
+	99	 1 3,
+	100	 3,
+	100	 1,
+	5	 1 2 3 8,
+	10	 6 8,
+	1	 4 5 7,
+	1	 2 3,
+;
+END; [Splits]
+

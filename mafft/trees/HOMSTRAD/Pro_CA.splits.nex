@@ -1,0 +1,26 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=4;
+TAXLABELS
+[1] 'P1_1ddza2'
+[2] 'P1_1ddza1'
+[3] 'P1_1i6pa'
+[4] 'P1_1ekja'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=4 nsplits=7;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	84	 1 2,
+	100	 1,
+	8	 1 4,
+	8	 1 3,
+;
+END; [Splits]
+

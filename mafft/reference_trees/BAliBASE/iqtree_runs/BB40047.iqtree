@@ -1,0 +1,329 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40047.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 54 sequences with 4791 amino-acid sites
+Number of constant sites: 3650 (= 76.1845% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 3650 (= 76.1845% of all sites)
+Number of parsimony informative sites: 826
+Number of distinct site patterns: 1196
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6829
+
+ Category  Relative_rate  Proportion
+  1         0.0705         0.2500
+  2         0.3553         0.2500
+  3         0.9184         0.2500
+  4         2.6558         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -75174.4780 (s.e. 2020.9281)
+Unconstrained log-likelihood (without tree): -21350.1971
+Number of free parameters (#branches + #model parameters): 106
+Akaike information criterion (AIC) score: 150560.9559
+Corrected Akaike information criterion (AICc) score: 150565.7988
+Bayesian information criterion (BIC) score: 151247.2523
+
+Total tree length (sum of branch lengths): 156.0212
+Sum of internal branch lengths: 52.7862 (33.8327% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'PCE_TACTR' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------------PCE_TACTR
+|
+|                     +---------------1bio_
+|                +----| (89)
+|                |    |  +---------------GRAA_MOUSE
+|                |    +--| (62)
+|                |       +-------------------------CAP7_HUMAN
+|             +--| (82)
+|             |  |                 +--COGS_UCAPU
+|             |  +-----------------| (100)
+|             |                    +--CTR1_PENVA
+|          +--| (70)
+|          |  |       +--5ptp_
+|          |  |  +----| (100)
+|          |  |  |    +--TRY1_RAT
+|          |  +--| (73)
+|          |     |       +----------KLK8_HUMAN
+|          |     |    +--| (43)
+|          |     |    |  +---------KLKD_HUMAN
+|          |     +----| (99)
+|          |          +---------KLK5_HUMAN
+|       +--| (73)
+|       |  +----------------CTRA_GADMO
+|    +--| (35)
+|    |  |        +---------------------CRAR_HUMAN
+|    |  |  +-----| (92)
+|    |  |  |     +----------------------LFC_CARRO
+|    |  +--| (65)
+|    |     |   +-----------------DER3_DERPT
+|    |     +---| (57)
+|    |         |  +---------------------FA10_BOVIN
+|    |         +--| (69)
+|    |            |          +----MAS2_HUMAN
+|    |            +----------| (100)
+|    |                       +------C1S_HUMAN
++----| (91)
+|    |                                    +--FA12_CAVPO
+|    |                                 +--| (88)
+|    |                                 |  +--FA12_HUMAN
+|    |                     +-----------| (100)
+|    |                     |           +--FA12_BOVIN
+|    |                 +---| (95)
+|    |                 |   +-----------------HGFA_HUMAN
+|    |              +--| (81)
+|    |              |  |          +-----------UROK_CHICK
+|    |              |  |   +------| (100)
+|    |              |  |   |      |             +--UROK_MOUSE
+|    |              |  |   |      |          +--| (47)
+|    |              |  |   |      |          |  +--UROK_HUMAN
+|    |              |  |   |      |       +--| (91)
+|    |              |  |   |      |       |  +--UROK_BOVIN
+|    |              |  |   |      +-------| (100)
+|    |              |  |   |              +---UROK_PIG
+|    |              |  +---| (86)
+|    |              |      +---------TPA_MOUSE
+|    |           +--| (62)
+|    |           |  |           +-----APOA_HUMAN
+|    |           |  +-----------| (100)
+|    |           |              +--PLMN_BOVIN
+|    |        +--| (54)
+|    |        |  |                                         +---CFAI_RAT
+|    |        |  |        +--------------------------------| (100)
+|    |        |  |        |                                +--CFAI_HUMAN
+|    |        |  +--------| (81)
+|    |        |           +-------------------NETR_HUMAN
+|    |     +--| (21)
+|    |     |  |                             +--ENTK_BOVIN
+|    |     |  |        +--------------------| (100)
+|    |     |  |        |                    +--ENTK_MOUSE
+|    |     |  |     +--| (51)
+|    |     |  |     |  |  +------------TMS3_HUMAN
+|    |     |  |     |  +--| (86)
+|    |     |  |     |     |         +--TMS2_MOUSE
+|    |     |  |     |     +---------| (100)
+|    |     |  |     |               +--TMS2_HUMAN
+|    |     |  |  +--| (53)
+|    |     |  |  |  |     +----------------ST14_HUMAN
+|    |     |  |  |  |  +--| (62)
+|    |     |  |  |  |  |  |      +------------HATT_HUMAN
+|    |     |  |  |  |  |  +------| (90)
+|    |     |  |  |  |  |         +---------DES1_HUMAN
+|    |     |  |  |  +--| (34)
+|    |     |  |  |     |  +-----------------TMS6_HUMAN
+|    |     |  |  |     +--| (45)
+|    |     |  |  |        +-----------------TMS5_MOUSE
+|    |     |  +**| (5)
+|    |     |     |      +---------------ACRO_MOUSE
+|    |     |     |  +---| (86)
+|    |     |     |  |   |                 +--TMS4_HUMAN
+|    |     |     |  |   +-----------------| (100)
+|    |     |     |  |                     +--TMS4_MOUSE
+|    |     |     +--| (34)
+|    |     |        +---------------HEPS_HUMAN
+|    |  +--| (16)
+|    |  |  |   +------------------------CORI_HUMAN
+|    |  |  +---| (70)
+|    |  |      |     +----------------BSS4_HUMAN
+|    |  |      |  +--| (68)
+|    |  |      |  |  +-----------TRYT_PIG
+|    |  |      +--| (62)
+|    |  |         |            +-------TRY5_AEDAE
+|    |  |         +------------| (100)
+|    |  |                      +---TRY7_ANOGA
+|    +--| (35)
+|       +--------------------KAL_HUMAN
+|
++----------------STUB_DROME
+
+Tree in newick format:
+
+(PCE_TACTR:4.7216140439,((((((1bio_:2.8555871007,(GRAA_MOUSE:2.9708691018,CAP7_HUMAN:4.6405927231)62:0.2969857561)89:1.0465869350,(COGS_UCAPU:0.5370410526,CTR1_PENVA:0.2290518040)100:3.2853957610)82:0.5918045801,((5ptp_:0.5515553692,TRY1_RAT:0.6187298885)100:1.0064916390,((KLK8_HUMAN:2.0367549921,KLKD_HUMAN:1.8520417491)43:0.1694728368,KLK5_HUMAN:1.8355293519)99:0.9805730431)73:0.5054590952)70:0.2566870030,CTRA_GADMO:3.1622115607)73:0.2855393098,((CRAR_HUMAN:3.9016907342,LFC_CARRO:4.1114923577)92:1.1841464830,(DER3_DERPT:3.3041480835,(FA10_BOVIN:3.9685773705,(MAS2_HUMAN:0.9275206992,C1S_HUMAN:1.2836963738)100:2.0274042180)69:0.5378956200)57:0.8417899837)65:0.4336198904)35:0.2780844583,(((((((((FA12_CAVPO:0.2998114147,FA12_HUMAN:0.2563507097)88:0.1433425607,FA12_BOVIN:0.4505898440)100:2.2852879360,HGFA_HUMAN:3.3485117906)95:0.8048596448,((UROK_CHICK:2.2336246514,(((UROK_MOUSE:0.4563848564,UROK_HUMAN:0.3129990235)47:0.0361413131,UROK_BOVIN:0.2602562514)91:0.6575172318,UROK_PIG:0.8352387515)100:1.5826341600)100:1.2511266720,TPA_MOUSE:1.9104411051)86:0.8007284332)81:0.6122978609,(APOA_HUMAN:1.1173744277,PLMN_BOVIN:0.6297465251)100:2.1462624510)62:0.5795963774,((CFAI_RAT:0.7506095664,CFAI_HUMAN:0.6458839131)100:5.8959415600,NETR_HUMAN:3.7166433734)81:1.6104321650)54:0.5262375690,((((ENTK_BOVIN:0.4370690539,ENTK_MOUSE:0.3007219357)100:3.7873636280,(TMS3_HUMAN:2.4526892000,(TMS2_MOUSE:0.1641936485,TMS2_HUMAN:0.2189130489)100:1.9443392630)86:0.6065971655)51:0.3341456208,((ST14_HUMAN:3.0107226338,(HATT_HUMAN:2.4320818776,DES1_HUMAN:1.8402178280)90:1.2897734280)62:0.6166121668,(TMS6_HUMAN:3.2682231761,TMS5_MOUSE:3.1924960380)45:0.3129304336)34:0.1932108722)53:0.6057187467,((ACRO_MOUSE:2.8748783045,(TMS4_HUMAN:0.0276312806,TMS4_MOUSE:0.3838222738)100:3.1903319340)86:0.7225430728,HEPS_HUMAN:2.9076253189)34:0.5479474600)5:0.0000029738)21:0.4273489175,(CORI_HUMAN:4.5940731033,((BSS4_HUMAN:3.0966416388,TRYT_PIG:2.2278204991)68:0.6014469622,(TRY5_AEDAE:1.4373265036,TRY7_ANOGA:0.8776383127)100:2.4389262080)62:0.3015859618)70:0.7898813228)16:0.2756990957,KAL_HUMAN:3.7453519220)35:0.2194346112)91:0.9200020024,STUB_DROME:3.0117005472);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -75174.902127
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------------PCE_TACTR
+|
+|                     +---------------1bio_
+|                +----| (89)
+|                |    |  +----------------GRAA_MOUSE
+|                |    +--| (62)
+|                |       +-------------------------CAP7_HUMAN
+|             +--| (82)
+|             |  |                 +--COGS_UCAPU
+|             |  +-----------------| (100)
+|             |                    +--CTR1_PENVA
+|          +--| (70)
+|          |  |       +--5ptp_
+|          |  |  +----| (100)
+|          |  |  |    +--TRY1_RAT
+|          |  +--| (73)
+|          |     |       +----------KLK8_HUMAN
+|          |     |    +--| (43)
+|          |     |    |  +---------KLKD_HUMAN
+|          |     +----| (99)
+|          |          +---------KLK5_HUMAN
+|       +--| (73)
+|       |  +-----------------CTRA_GADMO
+|    +--| (37)
+|    |  |                                  +--FA12_CAVPO
+|    |  |                               +--| (88)
+|    |  |                               |  +--FA12_HUMAN
+|    |  |                  +------------| (100)
+|    |  |                  |            +--FA12_BOVIN
+|    |  |              +---| (95)
+|    |  |              |   +------------------HGFA_HUMAN
+|    |  |           +--| (81)
+|    |  |           |  |          +-----------UROK_CHICK
+|    |  |           |  |   +------| (100)
+|    |  |           |  |   |      |              +--UROK_MOUSE
+|    |  |           |  |   |      |           +--| (47)
+|    |  |           |  |   |      |           |  +--UROK_HUMAN
+|    |  |           |  |   |      |        +--| (91)
+|    |  |           |  |   |      |        |  +--UROK_BOVIN
+|    |  |           |  |   |      +--------| (100)
+|    |  |           |  |   |               +---UROK_PIG
+|    |  |           |  +---| (86)
+|    |  |           |      +---------TPA_MOUSE
+|    |  |        +--| (62)
+|    |  |        |  |           +-----APOA_HUMAN
+|    |  |        |  +-----------| (100)
+|    |  |        |              +--PLMN_BOVIN
+|    |  |     +--| (54)
+|    |  |     |  |                                         +---CFAI_RAT
+|    |  |     |  |        +--------------------------------| (100)
+|    |  |     |  |        |                                +--CFAI_HUMAN
+|    |  |     |  +--------| (81)
+|    |  |     |           +--------------------NETR_HUMAN
+|    |  |  +--| (34)
+|    |  |  |  |                             +--ENTK_BOVIN
+|    |  |  |  |        +--------------------| (100)
+|    |  |  |  |        |                    +--ENTK_MOUSE
+|    |  |  |  |     +--| (51)
+|    |  |  |  |     |  |  +-------------TMS3_HUMAN
+|    |  |  |  |     |  +--| (86)
+|    |  |  |  |     |     |          +--TMS2_MOUSE
+|    |  |  |  |     |     +----------| (100)
+|    |  |  |  |     |                +--TMS2_HUMAN
+|    |  |  |  |  +--| (53)
+|    |  |  |  |  |  |     +----------------ST14_HUMAN
+|    |  |  |  |  |  |  +--| (62)
+|    |  |  |  |  |  |  |  |      +------------HATT_HUMAN
+|    |  |  |  |  |  |  |  +------| (90)
+|    |  |  |  |  |  |  |         +---------DES1_HUMAN
+|    |  |  |  |  |  +--| (34)
+|    |  |  |  |  |     |  +-----------------TMS6_HUMAN
+|    |  |  |  |  |     +--| (45)
+|    |  |  |  |  |        +-----------------TMS5_MOUSE
+|    |  |  |  +--| (28)
+|    |  |  |     |      +---------------ACRO_MOUSE
+|    |  |  |     |  +---| (86)
+|    |  |  |     |  |   |                +--TMS4_HUMAN
+|    |  |  |     |  |   +----------------| (100)
+|    |  |  |     |  |                    +--TMS4_MOUSE
+|    |  |  |     +--| (38)
+|    |  |  |        |  +--------------HEPS_HUMAN
+|    |  |  |        +--| (34)
+|    |  |  |           +------------------KAL_HUMAN
+|    |  +--| (35)
+|    |     |   +-------------------------CORI_HUMAN
+|    |     +---| (70)
+|    |         |     +----------------BSS4_HUMAN
+|    |         |  +--| (68)
+|    |         |  |  +-----------TRYT_PIG
+|    |         +--| (62)
+|    |            |             +-------TRY5_AEDAE
+|    |            +-------------| (100)
+|    |                          +----TRY7_ANOGA
++----| (91)
+|    |         +---------------------CRAR_HUMAN
+|    |  +------| (92)
+|    |  |      +----------------------LFC_CARRO
+|    +--| (65)
+|       |   +------------------DER3_DERPT
+|       +---| (57)
+|           |  +---------------------FA10_BOVIN
+|           +--| (69)
+|              |          +----MAS2_HUMAN
+|              +----------| (100)
+|                         +------C1S_HUMAN
+|
++---------------STUB_DROME
+
+
+Consensus tree in newick format: 
+
+(PCE_TACTR:4.8184452405,((((((1bio_:2.9160710657,(GRAA_MOUSE:3.0075091665,CAP7_HUMAN:4.6560396093)62:0.2708851674)89:1.0475184506,(COGS_UCAPU:0.5266033770,CTR1_PENVA:0.2514296990)100:3.3359829645)82:0.5884853178,((5ptp_:0.5671488089,TRY1_RAT:0.6171816305)100:1.0174135738,((KLK8_HUMAN:2.0640952999,KLKD_HUMAN:1.8659084443)43:0.1626859685,KLK5_HUMAN:1.8825946593)99:1.0075485401)73:0.5152172273)70:0.2518698481,CTRA_GADMO:3.2259382479)73:0.3462672136,((((((((FA12_CAVPO:0.3036772485,FA12_HUMAN:0.2590598453)88:0.1460772525,FA12_BOVIN:0.4549470747)100:2.3410457913,HGFA_HUMAN:3.3691362622)95:0.8227406160,((UROK_CHICK:2.2499084490,(((UROK_MOUSE:0.4626522491,UROK_HUMAN:0.3173708666)47:0.0362081621,UROK_BOVIN:0.2641632428)91:0.6686206286,UROK_PIG:0.8442962987)100:1.6065189836)100:1.2646015605,TPA_MOUSE:1.9077055602)86:0.8250656201)81:0.6000736736,(APOA_HUMAN:1.1433284648,PLMN_BOVIN:0.6213034263)100:2.1645901072)62:0.6468497138,((CFAI_RAT:0.7722328361,CFAI_HUMAN:0.6450152967)100:5.8904981212,NETR_HUMAN:3.7552259342)81:1.5946749312)54:0.4493298736,((((ENTK_BOVIN:0.4457440000,ENTK_MOUSE:0.2988451588)100:3.8461249943,(TMS3_HUMAN:2.4960128684,(TMS2_MOUSE:0.1647412317,TMS2_HUMAN:0.2235555841)100:1.9525246147)86:0.6077887095)51:0.3424409197,((ST14_HUMAN:3.0561952424,(HATT_HUMAN:2.4669332778,DES1_HUMAN:1.8532271354)90:1.2869097013)62:0.6235463043,(TMS6_HUMAN:3.2939631521,TMS5_MOUSE:3.2513444682)45:0.3051110048)34:0.1844334883)53:0.5778613417,((ACRO_MOUSE:2.9506694840,(TMS4_HUMAN:0.0437024880,TMS4_MOUSE:0.3736884896)100:3.1593102351)86:0.7724379834,(HEPS_HUMAN:2.6764130953,KAL_HUMAN:3.4311094722)34:0.5070409390)38:0.5454881874)28:0.1993831063)34:0.3447898729,(CORI_HUMAN:4.7125219328,((BSS4_HUMAN:3.1338653055,TRYT_PIG:2.2325197139)68:0.6001538546,(TRY5_AEDAE:1.4360574885,TRY7_ANOGA:0.9065601866)100:2.4873270055)62:0.2124264642)70:0.8434815365)35:0.3390876978)37:0.2878241962,((CRAR_HUMAN:3.9684906248,LFC_CARRO:4.1805433111)92:1.2553932385,(DER3_DERPT:3.3939917548,(FA10_BOVIN:3.9276205606,(MAS2_HUMAN:0.9326038746,C1S_HUMAN:1.3063791579)100:2.1178469350)69:0.5143936899)57:0.8687523225)65:0.3840909575)91:0.9116216128,STUB_DROME:2.9710058637);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40047.treefile -m "LG+G4{0.682878}" --length 4791
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40047.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40047.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:35:41 2026
+Total CPU time used: 2119.751649 seconds (0h:35m:19s)
+Total wall-clock time used: 539.9451292 seconds (0h:8m:59s)
+

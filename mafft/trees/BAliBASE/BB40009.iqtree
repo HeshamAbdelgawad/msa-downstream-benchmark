@@ -1,0 +1,186 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40009.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 19 sequences with 1225 amino-acid sites
+Number of constant sites: 313 (= 25.551% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 313 (= 25.551% of all sites)
+Number of parsimony informative sites: 423
+Number of distinct site patterns: 820
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.5076
+
+ Category  Relative_rate  Proportion
+  1         0.3472         0.2500
+  2         0.7000         0.2500
+  3         1.0787         0.2500
+  4         1.8741         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21650.9567 (s.e. 614.0637)
+Unconstrained log-likelihood (without tree): -7791.4995
+Number of free parameters (#branches + #model parameters): 36
+Akaike information criterion (AIC) score: 43373.9135
+Corrected Akaike information criterion (AICc) score: 43376.1559
+Bayesian information criterion (BIC) score: 43557.8985
+
+Total tree length (sum of branch lengths): 23.6421
+Sum of internal branch lengths: 6.5665 (27.7748% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'NOR2_CYLTO' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--NOR2_CYLTO
+|
++--1cl6_A
+|
+|          +------------C141_MYCTU
++----------| (100)
+           |     +------------CPXP_BRAJA
+           |  +--| (31)
+           |  |  |     +------------1oxa_
+           |  |  |  +--| (41)
+           |  |  |  |  |     +----------------1cpt_
+           |  |  |  |  |  +--| (71)
+           |  |  |  |  |  |  |       +--------Y4VG_RHISN
+           |  |  |  |  |  |  +-------| (100)
+           |  |  |  |  |  |          +-------------1phd_
+           |  |  |  |  +--| (56)
+           |  |  |  |     |     +-----YJIB_BACSU
+           |  |  |  |     |  +--| (98)
+           |  |  |  |     |  |  +--------------1f4t_A
+           |  |  |  |     +--| (67)
+           |  |  |  |        +--------------1pkf_A
+           |  |  +--| (20)
+           |  |     |                    +--------CYPE_BACSU
+           |  |     |          +---------| (100)
+           |  |     |          |         +------C505_FUSOX
+           |  |     +----------| (100)
+           |  |                |            +------1e9x_A
+           |  |                |  +---------| (100)
+           |  |                |  |         |    +--------CP51_SORBI
+           |  |                |  |         +----| (100)
+           |  |                |  |              |   +---------CP51_SCHPO
+           |  |                |  |              +---| (94)
+           |  |                |  |                  +-----CP51_HUMAN
+           |  |                +--| (51)
+           |  |                   +--------------------CPD6_HUMAN
+           +--| (49)
+              +------------1lgf_A
+
+Tree in newick format:
+
+(NOR2_CYLTO:0.2152942234,1cl6_A:0.2196967580,(C141_MYCTU:1.1199722822,((CPXP_BRAJA:1.0897872029,((1oxa_:1.0785403152,((1cpt_:1.4474975415,(Y4VG_RHISN:0.7615667444,1phd_:1.1426413428)100:0.6792695748)71:0.2113921369,((YJIB_BACSU:0.5617200291,1f4t_A:1.2500582904)98:0.3042475544,1pkf_A:1.2534414106)67:0.1763659920)56:0.1991512907)41:0.1493118715,((CYPE_BACSU:0.7385869943,C505_FUSOX:0.5738725231)100:0.8656706490,((1e9x_A:0.6111963769,(CP51_SORBI:0.7732801960,(CP51_SCHPO:0.8602549725,CP51_HUMAN:0.4947872976)94:0.3447592076)100:0.4139897196)100:0.8794197116,CPD6_HUMAN:1.7561549993)51:0.1651229989)100:0.9200776588)20:0.0218180910)31:0.1521512480,1lgf_A:1.1271973840)49:0.1643513865)100:0.9194337122);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21650.956696
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--NOR2_CYLTO
+|
++--1cl6_A
+|
+|          +------------C141_MYCTU
++----------| (100)
+           |     +------------CPXP_BRAJA
+           |  +--| (31)
+           |  |  |     +------------1oxa_
+           |  |  |  +--| (41)
+           |  |  |  |  |     +----------------1cpt_
+           |  |  |  |  |  +--| (71)
+           |  |  |  |  |  |  |       +--------Y4VG_RHISN
+           |  |  |  |  |  |  +-------| (100)
+           |  |  |  |  |  |          +-------------1phd_
+           |  |  |  |  +--| (56)
+           |  |  |  |     |     +-----YJIB_BACSU
+           |  |  |  |     |  +--| (98)
+           |  |  |  |     |  |  +--------------1f4t_A
+           |  |  |  |     +--| (67)
+           |  |  |  |        +--------------1pkf_A
+           |  |  +--| (20)
+           |  |     |                    +--------CYPE_BACSU
+           |  |     |          +---------| (100)
+           |  |     |          |         +------C505_FUSOX
+           |  |     +----------| (100)
+           |  |                |            +------1e9x_A
+           |  |                |  +---------| (100)
+           |  |                |  |         |    +--------CP51_SORBI
+           |  |                |  |         +----| (100)
+           |  |                |  |              |   +---------CP51_SCHPO
+           |  |                |  |              +---| (94)
+           |  |                |  |                  +-----CP51_HUMAN
+           |  |                +--| (51)
+           |  |                   +--------------------CPD6_HUMAN
+           +--| (49)
+              +------------1lgf_A
+
+
+Consensus tree in newick format: 
+
+(NOR2_CYLTO:0.2153517781,1cl6_A:0.2197039190,(C141_MYCTU:1.1201138977,((CPXP_BRAJA:1.0899835978,((1oxa_:1.0788313755,((1cpt_:1.4478501985,(Y4VG_RHISN:0.7615829084,1phd_:1.1429221878)100:0.6794358095)71:0.2113723545,((YJIB_BACSU:0.5617405450,1f4t_A:1.2502948459)98:0.3043422667,1pkf_A:1.2536886032)67:0.1763458623)56:0.1989545833)41:0.1495155838,((CYPE_BACSU:0.7395001922,C505_FUSOX:0.5733538355)100:0.8659722792,((1e9x_A:0.6114503139,(CP51_SORBI:0.7734893244,(CP51_SCHPO:0.8604808837,CP51_HUMAN:0.4949118617)94:0.3448016753)100:0.4139321479)100:0.8797813016,CPD6_HUMAN:1.7564391977)51:0.1650284725)100:0.9202301101)20:0.0217510040)31:0.1520998461,1lgf_A:1.1273781504)49:0.1643157375)100:0.9195745451);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40009.treefile -m "LG+G4{2.50764}" --length 1225
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40009.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40009.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:06:46 2026
+Total CPU time used: 340.400876 seconds (0h:5m:40s)
+Total wall-clock time used: 86.312114 seconds (0h:1m:26s)
+

@@ -1,0 +1,502 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB30029.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 98 sequences with 1229 amino-acid sites
+Number of constant sites: 307 (= 24.9797% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 307 (= 24.9797% of all sites)
+Number of parsimony informative sites: 693
+Number of distinct site patterns: 1012
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0965
+
+ Category  Relative_rate  Proportion
+  1         0.1558         0.2500
+  2         0.5040         0.2500
+  3         1.0143         0.2500
+  4         2.3259         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -79291.9169 (s.e. 2581.7066)
+Unconstrained log-likelihood (without tree): -8105.6874
+Number of free parameters (#branches + #model parameters): 194
+Akaike information criterion (AIC) score: 158971.8338
+Corrected Akaike information criterion (AICc) score: 159045.0060
+Bayesian information criterion (BIC) score: 159963.9413
+
+Total tree length (sum of branch lengths): 68.3495
+Sum of internal branch lengths: 27.5072 (40.2450% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1g59_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1g59_A
+|
+|                             +--SYE_ANASP
+|                          +--| (61)
+|                          |  |  +--SYE_SYNP7
+|                          |  +--| (73)
+|                          |     |     +--SYE_PROMM
+|                          |     |  +--| (62)
+|                          |     |  |  +--SYE_SYNPX
+|                          |     +--| (89)
+|                          |        |  +--SYE_PROMA
+|                          |        +--| (85)
+|                          |           +----SYE_PROMP
+|                       +--| (100)
+|                       |  +--SYE_SYNEL
+|                    +--| (40)
+|                    |  |       +---SYE2_BRUME
+|                    |  |    +--| (77)
+|                    |  |    |  +----SYE_AZOBR
+|                    |  +----| (100)
+|                    |       +----SYE1_RICCN
+|                 +--| (37)
+|                 |  |            +--SYE2_CAMJE
+|                 |  |     +------| (100)
+|                 |  |     |      +----SYE2_HELPJ
+|                 |  |  +--| (53)
+|                 |  |  |  |                                                        +--1euq_A
+|                 |  |  |  |                                                     +--| (82)
+|                 |  |  |  |                                                     |  +--SYQ_HAEIN
+|                 |  |  |  |                                                  +--| (99)
+|                 |  |  |  |                                                  |  |     +--SYQ_BUCAP
+|                 |  |  |  |                                                  |  |  +--| (100)
+|                 |  |  |  |                                                  |  |  |  +--SYQ_BUCAI
+|                 |  |  |  |                                                  |  +--| (100)
+|                 |  |  |  |                                                  |     +--SYQ_BUCBP
+|                 |  |  |  |                                               +--| (47)
+|                 |  |  |  |                                               |  |        +--SYQ_DROME
+|                 |  |  |  |                                               |  |     +--| (83)
+|                 |  |  |  |                                               |  |     |  +--SYQ_CAEEL
+|                 |  |  |  |                                               |  |  +--| (100)
+|                 |  |  |  |                                               |  |  |  +--SYQ_HUMAN
+|                 |  |  |  |                                               |  +--| (88)
+|                 |  |  |  |                                               |     |  +--SYQ_LUPLU
+|                 |  |  |  |                                               |     +--| (73)
+|                 |  |  |  |                                               |        |  +--SYQ_SCHPO
+|                 |  |  |  |                                               |        +--| (98)
+|                 |  |  |  |                                               |           +--SYQ_YEAST
+|                 |  |  |  |                                            +--| (35)
+|                 |  |  |  |                                            |  +--SYQ_CLOPE
+|                 |  |  |  |                                         +--| (28)
+|                 |  |  |  |                                         |  +--SYQ_PSEAE
+|                 |  |  |  |                                      +--| (42)
+|                 |  |  |  |                                      |  |  +--SYQ_NEIMA
+|                 |  |  |  |                                      |  +--| (47)
+|                 |  |  |  |                                      |     |  +--SYQ_XANAC
+|                 |  |  |  |                                      |     +--| (100)
+|                 |  |  |  |                                      |        +--SYQ_XYLFA
+|                 |  |  |  |                                   +--| (49)
+|                 |  |  |  |                                   |  +--SYQ_RALSO
+|                 |  |  |  +-----------------------------------| (100)
+|                 |  |  |                                      +--SYQ_DEIRA
+|                 |  +--| (25)
+|                 |     +-------SYE2_COXBU
+|              +--| (37)
+|              |  |  +--SYE_AQUAE
+|              |  +--| (62)
+|              |     |              +--SYE_BACSU
+|              |     |           +--| (66)
+|              |     |           |  |     +--SYE_BACAA
+|              |     |           |  |  +--| (50)
+|              |     |           |  |  |  |  +--SYE_LISIN
+|              |     |           |  |  |  +--| (96)
+|              |     |           |  |  |     |  +--SYE_STAAM
+|              |     |           |  |  |     +--| (63)
+|              |     |           |  |  |        |  +--SYE_ENTFA
+|              |     |           |  |  |        +--| (100)
+|              |     |           |  |  |           |     +--SYE_LACPL
+|              |     |           |  |  |           |  +--| (99)
+|              |     |           |  |  |           |  |  +--SYE_LACDE
+|              |     |           |  |  |           +--| (95)
+|              |     |           |  |  |              |  +--SYE_STRA3
+|              |     |           |  |  |              +--| (100)
+|              |     |           |  |  |                 +--SYE_LACLA
+|              |     |           |  +--| (39)
+|              |     |           |     +--SYE_OCEIH
+|              |     |        +--| (81)
+|              |     |        |  +--SYE_BACHD
+|              |     |     +--| (71)
+|              |     |     |  +--SYE_BACST
+|              |     |  +--| (100)
+|              |     |  |  |   +----SYE_MYCGA
+|              |     |  |  +---| (100)
+|              |     |  |      |  +--SYE_MYCPN
+|              |     |  |      +--| (100)
+|              |     |  |         +--SYE_MYCGE
+|              |     +--| (87)
+|              |        +--SYE2_THETN
+|           +--| (42)
+|           |  |  +---SYE1_THEMA
+|           |  +--| (53)
+|           |     |        +--SYE_TOBAC
+|           |     |     +--| (41)
+|           |     |     |  +--SYE_ARATH
+|           |     +-----| (100)
+|           |           +--SYE_HORVU
+|        +--| (51)
+|        |  |  +--SYE1_THETN
+|        |  +--| (26)
+|        |     |     +-----SYE_RHOBA
+|        |     |  +--| (90)
+|        |     |  |  |  +--SYE_STRAW
+|        |     |  |  +--| (100)
+|        |     |  |     |     +--SYE_COREF
+|        |     |  |     |  +--| (94)
+|        |     |  |     |  |  +--SYE_MYCLE
+|        |     |  |     +--| (100)
+|        |     |  |        |  +--SYE_BIFLO
+|        |     |  |        +--| (68)
+|        |     |  |           +---SYE_TROW8
+|        |     +--| (37)
+|        |        |              +--SYE_RALSO
+|        |        |           +--| (79)
+|        |        |           |  +--SYE_BORBR
+|        |        |        +--| (49)
+|        |        |        |  |  +--SYE_CHRVO
+|        |        |        |  +--| (100)
+|        |        |        |     +--SYE_NEIMA
+|        |        |     +--| (95)
+|        |        |     |  +--SYE_NITEU
+|        |        |  +--| (100)
+|        |        |  |  |  +--SYE1_COXBU
+|        |        |  |  +--| (96)
+|        |        |  |     |        +--SYE_ECO57
+|        |        |  |     |     +--| (90)
+|        |        |  |     |     |  |           +--SYE_BUCAP
+|        |        |  |     |     |  |        +--| (100)
+|        |        |  |     |     |  |        |  +--SYE_BUCAI
+|        |        |  |     |     |  |     +--| (96)
+|        |        |  |     |     |  |     |  +--SYE_BUCBP
+|        |        |  |     |     |  |  +--| (69)
+|        |        |  |     |     |  |  |  +--SYE_WIGBR
+|        |        |  |     |     |  +--| (100)
+|        |        |  |     |     |     +--SYE_CANBF
+|        |        |  |     |  +--| (100)
+|        |        |  |     |  |  |     +--SYE_HAEDU
+|        |        |  |     |  |  |  +--| (100)
+|        |        |  |     |  |  |  |  +--SYE_HAEIN
+|        |        |  |     |  |  +--| (62)
+|        |        |  |     |  |     +--SYE_VIBCH
+|        |        |  |     +--| (71)
+|        |        |  |        |  +--SYE_XANAC
+|        |        |  |        +--| (100)
+|        |        |  |           +--SYE_XYLFA
+|        |        +--| (95)
+|        |           |           +--SYE1_BRUME
+|        |           |        +--| (100)
+|        |           |        |  +--SYE1_RHILO
+|        |           |     +--| (89)
+|        |           |     |  +--SYE_BRAJA
+|        |           |  +--| (100)
+|        |           |  |  |  +--SYE_RHOSH
+|        |           |  |  +--| (91)
+|        |           |  |     +--SYE_CAUCR
+|        |           +--| (56)
+|        |              |        +--SYE1_HELPJ
+|        |              |     +--| (50)
+|        |              |     |  +--SYE_HELHP
+|        |              |  +--| (97)
+|        |              |  |  +--SYE_WOLSU
+|        |              +--| (100)
+|        |                 +--SYE1_CAMJE
+|     +--| (91)
+|     |  +----SYE2_THEMA
+|  +--| (98)
+|  |  |        +--------SYEM_YEAST
+|  |  |     +--| (70)
+|  |  |     |  |   +--SYE_PORGI
+|  |  |     |  +---| (100)
+|  |  |     |      +--SYE_BACTN
+|  |  |  +--| (74)
+|  |  |  |  +----SYE_CHLTE
+|  |  +--| (68)
+|  |     |    +--SYE_CLOTE
+|  |     +----| (100)
+|  |          +--SYE_CLOAB
++--| (100)
+|  |        +--SYE_AGRT5
+|  |     +--| (100)
+|  |     |  +--SYE_RHIME
+|  |  +--| (95)
+|  |  |  +--SYE_PSEAE
+|  +--| (96)
+|     +----SYE_CHLCV
+|
++---SYE_FUSNN
+
+Tree in newick format:
+
+(1g59_A:0.6020517125,((((((((((SYE_ANASP:0.2854346272,(SYE_SYNP7:0.2118347314,((SYE_PROMM:0.1478465621,SYE_SYNPX:0.2464376457)62:0.0458424830,(SYE_PROMA:0.2938822801,SYE_PROMP:0.8906178529)85:0.1879134225)89:0.2765951448)73:0.1010189021)61:0.0765751829,SYE_SYNEL:0.3328298456)100:0.5588349880,((SYE2_BRUME:0.7213088471,SYE_AZOBR:0.8254603231)77:0.1639188032,SYE1_RICCN:0.8706638165)100:0.8604363945)40:0.2271749530,(((SYE2_CAMJE:0.5994566098,SYE2_HELPJ:0.8148261501)100:1.1937910060,((((((((1euq_A:0.2609493057,SYQ_HAEIN:0.1798024103)82:0.0505328523,((SYQ_BUCAP:0.1613653412,SYQ_BUCAI:0.1536811317)100:0.2388064510,SYQ_BUCBP:0.3808342913)100:0.1845479861)99:0.1562380448,(((SYQ_DROME:0.3689787502,SYQ_CAEEL:0.4032990314)83:0.0808472107,SYQ_HUMAN:0.3509324332)100:0.2429491726,(SYQ_LUPLU:0.6410669047,(SYQ_SCHPO:0.4219445139,SYQ_YEAST:0.4810674205)98:0.6061616834)73:0.1496145467)88:0.6376640074)47:0.0740908953,SYQ_CLOPE:0.4318303169)35:0.0793423699,SYQ_PSEAE:0.3165888645)28:0.0283373765,(SYQ_NEIMA:0.3588172925,(SYQ_XANAC:0.0739620028,SYQ_XYLFA:0.1824475314)100:0.3345557912)47:0.0479374243)42:0.1621861520,SYQ_RALSO:0.4656372798)49:0.3349794600,SYQ_DEIRA:0.3904229769)100:5.8857140640)53:0.0916477220,SYE2_COXBU:1.3391431100)25:0.1215169135)37:0.0997994851,(SYE_AQUAE:0.6336697411,(((((SYE_BACSU:0.1967041922,((SYE_BACAA:0.1545644556,(SYE_LISIN:0.2697482441,(SYE_STAAM:0.2602248287,(SYE_ENTFA:0.1940773711,((SYE_LACPL:0.2537826396,SYE_LACDE:0.4468750589)99:0.1342209198,(SYE_STRA3:0.1633737979,SYE_LACLA:0.1719347988)100:0.3514387605)95:0.0547161309)100:0.1687526031)63:0.0736274250)96:0.1007291049)50:0.0517514047,SYE_OCEIH:0.3326737263)39:0.0391713563)66:0.0634253366,SYE_BACHD:0.3923146190)81:0.0877290682,SYE_BACST:0.2346967785)71:0.1175665039,(SYE_MYCGA:0.8939869550,(SYE_MYCPN:0.2102760610,SYE_MYCGE:0.1977429718)100:0.4999218283)100:0.6992609081)100:0.2599350307,SYE2_THETN:0.5767661364)87:0.1133932879)62:0.0631251591)37:0.0921262645,(SYE1_THEMA:0.7606885113,((SYE_TOBAC:0.2282555647,SYE_ARATH:0.1595398774)41:0.0114449144,SYE_HORVU:0.2245898629)100:1.0121499990)53:0.0993399771)42:0.1065714092,(SYE1_THETN:0.6016736089,((SYE_RHOBA:1.0394743634,(SYE_STRAW:0.3075630639,((SYE_COREF:0.4786921596,SYE_MYCLE:0.3744390252)94:0.1206028049,(SYE_BIFLO:0.4792527699,SYE_TROW8:0.7432546170)68:0.0830870919)100:0.2372767676)100:0.6097662188)90:0.2406393958,(((((SYE_RALSO:0.3683956926,SYE_BORBR:0.4006062677)79:0.1257879717,(SYE_CHRVO:0.1628517234,SYE_NEIMA:0.3616083884)100:0.2784772901)49:0.1155710202,SYE_NITEU:0.4085391279)95:0.1356900747,(SYE1_COXBU:0.4635927494,(((SYE_ECO57:0.1052047994,((((SYE_BUCAP:0.2369889040,SYE_BUCAI:0.3455661179)100:0.1874061207,SYE_BUCBP:0.6091299159)96:0.1426042115,SYE_WIGBR:0.6245923166)69:0.1562632157,SYE_CANBF:0.5466408771)100:0.3698180096)90:0.0877630552,((SYE_HAEDU:0.1756775932,SYE_HAEIN:0.1180850722)100:0.1546802910,SYE_VIBCH:0.2985095785)62:0.0508050344)100:0.1851440660,(SYE_XANAC:0.1194960641,SYE_XYLFA:0.1873716515)100:0.5470781089)71:0.0855389424)96:0.1784458297)100:0.2996754939,((((SYE1_BRUME:0.1015371694,SYE1_RHILO:0.2470836564)100:0.1606929383,SYE_BRAJA:0.3618615126)89:0.1104442074,(SYE_RHOSH:0.4897861666,SYE_CAUCR:0.6388523904)91:0.1828237800)100:0.4348252183,(((SYE1_HELPJ:0.4621875620,SYE_HELHP:0.3896011917)50:0.0918201401,SYE_WOLSU:0.4187323799)97:0.1741034192,SYE1_CAMJE:0.4608478907)100:0.4357652733)56:0.1284023185)95:0.1939658157)37:0.1164389486)26:0.0832726171)51:0.0893945638,SYE2_THEMA:0.9446342328)91:0.1704722996,(((SYEM_YEAST:1.5651011812,(SYE_PORGI:0.1864458092,SYE_BACTN:0.1983844344)100:0.6516769719)70:0.1754558758,SYE_CHLTE:0.8051459252)74:0.1605562488,(SYE_CLOTE:0.1421385427,SYE_CLOAB:0.2678423743)100:0.8181991656)68:0.1405300071)98:0.1927449860,(((SYE_AGRT5:0.1504004597,SYE_RHIME:0.1622303101)100:0.4834866883,SYE_PSEAE:0.5612228395)95:0.1936451681,SYE_CHLCV:0.8264135946)96:0.1824710846)100:0.2439527244,SYE_FUSNN:0.7427022045);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -79295.764968
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1g59_A
+|
+|                           +--SYE_ANASP
+|                        +--| (61)
+|                        |  |  +--SYE_SYNP7
+|                        |  +--| (73)
+|                        |     |     +--SYE_PROMM
+|                        |     |  +--| (62)
+|                        |     |  |  +--SYE_SYNPX
+|                        |     +--| (89)
+|                        |        |  +--SYE_PROMA
+|                        |        +--| (85)
+|                        |           +----SYE_PROMP
+|                    +---| (100)
+|                    |   +--SYE_SYNEL
+|                 +--| (37)
+|                 |  |            +---SYE2_BRUME
+|                 |  |         +--| (77)
+|                 |  |         |  +----SYE_AZOBR
+|                 |  |     +---| (100)
+|                 |  |     |   +----SYE1_RICCN
+|                 |  |  +--| (51)
+|                 |  |  |  +------SYE2_COXBU
+|                 |  +--| (31)
+|                 |     |         +--SYE2_CAMJE
+|                 |     |  +------| (100)
+|                 |     |  |      +----SYE2_HELPJ
+|                 |     +--| (53)
+|                 |        |                                                        +--1euq_A
+|                 |        |                                                     +--| (82)
+|                 |        |                                                     |  +--SYQ_HAEIN
+|                 |        |                                                  +--| (99)
+|                 |        |                                                  |  |     +--SYQ_BUCAP
+|                 |        |                                                  |  |  +--| (100)
+|                 |        |                                                  |  |  |  +--SYQ_BUCAI
+|                 |        |                                                  |  +--| (100)
+|                 |        |                                                  |     +--SYQ_BUCBP
+|                 |        |                                               +--| (47)
+|                 |        |                                               |  |        +--SYQ_DROME
+|                 |        |                                               |  |     +--| (83)
+|                 |        |                                               |  |     |  +--SYQ_CAEEL
+|                 |        |                                               |  |  +--| (100)
+|                 |        |                                               |  |  |  +--SYQ_HUMAN
+|                 |        |                                               |  +--| (88)
+|                 |        |                                               |     |  +--SYQ_LUPLU
+|                 |        |                                               |     +--| (73)
+|                 |        |                                               |        |  +--SYQ_SCHPO
+|                 |        |                                               |        +--| (98)
+|                 |        |                                               |           +--SYQ_YEAST
+|                 |        |                                            +--| (35)
+|                 |        |                                            |  +--SYQ_CLOPE
+|                 |        |                                         +--| (28)
+|                 |        |                                         |  +--SYQ_PSEAE
+|                 |        |                                      +--| (42)
+|                 |        |                                      |  |  +--SYQ_NEIMA
+|                 |        |                                      |  +--| (47)
+|                 |        |                                      |     |  +--SYQ_XANAC
+|                 |        |                                      |     +--| (100)
+|                 |        |                                      |        +--SYQ_XYLFA
+|                 |        |                                   +--| (49)
+|                 |        |                                   |  +--SYQ_RALSO
+|                 |        +-----------------------------------| (100)
+|                 |                                            +--SYQ_DEIRA
+|              +--| (37)
+|              |  |  +--SYE_AQUAE
+|              |  +--| (62)
+|              |     |              +--SYE_BACSU
+|              |     |           +--| (66)
+|              |     |           |  |     +--SYE_BACAA
+|              |     |           |  |  +--| (50)
+|              |     |           |  |  |  |  +--SYE_LISIN
+|              |     |           |  |  |  +--| (96)
+|              |     |           |  |  |     |  +--SYE_STAAM
+|              |     |           |  |  |     +--| (63)
+|              |     |           |  |  |        |  +--SYE_ENTFA
+|              |     |           |  |  |        +--| (100)
+|              |     |           |  |  |           |     +--SYE_LACPL
+|              |     |           |  |  |           |  +--| (99)
+|              |     |           |  |  |           |  |  +--SYE_LACDE
+|              |     |           |  |  |           +--| (95)
+|              |     |           |  |  |              |  +--SYE_STRA3
+|              |     |           |  |  |              +--| (100)
+|              |     |           |  |  |                 +--SYE_LACLA
+|              |     |           |  +--| (39)
+|              |     |           |     +--SYE_OCEIH
+|              |     |        +--| (81)
+|              |     |        |  +--SYE_BACHD
+|              |     |     +--| (71)
+|              |     |     |  +--SYE_BACST
+|              |     |  +--| (100)
+|              |     |  |  |   +----SYE_MYCGA
+|              |     |  |  +---| (100)
+|              |     |  |      |  +--SYE_MYCPN
+|              |     |  |      +--| (100)
+|              |     |  |         +--SYE_MYCGE
+|              |     +--| (87)
+|              |        +--SYE2_THETN
+|           +--| (42)
+|           |  |  +---SYE1_THEMA
+|           |  +--| (53)
+|           |     |     +--SYE_TOBAC
+|           |     +-----| (100)
+|           |           |  +--SYE_ARATH
+|           |           +--| (47)
+|           |              +--SYE_HORVU
+|        +--| (51)
+|        |  |  +--SYE1_THETN
+|        |  +--| (26)
+|        |     |     +-----SYE_RHOBA
+|        |     |  +--| (90)
+|        |     |  |  |  +--SYE_STRAW
+|        |     |  |  +--| (100)
+|        |     |  |     |     +--SYE_COREF
+|        |     |  |     |  +--| (94)
+|        |     |  |     |  |  +--SYE_MYCLE
+|        |     |  |     +--| (100)
+|        |     |  |        |  +--SYE_BIFLO
+|        |     |  |        +--| (68)
+|        |     |  |           +---SYE_TROW8
+|        |     +--| (37)
+|        |        |              +--SYE_RALSO
+|        |        |           +--| (79)
+|        |        |           |  +--SYE_BORBR
+|        |        |        +--| (51)
+|        |        |        |  +--SYE_NITEU
+|        |        |     +--| (95)
+|        |        |     |  |  +--SYE_CHRVO
+|        |        |     |  +--| (100)
+|        |        |     |     +--SYE_NEIMA
+|        |        |  +--| (100)
+|        |        |  |  |  +--SYE1_COXBU
+|        |        |  |  +--| (96)
+|        |        |  |     |        +--SYE_ECO57
+|        |        |  |     |     +--| (90)
+|        |        |  |     |     |  |           +--SYE_BUCAP
+|        |        |  |     |     |  |        +--| (100)
+|        |        |  |     |     |  |        |  +--SYE_BUCAI
+|        |        |  |     |     |  |     +--| (96)
+|        |        |  |     |     |  |     |  +--SYE_BUCBP
+|        |        |  |     |     |  |  +--| (69)
+|        |        |  |     |     |  |  |  +--SYE_WIGBR
+|        |        |  |     |     |  +--| (100)
+|        |        |  |     |     |     +--SYE_CANBF
+|        |        |  |     |  +--| (100)
+|        |        |  |     |  |  |     +--SYE_HAEDU
+|        |        |  |     |  |  |  +--| (100)
+|        |        |  |     |  |  |  |  +--SYE_HAEIN
+|        |        |  |     |  |  +--| (62)
+|        |        |  |     |  |     +--SYE_VIBCH
+|        |        |  |     +--| (71)
+|        |        |  |        |  +--SYE_XANAC
+|        |        |  |        +--| (100)
+|        |        |  |           +--SYE_XYLFA
+|        |        +--| (95)
+|        |           |           +--SYE1_BRUME
+|        |           |        +--| (100)
+|        |           |        |  +--SYE1_RHILO
+|        |           |     +--| (89)
+|        |           |     |  +--SYE_BRAJA
+|        |           |  +--| (100)
+|        |           |  |  |  +--SYE_RHOSH
+|        |           |  |  +--| (91)
+|        |           |  |     +--SYE_CAUCR
+|        |           +--| (56)
+|        |              |        +--SYE1_HELPJ
+|        |              |     +--| (50)
+|        |              |     |  +--SYE_HELHP
+|        |              |  +--| (97)
+|        |              |  |  +--SYE_WOLSU
+|        |              +--| (100)
+|        |                 +--SYE1_CAMJE
+|     +--| (91)
+|     |  +----SYE2_THEMA
+|  +--| (98)
+|  |  |        +--------SYEM_YEAST
+|  |  |     +--| (70)
+|  |  |     |  |   +--SYE_PORGI
+|  |  |     |  +---| (100)
+|  |  |     |      +--SYE_BACTN
+|  |  |  +--| (74)
+|  |  |  |  +----SYE_CHLTE
+|  |  +--| (68)
+|  |     |    +--SYE_CLOTE
+|  |     +----| (100)
+|  |          +--SYE_CLOAB
++--| (100)
+|  |        +--SYE_AGRT5
+|  |     +--| (100)
+|  |     |  +--SYE_RHIME
+|  |  +--| (95)
+|  |  |  +--SYE_PSEAE
+|  +--| (96)
+|     +----SYE_CHLCV
+|
++---SYE_FUSNN
+
+
+Consensus tree in newick format: 
+
+(1g59_A:0.5971020253,(((((((((SYE_ANASP:0.2809328162,(SYE_SYNP7:0.2156360665,((SYE_PROMM:0.1470575875,SYE_SYNPX:0.2446439795)62:0.0449032952,(SYE_PROMA:0.2918238484,SYE_PROMP:0.8824851193)85:0.1868124397)89:0.2692337560)73:0.1021494497)61:0.0805119383,SYE_SYNEL:0.3252417606)100:0.7207360032,((((SYE2_BRUME:0.6913080651,SYE_AZOBR:0.8318291695)77:0.2050498573,SYE1_RICCN:0.8025829913)100:0.7539664565,SYE2_COXBU:1.1639642516)51:0.2207375415,((SYE2_CAMJE:0.5941310200,SYE2_HELPJ:0.8065753568)100:1.1949357986,((((((((1euq_A:0.2586274964,SYQ_HAEIN:0.1789983000)82:0.0503380419,((SYQ_BUCAP:0.1601852383,SYQ_BUCAI:0.1527917510)100:0.2374070892,SYQ_BUCBP:0.3779346340)100:0.1829482570)99:0.1550967662,(((SYQ_DROME:0.3668191266,SYQ_CAEEL:0.4008173943)83:0.0803798751,SYQ_HUMAN:0.3488873177)100:0.2415979693,(SYQ_LUPLU:0.6368143221,(SYQ_SCHPO:0.4192672687,SYQ_YEAST:0.4781015616)98:0.6017236291)73:0.1481209744)88:0.6320271479)47:0.0737235131,SYQ_CLOPE:0.4286613527)35:0.0786600103,SYQ_PSEAE:0.3142621436)28:0.0281648040,(SYQ_NEIMA:0.3564909418,(SYQ_XANAC:0.0737424791,SYQ_XYLFA:0.1809670752)100:0.3317126863)47:0.0475140574)42:0.1615398414,SYQ_RALSO:0.4619360946)49:0.3230256503,SYQ_DEIRA:0.3965303205)100:5.8325330155)53:0.0972620697)31:0.0844594230)37:0.1342553489,(SYE_AQUAE:0.6311387109,(((((SYE_BACSU:0.1952950795,((SYE_BACAA:0.1535625677,(SYE_LISIN:0.2679642872,(SYE_STAAM:0.2584540468,(SYE_ENTFA:0.1926452198,((SYE_LACPL:0.2518788750,SYE_LACDE:0.4432929963)99:0.1331252058,(SYE_STRA3:0.1621070132,SYE_LACLA:0.1707367882)100:0.3488906172)95:0.0543954570)100:0.1676141882)63:0.0727372520)96:0.0998993804)50:0.0515440095,SYE_OCEIH:0.3300170872)39:0.0389844947)66:0.0630905922,SYE_BACHD:0.3894538019)81:0.0853814768,SYE_BACST:0.2339759503)71:0.1155050707,(SYE_MYCGA:0.8876921599,(SYE_MYCPN:0.2086590181,SYE_MYCGE:0.1963606525)100:0.4943804820)100:0.6978529387)100:0.2581288142,SYE2_THETN:0.5694238989)87:0.1105768630)62:0.0677597163)37:0.0883763822,(SYE1_THEMA:0.7578761246,(SYE_TOBAC:0.2134649762,(SYE_ARATH:0.1585951076,SYE_HORVU:0.2334866902)47:0.0142969189)100:1.0034091847)53:0.1015295793)42:0.1004119922,(SYE1_THETN:0.6044054051,((SYE_RHOBA:1.0294219645,(SYE_STRAW:0.3046574252,((SYE_COREF:0.4748455858,SYE_MYCLE:0.3717996252)94:0.1194385754,(SYE_BIFLO:0.4746954576,SYE_TROW8:0.7368718731)68:0.0828775508)100:0.2361543385)100:0.6010536106)90:0.2332266348,(((((SYE_RALSO:0.3595681473,SYE_BORBR:0.4062668024)79:0.1226105069,SYE_NITEU:0.4188128724)51:0.0993728096,(SYE_CHRVO:0.1572537517,SYE_NEIMA:0.3638127577)100:0.2759157730)95:0.1377008163,(SYE1_COXBU:0.4692710290,(((SYE_ECO57:0.1047254236,((((SYE_BUCAP:0.2352405918,SYE_BUCAI:0.3432125701)100:0.1857289957,SYE_BUCBP:0.6043629361)96:0.1424576275,SYE_WIGBR:0.6204057432)69:0.1540512102,SYE_CANBF:0.5426481975)100:0.3674117326)90:0.0858983006,((SYE_HAEDU:0.1760690777,SYE_HAEIN:0.1158832943)100:0.1542457018,SYE_VIBCH:0.2949004474)62:0.0525809698)100:0.1850248970,(SYE_XANAC:0.1186270280,SYE_XYLFA:0.1861631186)100:0.5423511912)71:0.0698748189)96:0.1793324227)100:0.3012608751,((((SYE1_BRUME:0.1013870012,SYE1_RHILO:0.2450717404)100:0.1575742902,SYE_BRAJA:0.3607417133)89:0.1114725456,(SYE_RHOSH:0.4871051991,SYE_CAUCR:0.6328811015)91:0.1806640952)100:0.4302863428,(((SYE1_HELPJ:0.4583586211,SYE_HELHP:0.3861269642)50:0.0899970771,SYE_WOLSU:0.4161332091)97:0.1765605815,SYE1_CAMJE:0.4550697552)100:0.4255175049)56:0.1242395985)95:0.1928037109)37:0.1192621315)26:0.0801995668)51:0.0895494971,SYE2_THEMA:0.9402271430)91:0.1692833947,(((SYEM_YEAST:1.5557409731,(SYE_PORGI:0.1824027161,SYE_BACTN:0.1993425278)100:0.6439748704)70:0.1744299020,SYE_CHLTE:0.7966331949)74:0.1565443022,(SYE_CLOTE:0.1425188739,SYE_CLOAB:0.2645590738)100:0.8108588129)68:0.1381856258)98:0.1910628291,(((SYE_AGRT5:0.1491429401,SYE_RHIME:0.1612270934)100:0.4805705426,SYE_PSEAE:0.5570322922)95:0.1912552078,SYE_CHLCV:0.8218721074)96:0.1833284044)100:0.2409150602,SYE_FUSNN:0.7365871513);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB30029.treefile -m "LG+G4{1.0965}" --length 1229
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB30029.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB30029.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:16:30 2026
+Total CPU time used: 2333.20835 seconds (0h:38m:53s)
+Total wall-clock time used: 597.839155 seconds (0h:9m:57s)
+

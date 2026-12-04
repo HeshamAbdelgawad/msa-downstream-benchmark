@@ -1,0 +1,142 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB12003.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 8 sequences with 92 amino-acid sites
+Number of constant sites: 12 (= 13.0435% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 12 (= 13.0435% of all sites)
+Number of parsimony informative sites: 25
+Number of distinct site patterns: 87
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1711
+
+ Category  Relative_rate  Proportion
+  1         0.1698         0.2500
+  2         0.5228         0.2500
+  3         1.0234         0.2500
+  4         2.2840         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1289.9492 (s.e. 63.1137)
+Unconstrained log-likelihood (without tree): -405.2540
+Number of free parameters (#branches + #model parameters): 14
+Akaike information criterion (AIC) score: 2607.8984
+Corrected Akaike information criterion (AICc) score: 2613.3529
+Bayesian information criterion (BIC) score: 2643.2034
+
+Total tree length (sum of branch lengths): 9.7141
+Sum of internal branch lengths: 1.4823 (15.2595% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aho_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------1aho_
+|
++-------------------1bmr_
+|
+|                   +---------------1i6f_A
+|               +---| (42)
+|               |   |   +--------------AEP_MESMA
+|               |   +---| (44)
+|               |       +-----------SCAT_MESMA
+|     +---------| (76)
+|     |         |  +-------------SCX6_CENLL
+|     |         +--| (31)
+|     |            +---------------------------------------BIRT_PARTR
++-----| (69)
+      +-----------------SCX6_ANDAU
+
+Tree in newick format:
+
+(1aho_:1.1063913177,1bmr_:1.0295630418,(((1i6f_A:0.8453520677,(AEP_MESMA:0.8070155459,SCAT_MESMA:0.6413551960)44:0.2365577733)42:0.2429098591,(SCX6_CENLL:0.7490068360,BIRT_PARTR:2.0852891086)31:0.1138489047)76:0.5321961402,SCX6_ANDAU:0.9677776899)69:0.3568012983);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1289.949280
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------1aho_
+|
++------------------1bmr_
+|
+|                   +---------------1i6f_A
+|               +---| (42)
+|               |   |   +--------------AEP_MESMA
+|               |   +---| (44)
+|               |       +-----------SCAT_MESMA
+|     +---------| (76)
+|     |         |  +-------------SCX6_CENLL
+|     |         +--| (31)
+|     |            +---------------------------------------BIRT_PARTR
++-----| (69)
+      +-----------------SCX6_ANDAU
+
+
+Consensus tree in newick format: 
+
+(1aho_:1.1057164309,1bmr_:1.0286620887,(((1i6f_A:0.8429554751,(AEP_MESMA:0.8054469061,SCAT_MESMA:0.6401408555)44:0.2367544791)42:0.2412854679,(SCX6_CENLL:0.7453021534,BIRT_PARTR:2.0816654600)31:0.1179670085)76:0.5316685752,SCX6_ANDAU:0.9665307066)69:0.3569425543);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB12003.treefile -m "LG+G4{1.17111}" --length 92
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB12003.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB12003.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec  2 23:58:46 2026
+Total CPU time used: 53.944569 seconds (0h:0m:53s)
+Total wall-clock time used: 15.52169299 seconds (0h:0m:15s)
+

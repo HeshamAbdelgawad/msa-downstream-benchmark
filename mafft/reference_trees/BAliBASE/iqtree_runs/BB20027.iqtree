@@ -1,0 +1,226 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20027.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 29 sequences with 1466 amino-acid sites
+Number of constant sites: 465 (= 31.719% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 465 (= 31.719% of all sites)
+Number of parsimony informative sites: 533
+Number of distinct site patterns: 1064
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8799
+
+ Category  Relative_rate  Proportion
+  1         0.1124         0.2500
+  2         0.4374         0.2500
+  3         0.9769         0.2500
+  4         2.4733         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30007.1252 (s.e. 823.5852)
+Unconstrained log-likelihood (without tree): -9646.3839
+Number of free parameters (#branches + #model parameters): 56
+Akaike information criterion (AIC) score: 60126.2505
+Corrected Akaike information criterion (AICc) score: 60130.7813
+Bayesian information criterion (BIC) score: 60422.5069
+
+Total tree length (sum of branch lengths): 59.7699
+Sum of internal branch lengths: 17.0645 (28.5504% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '2prk_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----2prk_
+|
+|  +---PRTT_TRIAL
++--| (92)
+|  |                              +--1ea7_A
+|  |                      +-------| (100)
+|  |                      |       +--SUBT_BACS9
+|  |                   +--| (32)
+|  |                   |  +-------------WPRA_BACSU
+|  |        +----------| (99)
+|  |        |          |          +--ISP_PAEPO
+|  |        |          |       +--| (96)
+|  |        |          |       |  +---ISP_BACCS
+|  |        |          |  +----| (89)
+|  |        |          |  |    +---------------------------MS1P_CRIGR
+|  |        |          +--| (33)
+|  |        |             |  +-----SUBE_BACSU
+|  |        |             +--| (53)
+|  |        |                +-------------------------------------1p8j_A
+|  |     +--| (79)
+|  |     |  |     +---PROA_VIBAL
+|  |     |  |  +--| (97)
+|  |     |  |  |  |  +----SEPR_THESR
+|  |     |  |  |  +--| (100)
+|  |     |  |  |     +--AQL1_THEAQ
+|  |     |  +--| (39)
+|  |     |     |               +--PCK9_HUMAN
+|  |     |     |  +------------| (100)
+|  |     |     |  |            +--PCK9_MOUSE
+|  |     |     +--| (52)
+|  |     |        +------------YCT5_YEAST
+|  |  +--| (50)
+|  |  |  |     +---ISP6_SCHPO
+|  |  |  |  +--| (64)
+|  |  |  |  |  |     +--PEPC_ASPNG
+|  |  |  |  |  |  +--| (100)
+|  |  |  |  |  |  |  +--SPM1_MAGGR
+|  |  |  |  |  +--| (97)
+|  |  |  |  |     |  +--PRTB_YEAST
+|  |  |  |  |     +--| (100)
+|  |  |  |  |        +---YSP3_YEAST
+|  |  |  +--| (99)
+|  |  |     +----YLP1_SCHPO
+|  +--| (100)
+|     |           +--ALP_CEPAC
+|     |        +--| (59)
+|     |        |  +--ALP_TRIHA
+|     |     +--| (41)
+|     |     |  |  +--ORYZ_ASPFU
+|     |     |  +--| (100)
+|     |     |     +--ORYZ_ASPFL
+|     |  +--| (99)
+|     |  |  +--SMP1_MAGPO
+|     +--| (95)
+|        +----------AEP_YARLI
+|
++--CUDP_METAN
+
+Tree in newick format:
+
+(2prk_:1.1832805386,(PRTT_TRIAL:1.1647482811,((((((1ea7_A:0.3023833752,SUBT_BACS9:0.6259675823)100:1.9775794610,WPRA_BACSU:3.4682039408)32:0.2961661397,(((ISP_PAEPO:0.7376234928,ISP_BACCS:1.0976278715)96:0.5539367227,MS1P_CRIGR:6.7124625855)89:1.3576114990,(SUBE_BACSU:1.6287994533,1p8j_A:9.1303826934)53:0.6532977695)33:0.5255270331)99:2.5927137190,((PROA_VIBAL:1.1384183889,(SEPR_THESR:1.2985289681,AQL1_THEAQ:0.3924615692)100:0.3768522769)97:0.5732321775,((PCK9_HUMAN:0.1182363806,PCK9_MOUSE:0.2103114076)100:3.2415629220,YCT5_YEAST:3.1264794057)52:0.4464544028)39:0.3333162919)79:0.2864258341,((ISP6_SCHPO:1.0929096313,((PEPC_ASPNG:0.5416195555,SPM1_MAGGR:0.5083650546)100:0.3191556324,(PRTB_YEAST:0.5309652485,YSP3_YEAST:1.0551946361)100:0.5890866175)97:0.2826733550)64:0.1270969377,YLP1_SCHPO:1.1957926251)99:0.4639738856)50:0.1167961128,((((ALP_CEPAC:0.5565439119,ALP_TRIHA:0.3976673522)59:0.0751477526,(ORYZ_ASPFU:0.1838459730,ORYZ_ASPFL:0.2575165264)100:0.3092556192)41:0.0759224517,SMP1_MAGPO:0.8762263354)99:0.3656304463,AEP_YARLI:2.8094970174)95:0.3183010444)100:0.4727361851)92:0.3340828710,CUDP_METAN:0.3633130060);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30007.125962
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----2prk_
+|
+|  +---PRTT_TRIAL
++--| (92)
+|  |                              +--1ea7_A
+|  |                      +-------| (100)
+|  |                      |       +--SUBT_BACS9
+|  |                   +--| (32)
+|  |                   |  +-------------WPRA_BACSU
+|  |        +----------| (99)
+|  |        |          |          +--ISP_PAEPO
+|  |        |          |       +--| (96)
+|  |        |          |       |  +---ISP_BACCS
+|  |        |          |  +----| (89)
+|  |        |          |  |    +---------------------------MS1P_CRIGR
+|  |        |          +--| (33)
+|  |        |             |  +-----SUBE_BACSU
+|  |        |             +--| (53)
+|  |        |                +-------------------------------------1p8j_A
+|  |     +--| (79)
+|  |     |  |     +---PROA_VIBAL
+|  |     |  |  +--| (97)
+|  |     |  |  |  |  +----SEPR_THESR
+|  |     |  |  |  +--| (100)
+|  |     |  |  |     +--AQL1_THEAQ
+|  |     |  +--| (39)
+|  |     |     |               +--PCK9_HUMAN
+|  |     |     |  +------------| (100)
+|  |     |     |  |            +--PCK9_MOUSE
+|  |     |     +--| (52)
+|  |     |        +------------YCT5_YEAST
+|  |  +--| (50)
+|  |  |  |     +---ISP6_SCHPO
+|  |  |  |  +--| (64)
+|  |  |  |  |  |     +--PEPC_ASPNG
+|  |  |  |  |  |  +--| (100)
+|  |  |  |  |  |  |  +--SPM1_MAGGR
+|  |  |  |  |  +--| (97)
+|  |  |  |  |     |  +--PRTB_YEAST
+|  |  |  |  |     +--| (100)
+|  |  |  |  |        +---YSP3_YEAST
+|  |  |  +--| (99)
+|  |  |     +----YLP1_SCHPO
+|  +--| (100)
+|     |           +--ALP_CEPAC
+|     |        +--| (59)
+|     |        |  +--ALP_TRIHA
+|     |     +--| (41)
+|     |     |  |  +--ORYZ_ASPFU
+|     |     |  +--| (100)
+|     |     |     +--ORYZ_ASPFL
+|     |  +--| (99)
+|     |  |  +--SMP1_MAGPO
+|     +--| (95)
+|        +----------AEP_YARLI
+|
++--CUDP_METAN
+
+
+Consensus tree in newick format: 
+
+(2prk_:1.1840026359,(PRTT_TRIAL:1.1654966422,((((((1ea7_A:0.3022086816,SUBT_BACS9:0.6267495462)100:1.9791331537,WPRA_BACSU:3.4704636034)32:0.2957089357,(((ISP_PAEPO:0.7381619216,ISP_BACCS:1.0984392223)96:0.5550583052,MS1P_CRIGR:6.7173975482)89:1.3569014070,(SUBE_BACSU:1.6171149365,1p8j_A:9.1340631165)53:0.6692602086)33:0.5252291136)99:2.5945292696,((PROA_VIBAL:1.1392065408,(SEPR_THESR:1.2994698933,AQL1_THEAQ:0.3927540010)100:0.3770680461)97:0.5733535551,((PCK9_HUMAN:0.1211223569,PCK9_MOUSE:0.2077666977)100:3.2417394589,YCT5_YEAST:3.1288421808)52:0.4464558537)39:0.3333857301)79:0.2868303913,((ISP6_SCHPO:1.0936884344,((PEPC_ASPNG:0.5418899970,SPM1_MAGGR:0.5087152507)100:0.3193261743,(PRTB_YEAST:0.5311753015,YSP3_YEAST:1.0559170816)100:0.5894209003)97:0.2828242682)64:0.1271712716,YLP1_SCHPO:1.1966070912)99:0.4642046879)50:0.1168181346,((((ALP_CEPAC:0.5568516225,ALP_TRIHA:0.3978974152)59:0.0751239030,(ORYZ_ASPFU:0.1839229950,ORYZ_ASPFL:0.2576541311)100:0.3094455890)41:0.0759723774,SMP1_MAGPO:0.8767573572)99:0.3658924625,AEP_YARLI:2.8111068361)95:0.3184393020)100:0.4729045016)92:0.3342229743,CUDP_METAN:0.3635589969);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20027.treefile -m "LG+G4{0.879898}" --length 1466
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20027.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20027.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:44:37 2026
+Total CPU time used: 553.541881 seconds (0h:9m:13s)
+Total wall-clock time used: 140.9581511 seconds (0h:2m:20s)
+

@@ -1,0 +1,326 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20028.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 54 sequences with 745 amino-acid sites
+Number of constant sites: 165 (= 22.1477% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 165 (= 22.1477% of all sites)
+Number of parsimony informative sites: 425
+Number of distinct site patterns: 676
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7905
+
+ Category  Relative_rate  Proportion
+  1         0.0935         0.2500
+  2         0.4033         0.2500
+  3         0.9543         0.2500
+  4         2.5489         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23988.1491 (s.e. 937.5613)
+Unconstrained log-likelihood (without tree): -4794.0531
+Number of free parameters (#branches + #model parameters): 106
+Akaike information criterion (AIC) score: 48188.2982
+Corrected Akaike information criterion (AICc) score: 48223.8530
+Bayesian information criterion (BIC) score: 48677.3169
+
+Total tree length (sum of branch lengths): 37.6190
+Sum of internal branch lengths: 10.0094 (26.6072% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aiq_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1aiq_A
+|
+|                       +--1bo7_A
+|                    +--| (100)
+|                    |  +--TYSY_LACPL
+|                 +--| (62)
+|                 |  |  +--TYSY_BACAA
+|                 |  +--| (76)
+|                 |     |  +--TYSY_OCEIH
+|                 |     +--| (93)
+|                 |        +--TYSY_STAAM
+|              +--| (99)
+|              |  +--TYSY_LISIN
+|           +--| (48)
+|           |  |                          +--1ci7_A
+|           |  |                       +--| (97)
+|           |  |                       |  |     +--TYSY_YEAST
+|           |  |                       |  |  +--| (100)
+|           |  |                       |  |  |  +--TYSY_CANAL
+|           |  |                       |  +--| (94)
+|           |  |                       |     |  +--TYSY_AGABI
+|           |  |                       |     +--| (100)
+|           |  |                       |        +--TYSY_CRYNE
+|           |  |                    +--| (33)
+|           |  |                    |  |              +---1j3i_C
+|           |  |                    |  |           +--| (62)
+|           |  |                    |  |           |  +--DRTS_TOXGO
+|           |  |                    |  |        +--| (30)
+|           |  |                    |  |        |  +---DRTS_PARTE
+|           |  |                    |  |     +--| (69)
+|           |  |                    |  |     |  +----1qzf_A
+|           |  |                    |  |  +--| (61)
+|           |  |                    |  |  |  |        +--DRTS_SOYBN
+|           |  |                    |  |  |  |     +--| (69)
+|           |  |                    |  |  |  |     |  +--DRT1_ARATH
+|           |  |                    |  |  |  |  +--| (91)
+|           |  |                    |  |  |  |  |  +--DRTS_DAUCA
+|           |  |                    |  |  |  +--| (100)
+|           |  |                    |  |  |     +--DRTS_MAIZE
+|           |  |                    |  +--| (49)
+|           |  |                    |     |     +--DRTS_TRYCR
+|           |  |                    |     |  +--| (96)
+|           |  |                    |     |  |  +--DRTS_TRYBB
+|           |  |                    |     +--| (100)
+|           |  |                    |        +--DRTS_CRIFA
+|           |  |                 +--| (26)
+|           |  |                 |  |        +--TYSY_HUMAN
+|           |  |                 |  |     +--| (64)
+|           |  |                 |  |     |  |  +--TYSY_HSVE2
+|           |  |                 |  |     |  +--| (84)
+|           |  |                 |  |     |     +--TYSY_KSHV
+|           |  |                 |  |  +--| (81)
+|           |  |                 |  |  |  +--TYSY_VZVD
+|           |  |                 |  +--| (99)
+|           |  |                 |     |  +--TYSY_HSVAT
+|           |  |                 |     +--| (82)
+|           |  |                 |        +--TYSY_ASCSU
+|           |  |              +--| (41)
+|           |  |              |  +--TYSY_DROME
+|           |  |           +--| (90)
+|           |  |           |  +---TYSY_ENCCU
+|           |  |        +--| (59)
+|           |  |        |  |  +--------TYSY_CLOAB
+|           |  |        |  +--| (55)
+|           |  |        |     |                 +--TYSY_HAEIN
+|           |  |        |     +-----------------| (100)
+|           |  |        |                       |  +--TYSY_VIBCH
+|           |  |        |                       +--| (81)
+|           |  |        |                          +--TYSY_HAEDU
+|           |  |     +--| (64)
+|           |  |     |  +--------1tis_
+|           |  |  +--| (74)
+|           |  |  |  |     +--TYSY_MYCPN
+|           |  |  |  |  +--| (99)
+|           |  |  |  |  |  +--TYSY_MYCGE
+|           |  |  |  +--| (96)
+|           |  |  |     |  +--TYSY_MYCGA
+|           |  |  |     +--| (95)
+|           |  |  |        +--TYSY_MYCPE
+|           |  +--| (48)
+|           |     +--TYSB_BACAM
+|        +--| (61)
+|        |  |        +--TYSY_NEIGO
+|        |  |     +--| (53)
+|        |  |     |  |  +--TYSY_AGRT5
+|        |  |     |  +--| (90)
+|        |  |     |     +--TYSY_CAUCR
+|        |  |  +--| (57)
+|        |  |  |  |  +--TYSY_XANAC
+|        |  |  |  +--| (100)
+|        |  |  |     +--TYSY_XYLFA
+|        |  +--| (71)
+|        |     +--TYSY_METFL
+|     +--| (49)
+|     |  |   +-----TYSY_ZYMMO
+|     |  +---| (79)
+|     |      +----------------------------------------------------1b49_A
+|  +--| (75)
+|  |  +---TYSY_MYCLE
++--| (53)
+|  +--TYSY_SHEON
+|
+|     +--TYSY_BUCAI
+|  +--| (70)
+|  |  +--TYSY_BUCBP
++--| (100)
+   +---TYSY_WIGBR
+
+Tree in newick format:
+
+(1aiq_A:0.1471624893,((((((((1bo7_A:0.2680166443,TYSY_LACPL:0.2917989377)100:0.1668856365,(TYSY_BACAA:0.2050821326,(TYSY_OCEIH:0.2087272272,TYSY_STAAM:0.4294450601)93:0.1107190556)76:0.0503448493)62:0.0280211704,TYSY_LISIN:0.2942797564)99:0.2759344312,(((((((((1ci7_A:0.4519267953,((TYSY_YEAST:0.2513421736,TYSY_CANAL:0.2213850521)100:0.1253010521,(TYSY_AGABI:0.2998741581,TYSY_CRYNE:0.3141948000)100:0.2237003154)94:0.0591377777)97:0.1357728071,(((((1j3i_C:0.6565007867,DRTS_TOXGO:0.4779141211)62:0.2358760601,DRTS_PARTE:0.5973659288)30:0.0713442413,1qzf_A:0.8073358882)69:0.1364307944,(((DRTS_SOYBN:0.1327172017,DRT1_ARATH:0.1886792125)69:0.0261984427,DRTS_DAUCA:0.1841155096)91:0.0564056489,DRTS_MAIZE:0.1234935454)100:0.3430325888)61:0.1009518050,((DRTS_TRYCR:0.1479467229,DRTS_TRYBB:0.2758123991)96:0.1388693858,DRTS_CRIFA:0.3276288412)100:0.4441151090)49:0.0867575940)33:0.0497497246,(((TYSY_HUMAN:0.1773039612,(TYSY_HSVE2:0.3025399623,TYSY_KSHV:0.5059187621)84:0.1331758196)64:0.0368159790,TYSY_VZVD:0.4791377685)81:0.0989292133,(TYSY_HSVAT:0.3533239064,TYSY_ASCSU:0.5335616210)82:0.0940948379)99:0.1807340032)26:0.0464035175,TYSY_DROME:0.3740628679)41:0.1235303978,TYSY_ENCCU:0.6258997083)90:0.2591689185,(TYSY_CLOAB:1.3474389768,(TYSY_HAEIN:0.1577331181,(TYSY_VIBCH:0.1379499818,TYSY_HAEDU:0.3591040483)81:0.0943142515)100:2.6284286970)55:0.3740162954)59:0.1949233963,1tis_:1.3833629874)64:0.1813561767,((TYSY_MYCPN:0.2343070718,TYSY_MYCGE:0.2903059047)99:0.1697777559,(TYSY_MYCGA:0.3058430522,TYSY_MYCPE:0.4005891712)95:0.1658928879)96:0.1788507169)74:0.1370578507,TYSB_BACAM:0.3216470555)48:0.0521199519)48:0.0929229774,(((TYSY_NEIGO:0.1408951640,(TYSY_AGRT5:0.1661736583,TYSY_CAUCR:0.3519044079)90:0.1081322716)53:0.0419186201,(TYSY_XANAC:0.1418785313,TYSY_XYLFA:0.2440228724)100:0.3070144785)57:0.0594345901,TYSY_METFL:0.2790240341)71:0.0665351014)61:0.1073793818,(TYSY_ZYMMO:0.9014973987,1b49_A:7.4922331019)79:0.6743990573)49:0.0080732903,TYSY_MYCLE:0.6386235857)75:0.1026901115,TYSY_SHEON:0.2323214275)53:0.0679013226,((TYSY_BUCAI:0.3523440454,TYSY_BUCBP:0.4457771003)70:0.0985479101,TYSY_WIGBR:0.6301719985)100:0.2592842744);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23988.882030
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1aiq_A
+|
+|                       +--1bo7_A
+|                    +--| (100)
+|                    |  +--TYSY_LACPL
+|                 +--| (62)
+|                 |  |  +--TYSY_BACAA
+|                 |  +--| (76)
+|                 |     |  +--TYSY_OCEIH
+|                 |     +--| (93)
+|                 |        +--TYSY_STAAM
+|              +--| (99)
+|              |  +--TYSY_LISIN
+|           +--| (48)
+|           |  |                       +--1ci7_A
+|           |  |                    +--| (97)
+|           |  |                    |  |     +--TYSY_YEAST
+|           |  |                    |  |  +--| (100)
+|           |  |                    |  |  |  +--TYSY_CANAL
+|           |  |                    |  +--| (94)
+|           |  |                    |     |  +--TYSY_AGABI
+|           |  |                    |     +--| (100)
+|           |  |                    |        +--TYSY_CRYNE
+|           |  |                 +--| (33)
+|           |  |                 |  |              +---1j3i_C
+|           |  |                 |  |           +--| (62)
+|           |  |                 |  |           |  +--DRTS_TOXGO
+|           |  |                 |  |        +--| (30)
+|           |  |                 |  |        |  +---DRTS_PARTE
+|           |  |                 |  |     +--| (69)
+|           |  |                 |  |     |  +----1qzf_A
+|           |  |                 |  |  +--| (61)
+|           |  |                 |  |  |  |        +--DRTS_SOYBN
+|           |  |                 |  |  |  |     +--| (69)
+|           |  |                 |  |  |  |     |  +--DRT1_ARATH
+|           |  |                 |  |  |  |  +--| (91)
+|           |  |                 |  |  |  |  |  +--DRTS_DAUCA
+|           |  |                 |  |  |  +--| (100)
+|           |  |                 |  |  |     +--DRTS_MAIZE
+|           |  |                 |  +--| (49)
+|           |  |                 |     |     +--DRTS_TRYCR
+|           |  |                 |     |  +--| (96)
+|           |  |                 |     |  |  +--DRTS_TRYBB
+|           |  |                 |     +--| (100)
+|           |  |                 |        +--DRTS_CRIFA
+|           |  |              +--| (41)
+|           |  |              |  |           +--TYSY_HUMAN
+|           |  |              |  |        +--| (64)
+|           |  |              |  |        |  |  +--TYSY_HSVE2
+|           |  |              |  |        |  +--| (84)
+|           |  |              |  |        |     +--TYSY_KSHV
+|           |  |              |  |     +--| (81)
+|           |  |              |  |     |  +--TYSY_VZVD
+|           |  |              |  |  +--| (99)
+|           |  |              |  |  |  |  +--TYSY_HSVAT
+|           |  |              |  |  |  +--| (82)
+|           |  |              |  |  |     +--TYSY_ASCSU
+|           |  |              |  +--| (30)
+|           |  |              |     +--TYSY_DROME
+|           |  |           +--| (90)
+|           |  |           |  +---TYSY_ENCCU
+|           |  |        +--| (59)
+|           |  |        |  |  +--------TYSY_CLOAB
+|           |  |        |  +--| (55)
+|           |  |        |     |                 +--TYSY_HAEIN
+|           |  |        |     +-----------------| (100)
+|           |  |        |                       |  +--TYSY_VIBCH
+|           |  |        |                       +--| (81)
+|           |  |        |                          +--TYSY_HAEDU
+|           |  |     +--| (64)
+|           |  |     |  +--------1tis_
+|           |  |  +--| (74)
+|           |  |  |  |     +--TYSY_MYCPN
+|           |  |  |  |  +--| (99)
+|           |  |  |  |  |  +--TYSY_MYCGE
+|           |  |  |  +--| (96)
+|           |  |  |     |  +--TYSY_MYCGA
+|           |  |  |     +--| (95)
+|           |  |  |        +--TYSY_MYCPE
+|           |  +--| (48)
+|           |     +--TYSB_BACAM
+|        +--| (61)
+|        |  |        +--TYSY_NEIGO
+|        |  |     +--| (53)
+|        |  |     |  |  +--TYSY_AGRT5
+|        |  |     |  +--| (90)
+|        |  |     |     +--TYSY_CAUCR
+|        |  |  +--| (57)
+|        |  |  |  |  +--TYSY_XANAC
+|        |  |  |  +--| (100)
+|        |  |  |     +--TYSY_XYLFA
+|        |  +--| (71)
+|        |     +--TYSY_METFL
+|     +--| (49)
+|     |  |   +-----TYSY_ZYMMO
+|     |  +---| (79)
+|     |      +----------------------------------------------------1b49_A
+|  +--| (75)
+|  |  +---TYSY_MYCLE
++--| (53)
+|  +--TYSY_SHEON
+|
+|     +--TYSY_BUCAI
+|  +--| (70)
+|  |  +--TYSY_BUCBP
++--| (100)
+   +---TYSY_WIGBR
+
+
+Consensus tree in newick format: 
+
+(1aiq_A:0.1472162987,((((((((1bo7_A:0.2681216715,TYSY_LACPL:0.2916751862)100:0.1667405649,(TYSY_BACAA:0.2047452255,(TYSY_OCEIH:0.2091851089,TYSY_STAAM:0.4291179229)93:0.1108497366)76:0.0504086450)62:0.0279568999,TYSY_LISIN:0.2946490031)99:0.2770117951,((((((((1ci7_A:0.4502197353,((TYSY_YEAST:0.2516033084,TYSY_CANAL:0.2209161846)100:0.1248369983,(TYSY_AGABI:0.2986086112,TYSY_CRYNE:0.3149704439)100:0.2238959506)94:0.0625697295)97:0.1335270190,(((((1j3i_C:0.6516520819,DRTS_TOXGO:0.4797080820)62:0.2364036318,DRTS_PARTE:0.5937098502)30:0.0707867058,1qzf_A:0.8038970978)69:0.1418790642,(((DRTS_SOYBN:0.1326890721,DRT1_ARATH:0.1886026844)69:0.0263164502,DRTS_DAUCA:0.1839538825)91:0.0563452123,DRTS_MAIZE:0.1233822729)100:0.3378736816)61:0.0987384483,((DRTS_TRYCR:0.1472150722,DRTS_TRYBB:0.2764402230)96:0.1399051599,DRTS_CRIFA:0.3265713886)100:0.4498318532)49:0.0842722004)33:0.0468696643,((((TYSY_HUMAN:0.1765306724,(TYSY_HSVE2:0.3009226795,TYSY_KSHV:0.5033481996)84:0.1356742186)64:0.0371915309,TYSY_VZVD:0.4770069349)81:0.0987129252,(TYSY_HSVAT:0.3536165832,TYSY_ASCSU:0.5343143185)82:0.0925529519)99:0.1780300066,TYSY_DROME:0.4028918298)30:0.0268086343)41:0.1275603016,TYSY_ENCCU:0.6392255405)90:0.2674442581,(TYSY_CLOAB:1.3504209420,(TYSY_HAEIN:0.1584177619,(TYSY_VIBCH:0.1379584374,TYSY_HAEDU:0.3591829765)81:0.0938839286)100:2.5993147077)55:0.3688676418)59:0.1901760165,1tis_:1.3744910099)64:0.1910083735,((TYSY_MYCPN:0.2354822311,TYSY_MYCGE:0.2895622228)99:0.1683591796,(TYSY_MYCGA:0.3040680325,TYSY_MYCPE:0.4022071777)95:0.1655604031)96:0.1840096743)74:0.1347292723,TYSB_BACAM:0.3234990137)48:0.0506352178)48:0.0929243717,(((TYSY_NEIGO:0.1408736345,(TYSY_AGRT5:0.1661984712,TYSY_CAUCR:0.3524652288)90:0.1083606943)53:0.0422027246,(TYSY_XANAC:0.1419998642,TYSY_XYLFA:0.2441973774)100:0.3070020018)57:0.0595679954,TYSY_METFL:0.2793636430)71:0.0650606652)61:0.1081565402,(TYSY_ZYMMO:0.8925690767,1b49_A:7.4965575390)79:0.6836949157)49:0.0085145947,TYSY_MYCLE:0.6398989542)75:0.1029903545,TYSY_SHEON:0.2324389320)53:0.0681281282,((TYSY_BUCAI:0.3522559142,TYSY_BUCBP:0.4463841823)70:0.0989582289,TYSY_WIGBR:0.6306359803)100:0.2594816949);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20028.treefile -m "LG+G4{0.790517}" --length 745
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20028.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20028.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:21:40 2026
+Total CPU time used: 1412.250993 seconds (0h:23m:32s)
+Total wall-clock time used: 358.0810828 seconds (0h:5m:58s)
+

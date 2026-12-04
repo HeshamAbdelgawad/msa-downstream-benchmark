@@ -1,0 +1,357 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20032.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 61 sequences with 180 amino-acid sites
+Number of constant sites: 28 (= 15.5556% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 28 (= 15.5556% of all sites)
+Number of parsimony informative sites: 127
+Number of distinct site patterns: 177
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9668
+
+ Category  Relative_rate  Proportion
+  1         0.1303         0.2500
+  2         0.4666         0.2500
+  3         0.9943         0.2500
+  4         2.4089         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8395.4999 (s.e. 527.5175)
+Unconstrained log-likelihood (without tree): -930.5734
+Number of free parameters (#branches + #model parameters): 120
+Akaike information criterion (AIC) score: 17030.9998
+Corrected Akaike information criterion (AICc) score: 17523.2032
+Bayesian information criterion (BIC) score: 17414.1547
+
+Total tree length (sum of branch lengths): 37.5121
+Sum of internal branch lengths: 12.3362 (32.8859% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0056) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a7n_L' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1a7n_L
+|
+|              +--KV1G_HUMAN
+|           +--| (38)
+|           |  |  +--KV1V_HUMAN
+|           |  +--| (46)
+|           |     |  +--KV1L_HUMAN
+|           |     +--| (93)
+|           |        +--KV1D_HUMAN
+|        +**| (15)
+|        |  |  +--KV1X_HUMAN
+|        |  +--| (45)
+|        |     +--KV1E_HUMAN
+|     +--| (32)
+|     |  |  +--KV1C_HUMAN
+|     |  +--| (56)
+|     |     |     +--KV1A_HUMAN
+|     |     |  +--| (88)
+|     |     |  |  +--KV1U_HUMAN
+|     |     +--| (58)
+|     |        +--KV1K_HUMAN
+|  +--| (56)
+|  |  +--KV1N_HUMAN
++--| (69)
+|  |  +--KV5J_MOUSE
+|  +--| (98)
+|     +--KV5G_MOUSE
+|
+|                       +--KV3P_MOUSE
+|                    +--| (63)
+|                    |  +--KV3A_MOUSE
+|                 +--| (90)
+|                 |  +--KV3F_MOUSE
+|              +--| (79)
+|              |  +--KV5P_MOUSE
+|           +--| (54)
+|           |  |        +--KV2F_HUMAN
+|           |  |     +--| (57)
+|           |  |     |  +--KV2B_HUMAN
+|           |  |  +--| (43)
+|           |  |  |  |        +--KV2D_MOUSE
+|           |  |  |  |     +--| (72)
+|           |  |  |  |     |  +--KV2F_MOUSE
+|           |  |  |  |  +--| (96)
+|           |  |  |  |  |  +--KV2A_MOUSE
+|           |  |  |  +--| (52)
+|           |  |  |     |  +--KV1_CANFA
+|           |  |  |     +--| (65)
+|           |  |  |        |  +**KV2D_HUMAN
+|           |  |  |        +--| (80)
+|           |  |  |           +--KV2C_HUMAN
+|           |  +--| (100)
+|           |     +--KV2G_MOUSE
+|        +--| (36)
+|        |  |  +--KV3F_HUMAN
+|        |  +--| (86)
+|        |     |  +--KV3K_HUMAN
+|        |     +--| (98)
+|        |        +--KV3A_HUMAN
+|     +--| (26)
+|     |  |              +--LV1H_HUMAN
+|     |  |           +--| (64)
+|     |  |           |  |        +--LV1I_HUMAN
+|     |  |           |  |     +--| (97)
+|     |  |           |  |     |  +--LV1C_HUMAN
+|     |  |           |  |  +--| (40)
+|     |  |           |  |  |  +--LV1A_HUMAN
+|     |  |           |  +--| (17)
+|     |  |           |     +--LV1B_HUMAN
+|     |  |        +--| (77)
+|     |  |        |  +--LV1E_HUMAN
+|     |  |     +--| (69)
+|     |  |     |  |              +--LV2C_HUMAN
+|     |  |     |  |           +--| (73)
+|     |  |     |  |           |  +--LV2L_HUMAN
+|     |  |     |  |        +--| (60)
+|     |  |     |  |        |  |  +--LV2K_HUMAN
+|     |  |     |  |        |  +--| (82)
+|     |  |     |  |        |     +--LV2B_HUMAN
+|     |  |     |  |     +--| (46)
+|     |  |     |  |     |  +--LV2F_HUMAN
+|     |  |     |  |  +--| (74)
+|     |  |     |  |  |  +--LV2I_HUMAN
+|     |  |     |  +--| (62)
+|     |  |     |     |  +----LV7A_HUMAN
+|     |  |     |     +--| (93)
+|     |  |     |        +--LV6E_HUMAN
+|     |  |  +--| (83)
+|     |  |  |  |              +--TVA3_MOUSE
+|     |  |  |  |           +--| (90)
+|     |  |  |  |           |  +--TVA1_RABIT
+|     |  |  |  |    +------| (99)
+|     |  |  |  |    |      |  +--TVA1_MOUSE
+|     |  |  |  |    |      +--| (99)
+|     |  |  |  |    |         +--TVA3_HUMAN
+|     |  |  |  +----| (67)
+|     |  |  |       |                 +-----------1tlk_
+|     |  |  |       |              +--| (46)
+|     |  |  |       |              |  |       +------------1wit_
+|     |  |  |       |              |  +-------| (69)
+|     |  |  |       |              |          +-------------------------1a64_A
+|     |  |  |       +--------------| (95)
+|     |  |  |                      +----------------------2ncm_
+|     |  +--| (77)
+|     |     |  +--KV6F_MOUSE
+|     |     +--| (97)
+|     |        +--KV4A_MOUSE
+|  +--| (43)
+|  |  |     +--KV5B_MOUSE
+|  |  |  +--| (59)
+|  |  |  |  +--KV1A_MOUSE
+|  |  +--| (98)
+|  |     +--KV5A_MOUSE
++--| (47)
+   |     +--KV03_RABIT
+   |  +--| (68)
+   |  |  +--KV05_RABIT
+   +--| (100)
+      |  +--KV16_RABIT
+      +--| (28)
+         +--KV01_RABIT
+
+Tree in newick format:
+
+(1a7n_L:0.4443734775,(((((KV1G_HUMAN:0.1777480746,(KV1V_HUMAN:0.1635646385,(KV1L_HUMAN:0.1549733485,KV1D_HUMAN:0.1333134740)93:0.0951725955)46:0.0178152438)38:0.0327757736,(KV1X_HUMAN:0.2485086505,KV1E_HUMAN:0.1868513946)45:0.0265303615)15:0.0000023672,(KV1C_HUMAN:0.2165240574,((KV1A_HUMAN:0.0945753022,KV1U_HUMAN:0.2347819219)88:0.0578129805,KV1K_HUMAN:0.2226950531)58:0.0346470204)56:0.0670135575)32:0.0344502664,KV1N_HUMAN:0.1151663850)56:0.0227493303,(KV5J_MOUSE:0.1716393701,KV5G_MOUSE:0.2913519338)98:0.1563130769)69:0.0868896830,((((((((KV3P_MOUSE:0.1581532288,KV3A_MOUSE:0.1621351041)63:0.0733624761,KV3F_MOUSE:0.1048415260)90:0.1492159934,KV5P_MOUSE:0.3820533696)79:0.1370004876,(((KV2F_HUMAN:0.1390141556,KV2B_HUMAN:0.1642212214)57:0.0249680961,(((KV2D_MOUSE:0.1987011497,KV2F_MOUSE:0.1249159325)72:0.0625539398,KV2A_MOUSE:0.3040361257)96:0.1305181597,(KV1_CANFA:0.3608846881,(KV2D_HUMAN:0.0000022754,KV2C_HUMAN:0.1733771706)80:0.0674522329)65:0.0461972728)52:0.0584396920)43:0.0783078659,KV2G_MOUSE:0.1461109816)100:0.2602612899)54:0.1255390884,(KV3F_HUMAN:0.1780846632,(KV3K_HUMAN:0.1244029915,KV3A_HUMAN:0.1535136290)98:0.0767129822)86:0.1393503598)36:0.0737635792,(((((LV1H_HUMAN:0.2157005185,(((LV1I_HUMAN:0.1990290033,LV1C_HUMAN:0.1479737545)97:0.1252047657,LV1A_HUMAN:0.2711575628)40:0.0400813188,LV1B_HUMAN:0.2208542777)17:0.0133592364)64:0.0883252981,LV1E_HUMAN:0.2338466436)77:0.0545068962,(((((LV2C_HUMAN:0.0945268471,LV2L_HUMAN:0.5373823994)73:0.0659458705,(LV2K_HUMAN:0.1339867899,LV2B_HUMAN:0.1558296090)82:0.0707916528)60:0.0651312583,LV2F_HUMAN:0.1648482853)46:0.0176322006,LV2I_HUMAN:0.2286988607)74:0.2128675715,(LV7A_HUMAN:0.9439025201,LV6E_HUMAN:0.3460120048)93:0.1363075527)62:0.0871106758)69:0.4352881265,(((TVA3_MOUSE:0.3253395291,TVA1_RABIT:0.3806430569)90:0.3759317640,(TVA1_MOUSE:0.3529578733,TVA3_HUMAN:0.4235430559)99:0.5297453449)99:1.1713469540,((1tlk_:1.9523985609,(1wit_:2.2042025556,1a64_A:4.2113202405)69:1.4023977720)46:0.1329917447,2ncm_:3.7272981903)95:2.4283929390)67:0.8603927353)83:0.1817943087,(KV6F_MOUSE:0.1165902498,KV4A_MOUSE:0.2379746430)97:0.2814951907)77:0.2841886141)26:0.0419921342,((KV5B_MOUSE:0.1423559599,KV1A_MOUSE:0.4010782935)59:0.1056963357,KV5A_MOUSE:0.1789775835)98:0.2984499752)43:0.0609961398,((KV03_RABIT:0.1158120921,KV05_RABIT:0.2508391165)68:0.0623686588,(KV16_RABIT:0.2164442003,KV01_RABIT:0.3139050687)28:0.0664109909)100:0.4632102095)47:0.0400279273);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8395.779360
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1a7n_L
+|
+|              +--KV1G_HUMAN
+|           +--| (38)
+|           |  |  +--KV1V_HUMAN
+|           |  +--| (46)
+|           |     |  +--KV1L_HUMAN
+|           |     +--| (93)
+|           |        +--KV1D_HUMAN
+|        +--| (15)
+|        |  |  +--KV1X_HUMAN
+|        |  +--| (45)
+|        |     +--KV1E_HUMAN
+|     +--| (32)
+|     |  |  +--KV1C_HUMAN
+|     |  +--| (56)
+|     |     |     +--KV1A_HUMAN
+|     |     |  +--| (88)
+|     |     |  |  +--KV1U_HUMAN
+|     |     +--| (58)
+|     |        +--KV1K_HUMAN
+|  +--| (56)
+|  |  +--KV1N_HUMAN
++--| (69)
+|  |  +--KV5J_MOUSE
+|  +--| (98)
+|     +--KV5G_MOUSE
+|
+|                       +--KV3P_MOUSE
+|                    +--| (63)
+|                    |  +--KV3A_MOUSE
+|                 +--| (90)
+|                 |  +--KV3F_MOUSE
+|              +--| (79)
+|              |  +--KV5P_MOUSE
+|           +--| (54)
+|           |  |        +--KV2F_HUMAN
+|           |  |     +--| (57)
+|           |  |     |  +--KV2B_HUMAN
+|           |  |  +--| (43)
+|           |  |  |  |        +--KV2D_MOUSE
+|           |  |  |  |     +--| (72)
+|           |  |  |  |     |  +--KV2F_MOUSE
+|           |  |  |  |  +--| (96)
+|           |  |  |  |  |  +--KV2A_MOUSE
+|           |  |  |  +--| (52)
+|           |  |  |     |  +--KV1_CANFA
+|           |  |  |     +--| (65)
+|           |  |  |        |  +--KV2D_HUMAN
+|           |  |  |        +--| (80)
+|           |  |  |           +--KV2C_HUMAN
+|           |  +--| (100)
+|           |     +--KV2G_MOUSE
+|        +--| (36)
+|        |  |  +--KV3F_HUMAN
+|        |  +--| (86)
+|        |     |  +--KV3K_HUMAN
+|        |     +--| (98)
+|        |        +--KV3A_HUMAN
+|     +--| (26)
+|     |  |                 +--LV1H_HUMAN
+|     |  |              +--| (32)
+|     |  |              |  +--LV1B_HUMAN
+|     |  |           +--| (64)
+|     |  |           |  |     +--LV1I_HUMAN
+|     |  |           |  |  +--| (97)
+|     |  |           |  |  |  +--LV1C_HUMAN
+|     |  |           |  +--| (40)
+|     |  |           |     +--LV1A_HUMAN
+|     |  |        +--| (77)
+|     |  |        |  +--LV1E_HUMAN
+|     |  |     +--| (69)
+|     |  |     |  |              +--LV2C_HUMAN
+|     |  |     |  |           +--| (73)
+|     |  |     |  |           |  +--LV2L_HUMAN
+|     |  |     |  |        +--| (60)
+|     |  |     |  |        |  |  +--LV2K_HUMAN
+|     |  |     |  |        |  +--| (82)
+|     |  |     |  |        |     +--LV2B_HUMAN
+|     |  |     |  |     +--| (46)
+|     |  |     |  |     |  +--LV2F_HUMAN
+|     |  |     |  |  +--| (74)
+|     |  |     |  |  |  +--LV2I_HUMAN
+|     |  |     |  +--| (62)
+|     |  |     |     |  +----LV7A_HUMAN
+|     |  |     |     +--| (93)
+|     |  |     |        +--LV6E_HUMAN
+|     |  |  +--| (83)
+|     |  |  |  |              +--TVA3_MOUSE
+|     |  |  |  |           +--| (90)
+|     |  |  |  |           |  +--TVA1_RABIT
+|     |  |  |  |    +------| (99)
+|     |  |  |  |    |      |  +--TVA1_MOUSE
+|     |  |  |  |    |      +--| (99)
+|     |  |  |  |    |         +--TVA3_HUMAN
+|     |  |  |  +----| (67)
+|     |  |  |       |                 +-----------1tlk_
+|     |  |  |       |              +--| (46)
+|     |  |  |       |              |  |       +------------1wit_
+|     |  |  |       |              |  +-------| (69)
+|     |  |  |       |              |          +-------------------------1a64_A
+|     |  |  |       +--------------| (95)
+|     |  |  |                      +----------------------2ncm_
+|     |  +--| (77)
+|     |     |  +--KV6F_MOUSE
+|     |     +--| (97)
+|     |        +--KV4A_MOUSE
+|  +--| (43)
+|  |  |     +--KV5B_MOUSE
+|  |  |  +--| (59)
+|  |  |  |  +--KV1A_MOUSE
+|  |  +--| (98)
+|  |     +--KV5A_MOUSE
++--| (47)
+   |        +--KV03_RABIT
+   |     +--| (68)
+   |     |  +--KV05_RABIT
+   |  +--| (44)
+   |  |  +--KV16_RABIT
+   +--| (100)
+      +--KV01_RABIT
+
+
+Consensus tree in newick format: 
+
+(1a7n_L:0.4503870333,(((((KV1G_HUMAN:0.1781240179,(KV1V_HUMAN:0.1638745146,(KV1L_HUMAN:0.1553655134,KV1D_HUMAN:0.1335859187)93:0.0953979020)46:0.0179015040)38:0.0331835264,(KV1X_HUMAN:0.2497791262,KV1E_HUMAN:0.1867769616)45:0.0266196162)15:0.0000024360,(KV1C_HUMAN:0.2166163925,((KV1A_HUMAN:0.0946085942,KV1U_HUMAN:0.2356645850)88:0.0580767168,KV1K_HUMAN:0.2234178232)58:0.0347456297)56:0.0674143962)32:0.0322495596,KV1N_HUMAN:0.1179578563)56:0.0233316044,(KV5J_MOUSE:0.1702745347,KV5G_MOUSE:0.2943567634)98:0.1568176321)69:0.0792975295,((((((((KV3P_MOUSE:0.1582285619,KV3A_MOUSE:0.1627445993)63:0.0732819747,KV3F_MOUSE:0.1049832075)90:0.1498383933,KV5P_MOUSE:0.3827980356)79:0.1372704148,(((KV2F_HUMAN:0.1395423330,KV2B_HUMAN:0.1644977178)57:0.0250455387,(((KV2D_MOUSE:0.1990923782,KV2F_MOUSE:0.1251565755)72:0.0626897744,KV2A_MOUSE:0.3047531411)96:0.1306972925,(KV1_CANFA:0.3616083663,(KV2D_HUMAN:0.0000028395,KV2C_HUMAN:0.1737791060)80:0.0675883651)65:0.0462894609)52:0.0585227689)43:0.0785569016,KV2G_MOUSE:0.1463861173)100:0.2601900542)54:0.1213012298,(KV3F_HUMAN:0.1792019601,(KV3K_HUMAN:0.1244898947,KV3A_HUMAN:0.1539044659)98:0.0762934543)86:0.1448520662)36:0.0736728165,((((((LV1H_HUMAN:0.2112221026,LV1B_HUMAN:0.2237366699)32:0.0208182473,((LV1I_HUMAN:0.1898474639,LV1C_HUMAN:0.1567755078)97:0.1226087601,LV1A_HUMAN:0.2784766351)40:0.0308024673)64:0.0868337525,LV1E_HUMAN:0.2309679366)77:0.0555414091,(((((LV2C_HUMAN:0.0948645383,LV2L_HUMAN:0.5386735063)73:0.0660985146,(LV2K_HUMAN:0.1342865572,LV2B_HUMAN:0.1562996896)82:0.0709288961)60:0.0655790996,LV2F_HUMAN:0.1653082821)46:0.0178423879,LV2I_HUMAN:0.2293268212)74:0.2099229870,(LV7A_HUMAN:0.9547022042,LV6E_HUMAN:0.3431746164)93:0.1419311605)62:0.0867307605)69:0.4480338700,(((TVA3_MOUSE:0.3254212424,TVA1_RABIT:0.3824158759)90:0.3780005187,(TVA1_MOUSE:0.3538305766,TVA3_HUMAN:0.4242599434)99:0.5301713314)99:1.1829718686,((1tlk_:1.9470772456,(1wit_:2.2082301517,1a64_A:4.2242976067)69:1.4072941476)46:0.1507467694,2ncm_:3.7237158002)95:2.4299946238)67:0.8651734016)83:0.1808188073,(KV6F_MOUSE:0.1196892652,KV4A_MOUSE:0.2343643322)97:0.2895560102)77:0.2809209261)26:0.0452234151,((KV5B_MOUSE:0.1426366971,KV1A_MOUSE:0.4015637835)59:0.1058940433,KV5A_MOUSE:0.1794417690)98:0.2944406158)43:0.0672425070,(((KV03_RABIT:0.1197326561,KV05_RABIT:0.2490633723)68:0.0919933056,KV16_RABIT:0.2304934089)44:0.0488543704,KV01_RABIT:0.2921137279)100:0.4468748040)47:0.0423840724);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20032.treefile -m "LG+G4{0.966841}" --length 180
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20032.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20032.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:20:41 2026
+Total CPU time used: 687.090713 seconds (0h:11m:27s)
+Total wall-clock time used: 174.4066429 seconds (0h:2m:54s)
+

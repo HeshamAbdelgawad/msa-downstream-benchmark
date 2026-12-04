@@ -1,0 +1,154 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB12039.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 454 amino-acid sites
+Number of constant sites: 362 (= 79.7357% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 362 (= 79.7357% of all sites)
+Number of parsimony informative sites: 46
+Number of distinct site patterns: 152
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8367
+
+ Category  Relative_rate  Proportion
+  1         0.1033         0.2500
+  2         0.4215         0.2500
+  3         0.9666         0.2500
+  4         2.5085         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2824.4671 (s.e. 166.5028)
+Unconstrained log-likelihood (without tree): -1930.8182
+Number of free parameters (#branches + #model parameters): 20
+Akaike information criterion (AIC) score: 5688.9342
+Corrected Akaike information criterion (AICc) score: 5690.8742
+Bayesian information criterion (BIC) score: 5771.2962
+
+Total tree length (sum of branch lengths): 13.7951
+Sum of internal branch lengths: 2.9314 (21.2494% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1blu_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------1blu_
+|
++--------FDXN_BRAJA
+|
+|    +---------------FDXN_AZOCH
++----| (41)
+     |    +------FERN_AZOVI
+     +----| (53)
+          |           +-----------1bc6_
+          |        +--| (39)
+          |        |  |           +------------------FER2_THEAC
+          |        |  |        +--| (23)
+          |        |  |        |  +-----FER_METTE
+          |        |  +--------| (68)
+          |        |           |     +-----------FER_ENTHI
+          |        |           |  +--| (43)
+          |        |           |  |  +--------------------FER2_METJA
+          |        |           +--| (36)
+          |        |              +--------------FER4_METJA
+          +--------| (82)
+                   +--------------1e08_A
+
+Tree in newick format:
+
+(1blu_:0.7920449269,FDXN_BRAJA:0.6856140323,(FDXN_AZOCH:1.2276728616,(FERN_AZOVI:0.5427108691,((1bc6_:0.8942530349,((FER2_THEAC:1.4280079888,FER_METTE:0.4684681904)23:0.1219521826,((FER_ENTHI:0.9337748969,FER2_METJA:1.5934071137)43:0.2102925448,FER4_METJA:1.1612528766)36:0.2165206399)68:0.6687621189)39:0.2630721414,1e08_A:1.1365104021)82:0.6741790759)53:0.4059418659)41:0.3706451016);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2824.466487
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---------1blu_
+|
++--------FDXN_BRAJA
+|
+|    +---------------FDXN_AZOCH
++----| (41)
+     |    +------FERN_AZOVI
+     +----| (53)
+          |           +-----------1bc6_
+          |        +--| (39)
+          |        |  |           +------------------FER2_THEAC
+          |        |  |        +--| (23)
+          |        |  |        |  +-----FER_METTE
+          |        |  +--------| (68)
+          |        |           |     +-----------FER_ENTHI
+          |        |           |  +--| (43)
+          |        |           |  |  +--------------------FER2_METJA
+          |        |           +--| (36)
+          |        |              +--------------FER4_METJA
+          +--------| (82)
+                   +--------------1e08_A
+
+
+Consensus tree in newick format: 
+
+(1blu_:0.7888808233,FDXN_BRAJA:0.6820542058,(FDXN_AZOCH:1.2205434807,(FERN_AZOVI:0.5403362451,((1bc6_:0.8888094380,((FER2_THEAC:1.4160591899,FER_METTE:0.4646506076)23:0.1216475866,((FER_ENTHI:0.9251491899,FER2_METJA:1.5760308309)43:0.2085682826,FER4_METJA:1.1511565932)36:0.2144006079)68:0.6636378279)39:0.2627687336,1e08_A:1.1306133078)82:0.6700966479)53:0.4036144510)41:0.3690215529);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB12039.treefile -m "LG+G4{0.836691}" --length 454
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB12039.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB12039.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:00:40 2026
+Total CPU time used: 100.163547 seconds (0h:1m:40s)
+Total wall-clock time used: 37.523175 seconds (0h:0m:37s)
+

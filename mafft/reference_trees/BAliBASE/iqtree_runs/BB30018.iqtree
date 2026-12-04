@@ -1,0 +1,422 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB30018.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 78 sequences with 829 amino-acid sites
+Number of constant sites: 117 (= 14.1134% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 117 (= 14.1134% of all sites)
+Number of parsimony informative sites: 565
+Number of distinct site patterns: 775
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1103
+
+ Category  Relative_rate  Proportion
+  1         0.1584         0.2500
+  2         0.5076         0.2500
+  3         1.0161         0.2500
+  4         2.3179         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -49602.7855 (s.e. 1631.9249)
+Unconstrained log-likelihood (without tree): -5467.0362
+Number of free parameters (#branches + #model parameters): 154
+Akaike information criterion (AIC) score: 99513.5709
+Corrected Akaike information criterion (AICc) score: 99584.4018
+Bayesian information criterion (BIC) score: 100240.4848
+
+Total tree length (sum of branch lengths): 46.6287
+Sum of internal branch lengths: 21.4713 (46.0474% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ser_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ser_A
+|
+|                       +--SYS_AQUAE
+|                    +--| (58)
+|                    |  +--SYS_THEMA
+|                 +--| (52)
+|                 |  +--SYS_FUSNN
+|              +--| (50)
+|              |  |     +--SYS_METAC
+|              |  |  +--| (37)
+|              |  |  |  |        +--SYS_BACHD
+|              |  |  |  |     +--| (39)
+|              |  |  |  |     |  |  +--SYS_LISIN
+|              |  |  |  |     |  +--| (60)
+|              |  |  |  |     |     +--SYS_OCEIH
+|              |  |  |  |  +--| (100)
+|              |  |  |  |  |  +--SYS_BACSU
+|              |  |  |  +--| (92)
+|              |  |  |     |  +--SYS_THETN
+|              |  |  |     +--| (68)
+|              |  |  |        |  +--SYS_CLOAB
+|              |  |  |        +--| (100)
+|              |  |  |           +--SYS_CLOPE
+|              |  +--| (60)
+|              |     |     +--SYS_STAAM
+|              |     |  +--| (62)
+|              |     |  |  |     +--SYS_LACLA
+|              |     |  |  |  +--| (100)
+|              |     |  |  |  |  +--SYS_STRA3
+|              |     |  |  +--| (92)
+|              |     |  |     |  +--SYS2_LACPL
+|              |     |  |     +--| (80)
+|              |     |  |        +--SYS1_LACPL
+|              |     +--| (60)
+|              |        |              +--SYS_BRUME
+|              |        |           +--| (100)
+|              |        |           |  |     +--SYS_RHIME
+|              |        |           |  |  +--| (97)
+|              |        |           |  |  |  +--SYS_AGRT5
+|              |        |           |  +--| (77)
+|              |        |           |     +--SYS_RHILO
+|              |        |        +--| (100)
+|              |        |        |  +--SYS_RICCN
+|              |        |     +--| (88)
+|              |        |     |  |           +--SYS_PSEAE
+|              |        |     |  |        +--| (49)
+|              |        |     |  |        |  +--SYS_COXBU
+|              |        |     |  |     +--| (37)
+|              |        |     |  |     |  |  +--SYS_XANAC
+|              |        |     |  |     |  +--| (100)
+|              |        |     |  |     |     +--SYS_XYLFA
+|              |        |     |  |  +--| (56)
+|              |        |     |  |  |  |           +--SYS_ECOLI
+|              |        |     |  |  |  |        +--| (73)
+|              |        |     |  |  |  |        |  +--SYS_HAEIN
+|              |        |     |  |  |  |     +--| (50)
+|              |        |     |  |  |  |     |  |        +--SYS_BUCAP
+|              |        |     |  |  |  |     |  |     +--| (100)
+|              |        |     |  |  |  |     |  |     |  +--SYS_BUCAI
+|              |        |     |  |  |  |     |  |  +--| (94)
+|              |        |     |  |  |  |     |  |  |  +--SYS_BUCBP
+|              |        |     |  |  |  |     |  +--| (100)
+|              |        |     |  |  |  |     |     +--SYS_WIGBR
+|              |        |     |  |  |  |  +--| (72)
+|              |        |     |  |  |  |  |  +--SYS_VIBCH
+|              |        |     |  |  |  +--| (100)
+|              |        |     |  |  |     +--SYS_SHEON
+|              |        |     |  +--| (100)
+|              |        |     |     |  +--SYS_RALSO
+|              |        |     |     +--| (97)
+|              |        |     |        |  +--SYS_BURCE
+|              |        |     |        +--| (71)
+|              |        |     |           +--SYS_NEIMA
+|              |        |  +--| (65)
+|              |        |  |  |  +--SYS_CAMJE
+|              |        |  |  +--| (100)
+|              |        |  |     +--SYS_HELPJ
+|              |        +--| (53)
+|              |           |     +--SYS_UREPA
+|              |           |  +--| (100)
+|              |           |  |  |  +--SYS_MYCPE
+|              |           |  |  +--| (72)
+|              |           |  |     |  +--SYS_MYCPN
+|              |           |  |     +--| (100)
+|              |           |  |        +--SYS_MYCGE
+|              |           +--| (75)
+|              |              +----SYS_MYCPU
+|           +--| (30)
+|           |  |           +--SYS_SYNEL
+|           |  |        +--| (73)
+|           |  |        |  +--SYS_SYNY3
+|           |  |     +--| (80)
+|           |  |     |  +--SYS_ANASP
+|           |  |  +--| (100)
+|           |  |  |  +--SYS_SYNP7
+|           |  +--| (41)
+|           |     |  +--SYS_HALMA
+|           |     +--| (100)
+|           |        +--SYS_HALN1
+|        +--| (67)
+|        |  |     +--SYS_CHLTE
+|        |  |  +--| (66)
+|        |  |  |  |                                                    +--1h4q_A
+|        |  |  |  |                                                 +--| (100)
+|        |  |  |  |                                                 |  +--SYP_MYCLE
+|        |  |  |  |                                              +--| (70)
+|        |  |  |  |                                              |  +--SYP_BORBU
+|        |  |  |  |                                           +--| (51)
+|        |  |  |  |                                           |  +--SYP_CLOST
+|        |  |  |  |                                        +--| (49)
+|        |  |  |  |                                        |  +----YHI0_YEAST
+|        |  |  |  |                                    +---| (81)
+|        |  |  |  |                                    |   |         +--SYP_MYCPN
+|        |  |  |  |                                    |   +---------| (91)
+|        |  |  |  |                                    |             +--SYP_MYCGE
+|        |  |  |  +------------------------------------| (100)
+|        |  |  |                                       +--1nj8_A
+|        |  +--| (62)
+|        |     +--SYS_LEPIN
+|     +--| (92)
+|     |  |      +--SYS_CHLCV
+|     |  |   +--| (68)
+|     |  |   |  +--SYS_CHLPN
+|     |  +---| (100)
+|     |      +--SYS_CHLMU
+|  +--| (41)
+|  |  |      +--SYS_ARATH
+|  |  |   +--| (96)
+|  |  |   |  +--SYS_HELAN
+|  |  +---| (100)
+|  |      |     +--SYS_BOVIN
+|  |      |  +--| (100)
+|  |      |  |  +--SYS_CAEEL
+|  |      +--| (80)
+|  |         |  +--SYSC_SCHPO
+|  |         +--| (100)
+|  |            |  +--SYSC_CANAL
+|  |            +--| (100)
+|  |               +--SYSC_YEAST
++--| (100)
+|  |        +--SYS_BORBU
+|  |     +--| (100)
+|  |     |  +--SYS_TREPA
+|  |  +--| (98)
+|  |  |  +------SYSM_BOVIN
+|  +--| (42)
+|     |  +--SYS_STRCO
+|     +--| (100)
+|        |     +--SYS_COREF
+|        |  +--| (93)
+|        |  |  +--SYS_MYCLE
+|        +--| (99)
+|           +--SYS_BIFLO
+|
++--SYS_DEIRA
+
+Tree in newick format:
+
+(1ser_A:0.6756519091,((((((((SYS_AQUAE:0.3214001275,SYS_THEMA:0.4105569636)58:0.0768657925,SYS_FUSNN:0.5258219260)52:0.0393338685,((SYS_METAC:0.5279935231,(((SYS_BACHD:0.1637410672,(SYS_LISIN:0.1909000709,SYS_OCEIH:0.1885525827)60:0.0461371613)39:0.0246779344,SYS_BACSU:0.1438549663)100:0.1552030825,(SYS_THETN:0.2575736697,(SYS_CLOAB:0.1280325038,SYS_CLOPE:0.2179707527)100:0.2089460289)68:0.0563636896)92:0.0609190895)37:0.0550980611,((SYS_STAAM:0.4934712994,((SYS_LACLA:0.1403970849,SYS_STRA3:0.1405055831)100:0.1815711958,(SYS2_LACPL:0.3001466960,SYS1_LACPL:0.4742532141)80:0.0542936112)92:0.0837384317)62:0.0581209147,(((((SYS_BRUME:0.1258332380,((SYS_RHIME:0.1431961857,SYS_AGRT5:0.1227883183)97:0.0886623571,SYS_RHILO:0.2720293084)77:0.0430089487)100:0.2120798204,SYS_RICCN:0.6812748486)100:0.2059228252,((((SYS_PSEAE:0.2572639216,SYS_COXBU:0.4553024047)49:0.0390396947,(SYS_XANAC:0.1157844823,SYS_XYLFA:0.1579622363)100:0.2454496426)37:0.0443146078,((((SYS_ECOLI:0.0998673204,SYS_HAEIN:0.1966333158)73:0.0461374816,(((SYS_BUCAP:0.1735941154,SYS_BUCAI:0.1791664082)100:0.1987312636,SYS_BUCBP:0.4235867240)94:0.1100404015,SYS_WIGBR:0.5098660493)100:0.2015396414)50:0.0380322434,SYS_VIBCH:0.2437164486)72:0.0630917276,SYS_SHEON:0.2053382648)100:0.1528534045)56:0.0356890495,(SYS_RALSO:0.1964880108,(SYS_BURCE:0.1463537238,SYS_NEIMA:0.3127092590)71:0.0546368454)97:0.0924940814)100:0.2281188725)88:0.0904856892,(SYS_CAMJE:0.3405023820,SYS_HELPJ:0.4961883536)100:0.4485095597)65:0.0807783654,((SYS_UREPA:0.4483012111,(SYS_MYCPE:0.3933807795,(SYS_MYCPN:0.1295781318,SYS_MYCGE:0.1315545382)100:0.6867568734)72:0.0954784525)100:0.2078493886,SYS_MYCPU:1.0006540254)75:0.1549226430)53:0.0628807563)60:0.0616580800)60:0.0653968806)50:0.0478486393,((((SYS_SYNEL:0.1953057193,SYS_SYNY3:0.2881224510)73:0.0319815939,SYS_ANASP:0.1879117991)80:0.0675034655,SYS_SYNP7:0.2608458090)100:0.4299776418,(SYS_HALMA:0.1108262605,SYS_HALN1:0.1838263849)100:0.5207090964)41:0.1249449064)30:0.0426980018,((SYS_CHLTE:0.3357944044,((((((1h4q_A:0.2571116315,SYP_MYCLE:0.5859790734)100:0.2575787507,SYP_BORBU:0.5864117713)70:0.1261072863,SYP_CLOST:0.4215135566)51:0.0954517927,YHI0_YEAST:0.9249402081)49:0.1399463091,(SYP_MYCPN:0.1613603310,SYP_MYCGE:0.3795620475)91:1.8284954480)81:0.7178039099,1nj8_A:0.5355576083)100:6.5982140110)66:0.1897222159,SYS_LEPIN:0.6871873240)62:0.1520326780)67:0.1182028858,((SYS_CHLCV:0.0944491800,SYS_CHLPN:0.1615380727)68:0.0369211074,SYS_CHLMU:0.1816281788)100:0.8671262430)92:0.1221113395,((SYS_ARATH:0.1572873697,SYS_HELAN:0.1243051782)96:0.1316795750,((SYS_BOVIN:0.2630996878,SYS_CAEEL:0.2430680786)100:0.6053759918,(SYSC_SCHPO:0.1680700359,(SYSC_CANAL:0.1627730175,SYSC_YEAST:0.1239375812)100:0.1377891144)100:0.3259449416)80:0.1321869806)100:0.7648850228)41:0.1076059675,(((SYS_BORBU:0.4445586372,SYS_TREPA:0.5811115743)100:0.3647122413,SYSM_BOVIN:1.3801283090)98:0.2715882387,(SYS_STRCO:0.3591780029,((SYS_COREF:0.1965660962,SYS_MYCLE:0.3085170713)93:0.0916729110,SYS_BIFLO:0.4680298271)99:0.0983539117)100:0.3057542586)42:0.0659383727)100:0.3965981275,SYS_DEIRA:0.3771829311);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -49605.886707
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ser_A
+|
+|                    +--SYS_AQUAE
+|                 +--| (58)
+|                 |  +--SYS_THEMA
+|              +--| (52)
+|              |  +--SYS_FUSNN
+|           +--| (50)
+|           |  |  +--SYS_METAC
+|           |  +--| (60)
+|           |     |           +--SYS_BACHD
+|           |     |        +--| (39)
+|           |     |        |  |  +--SYS_LISIN
+|           |     |        |  +--| (60)
+|           |     |        |     +--SYS_OCEIH
+|           |     |     +--| (100)
+|           |     |     |  +--SYS_BACSU
+|           |     |  +--| (92)
+|           |     |  |  |  +--SYS_THETN
+|           |     |  |  +--| (68)
+|           |     |  |     |  +--SYS_CLOAB
+|           |     |  |     +--| (100)
+|           |     |  |        +--SYS_CLOPE
+|           |     +--| (48)
+|           |        |     +--SYS_STAAM
+|           |        |  +--| (62)
+|           |        |  |  |     +--SYS_LACLA
+|           |        |  |  |  +--| (100)
+|           |        |  |  |  |  +--SYS_STRA3
+|           |        |  |  +--| (92)
+|           |        |  |     |  +--SYS2_LACPL
+|           |        |  |     +--| (80)
+|           |        |  |        +--SYS1_LACPL
+|           |        +--| (60)
+|           |           |              +--SYS_BRUME
+|           |           |           +--| (100)
+|           |           |           |  |     +--SYS_RHIME
+|           |           |           |  |  +--| (97)
+|           |           |           |  |  |  +--SYS_AGRT5
+|           |           |           |  +--| (77)
+|           |           |           |     +--SYS_RHILO
+|           |           |        +--| (100)
+|           |           |        |  +--SYS_RICCN
+|           |           |     +--| (88)
+|           |           |     |  |           +--SYS_PSEAE
+|           |           |     |  |        +--| (49)
+|           |           |     |  |        |  +--SYS_COXBU
+|           |           |     |  |     +--| (37)
+|           |           |     |  |     |  |  +--SYS_XANAC
+|           |           |     |  |     |  +--| (100)
+|           |           |     |  |     |     +--SYS_XYLFA
+|           |           |     |  |  +--| (56)
+|           |           |     |  |  |  |           +--SYS_ECOLI
+|           |           |     |  |  |  |        +--| (73)
+|           |           |     |  |  |  |        |  +--SYS_HAEIN
+|           |           |     |  |  |  |     +--| (50)
+|           |           |     |  |  |  |     |  |        +--SYS_BUCAP
+|           |           |     |  |  |  |     |  |     +--| (100)
+|           |           |     |  |  |  |     |  |     |  +--SYS_BUCAI
+|           |           |     |  |  |  |     |  |  +--| (94)
+|           |           |     |  |  |  |     |  |  |  +--SYS_BUCBP
+|           |           |     |  |  |  |     |  +--| (100)
+|           |           |     |  |  |  |     |     +--SYS_WIGBR
+|           |           |     |  |  |  |  +--| (72)
+|           |           |     |  |  |  |  |  +--SYS_VIBCH
+|           |           |     |  |  |  +--| (100)
+|           |           |     |  |  |     +--SYS_SHEON
+|           |           |     |  +--| (100)
+|           |           |     |     |  +--SYS_RALSO
+|           |           |     |     +--| (97)
+|           |           |     |        |  +--SYS_BURCE
+|           |           |     |        +--| (71)
+|           |           |     |           +--SYS_NEIMA
+|           |           |  +--| (65)
+|           |           |  |  |  +--SYS_CAMJE
+|           |           |  |  +--| (100)
+|           |           |  |     +--SYS_HELPJ
+|           |           +--| (53)
+|           |              |     +--SYS_UREPA
+|           |              |  +--| (100)
+|           |              |  |  |  +--SYS_MYCPE
+|           |              |  |  +--| (72)
+|           |              |  |     |  +--SYS_MYCPN
+|           |              |  |     +--| (100)
+|           |              |  |        +--SYS_MYCGE
+|           |              +--| (75)
+|           |                 +----SYS_MYCPU
+|        +--| (30)
+|        |  |           +--SYS_SYNEL
+|        |  |        +--| (73)
+|        |  |        |  +--SYS_SYNY3
+|        |  |     +--| (80)
+|        |  |     |  +--SYS_ANASP
+|        |  |  +--| (100)
+|        |  |  |  +--SYS_SYNP7
+|        |  +--| (41)
+|        |     |  +--SYS_HALMA
+|        |     +--| (100)
+|        |        +--SYS_HALN1
+|     +--| (67)
+|     |  |     +--SYS_CHLTE
+|     |  |  +--| (66)
+|     |  |  |  |                                                   +--1h4q_A
+|     |  |  |  |                                                +--| (100)
+|     |  |  |  |                                                |  +--SYP_MYCLE
+|     |  |  |  |                                             +--| (70)
+|     |  |  |  |                                             |  +--SYP_BORBU
+|     |  |  |  |                                          +--| (51)
+|     |  |  |  |                                          |  +--SYP_CLOST
+|     |  |  |  |                                       +--| (49)
+|     |  |  |  |                                       |  +----YHI0_YEAST
+|     |  |  |  |                                    +--| (81)
+|     |  |  |  |                                    |  |         +--SYP_MYCPN
+|     |  |  |  |                                    |  +---------| (91)
+|     |  |  |  |                                    |            +--SYP_MYCGE
+|     |  |  |  +------------------------------------| (100)
+|     |  |  |                                       +--1nj8_A
+|     |  +--| (62)
+|     |     +--SYS_LEPIN
+|  +--| (92)
+|  |  |      +--SYS_CHLCV
+|  |  |   +--| (68)
+|  |  |   |  +--SYS_CHLPN
+|  |  +---| (100)
+|  |      +--SYS_CHLMU
++--| (100)
+|  |        +--SYS_BORBU
+|  |     +--| (100)
+|  |     |  +--SYS_TREPA
+|  |  +--| (98)
+|  |  |  +------SYSM_BOVIN
+|  +--| (43)
+|     |     +--SYS_STRCO
+|     |  +--| (100)
+|     |  |  |     +--SYS_COREF
+|     |  |  |  +--| (93)
+|     |  |  |  |  +--SYS_MYCLE
+|     |  |  +--| (99)
+|     |  |     +--SYS_BIFLO
+|     +--| (48)
+|        |      +--SYS_ARATH
+|        |   +--| (96)
+|        |   |  +--SYS_HELAN
+|        +---| (100)
+|            |     +--SYS_BOVIN
+|            |  +--| (100)
+|            |  |  +--SYS_CAEEL
+|            +--| (80)
+|               |  +--SYSC_SCHPO
+|               +--| (100)
+|                  |  +--SYSC_CANAL
+|                  +--| (100)
+|                     +--SYSC_YEAST
+|
++--SYS_DEIRA
+
+
+Consensus tree in newick format: 
+
+(1ser_A:0.6667321941,(((((((SYS_AQUAE:0.3239037634,SYS_THEMA:0.4121039185)58:0.0687378214,SYS_FUSNN:0.5301076869)52:0.0394667293,(SYS_METAC:0.5417686650,((((SYS_BACHD:0.1619533844,(SYS_LISIN:0.1909094086,SYS_OCEIH:0.1892254926)60:0.0479969743)39:0.0244217707,SYS_BACSU:0.1436941504)100:0.1559240754,(SYS_THETN:0.2532316386,(SYS_CLOAB:0.1307353618,SYS_CLOPE:0.2158736194)100:0.2120877848)68:0.0593369474)92:0.0887965479,((SYS_STAAM:0.4951634676,((SYS_LACLA:0.1404625847,SYS_STRA3:0.1412034498)100:0.1778473217,(SYS2_LACPL:0.3016092661,SYS1_LACPL:0.4764956001)80:0.0575564494)92:0.0820612286)62:0.0577413034,(((((SYS_BRUME:0.1265825321,((SYS_RHIME:0.1435560182,SYS_AGRT5:0.1230075009)97:0.0889093950,SYS_RHILO:0.2726639916)77:0.0421568685)100:0.2154658719,SYS_RICCN:0.6798521461)100:0.2062843173,((((SYS_PSEAE:0.2599711085,SYS_COXBU:0.4535886180)49:0.0398552679,(SYS_XANAC:0.1161987371,SYS_XYLFA:0.1581260344)100:0.2458648912)37:0.0443021884,((((SYS_ECOLI:0.1002088748,SYS_HAEIN:0.1970838344)73:0.0472373974,(((SYS_BUCAP:0.1740820024,SYS_BUCAI:0.1795925385)100:0.1994774461,SYS_BUCBP:0.4251167258)94:0.1102302119,SYS_WIGBR:0.5115676573)100:0.2020628507)50:0.0360491712,SYS_VIBCH:0.2459550524)72:0.0634494580,SYS_SHEON:0.2071497963)100:0.1528019108)56:0.0348303044,(SYS_RALSO:0.1958175259,(SYS_BURCE:0.1462490773,SYS_NEIMA:0.3136713367)71:0.0553600967)97:0.0951032276)100:0.2274801788)88:0.0891886210,(SYS_CAMJE:0.3433303730,SYS_HELPJ:0.4959899536)100:0.4526952608)65:0.0837906675,((SYS_UREPA:0.4548691939,(SYS_MYCPE:0.3930015647,(SYS_MYCPN:0.1304008653,SYS_MYCGE:0.1313192510)100:0.6909516759)72:0.0952664265)100:0.2025304322,SYS_MYCPU:1.0100044338)75:0.1516752160)53:0.0700014618)60:0.0638920682)48:0.0390390039)60:0.0502477131)50:0.0529821370,((((SYS_SYNEL:0.1955366050,SYS_SYNY3:0.2887515425)73:0.0316029120,SYS_ANASP:0.1887113609)80:0.0682152581,SYS_SYNP7:0.2615585752)100:0.4224039775,(SYS_HALMA:0.1123648640,SYS_HALN1:0.1830577193)100:0.5308583431)41:0.1221216132)30:0.0556655530,((SYS_CHLTE:0.3006212351,((((((1h4q_A:0.2566082199,SYP_MYCLE:0.5888470601)100:0.2586233430,SYP_BORBU:0.5887732454)70:0.1269647038,SYP_CLOST:0.4215413819)51:0.0957449864,YHI0_YEAST:0.9296685399)49:0.1410255891,(SYP_MYCPN:0.1617094260,SYP_MYCGE:0.3806392379)91:1.8368658983)81:0.6974481205,1nj8_A:0.5680440825)100:6.6991433846)66:0.2193818397,SYS_LEPIN:0.6927196979)62:0.1465407798)67:0.1365631765,((SYS_CHLCV:0.0950225664,SYS_CHLPN:0.1616565633)68:0.0380742532,SYS_CHLMU:0.1810663414)100:0.8519652965)92:0.1519070856,(((SYS_BORBU:0.4426269189,SYS_TREPA:0.5830138977)100:0.3594882833,SYSM_BOVIN:1.3714014628)98:0.3165010643,((SYS_STRCO:0.3225346426,((SYS_COREF:0.1977042227,SYS_MYCLE:0.3104421660)93:0.0936760609,SYS_BIFLO:0.4668073464)99:0.1275828627)100:0.2790787394,((SYS_ARATH:0.1591001464,SYS_HELAN:0.1218329675)96:0.1293884588,((SYS_BOVIN:0.2643612435,SYS_CAEEL:0.2431109510)100:0.6028684009,(SYSC_SCHPO:0.1697815525,(SYSC_CANAL:0.1637370081,SYSC_YEAST:0.1235474714)100:0.1371808765)100:0.3324262196)80:0.1368696226)100:0.7461353301)48:0.1096774934)43:0.0608110788)100:0.3907706591,SYS_DEIRA:0.3837840658);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB30018.treefile -m "LG+G4{1.11028}" --length 829
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB30018.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB30018.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:06:54 2026
+Total CPU time used: 1465.567993 seconds (0h:24m:25s)
+Total wall-clock time used: 372.9560521 seconds (0h:6m:12s)
+

@@ -1,0 +1,202 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/HOMSTRAD/alpha-amylase.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 23 sequences with 781 amino-acid sites
+Number of constant sites: 107 (= 13.7004% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 107 (= 13.7004% of all sites)
+Number of parsimony informative sites: 426
+Number of distinct site patterns: 729
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.9503
+
+ Category  Relative_rate  Proportion
+  1         0.2873         0.2500
+  2         0.6496         0.2500
+  3         1.0687         0.2500
+  4         1.9944         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19528.3467 (s.e. 500.4346)
+Unconstrained log-likelihood (without tree): -5111.0712
+Number of free parameters (#branches + #model parameters): 44
+Akaike information criterion (AIC) score: 39144.6934
+Corrected Akaike information criterion (AICc) score: 39150.0738
+Bayesian information criterion (BIC) score: 39349.7587
+
+Total tree length (sum of branch lengths): 33.1182
+Sum of internal branch lengths: 11.9005 (35.9334% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1hx0a' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--P1_1hx0a
+|
++--P1_1smd
+|
+|  +--P1_1jae
++--| (100)
+   |  +--P1_1g94a
+   +--| (84)
+      |      +----------P1_1bag
+      +------| (100)
+             |                    +--P1_1smaa
+             |                +---| (86)
+             |                |   |  +--P1_1bvza
+             |                |   +--| (66)
+             |                |      +---------------------------P1_1gjwa
+             |             +--| (40)
+             |             |  |  +--------P1_1uok
+             |             |  +--| (55)
+             |             |     +--------------P1_1g5aa
+             |          +--| (80)
+             |          |  |    +-----------P1_1ehaa
+             |          |  +----| (80)
+             |          |       +--------------P1_1bf2
+             |       +--| (60)
+             |       |  |           +--P1_1hvxa
+             |       |  |    +------| (100)
+             |       |  |    |      +--P1_1vjs
+             |       |  +----| (99)
+             |       |       |     +--------P1_1gcya
+             |       |       +-----| (100)
+             |       |             +----P1_1avaa
+             +-------| (100)
+                     |          +--P1_2aaa
+                     |  +-------| (100)
+                     |  |       +--P1_7taa
+                     +--| (43)
+                        |     +--P1_1cgt
+                        |  +--| (99)
+                        |  |  |  +--P1_1d3ca
+                        |  |  +--| (66)
+                        |  |     |  +--P1_1ciu
+                        |  |     +--| (76)
+                        |  |        +--P1_1cyg
+                        +--| (99)
+                           +---P1_1qhpa
+
+Tree in newick format:
+
+(P1_1hx0a:0.0769122699,P1_1smd:0.0894834177,(P1_1jae:0.5106656048,(P1_1g94a:0.4832638997,(P1_1bag:1.8189120259,(((((P1_1smaa:0.4207575770,(P1_1bvza:0.3364618944,P1_1gjwa:4.4870411103)66:0.1569402208)86:0.7458587447,(P1_1uok:1.4105082642,P1_1g5aa:2.4215922617)55:0.4563441513)40:0.2037594360,(P1_1ehaa:1.9833254407,P1_1bf2:2.4636056942)80:0.8252295610)80:0.3881952668,((P1_1hvxa:0.3585664824,P1_1vjs:0.2695272639)100:1.2306027380,(P1_1gcya:1.4362051084,P1_1avaa:0.8626689577)100:1.0605404080)99:0.8951807360)60:0.2596668848,((P1_2aaa:0.3176878415,P1_7taa:0.1468789830)100:1.3652867590,((P1_1cgt:0.1289831087,(P1_1d3ca:0.1674294938,(P1_1ciu:0.1275700224,P1_1cyg:0.2464927562)76:0.0847862076)66:0.0577223698)99:0.4383743023,P1_1qhpa:0.6531637048)99:0.5181387027)43:0.1087623994)100:1.3596205750)100:1.2102037170)84:0.2264844604)100:0.3088088022);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19528.345831
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_1hx0a
+|
++--P1_1smd
+|
+|  +--P1_1jae
++--| (100)
+   |  +--P1_1g94a
+   +--| (84)
+      |      +----------P1_1bag
+      +------| (100)
+             |                    +--P1_1smaa
+             |                +---| (86)
+             |                |   |  +--P1_1bvza
+             |                |   +--| (66)
+             |                |      +---------------------------P1_1gjwa
+             |             +--| (40)
+             |             |  |  +--------P1_1uok
+             |             |  +--| (55)
+             |             |     +--------------P1_1g5aa
+             |          +--| (80)
+             |          |  |    +-----------P1_1ehaa
+             |          |  +----| (80)
+             |          |       +--------------P1_1bf2
+             |       +--| (60)
+             |       |  |           +--P1_1hvxa
+             |       |  |    +------| (100)
+             |       |  |    |      +--P1_1vjs
+             |       |  +----| (99)
+             |       |       |     +--------P1_1gcya
+             |       |       +-----| (100)
+             |       |             +----P1_1avaa
+             +-------| (100)
+                     |          +--P1_2aaa
+                     |  +-------| (100)
+                     |  |       +--P1_7taa
+                     +--| (43)
+                        |     +--P1_1cgt
+                        |  +--| (99)
+                        |  |  |  +--P1_1d3ca
+                        |  |  +--| (66)
+                        |  |     |  +--P1_1ciu
+                        |  |     +--| (76)
+                        |  |        +--P1_1cyg
+                        +--| (99)
+                           +---P1_1qhpa
+
+
+Consensus tree in newick format: 
+
+(P1_1hx0a:0.0768919123,P1_1smd:0.0895172303,(P1_1jae:0.5106997947,(P1_1g94a:0.4830953010,(P1_1bag:1.8190430202,(((((P1_1smaa:0.4220363199,(P1_1bvza:0.3327357493,P1_1gjwa:4.4903393076)66:0.1589801299)86:0.7460012180,(P1_1uok:1.4112149021,P1_1g5aa:2.4230681217)55:0.4556077525)40:0.2034677431,(P1_1ehaa:1.9839551350,P1_1bf2:2.4649277099)80:0.8243870610)80:0.3892310668,((P1_1hvxa:0.3588591105,P1_1vjs:0.2695063939)100:1.2311427094,(P1_1gcya:1.4361012198,P1_1avaa:0.8631427729)100:1.0605279282)99:0.8951570394)60:0.2590488562,((P1_2aaa:0.3174625007,P1_7taa:0.1470746613)100:1.3655071792,((P1_1cgt:0.1289567459,(P1_1d3ca:0.1674567762,(P1_1ciu:0.1275807149,P1_1cyg:0.2465373416)76:0.0847933953)66:0.0577451312)99:0.4384052402,P1_1qhpa:0.6531322046)99:0.5181783667)43:0.1088060486)100:1.3595310656)100:1.2106845539)84:0.2266719950)100:0.3089028915);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/HOMSTRAD/alpha-amylase.treefile -m "LG+G4{1.95033}" --length 781
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/HOMSTRAD/alpha-amylase.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/HOMSTRAD/alpha-amylase.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:40:28 2026
+Total CPU time used: 335.840795 seconds (0h:5m:35s)
+Total wall-clock time used: 85.88835096 seconds (0h:1m:25s)
+

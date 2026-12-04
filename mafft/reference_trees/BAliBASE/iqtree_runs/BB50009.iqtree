@@ -1,0 +1,222 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB50009.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 28 sequences with 806 amino-acid sites
+Number of constant sites: 120 (= 14.8883% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 120 (= 14.8883% of all sites)
+Number of parsimony informative sites: 498
+Number of distinct site patterns: 736
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0630
+
+ Category  Relative_rate  Proportion
+  1         0.1494         0.2500
+  2         0.4949         0.2500
+  3         1.0097         0.2500
+  4         2.3460         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24650.9766 (s.e. 601.8361)
+Unconstrained log-likelihood (without tree): -5241.4743
+Number of free parameters (#branches + #model parameters): 54
+Akaike information criterion (AIC) score: 49409.9532
+Corrected Akaike information criterion (AICc) score: 49417.8627
+Bayesian information criterion (BIC) score: 49663.3257
+
+Total tree length (sum of branch lengths): 56.5692
+Sum of internal branch lengths: 22.0924 (39.0538% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1b70_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**1b70_A
+|
++**1pys_A
+|
+|  +--SYFA_DEIRA
++--| (100)
+   |        +--SYFA_MYCBO
+   |     +--| (74)
+   |     |  +--SYFA_COREF
+   |  +--| (100)
+   |  |  +--SYFA_BIFLO
+   +--| (96)
+      |     +--SYFA_THETN
+      |  +--| (50)
+      |  |  |  +--SYFA_SYNY3
+      |  |  +--| (99)
+      |  |     +--SYFA_SYNEL
+      +--| (34)
+         |           +--SYFA_ARATH
+         |        +--| (95)
+         |        |  +--SYFA_HALN1
+         |     +--| (76)
+         |     |  |     +--SYFA_PYRAB
+         |     |  |  +--| (92)
+         |     |  |  |  |  +--SYFA_TREPA
+         |     |  |  |  +--| (99)
+         |     |  |  |     +--SYFA_BORBU
+         |     |  +--| (54)
+         |     |     |  +--SYFA_PYRAE
+         |     |     +--| (97)
+         |     |        |  +--SYFA_AERPE
+         |     |        +--| (97)
+         |     |           |  +--SYFA_SULTO
+         |     |           +--| (100)
+         |     |              +--SYFA_SULSO
+         |  +--| (77)
+         |  |  |           +--SYFA_THEVO
+         |  |  |        +--| (100)
+         |  |  |        |  +--SYFA_THEAC
+         |  |  |     +--| (64)
+         |  |  |     |  +--SYFA_METJA
+         |  |  |  +--| (24)
+         |  |  |  |  |  +--SYFA_METKA
+         |  |  |  |  +--| (71)
+         |  |  |  |     +--SYFA_METTH
+         |  |  +--| (50)
+         |  |     |  +--SYFA_METAC
+         |  |     +--| (100)
+         |  |        +--SYFA_ARCFU
+         +--| (91)
+            |                              +------1asz_B
+            |          +-------------------| (100)
+            |          |                   +-------------------1lyl_A
+            +----------| (96)
+                       +------------------------1adj_A
+
+Tree in newick format:
+
+(1b70_A:0.0000010000,1pys_A:0.0000023404,(SYFA_DEIRA:0.4503939240,(((SYFA_MYCBO:0.4220098635,SYFA_COREF:0.2846871132)74:0.1743855792,SYFA_BIFLO:0.6897567765)100:0.6477290718,((SYFA_THETN:0.6317554220,(SYFA_SYNY3:0.1973402275,SYFA_SYNEL:0.2884957151)99:0.5054751078)50:0.1281880871,((((SYFA_ARATH:1.4302313102,SYFA_HALN1:1.4287796271)95:0.3872156841,((SYFA_PYRAB:0.9305604203,(SYFA_TREPA:0.4955771986,SYFA_BORBU:0.6691930204)99:1.1525523480)92:0.3195062797,(SYFA_PYRAE:1.2671711114,(SYFA_AERPE:0.9156828140,(SYFA_SULTO:0.2961117435,SYFA_SULSO:0.4945207410)100:0.4311500106)97:0.2859089745)97:0.2847365700)54:0.1612064372)76:0.1891594459,((((SYFA_THEVO:0.2879014644,SYFA_THEAC:0.3141675325)100:1.3501582760,SYFA_METJA:1.0951549490)64:0.1942962101,(SYFA_METKA:0.6719673782,SYFA_METTH:0.8213174954)71:0.1183443902)24:0.0282094978,(SYFA_METAC:0.4952439608,SYFA_ARCFU:0.4609973881)100:0.4031716018)50:0.0384194788)77:1.0593952660,((1asz_B:2.8736700793,1lyl_A:7.3391551570)100:7.3392796100,1adj_A:9.2249361713)96:4.1750244700)91:1.1140884010)34:0.0370432686)96:0.4386118665)100:1.1291885080);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24652.176656
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1b70_A
+|
++--1pys_A
+|
+|  +--SYFA_DEIRA
++--| (100)
+   |        +--SYFA_MYCBO
+   |     +--| (74)
+   |     |  +--SYFA_COREF
+   |  +--| (100)
+   |  |  +--SYFA_BIFLO
+   +--| (96)
+      |     +--SYFA_THETN
+      |  +--| (50)
+      |  |  |  +--SYFA_SYNY3
+      |  |  +--| (99)
+      |  |     +--SYFA_SYNEL
+      +--| (34)
+         |           +---SYFA_ARATH
+         |        +--| (95)
+         |        |  +--SYFA_HALN1
+         |     +--| (76)
+         |     |  |     +--SYFA_PYRAB
+         |     |  |  +--| (92)
+         |     |  |  |  |  +--SYFA_TREPA
+         |     |  |  |  +--| (99)
+         |     |  |  |     +--SYFA_BORBU
+         |     |  +--| (54)
+         |     |     |  +--SYFA_PYRAE
+         |     |     +--| (97)
+         |     |        |  +--SYFA_AERPE
+         |     |        +--| (97)
+         |     |           |  +--SYFA_SULTO
+         |     |           +--| (100)
+         |     |              +--SYFA_SULSO
+         |  +--| (77)
+         |  |  |        +--SYFA_THEVO
+         |  |  |     +--| (100)
+         |  |  |     |  +--SYFA_THEAC
+         |  |  |  +--| (64)
+         |  |  |  |  +--SYFA_METJA
+         |  |  +--| (50)
+         |  |     |     +--SYFA_METAC
+         |  |     |  +--| (100)
+         |  |     |  |  +--SYFA_ARCFU
+         |  |     +--| (32)
+         |  |        |  +--SYFA_METKA
+         |  |        +--| (71)
+         |  |           +--SYFA_METTH
+         +--| (91)
+            |                              +-------1asz_B
+            |          +-------------------| (100)
+            |          |                   +-------------------1lyl_A
+            +----------| (96)
+                       +-------------------------1adj_A
+
+
+Consensus tree in newick format: 
+
+(1b70_A:0.0000022122,1pys_A:0.0000024786,(SYFA_DEIRA:0.4552228708,(((SYFA_MYCBO:0.4250045923,SYFA_COREF:0.2858857063)74:0.1749948243,SYFA_BIFLO:0.6961085949)100:0.6513982479,((SYFA_THETN:0.6348524712,(SYFA_SYNY3:0.1997003544,SYFA_SYNEL:0.2887194515)99:0.5091527891)50:0.1328629432,((((SYFA_ARATH:1.4370348914,SYFA_HALN1:1.4317442686)95:0.3866675480,((SYFA_PYRAB:0.9307072046,(SYFA_TREPA:0.4982124707,SYFA_BORBU:0.6750599633)99:1.1539509049)92:0.3182064003,(SYFA_PYRAE:1.2596714266,(SYFA_AERPE:0.9139763309,(SYFA_SULTO:0.2970526948,SYFA_SULSO:0.4996398650)100:0.4438930527)97:0.2940654494)97:0.2949096588)54:0.1456134743)76:0.1551456110,(((SYFA_THEVO:0.2848577668,SYFA_THEAC:0.3213478340)100:1.3191629642,SYFA_METJA:1.0656760886)64:0.1711150177,((SYFA_METAC:0.4991377905,SYFA_ARCFU:0.4658276548)100:0.3864377985,(SYFA_METKA:0.6670687913,SYFA_METTH:0.8214486841)71:0.1161034180)32:0.1296788618)50:0.0566339314)77:1.0310058536,((1asz_B:2.8786078125,1lyl_A:7.3233493814)100:7.3161616715,1adj_A:9.3183085294)96:4.1713607211)91:1.0790764443)34:0.0321506149)96:0.4390654452)100:1.1323891577);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB50009.treefile -m "LG+G4{1.06304}" --length 806
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50009.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50009.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:32:34 2026
+Total CPU time used: 366.972994 seconds (0h:6m:6s)
+Total wall-clock time used: 93.36278701 seconds (0h:1m:33s)
+

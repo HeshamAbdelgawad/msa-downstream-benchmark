@@ -1,0 +1,370 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB30012.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 65 sequences with 902 amino-acid sites
+Number of constant sites: 200 (= 22.1729% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 200 (= 22.1729% of all sites)
+Number of parsimony informative sites: 576
+Number of distinct site patterns: 792
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.6453
+
+ Category  Relative_rate  Proportion
+  1         0.2469         0.2500
+  2         0.6111         0.2500
+  3         1.0579         0.2500
+  4         2.0841         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43201.9888 (s.e. 1426.0442)
+Unconstrained log-likelihood (without tree): -5912.9567
+Number of free parameters (#branches + #model parameters): 128
+Akaike information criterion (AIC) score: 86659.9776
+Corrected Akaike information criterion (AICc) score: 86702.6994
+Bayesian information criterion (BIC) score: 87274.9682
+
+Total tree length (sum of branch lengths): 41.7160
+Sum of internal branch lengths: 13.7303 (32.9139% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1d7y_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----------1d7y_A
+|
+|  +------THCD_RHOER
++--| (51)
+|  |  +----------BEDA_PSEPU
+|  +--| (71)
+|     |                       +-----1nhp_
+|     |            +----------| (100)
+|     |            |          |  +----NAOX_ENTFA
+|     |            |          +--| (88)
+|     |            |             +---------NAOX_MYCGE
+|     +------------| (100)
+|                  |                           +-------1lvl_
+|                  |                        +--| (97)
+|                  |                        |  +----DLDH_HALVO
+|                  |                     +--| (83)
+|                  |                     |  |  +--DLD1_BACST
+|                  |                     |  +--| (100)
+|                  |                     |     |  +--DLD1_BACSU
+|                  |                     |     +--| (90)
+|                  |                     |        +--DLDH_STAAM
+|                  |                  +--| (83)
+|                  |                  |  |    +--DLDH_ECOLI
+|                  |                  |  +----| (100)
+|                  |                  |       +----DLDH_BUCAP
+|                  |               +--| (67)
+|                  |               |  |     +---DLDH_ALCEU
+|                  |               |  |  +--| (98)
+|                  |               |  |  |  +----DLD2_PSEPU
+|                  |               |  +--| (100)
+|                  |               |     |        +---DLDH_RHOCA
+|                  |               |     |     +--| (48)
+|                  |               |     |     |  +---DLDH_TRYBB
+|                  |               |     |  +--| (56)
+|                  |               |     |  |  |  +---DLDH_PEA
+|                  |               |     |  |  +--| (80)
+|                  |               |     |  |     |     +--DLDH_YEAST
+|                  |               |     |  |     |  +--| (100)
+|                  |               |     |  |     |  |  +--DLDH_SCHPO
+|                  |               |     |  |     +--| (100)
+|                  |               |     |  |        +---DLDH_CANFA
+|                  |               |     +--| (91)
+|                  |               |        +----DLD3_PSEPU
+|                  |            +--| (88)
+|                  |            |  |     +------DLDH_CHLTE
+|                  |            |  |  +--| (86)
+|                  |            |  |  |  +-----DLDH_ZYMMO
+|                  |            |  +--| (96)
+|                  |            |     +-----DLD2_BACSU
+|                  |     +------| (94)
+|                  |     |      +-------DLDH_MYCPN
+|                  +-----| (99)
+|                        |                                                +--1cl0_A
+|                        |                                             +--| (85)
+|                        |                                             |  +--TRXB_HAEIN
+|                        |                                          +--| (76)
+|                        |                                          |  |     +--TRXB_BUCAI
+|                        |                                          |  |  +--| (99)
+|                        |                                          |  |  |  +--TRXB_BUCAP
+|                        |                                          |  +--| (100)
+|                        |                                          |     +---TRXB_BUCBP
+|                        |                                       +--| (100)
+|                        |                                       |  +--TRXB_COXBU
+|                        |                                    +--| (96)
+|                        |                                    |  +---TRXB_RICCN
+|                        |                                 +--| (86)
+|                        |                                 |  |        +--TRXB_CHLPN
+|                        |                                 |  |     +--| (100)
+|                        |                                 |  |     |  +--TRXB_CHLMU
+|                        |                                 |  |  +--| (85)
+|                        |                                 |  |  |  |        +--TRXB_SCHPO
+|                        |                                 |  |  |  |     +--| (66)
+|                        |                                 |  |  |  |     |  +--TRB1_YEAST
+|                        |                                 |  |  |  |  +--| (100)
+|                        |                                 |  |  |  |  |  |  +--TRXB_NEUCR
+|                        |                                 |  |  |  |  |  +--| (100)
+|                        |                                 |  |  |  |  |     +--TRXB_PENCH
+|                        |                                 |  |  |  +--| (100)
+|                        |                                 |  |  |     +--TRB1_ARATH
+|                        |                                 |  +--| (76)
+|                        |                                 |     +-------TRXB_SPIBA
+|                        |                              +--| (75)
+|                        |                              |  |     +--TRXB_MYCSM
+|                        |                              |  |  +--| (100)
+|                        |                              |  |  |  +--TRXB_MYCLE
+|                        |                              |  +--| (100)
+|                        |                              |     +--TRXB_STRCL
+|                        |                           +--| (80)
+|                        |                           |  +----------TRXB_BORBU
+|                        |                        +--| (59)
+|                        |                        |  +---------TRXB_HELPJ
+|                        |                     +--| (65)
+|                        |                     |  +------TRXB_CLOLI
+|                        |                  +--| (63)
+|                        |                  |  |        +--TRXB_BACSU
+|                        |                  |  |     +--| (77)
+|                        |                  |  |     |  +--TRXB_STAAM
+|                        |                  |  |  +--| (100)
+|                        |                  |  |  |  +--TRXB_LISIN
+|                        |                  |  +--| (70)
+|                        |                  |     +------TRXB_TREPA
+|                        |               +--| (55)
+|                        |               |  +--------R34K_CLOPA
+|                        |            +--| (38)
+|                        |            |  |  +-------TRXB_METJA
+|                        |            |  +--| (56)
+|                        |            |     +-----------TRXB_AQUAE
+|                        |         +--| (61)
+|                        |         |  |           +--TRXB_MYCPN
+|                        |         |  |     +-----| (100)
+|                        |         |  |     |     +--TRXB_MYCGE
+|                        |         |  |  +--| (75)
+|                        |         |  |  |  +-------TRXB_UREPA
+|                        |         |  +--| (97)
+|                        |         |     +---------TRXB_MYCPU
+|                        +---------| (100)
+|                                  |               +--AHPF_PSEPK
+|                                  |            +--| (99)
+|                                  |            |  +--AHPF_XANCH
+|                                  |         +--| (100)
+|                                  |         |  +--AHPF_ECOLI
+|                                  |      +--| (98)
+|                                  |      |  +--DHNA_BACSP
+|                                  +------| (100)
+|                                         +--AHPF_STAAM
+|
+|  +-------CAMA_PSEPU
++--| (42)
+   +-----------TERA_PSESP
+
+Tree in newick format:
+
+(1d7y_A:1.0074108514,(THCD_RHOER:0.6097106232,(BEDA_PSEPU:0.9247746756,((1nhp_:0.5703669158,(NAOX_ENTFA:0.4429539912,NAOX_MYCGE:0.9009057061)88:0.2405742926)100:0.9472243106,(((((((1lvl_:0.7542834641,DLDH_HALVO:0.4505836798)97:0.1729039806,(DLD1_BACST:0.0903429279,(DLD1_BACSU:0.1195714348,DLDH_STAAM:0.2270846048)90:0.0524434001)100:0.3344910073)83:0.1202168973,(DLDH_ECOLI:0.2483593813,DLDH_BUCAP:0.4688394950)100:0.4790466810)83:0.1474481234,((DLDH_ALCEU:0.3970128744,DLD2_PSEPU:0.4325451317)98:0.1463948811,(((DLDH_RHOCA:0.3987464746,DLDH_TRYBB:0.3707761002)48:0.0893180224,(DLDH_PEA:0.3408130699,((DLDH_YEAST:0.2849122538,DLDH_SCHPO:0.2841733363)100:0.1295355796,DLDH_CANFA:0.3625663967)100:0.1106501137)80:0.0601519258)56:0.0632332657,DLD3_PSEPU:0.4216310985)91:0.0970024916)100:0.2063876428)67:0.0887927905,((DLDH_CHLTE:0.6292057750,DLDH_ZYMMO:0.5800423466)86:0.1250502996,DLD2_BACSU:0.5563649071)96:0.1460739658)88:0.2452349494,DLDH_MYCPN:0.7343625434)94:0.6056641000,((((((((((((((1cl0_A:0.1654345256,TRXB_HAEIN:0.2073421535)85:0.0654845218,((TRXB_BUCAI:0.1951808529,TRXB_BUCAP:0.1264077475)99:0.1506132077,TRXB_BUCBP:0.3471265244)100:0.2593439809)76:0.0671799046,TRXB_COXBU:0.2899731067)100:0.2207755686,TRXB_RICCN:0.3838945078)96:0.1519972898,(((TRXB_CHLPN:0.1361036892,TRXB_CHLMU:0.1587860022)100:0.3273981501,(((TRXB_SCHPO:0.2028216138,TRB1_YEAST:0.1689200494)66:0.0575991912,(TRXB_NEUCR:0.1579548263,TRXB_PENCH:0.1970781056)100:0.1174501059)100:0.1675280688,TRB1_ARATH:0.2630978974)100:0.1462208850)85:0.0854772204,TRXB_SPIBA:0.6756635914)76:0.0770477836)86:0.1114175146,((TRXB_MYCSM:0.1053486641,TRXB_MYCLE:0.2610577019)100:0.2133799343,TRXB_STRCL:0.3255220448)100:0.2214374936)75:0.0645115382,TRXB_BORBU:1.0024950231)80:0.1167361280,TRXB_HELPJ:0.8749064946)59:0.0873521402,TRXB_CLOLI:0.6025448709)65:0.1130824155,(((TRXB_BACSU:0.1252619475,TRXB_STAAM:0.3179176078)77:0.1081204756,TRXB_LISIN:0.1428870655)100:0.3346605990,TRXB_TREPA:0.6509342945)70:0.0910125331)63:0.1261236305,R34K_CLOPA:0.7617626926)55:0.0831023807,(TRXB_METJA:0.7234461888,TRXB_AQUAE:1.0395434571)56:0.1443338970)38:0.0623823306,(((TRXB_MYCPN:0.2617952989,TRXB_MYCGE:0.1858625751)100:0.5810523157,TRXB_UREPA:0.6865612631)75:0.1209504668,TRXB_MYCPU:0.8865370952)97:0.2254031151)61:0.2373871339,((((AHPF_PSEPK:0.1362218602,AHPF_XANCH:0.1660390719)99:0.1163989653,AHPF_ECOLI:0.2941138762)100:0.2209543212,DHNA_BACSP:0.2113093782)98:0.1265663014,AHPF_STAAM:0.2113367964)100:0.6575884183)100:0.8492015823)99:0.5460212889)100:1.1339031390)71:0.2819900634)51:0.1778393091,(CAMA_PSEPU:0.6849501023,TERA_PSESP:1.0431463397)42:0.0754852611);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43201.988895
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------1d7y_A
+|
+|  +------THCD_RHOER
++--| (51)
+|  |  +----------BEDA_PSEPU
+|  +--| (71)
+|     |                       +-----1nhp_
+|     |            +----------| (100)
+|     |            |          |  +----NAOX_ENTFA
+|     |            |          +--| (88)
+|     |            |             +---------NAOX_MYCGE
+|     +------------| (100)
+|                  |                           +-------1lvl_
+|                  |                        +--| (97)
+|                  |                        |  +----DLDH_HALVO
+|                  |                     +--| (83)
+|                  |                     |  |  +--DLD1_BACST
+|                  |                     |  +--| (100)
+|                  |                     |     |  +--DLD1_BACSU
+|                  |                     |     +--| (90)
+|                  |                     |        +--DLDH_STAAM
+|                  |                  +--| (83)
+|                  |                  |  |    +--DLDH_ECOLI
+|                  |                  |  +----| (100)
+|                  |                  |       +----DLDH_BUCAP
+|                  |               +--| (67)
+|                  |               |  |     +---DLDH_ALCEU
+|                  |               |  |  +--| (98)
+|                  |               |  |  |  +----DLD2_PSEPU
+|                  |               |  +--| (100)
+|                  |               |     |        +---DLDH_RHOCA
+|                  |               |     |     +--| (48)
+|                  |               |     |     |  +---DLDH_TRYBB
+|                  |               |     |  +--| (56)
+|                  |               |     |  |  |  +---DLDH_PEA
+|                  |               |     |  |  +--| (80)
+|                  |               |     |  |     |     +--DLDH_YEAST
+|                  |               |     |  |     |  +--| (100)
+|                  |               |     |  |     |  |  +--DLDH_SCHPO
+|                  |               |     |  |     +--| (100)
+|                  |               |     |  |        +---DLDH_CANFA
+|                  |               |     +--| (91)
+|                  |               |        +----DLD3_PSEPU
+|                  |            +--| (88)
+|                  |            |  |     +------DLDH_CHLTE
+|                  |            |  |  +--| (86)
+|                  |            |  |  |  +-----DLDH_ZYMMO
+|                  |            |  +--| (96)
+|                  |            |     +-----DLD2_BACSU
+|                  |     +------| (94)
+|                  |     |      +-------DLDH_MYCPN
+|                  +-----| (99)
+|                        |                                                +--1cl0_A
+|                        |                                             +--| (85)
+|                        |                                             |  +--TRXB_HAEIN
+|                        |                                          +--| (76)
+|                        |                                          |  |     +--TRXB_BUCAI
+|                        |                                          |  |  +--| (99)
+|                        |                                          |  |  |  +--TRXB_BUCAP
+|                        |                                          |  +--| (100)
+|                        |                                          |     +---TRXB_BUCBP
+|                        |                                       +--| (100)
+|                        |                                       |  +--TRXB_COXBU
+|                        |                                    +--| (96)
+|                        |                                    |  +---TRXB_RICCN
+|                        |                                 +--| (86)
+|                        |                                 |  |        +--TRXB_CHLPN
+|                        |                                 |  |     +--| (100)
+|                        |                                 |  |     |  +--TRXB_CHLMU
+|                        |                                 |  |  +--| (85)
+|                        |                                 |  |  |  |        +--TRXB_SCHPO
+|                        |                                 |  |  |  |     +--| (66)
+|                        |                                 |  |  |  |     |  +--TRB1_YEAST
+|                        |                                 |  |  |  |  +--| (100)
+|                        |                                 |  |  |  |  |  |  +--TRXB_NEUCR
+|                        |                                 |  |  |  |  |  +--| (100)
+|                        |                                 |  |  |  |  |     +--TRXB_PENCH
+|                        |                                 |  |  |  +--| (100)
+|                        |                                 |  |  |     +--TRB1_ARATH
+|                        |                                 |  +--| (76)
+|                        |                                 |     +-------TRXB_SPIBA
+|                        |                              +--| (75)
+|                        |                              |  |     +--TRXB_MYCSM
+|                        |                              |  |  +--| (100)
+|                        |                              |  |  |  +--TRXB_MYCLE
+|                        |                              |  +--| (100)
+|                        |                              |     +--TRXB_STRCL
+|                        |                           +--| (80)
+|                        |                           |  +----------TRXB_BORBU
+|                        |                        +--| (59)
+|                        |                        |  +---------TRXB_HELPJ
+|                        |                     +--| (65)
+|                        |                     |  +------TRXB_CLOLI
+|                        |                  +--| (63)
+|                        |                  |  |        +--TRXB_BACSU
+|                        |                  |  |     +--| (77)
+|                        |                  |  |     |  +--TRXB_STAAM
+|                        |                  |  |  +--| (100)
+|                        |                  |  |  |  +--TRXB_LISIN
+|                        |                  |  +--| (70)
+|                        |                  |     +------TRXB_TREPA
+|                        |               +--| (55)
+|                        |               |  +--------R34K_CLOPA
+|                        |            +--| (38)
+|                        |            |  |  +-------TRXB_METJA
+|                        |            |  +--| (56)
+|                        |            |     +-----------TRXB_AQUAE
+|                        |         +--| (61)
+|                        |         |  |           +--TRXB_MYCPN
+|                        |         |  |     +-----| (100)
+|                        |         |  |     |     +--TRXB_MYCGE
+|                        |         |  |  +--| (75)
+|                        |         |  |  |  +-------TRXB_UREPA
+|                        |         |  +--| (97)
+|                        |         |     +---------TRXB_MYCPU
+|                        +---------| (100)
+|                                  |               +--AHPF_PSEPK
+|                                  |            +--| (99)
+|                                  |            |  +--AHPF_XANCH
+|                                  |         +--| (100)
+|                                  |         |  +--AHPF_ECOLI
+|                                  |      +--| (98)
+|                                  |      |  +--DHNA_BACSP
+|                                  +------| (100)
+|                                         +--AHPF_STAAM
+|
+|  +-------CAMA_PSEPU
++--| (42)
+   +-----------TERA_PSESP
+
+
+Consensus tree in newick format: 
+
+(1d7y_A:1.0064003850,(THCD_RHOER:0.6091738489,(BEDA_PSEPU:0.9243076045,((1nhp_:0.5699724319,(NAOX_ENTFA:0.4425950229,NAOX_MYCGE:0.9000435362)88:0.2403173126)100:0.9464450741,(((((((1lvl_:0.7537371656,DLDH_HALVO:0.4501798142)97:0.1729267523,(DLD1_BACST:0.0903097658,(DLD1_BACSU:0.1194879080,DLDH_STAAM:0.2269229689)90:0.0524020818)100:0.3341895374)83:0.1201521269,(DLDH_ECOLI:0.2482442367,DLDH_BUCAP:0.4684334277)100:0.4786863748)83:0.1473841427,((DLDH_ALCEU:0.3967264497,DLD2_PSEPU:0.4322263413)98:0.1463254606,(((DLDH_RHOCA:0.3984708103,DLDH_TRYBB:0.3704989240)48:0.0893302257,(DLDH_PEA:0.3405884305,((DLDH_YEAST:0.2847393680,DLDH_SCHPO:0.2839948876)100:0.1294734782,DLDH_CANFA:0.3623408286)100:0.1105788788)80:0.0601233995)56:0.0631924131,DLD3_PSEPU:0.4213345554)91:0.0969397071)100:0.2062569968)67:0.0886760954,((DLDH_CHLTE:0.6287017745,DLDH_ZYMMO:0.5795287245)86:0.1250247059,DLD2_BACSU:0.5559276753)96:0.1460736923)88:0.2449115634,DLDH_MYCPN:0.7339288334)94:0.6049830558,((((((((((((((1cl0_A:0.1652537543,TRXB_HAEIN:0.2070390087)85:0.0654583240,((TRXB_BUCAI:0.1949707338,TRXB_BUCAP:0.1262407150)99:0.1505444531,TRXB_BUCBP:0.3466509538)100:0.2589209837)76:0.0671308342,TRXB_COXBU:0.2896094224)100:0.2204690713,TRXB_RICCN:0.3834536674)96:0.1518514585,(((TRXB_CHLPN:0.1360224513,TRXB_CHLMU:0.1585557352)100:0.3269684545,(((TRXB_SCHPO:0.2026053261,TRB1_YEAST:0.1687184995)66:0.0575442311,(TRXB_NEUCR:0.1578031224,TRXB_PENCH:0.1968195227)100:0.1173206209)100:0.1673229373,TRB1_ARATH:0.2628230128)100:0.1460542272)85:0.0854405547,TRXB_SPIBA:0.6746859570)76:0.0769761333)86:0.1112826368,((TRXB_MYCSM:0.1053278187,TRXB_MYCLE:0.2606926691)100:0.2131288269,TRXB_STRCL:0.3251359918)100:0.2212058861)75:0.0645139943,TRXB_BORBU:1.0012557097)80:0.1165651578,TRXB_HELPJ:0.8738438868)59:0.0873481923,TRXB_CLOLI:0.6018315327)65:0.1129017411,(((TRXB_BACSU:0.1251580029,TRXB_STAAM:0.3175494506)77:0.1080191630,TRXB_LISIN:0.1427403795)100:0.3342004501,TRXB_TREPA:0.6501830962)70:0.0910227656)63:0.1260970039,R34K_CLOPA:0.7608082227)55:0.0829890058,(TRXB_METJA:0.7224984210,TRXB_AQUAE:1.0383807520)56:0.1444190971)38:0.0623877081,(((TRXB_MYCPN:0.2616365224,TRXB_MYCGE:0.1856358343)100:0.5804433383,TRXB_UREPA:0.6858473543)75:0.1209602919,TRXB_MYCPU:0.8855582129)97:0.2251405370)61:0.2374269600,((((AHPF_PSEPK:0.1361305040,AHPF_XANCH:0.1659462865)99:0.1163221652,AHPF_ECOLI:0.2939310430)100:0.2208117897,DHNA_BACSP:0.2111809930)98:0.1264189928,AHPF_STAAM:0.2112966140)100:0.6567903572)100:0.8488229387)99:0.5459253673)100:1.1328071179)71:0.2815374537)51:0.1777761362,(CAMA_PSEPU:0.6843646313,TERA_PSESP:1.0421462210)42:0.0755183605);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB30012.treefile -m "LG+G4{1.64526}" --length 902
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB30012.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB30012.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:41:04 2026
+Total CPU time used: 1252.847259 seconds (0h:20m:52s)
+Total wall-clock time used: 318.6280642 seconds (0h:5m:18s)
+

@@ -1,0 +1,206 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40029.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 24 sequences with 720 amino-acid sites
+Number of constant sites: 294 (= 40.8333% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 294 (= 40.8333% of all sites)
+Number of parsimony informative sites: 133
+Number of distinct site patterns: 406
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0969
+
+ Category  Relative_rate  Proportion
+  1         0.1559         0.2500
+  2         0.5041         0.2500
+  3         1.0144         0.2500
+  4         2.3257         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7701.3273 (s.e. 328.8525)
+Unconstrained log-likelihood (without tree): -3986.6968
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 15494.6546
+Corrected Akaike information criterion (AICc) score: 15501.0796
+Bayesian information criterion (BIC) score: 15705.3002
+
+Total tree length (sum of branch lengths): 22.1990
+Sum of internal branch lengths: 9.8674 (44.4496% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aac_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1aac_
+|
+|    +-----AMCY_METEX
++----| (98)
+|    |                                +---1adw_A
+|    |                             +--| (73)
+|    |                             |  +----1paz_
+|    |                          +--| (36)
+|    |                          |  |  +------AZUP_RHILV
+|    |                          |  +--| (46)
+|    |                          |     +-----------1pmy_
+|    |         +----------------| (100)
+|    |         |                +**AZUP_ACHCY
+|    |     +---| (61)
+|    |     |   |                +---1j5c_A
+|    |     |   |             +--| (59)
+|    |     |   |             |  +----PLAS_SYNP7
+|    |     |   |          +--| (40)
+|    |     |   |          |  +-----------1b3i_A
+|    |     |   |       +--| (66)
+|    |     |   |       |  +-----1baw_A
+|    |     |   +-------| (86)
+|    |     |           |                         +--1ag6_
+|    |     |           |                      +--| (71)
+|    |     |           |                      |  |  +--PLAS_CUCSA
+|    |     |           |                      |  +--| (73)
+|    |     |           |                      |     +---PLAS_ARATH
+|    |     |           |                  +---| (93)
+|    |     |           |                  |   +---PLAS_FRIAG
+|    |     |           |               +--| (97)
+|    |     |           |               |  +--PLAS_DAUCA
+|    |     |           |            +--| (56)
+|    |     |           |            |  +---PLAS_PHYPA
+|    |     |           |        +---| (93)
+|    |     |           |        |   |  +---1iuz_
+|    |     |           |        |   +--| (61)
+|    |     |           |        |      +--------------------1kdi_
+|    |     |           |     +--| (60)
+|    |     |           |     |  +--PLAS_CHLFU
+|    |     |           +-----| (97)
+|    |     |                 +--PLAS_SCEOB
+|    +-----| (96)
+|          |                                +-------NOSZ_ALCEU
+|          +--------------------------------| (100)
+|                                           +-------1fwx_A
+|
++----AMCY_PARVE
+
+Tree in newick format:
+
+(1aac_:0.2902372298,(AMCY_METEX:0.5550750010,(((((1adw_A:0.4360803381,1paz_:0.4590547767)73:0.1518296828,(AZUP_RHILV:0.6479277164,1pmy_:1.1114528807)46:0.2156520673)36:0.1421029407,AZUP_ACHCY:0.0000024894)100:1.5753251050,((((1j5c_A:0.3750402865,PLAS_SYNP7:0.4641229457)59:0.1733837001,1b3i_A:1.1022135625)40:0.0522645931,1baw_A:0.5786049649)66:0.2048345834,(((((((1ag6_:0.1101749152,(PLAS_CUCSA:0.1277418505,PLAS_ARATH:0.4298062335)73:0.0815976255)71:0.1374021221,PLAS_FRIAG:0.3663729267)93:0.3773879537,PLAS_DAUCA:0.2897961328)97:0.3193855495,PLAS_PHYPA:0.4291965652)56:0.1108149960,(1iuz_:0.4036841708,1kdi_:1.9350612016)61:0.0358333843)93:0.4264750340,PLAS_CHLFU:0.0912634161)60:0.0851222568,PLAS_SCEOB:0.1983232807)97:0.5441258566)86:0.7416172159)61:0.4194211614,(NOSZ_ALCEU:0.7139258123,1fwx_A:0.7402446496)100:2.9515582480)96:0.6126899490)98:0.5085444759,AMCY_PARVE:0.4762227748);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7701.729734
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1aac_
+|
+|    +-----AMCY_METEX
++----| (98)
+|    |                               +---1adw_A
+|    |                            +--| (73)
+|    |                            |  +----1paz_
+|    |                         +--| (42)
+|    |                         |  +--AZUP_ACHCY
+|    |         +---------------| (100)
+|    |         |               |  +------AZUP_RHILV
+|    |         |               +--| (46)
+|    |         |                  +-----------1pmy_
+|    |     +---| (61)
+|    |     |   |                +---1j5c_A
+|    |     |   |             +--| (59)
+|    |     |   |             |  +----PLAS_SYNP7
+|    |     |   |          +--| (40)
+|    |     |   |          |  +-----------1b3i_A
+|    |     |   |       +--| (66)
+|    |     |   |       |  +-----1baw_A
+|    |     |   +-------| (86)
+|    |     |           |                        +--1ag6_
+|    |     |           |                     +--| (71)
+|    |     |           |                     |  |  +--PLAS_CUCSA
+|    |     |           |                     |  +--| (73)
+|    |     |           |                     |     +---PLAS_ARATH
+|    |     |           |                 +---| (93)
+|    |     |           |                 |   +---PLAS_FRIAG
+|    |     |           |              +--| (97)
+|    |     |           |              |  +--PLAS_DAUCA
+|    |     |           |           +--| (56)
+|    |     |           |           |  +---PLAS_PHYPA
+|    |     |           |       +---| (93)
+|    |     |           |       |   |  +---1iuz_
+|    |     |           |       |   +--| (61)
+|    |     |           |       |      +---------------------1kdi_
+|    |     |           |    +--| (60)
+|    |     |           |    |  +--PLAS_CHLFU
+|    |     |           +----| (97)
+|    |     |                +--PLAS_SCEOB
+|    +-----| (96)
+|          |                                +-------NOSZ_ALCEU
+|          +--------------------------------| (100)
+|                                           +-------1fwx_A
+|
++----AMCY_PARVE
+
+
+Consensus tree in newick format: 
+
+(1aac_:0.2956542503,(AMCY_METEX:0.5519970001,(((((1adw_A:0.4297638190,1paz_:0.4598340194)73:0.1522499894,AZUP_ACHCY:0.1413324962)42:0.1100014023,(AZUP_RHILV:0.6331960423,1pmy_:1.0912878784)46:0.1398292208)100:1.4500962132,((((1j5c_A:0.3707219656,PLAS_SYNP7:0.4628987314)59:0.1706914736,1b3i_A:1.0933393246)40:0.0511068814,1baw_A:0.5770092989)66:0.2269594603,(((((((1ag6_:0.1069673516,(PLAS_CUCSA:0.1279795662,PLAS_ARATH:0.4268332673)73:0.0833252547)71:0.1376679575,PLAS_FRIAG:0.3660480829)93:0.3725476151,PLAS_DAUCA:0.2903008817)97:0.3193505638,PLAS_PHYPA:0.4277139808)56:0.1114912859,(1iuz_:0.3991258551,1kdi_:1.9357273312)61:0.0371009535)93:0.4297789018,PLAS_CHLFU:0.0910552484)60:0.0845322988,PLAS_SCEOB:0.1964395131)97:0.5178056064)86:0.7026849243)61:0.4213016250,(NOSZ_ALCEU:0.7108234216,1fwx_A:0.7411200642)100:2.9565121971)96:0.6088708156)98:0.5050343610,AMCY_PARVE:0.4685114469);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40029.treefile -m "LG+G4{1.09692}" --length 720
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40029.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40029.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:22:18 2026
+Total CPU time used: 213.292114 seconds (0h:3m:33s)
+Total wall-clock time used: 54.28999209 seconds (0h:0m:54s)
+

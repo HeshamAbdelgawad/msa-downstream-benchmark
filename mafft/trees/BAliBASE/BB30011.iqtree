@@ -1,0 +1,370 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB30011.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 65 sequences with 551 amino-acid sites
+Number of constant sites: 116 (= 21.0526% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 116 (= 21.0526% of all sites)
+Number of parsimony informative sites: 348
+Number of distinct site patterns: 505
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3782
+
+ Category  Relative_rate  Proportion
+  1         0.2059         0.2500
+  2         0.5669         0.2500
+  3         1.0424         0.2500
+  4         2.1848         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30904.7069 (s.e. 1162.3672)
+Unconstrained log-likelihood (without tree): -3401.6939
+Number of free parameters (#branches + #model parameters): 128
+Akaike information criterion (AIC) score: 62065.4139
+Corrected Akaike information criterion (AICc) score: 62143.6698
+Bayesian information criterion (BIC) score: 62617.3159
+
+Total tree length (sum of branch lengths): 38.2971
+Sum of internal branch lengths: 13.2065 (34.4843% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ldg_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------1ldg_
+|
+|                        +------1a5z_
+|                     +--| (53)
+|                     |  |                                   +--1ez4_A
+|                     |  |                                +--| (64)
+|                     |  |                                |  +----LDH_LACRE
+|                     |  |                             +--| (100)
+|                     |  |                             |  +-------LDH2_LACPL
+|                     |  |                          +--| (69)
+|                     |  |                          |  +---LDH_LACHE
+|                     |  |                       +--| (58)
+|                     |  |                       |  +--LDH_LACCA
+|                     |  |                    +--| (88)
+|                     |  |                    |  |  +--LDH_STRBO
+|                     |  |                    |  +--| (100)
+|                     |  |                    |     +--LDH1_LACLA
+|                     |  |                 +--| (100)
+|                     |  |                 |  +--LDH_LISIN
+|                     |  |              +--| (59)
+|                     |  |              |  |        +--LDH_BACSU
+|                     |  |              |  |     +--| (97)
+|                     |  |              |  |     |  +--LDHP_BACPS
+|                     |  |              |  |  +--| (85)
+|                     |  |              |  |  |  +--LDH_BACCA
+|                     |  |              |  +--| (94)
+|                     |  |              |     |     +--LDH_BACHD
+|                     |  |              |     |  +--| (74)
+|                     |  |              |     |  |  +---LDH_CORGL
+|                     |  |              |     +--| (96)
+|                     |  |              |        |  +-----LDH2_STAAM
+|                     |  |              |        +--| (88)
+|                     |  |              |           +--LDH1_STAAM
+|                     |  |           +--| (93)
+|                     |  |           |  +---LDH_BACME
+|                     |  |        +--| (47)
+|                     |  |        |  |     +----LDH2_LACLA
+|                     |  |        |  |  +--| (27)
+|                     |  |        |  |  |  |        +----LDH_MYCHY
+|                     |  |        |  |  |  |     +--| (94)
+|                     |  |        |  |  |  |     |  +-------LDH_MYCGE
+|                     |  |        |  |  |  |  +--| (99)
+|                     |  |        |  |  |  |  |  |   +-----LDH_MYCPU
+|                     |  |        |  |  |  |  |  +---| (100)
+|                     |  |        |  |  |  |  |      +-----------LDH_MYCGA
+|                     |  |        |  |  |  +--| (31)
+|                     |  |        |  |  |     +----------LDH1_BIFLO
+|                     |  |        |  +--| (37)
+|                     |  |        |     +-----LDH_BORBU
+|                     |  |     +--| (38)
+|                     |  |     |  |  +--LDH_CLOAB
+|                     |  |     |  +--| (99)
+|                     |  |     |     +--LDH_CLOPE
+|                     |  |  +--| (22)
+|                     |  |  |  +------LDH_SCHPO
+|                     |  +--| (16)
+|                     |     |   +----LDH_THEAQ
+|                     |     +---| (100)
+|                     |         +----LDH_DEIRA
+|                  +--| (99)
+|                  |  |             +--1i0z_A
+|                  |  |          +--| (97)
+|                  |  |          |  +--LDHB_ANGRO
+|                  |  |       +--| (95)
+|                  |  |       |  |     +--LDH_PETMA
+|                  |  |       |  |  +--| (65)
+|                  |  |       |  |  |  +--LDHA_BRARE
+|                  |  |       |  +--| (34)
+|                  |  |       |     |  +--LDHA_SQUAC
+|                  |  |       |     +--| (82)
+|                  |  |       |        |  +--LDHA_ALLMI
+|                  |  |       |        +--| (52)
+|                  |  |       |           |     +--LDHC_HUMAN
+|                  |  |       |           |  +--| (92)
+|                  |  |       |           |  |  +--LDHC_MOUSE
+|                  |  |       |           +--| (96)
+|                  |  |       |              +--LDHL_HUMAN
+|                  |  |    +--| (100)
+|                  |  |    |  |  +--LDH_CAEEL
+|                  |  |    |  +--| (87)
+|                  |  |    |     +--LDH_DROME
+|                  |  +----| (100)
+|                  |       |   +--LDHA_HORVU
+|                  |       +---| (100)
+|                  |           +--LDH_MAIZE
+|               +--| (70)
+|               |  +---------MDH_ARCFU
+|           +---| (100)
+|           |   |  +--------MDH_METKA
+|           |   +--| (79)
+|           |      |                                    +--1b8p_A
+|           |      |                                 +--| (57)
+|           |      |                                 |  |  +--MDH_MYCLE
+|           |      |                                 |  +--| (86)
+|           |      |                                 |     |             +--MDHP_SPIOL
+|           |      |                                 |     |          +--| (59)
+|           |      |                                 |     |          |  +--MDHP_MEDSA
+|           |      |                                 |     |       +--| (89)
+|           |      |                                 |     |       |  +--MDHP_FLABI
+|           |      |                                 |     +-------| (100)
+|           |      |                                 |             +--MDHP_MAIZE
+|           |      |                              +--| (99)
+|           |      |                              |  +--MDH_THETH
+|           |      |                           +--| (52)
+|           |      |                           |  +---MDHC_ECHGR
+|           |      |                        +--| (67)
+|           |      |                        |  +--MDHC_HUMAN
+|           |      +------------------------| (100)
+|           |                               +--MDHC_ARATH
+|        +--| (85)
+|        |  +-------MDH_AERPE
+|     +--| (98)
+|     |  +----MDH_AQUAE
+|  +--| (98)
+|  |  |     +---1guy_A
+|  |  |  +--| (67)
+|  |  |  |  +----MDH_CHLTE
+|  |  +--| (89)
+|  |     |  +--MDH_BACSU
+|  |     +--| (100)
+|  |        +--MDH_BACHD
++--| (100)
+|  |  +--MDH_RICCN
+|  +--| (88)
+|     |  +--MDH_RHILV
+|     +--| (99)
+|        +--LDH_BOTBR
+|
++---LDH_TOXGO
+
+Tree in newick format:
+
+(1ldg_:0.7661431899,((((((((1a5z_:0.7241878232,((((((((((((1ez4_A:0.1864343905,LDH_LACRE:0.5509188367)64:0.0417104764,LDH2_LACPL:0.7926965087)100:0.1947798180,LDH_LACHE:0.3977535780)69:0.0633185693,LDH_LACCA:0.1493705864)58:0.0612094569,(LDH_STRBO:0.1426624808,LDH1_LACLA:0.1503126567)100:0.2752454553)88:0.1040423648,LDH_LISIN:0.2758819968)100:0.2798392202,(((LDH_BACSU:0.2282505883,LDHP_BACPS:0.1692723105)97:0.1122221197,LDH_BACCA:0.2784933046)85:0.0449571367,((LDH_BACHD:0.3165108975,LDH_CORGL:0.4211399509)74:0.0697597324,(LDH2_STAAM:0.6176890242,LDH1_STAAM:0.2435455565)88:0.0867270925)96:0.1497222908)94:0.1255136673)59:0.0365216477,LDH_BACME:0.4133214887)93:0.1096632931,((LDH2_LACLA:0.4948984702,(((LDH_MYCHY:0.5424708884,LDH_MYCGE:0.7910769968)94:0.3705811329,(LDH_MYCPU:0.5812915239,LDH_MYCGA:1.1496763927)100:0.4130321550)99:0.3311244713,LDH1_BIFLO:1.1252550344)31:0.0864900515)27:0.0766559757,LDH_BORBU:0.6618610324)37:0.1070078498)47:0.1789148690,(LDH_CLOAB:0.1688649992,LDH_CLOPE:0.3196966215)99:0.3203453505)38:0.1522604581,LDH_SCHPO:0.6760284804)22:0.1088724231,(LDH_THEAQ:0.4968140210,LDH_DEIRA:0.5309267732)100:0.4388979184)16:0.0798321358)53:0.1238313534,((((1i0z_A:0.1112749333,LDHB_ANGRO:0.1592470018)97:0.0878620600,((LDH_PETMA:0.1594680040,LDHA_BRARE:0.1446786266)65:0.0465454106,(LDHA_SQUAC:0.1602385885,(LDHA_ALLMI:0.1122531215,((LDHC_HUMAN:0.1501198928,LDHC_MOUSE:0.2213271900)92:0.0949195172,LDHL_HUMAN:0.3207073926)96:0.1144967175)52:0.0323770025)82:0.0534458746)34:0.0188457116)95:0.1238508937,(LDH_CAEEL:0.3389353724,LDH_DROME:0.3395723967)87:0.0924539628)100:0.3614024953,(LDHA_HORVU:0.0713370512,LDH_MAIZE:0.1799346501)100:0.4536931733)100:0.5625304931)99:0.1791294263,MDH_ARCFU:0.9956405780)70:0.1243486357,(MDH_METKA:0.8600462000,(((((1b8p_A:0.3620806411,(MDH_MYCLE:0.3438978546,(((MDHP_SPIOL:0.1813327405,MDHP_MEDSA:0.1026924220)59:0.0303523849,MDHP_FLABI:0.1154899830)89:0.0692461932,MDHP_MAIZE:0.1131389761)100:0.7790172966)86:0.1240441805)57:0.0992739256,MDH_THETH:0.2726786083)99:0.3384105009,MDHC_ECHGR:0.4549635683)52:0.1497111752,MDHC_HUMAN:0.2905567633)67:0.1214079390,MDHC_ARATH:0.3274261561)100:2.3994899820)79:0.1914066062)100:0.3884475093,MDH_AERPE:0.7868336998)85:0.1887546079,MDH_AQUAE:0.5457088963)98:0.1776042918,((1guy_A:0.4100310952,MDH_CHLTE:0.5106973881)67:0.1217328855,(MDH_BACSU:0.0984285227,MDH_BACHD:0.1983013955)100:0.3345612602)89:0.1019250925)98:0.1980850153,(MDH_RICCN:0.3169959910,(MDH_RHILV:0.2339133503,LDH_BOTBR:0.2711763797)99:0.1741702929)88:0.0921932598)100:0.2376522945,LDH_TOXGO:0.4660509542);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30908.296382
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------1ldg_
+|
+|                           +------1a5z_
+|                        +--| (24)
+|                        |  |   +---LDH_THEAQ
+|                        |  +---| (100)
+|                        |      +----LDH_DEIRA
+|                     +--| (53)
+|                     |  |                                   +--1ez4_A
+|                     |  |                                +--| (64)
+|                     |  |                                |  +----LDH_LACRE
+|                     |  |                             +--| (100)
+|                     |  |                             |  +-------LDH2_LACPL
+|                     |  |                          +--| (69)
+|                     |  |                          |  +---LDH_LACHE
+|                     |  |                       +--| (58)
+|                     |  |                       |  +--LDH_LACCA
+|                     |  |                    +--| (88)
+|                     |  |                    |  |  +--LDH_STRBO
+|                     |  |                    |  +--| (100)
+|                     |  |                    |     +--LDH1_LACLA
+|                     |  |                 +--| (100)
+|                     |  |                 |  +--LDH_LISIN
+|                     |  |              +--| (59)
+|                     |  |              |  |        +--LDH_BACSU
+|                     |  |              |  |     +--| (97)
+|                     |  |              |  |     |  +--LDHP_BACPS
+|                     |  |              |  |  +--| (85)
+|                     |  |              |  |  |  +--LDH_BACCA
+|                     |  |              |  +--| (94)
+|                     |  |              |     |     +--LDH_BACHD
+|                     |  |              |     |  +--| (74)
+|                     |  |              |     |  |  +---LDH_CORGL
+|                     |  |              |     +--| (96)
+|                     |  |              |        |  +-----LDH2_STAAM
+|                     |  |              |        +--| (88)
+|                     |  |              |           +--LDH1_STAAM
+|                     |  |           +--| (93)
+|                     |  |           |  +---LDH_BACME
+|                     |  |        +--| (54)
+|                     |  |        |  |     +---LDH2_LACLA
+|                     |  |        |  |  +--| (49)
+|                     |  |        |  |  |  +-----------LDH1_BIFLO
+|                     |  |        |  +--| (52)
+|                     |  |        |     +-----LDH_BORBU
+|                     |  |     +--| (47)
+|                     |  |     |  |      +-----LDH_MYCHY
+|                     |  |     |  |   +--| (94)
+|                     |  |     |  |   |  +-------LDH_MYCGE
+|                     |  |     |  +---| (99)
+|                     |  |     |      |    +-----LDH_MYCPU
+|                     |  |     |      +----| (100)
+|                     |  |     |           +----------LDH_MYCGA
+|                     |  |  +--| (38)
+|                     |  |  |  |  +--LDH_CLOAB
+|                     |  |  |  +--| (99)
+|                     |  |  |     +--LDH_CLOPE
+|                     |  +--| (22)
+|                     |     +------LDH_SCHPO
+|                  +--| (99)
+|                  |  |             +--1i0z_A
+|                  |  |          +--| (97)
+|                  |  |          |  +--LDHB_ANGRO
+|                  |  |       +--| (95)
+|                  |  |       |  |     +--LDH_PETMA
+|                  |  |       |  |  +--| (65)
+|                  |  |       |  |  |  +--LDHA_BRARE
+|                  |  |       |  +--| (34)
+|                  |  |       |     |  +--LDHA_SQUAC
+|                  |  |       |     +--| (82)
+|                  |  |       |        |  +--LDHA_ALLMI
+|                  |  |       |        +--| (52)
+|                  |  |       |           |     +--LDHC_HUMAN
+|                  |  |       |           |  +--| (92)
+|                  |  |       |           |  |  +--LDHC_MOUSE
+|                  |  |       |           +--| (96)
+|                  |  |       |              +--LDHL_HUMAN
+|                  |  |    +--| (100)
+|                  |  |    |  |  +--LDH_CAEEL
+|                  |  |    |  +--| (87)
+|                  |  |    |     +--LDH_DROME
+|                  |  +----| (100)
+|                  |       |   +--LDHA_HORVU
+|                  |       +---| (100)
+|                  |           +--LDH_MAIZE
+|               +--| (70)
+|               |  +---------MDH_ARCFU
+|           +---| (100)
+|           |   |  +--------MDH_METKA
+|           |   +--| (79)
+|           |      |                                    +--1b8p_A
+|           |      |                                 +--| (57)
+|           |      |                                 |  |  +--MDH_MYCLE
+|           |      |                                 |  +--| (86)
+|           |      |                                 |     |             +--MDHP_SPIOL
+|           |      |                                 |     |          +--| (59)
+|           |      |                                 |     |          |  +--MDHP_MEDSA
+|           |      |                                 |     |       +--| (89)
+|           |      |                                 |     |       |  +--MDHP_FLABI
+|           |      |                                 |     +-------| (100)
+|           |      |                                 |             +--MDHP_MAIZE
+|           |      |                              +--| (99)
+|           |      |                              |  +--MDH_THETH
+|           |      |                           +--| (52)
+|           |      |                           |  +---MDHC_ECHGR
+|           |      |                        +--| (67)
+|           |      |                        |  +--MDHC_HUMAN
+|           |      +------------------------| (100)
+|           |                               +--MDHC_ARATH
+|        +--| (85)
+|        |  +-------MDH_AERPE
+|     +--| (98)
+|     |  +----MDH_AQUAE
+|  +--| (98)
+|  |  |     +---1guy_A
+|  |  |  +--| (67)
+|  |  |  |  +----MDH_CHLTE
+|  |  +--| (89)
+|  |     |  +--MDH_BACSU
+|  |     +--| (100)
+|  |        +--MDH_BACHD
++--| (100)
+|  |  +--MDH_RICCN
+|  +--| (88)
+|     |  +--MDH_RHILV
+|     +--| (99)
+|        +--LDH_BOTBR
+|
++---LDH_TOXGO
+
+
+Consensus tree in newick format: 
+
+(1ldg_:0.7663657977,(((((((((1a5z_:0.6826971699,(LDH_THEAQ:0.4639708977,LDH_DEIRA:0.5598087710)100:0.4227811362)24:0.1024901078,((((((((((((1ez4_A:0.1870174879,LDH_LACRE:0.5496958646)64:0.0419396704,LDH2_LACPL:0.7903628684)100:0.1940359058,LDH_LACHE:0.3973329400)69:0.0640781137,LDH_LACCA:0.1489917533)58:0.0606586094,(LDH_STRBO:0.1429771855,LDH1_LACLA:0.1499685436)100:0.2746744805)88:0.1060576847,LDH_LISIN:0.2739082121)100:0.2758566160,(((LDH_BACSU:0.2296993098,LDHP_BACPS:0.1680916691)97:0.1130909785,LDH_BACCA:0.2785000621)85:0.0434535518,((LDH_BACHD:0.3160571654,LDH_CORGL:0.4211674048)74:0.0695076376,(LDH2_STAAM:0.6181704062,LDH1_STAAM:0.2421915700)88:0.0883967214)96:0.1506681829)94:0.1272242254)59:0.0334660137,LDH_BACME:0.4131351950)93:0.1195166540,((LDH2_LACLA:0.4351031555,LDH1_BIFLO:1.1687794159)49:0.1110262257,LDH_BORBU:0.6505012947)52:0.1076883193)54:0.1149904595,((LDH_MYCHY:0.5665622541,LDH_MYCGE:0.7702531913)94:0.2916540442,(LDH_MYCPU:0.6319950409,LDH_MYCGA:1.1029540824)100:0.4795761546)99:0.3923328054)47:0.1058714104,(LDH_CLOAB:0.1701361939,LDH_CLOPE:0.3184199980)99:0.3057239022)38:0.1405297994,LDH_SCHPO:0.7093847689)22:0.0995300939)53:0.1430962551,((((1i0z_A:0.1113343791,LDHB_ANGRO:0.1592814196)97:0.0878867094,((LDH_PETMA:0.1593850697,LDHA_BRARE:0.1447725936)65:0.0466144397,(LDHA_SQUAC:0.1602306595,(LDHA_ALLMI:0.1121388916,((LDHC_HUMAN:0.1502320563,LDHC_MOUSE:0.2213136289)92:0.0949135208,LDHL_HUMAN:0.3206057758)96:0.1146791480)52:0.0326086773)82:0.0532057458)34:0.0188392534)95:0.1242242476,(LDH_CAEEL:0.3387243968,LDH_DROME:0.3393949405)87:0.0920658506)100:0.3642106474,(LDHA_HORVU:0.0703885536,LDH_MAIZE:0.1808893800)100:0.4505899580)100:0.5486966579)99:0.1879942179,MDH_ARCFU:1.0065622991)70:0.1234225440,(MDH_METKA:0.8711487889,(((((1b8p_A:0.3621789130,(MDH_MYCLE:0.3439076422,(((MDHP_SPIOL:0.1814673301,MDHP_MEDSA:0.1026966261)59:0.0304507137,MDHP_FLABI:0.1155587368)89:0.0690442393,MDHP_MAIZE:0.1135437868)100:0.7788572243)86:0.1240196932)57:0.0992563812,MDH_THETH:0.2726526548)99:0.3382282178,MDHC_ECHGR:0.4542112762)52:0.1505301546,MDHC_HUMAN:0.2905382117)67:0.1230990817,MDHC_ARATH:0.3257995435)100:2.3875395508)79:0.1948903824)100:0.3831318747,MDH_AERPE:0.7880717841)85:0.1848767598,MDH_AQUAE:0.5487568096)98:0.1737630092,((1guy_A:0.4098188526,MDH_CHLTE:0.5104129879)67:0.1221699593,(MDH_BACSU:0.0980289489,MDH_BACHD:0.1985108238)100:0.3340857492)89:0.1020670343)98:0.1987145373,(MDH_RICCN:0.3175230251,(MDH_RHILV:0.2343679746,LDH_BOTBR:0.2707186638)99:0.1735833435)88:0.0911371583)100:0.2381691630,LDH_TOXGO:0.4656852671);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB30011.treefile -m "LG+G4{1.37822}" --length 551
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB30011.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB30011.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:53:15 2026
+Total CPU time used: 2025.088149 seconds (0h:33m:45s)
+Total wall-clock time used: 1058.846655 seconds (0h:17m:38s)
+

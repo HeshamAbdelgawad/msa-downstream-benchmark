@@ -1,0 +1,406 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20003.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 74 sequences with 902 amino-acid sites
+Number of constant sites: 89 (= 9.86696% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 89 (= 9.86696% of all sites)
+Number of parsimony informative sites: 475
+Number of distinct site patterns: 864
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9928
+
+ Category  Relative_rate  Proportion
+  1         0.1355         0.2500
+  2         0.4746         0.2500
+  3         0.9988         0.2500
+  4         2.3911         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -48315.8503 (s.e. 1784.3752)
+Unconstrained log-likelihood (without tree): -6076.3292
+Number of free parameters (#branches + #model parameters): 146
+Akaike information criterion (AIC) score: 96923.7006
+Corrected Akaike information criterion (AICc) score: 96980.5536
+Bayesian information criterion (BIC) score: 97625.1744
+
+Total tree length (sum of branch lengths): 60.2021
+Sum of internal branch lengths: 19.3812 (32.1936% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1o20_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1o20_A
+|
+|                 +--PROA_BACAA
+|              +--| (90)
+|              |  |  +--PROA_BACSU
+|              |  +--| (93)
+|              |     +--PROA_OCEIH
+|           +--| (24)
+|           |  |  +--PROA_BACHD
+|           |  +--| (17)
+|           |     |                           +----------1ad3_A
+|           |     +---------------------------| (100)
+|           |                                 +----------------------------1eyy_A
+|        +--| (16)
+|        |  |           +--PROA_STRMU
+|        |  |        +--| (76)
+|        |  |        |  |  +--PROA_STRP3
+|        |  |        |  +--| (71)
+|        |  |        |     +--PROA_STRA3
+|        |  |     +--| (100)
+|        |  |     |  +--PROA_STRTR
+|        |  |  +--| (100)
+|        |  |  |  +--PROA_LACLA
+|        |  +--| (77)
+|        |     |     +--PROA_ENTFA
+|        |     |  +--| (89)
+|        |     |  |  +--PROA_LACPL
+|        |     +--| (65)
+|        |        +--PROA_LISIN
+|     +--| (66)
+|     |  |              +--PROA_AQUAE
+|     |  |           +--| (91)
+|     |  |           |  +--PROA_LEPIN
+|     |  |        +--| (72)
+|     |  |        |  |                    +--PROA_PSEAE
+|     |  |        |  |                 +--| (99)
+|     |  |        |  |                 |  +--PROA_PSEPK
+|     |  |        |  |              +--| (52)
+|     |  |        |  |              |  |  +--PROA_CHRVO
+|     |  |        |  |              |  +--| (67)
+|     |  |        |  |              |     +--PROA_NITEU
+|     |  |        |  |           +--| (60)
+|     |  |        |  |           |  +--PROA_RALSO
+|     |  |        |  |        +--| (100)
+|     |  |        |  |        |  +--PROA_BORBR
+|     |  |        |  |     +--| (100)
+|     |  |        |  |     |  |              +--PROA_RHILO
+|     |  |        |  |     |  |           +--| (88)
+|     |  |        |  |     |  |           |  +--PROA_BRUME
+|     |  |        |  |     |  |        +--| (64)
+|     |  |        |  |     |  |        |  +--PROA_RHIME
+|     |  |        |  |     |  |     +--| (100)
+|     |  |        |  |     |  |     |  +--PROA_AGRT5
+|     |  |        |  |     |  |  +--| (89)
+|     |  |        |  |     |  |  |  +--PROA_BRAJA
+|     |  |        |  |     |  +--| (100)
+|     |  |        |  |     |     +--PROA_CAUCR
+|     |  |        |  |  +--| (93)
+|     |  |        |  |  |  +--PROA_RHOBA
+|     |  |        |  +--| (81)
+|     |  |        |     |     +--PROA_MEIRU
+|     |  |        |     |  +--| (100)
+|     |  |        |     |  |  +--PROA_THETH
+|     |  |        |     +--| (96)
+|     |  |        |        |  +--PROA_XANAC
+|     |  |        |        +--| (100)
+|     |  |        |           +--PROA_XYLFA
+|     |  |     +--| (27)
+|     |  |     |  |           +--PROA_WOLSU
+|     |  |     |  |        +--| (98)
+|     |  |     |  |        |  +--PROA_HELHP
+|     |  |     |  |     +--| (30)
+|     |  |     |  |     |  |     +--PROA_CHLTE
+|     |  |     |  |     |  |  +--| (100)
+|     |  |     |  |     |  |  |  +--PROA_BACTN
+|     |  |     |  |     |  +--| (23)
+|     |  |     |  |     |     +---PROA_CAMJE
+|     |  |     |  |  +--| (21)
+|     |  |     |  |  |  |           +--PROA_SYNEL
+|     |  |     |  |  |  |        +--| (52)
+|     |  |     |  |  |  |        |  |  +--PROA_SYNPX
+|     |  |     |  |  |  |        |  +--| (100)
+|     |  |     |  |  |  |        |     |  +--PROA_PROMM
+|     |  |     |  |  |  |        |     +--| (42)
+|     |  |     |  |  |  |        |        |  +--PROA_PROMA
+|     |  |     |  |  |  |        |        +--| (75)
+|     |  |     |  |  |  |        |           +--PROA_PROMP
+|     |  |     |  |  |  |     +--| (99)
+|     |  |     |  |  |  |     |  |  +--PROA_ANASP
+|     |  |     |  |  |  |     |  +--| (88)
+|     |  |     |  |  |  |     |     +--PROA_SYNY3
+|     |  |     |  |  |  |  +--| (82)
+|     |  |     |  |  |  |  |  |           +--P5CS_MESCR
+|     |  |     |  |  |  |  |  |        +--| (77)
+|     |  |     |  |  |  |  |  |        |  +--P5CS_ACTCH
+|     |  |     |  |  |  |  |  |     +--| (68)
+|     |  |     |  |  |  |  |  |     |  +--P5C1_ARATH
+|     |  |     |  |  |  |  |  |  +--| (100)
+|     |  |     |  |  |  |  |  |  |  +--P5CS_ORYSA
+|     |  |     |  |  |  |  |  +--| (95)
+|     |  |     |  |  |  |  |     |  +---P5CS_HUMAN
+|     |  |     |  |  |  |  |     +--| (93)
+|     |  |     |  |  |  |  |        +--P5CS_CAEEL
+|     |  |     |  |  |  +--| (95)
+|     |  |     |  |  |     +--PROA_METAC
+|     |  |     |  +--| (21)
+|     |  |     |     |           +--PROA_ECO57
+|     |  |     |     |        +--| (98)
+|     |  |     |     |        |  |  +--PROA_PHOLL
+|     |  |     |     |        |  +--| (96)
+|     |  |     |     |        |     +--PROA_SERMA
+|     |  |     |     |     +--| (98)
+|     |  |     |     |     |  |  +--PROA_HAEIN
+|     |  |     |     |     |  +--| (100)
+|     |  |     |     |     |     +--PROA_PASMU
+|     |  |     |     |  +--| (100)
+|     |  |     |     |  |  |  +--PROA_VIBCH
+|     |  |     |     |  |  +--| (47)
+|     |  |     |     |  |     +--PROA_SHEON
+|     |  |     |     +--| (100)
+|     |  |     |        +--PROA_DEIRA
+|     |  |  +--| (20)
+|     |  |  |  |  +--PROA_NEIMA
+|     |  |  |  +--| (100)
+|     |  |  |     +--PROA_STRPN
+|     |  +--| (25)
+|     |     |     +--PROA_BIFLO
+|     |     |  +--| (70)
+|     |     |  |  |     +--PROA_MYCLE
+|     |     |  |  |  +--| (90)
+|     |     |  |  |  |  +--PROA_COREF
+|     |     |  |  +--| (86)
+|     |     |  |     +--PROA_STRAW
+|     |     +--| (42)
+|     |        +---PROA_TREPA
+|  +--| (49)
+|  |  +--PROA_CLOPE
++--| (78)
+|  |     +--PROA_CLOAB
+|  |  +--| (89)
+|  |  |  +--PROA_CLOTE
+|  +--| (82)
+|     +--PROA_THETN
+|
+|  +--PROA_GLOVI
++--| (85)
+   +---------Y461_SYNY3
+
+Tree in newick format:
+
+(1o20_A:0.4708253067,((((((PROA_BACAA:0.3529334726,(PROA_BACSU:0.3413705905,PROA_OCEIH:0.4308872016)93:0.1569608800)90:0.1366131768,(PROA_BACHD:0.3698639181,(1ad3_A:2.9702490446,1eyy_A:7.4489882616)100:7.2533276150)17:0.0786962792)24:0.2398974801,((((PROA_STRMU:0.2504036012,(PROA_STRP3:0.2278097357,PROA_STRA3:0.2138391398)71:0.0511993825)76:0.0339179878,PROA_STRTR:0.1830984062)100:0.1342423090,PROA_LACLA:0.3058654035)100:0.3243656570,((PROA_ENTFA:0.2405942505,PROA_LACPL:0.3928815136)89:0.1255572956,PROA_LISIN:0.3607401069)65:0.0917457485)77:0.0783975652)16:0.0493373275,(((((PROA_AQUAE:0.5896296737,PROA_LEPIN:1.0159160662)91:0.2349465162,(((((((PROA_PSEAE:0.1027411598,PROA_PSEPK:0.2494656009)99:0.1379633013,(PROA_CHRVO:0.2910907545,PROA_NITEU:0.2825329360)67:0.0667930719)52:0.0466289057,PROA_RALSO:0.3714447515)60:0.0784253121,PROA_BORBR:0.3978527814)100:0.1797803992,(((((PROA_RHILO:0.1971973435,PROA_BRUME:0.1945891838)88:0.0837252142,PROA_RHIME:0.2029004606)64:0.0539429543,PROA_AGRT5:0.1951425440)100:0.1577996475,PROA_BRAJA:0.3285335051)89:0.1420366762,PROA_CAUCR:0.4603870318)100:0.2906710896)100:0.1293936941,PROA_RHOBA:0.7065029349)93:0.0666321895,((PROA_MEIRU:0.3321852542,PROA_THETH:0.5299497495)100:0.3433187747,(PROA_XANAC:0.1866795515,PROA_XYLFA:0.2199522792)100:0.5078776168)96:0.1179218222)81:0.0388967116)72:0.0462666746,((((PROA_WOLSU:0.5077398640,PROA_HELHP:0.7599809678)98:0.2618946219,((PROA_CHLTE:0.4452891025,PROA_BACTN:0.4898345247)100:0.6509981384,PROA_CAMJE:1.2063942794)23:0.1059074116)30:0.1161883163,((((PROA_SYNEL:0.2620945831,(PROA_SYNPX:0.2347152144,(PROA_PROMM:0.1747612529,(PROA_PROMA:0.2799863983,PROA_PROMP:0.6417757024)75:0.2182645457)42:0.0391863178)100:0.4185467769)52:0.1223703274,(PROA_ANASP:0.2884563898,PROA_SYNY3:0.3195942760)88:0.0572667965)99:0.2425632789,((((P5CS_MESCR:0.1282081190,P5CS_ACTCH:0.1060899509)77:0.0298072916,P5C1_ARATH:0.1719034390)68:0.0262507331,P5CS_ORYSA:0.1441108958)100:0.6682463835,(P5CS_HUMAN:1.0922785576,P5CS_CAEEL:0.7825432941)93:0.4074417902)95:0.5340272486)82:0.0947536062,PROA_METAC:0.7822394423)95:0.3919482922)21:0.0355362837,((((PROA_ECO57:0.1993825493,(PROA_PHOLL:0.2014095297,PROA_SERMA:0.1159955336)96:0.1013402806)98:0.1304752098,(PROA_HAEIN:0.2058707904,PROA_PASMU:0.1299404887)100:0.2233856044)98:0.1232830281,(PROA_VIBCH:0.4024714355,PROA_SHEON:0.5259178715)47:0.0500603281)100:0.2038412081,PROA_DEIRA:0.7307295405)100:0.2505556247)21:0.0669857413)27:0.0838935004,(PROA_NEIMA:0.1832326783,PROA_STRPN:0.2694230958)100:0.6214437405)20:0.0455052978,((PROA_BIFLO:0.8698956241,((PROA_MYCLE:0.3392384773,PROA_COREF:0.5676253594)90:0.2315999222,PROA_STRAW:0.3674757973)86:0.1404686597)70:0.0721231912,PROA_TREPA:1.1287160472)42:0.1189517556)25:0.1123613275)66:0.0956953092,PROA_CLOPE:0.3849729104)49:0.0420153207,((PROA_CLOAB:0.3528488610,PROA_CLOTE:0.3715554853)89:0.0894202170,PROA_THETN:0.3704275005)82:0.0786293043)78:0.1753424157,(PROA_GLOVI:0.2813948171,Y461_SYNY3:2.5893128149)85:0.4253608292);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -48320.576097
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1o20_A
+|
+|                 +--PROA_BACAA
+|              +--| (90)
+|              |  |  +--PROA_BACSU
+|              |  +--| (93)
+|              |     +--PROA_OCEIH
+|           +--| (79)
+|           |  +--PROA_BACHD
+|        +--| (52)
+|        |  |           +--PROA_STRMU
+|        |  |        +--| (76)
+|        |  |        |  |  +--PROA_STRP3
+|        |  |        |  +--| (71)
+|        |  |        |     +--PROA_STRA3
+|        |  |     +--| (100)
+|        |  |     |  +--PROA_STRTR
+|        |  |  +--| (100)
+|        |  |  |  +--PROA_LACLA
+|        |  +--| (77)
+|        |     |     +--PROA_ENTFA
+|        |     |  +--| (89)
+|        |     |  |  +--PROA_LACPL
+|        |     +--| (65)
+|        |        +--PROA_LISIN
+|     +--| (66)
+|     |  |                 +--PROA_AQUAE
+|     |  |              +--| (91)
+|     |  |              |  +--PROA_LEPIN
+|     |  |           +--| (72)
+|     |  |           |  |                    +--PROA_PSEAE
+|     |  |           |  |                 +--| (99)
+|     |  |           |  |                 |  +--PROA_PSEPK
+|     |  |           |  |              +--| (52)
+|     |  |           |  |              |  |  +--PROA_CHRVO
+|     |  |           |  |              |  +--| (67)
+|     |  |           |  |              |     +--PROA_NITEU
+|     |  |           |  |           +--| (60)
+|     |  |           |  |           |  +--PROA_RALSO
+|     |  |           |  |        +--| (100)
+|     |  |           |  |        |  +--PROA_BORBR
+|     |  |           |  |     +--| (100)
+|     |  |           |  |     |  |              +--PROA_RHILO
+|     |  |           |  |     |  |           +--| (88)
+|     |  |           |  |     |  |           |  +--PROA_BRUME
+|     |  |           |  |     |  |        +--| (64)
+|     |  |           |  |     |  |        |  +--PROA_RHIME
+|     |  |           |  |     |  |     +--| (100)
+|     |  |           |  |     |  |     |  +--PROA_AGRT5
+|     |  |           |  |     |  |  +--| (89)
+|     |  |           |  |     |  |  |  +--PROA_BRAJA
+|     |  |           |  |     |  +--| (100)
+|     |  |           |  |     |     +--PROA_CAUCR
+|     |  |           |  |  +--| (93)
+|     |  |           |  |  |  +--PROA_RHOBA
+|     |  |           |  +--| (81)
+|     |  |           |     |     +--PROA_MEIRU
+|     |  |           |     |  +--| (100)
+|     |  |           |     |  |  +--PROA_THETH
+|     |  |           |     +--| (96)
+|     |  |           |        |  +--PROA_XANAC
+|     |  |           |        +--| (100)
+|     |  |           |           +--PROA_XYLFA
+|     |  |        +--| (27)
+|     |  |        |  |              +--PROA_WOLSU
+|     |  |        |  |           +--| (98)
+|     |  |        |  |           |  +--PROA_HELHP
+|     |  |        |  |        +--| (57)
+|     |  |        |  |        |  +---PROA_CAMJE
+|     |  |        |  |     +--| (30)
+|     |  |        |  |     |  |  +--PROA_CHLTE
+|     |  |        |  |     |  +--| (100)
+|     |  |        |  |     |     +--PROA_BACTN
+|     |  |        |  |  +--| (21)
+|     |  |        |  |  |  |           +--PROA_SYNEL
+|     |  |        |  |  |  |        +--| (52)
+|     |  |        |  |  |  |        |  |     +--PROA_SYNPX
+|     |  |        |  |  |  |        |  |  +--| (49)
+|     |  |        |  |  |  |        |  |  |  +--PROA_PROMM
+|     |  |        |  |  |  |        |  +--| (100)
+|     |  |        |  |  |  |        |     |  +--PROA_PROMA
+|     |  |        |  |  |  |        |     +--| (75)
+|     |  |        |  |  |  |        |        +--PROA_PROMP
+|     |  |        |  |  |  |     +--| (99)
+|     |  |        |  |  |  |     |  |  +--PROA_ANASP
+|     |  |        |  |  |  |     |  +--| (88)
+|     |  |        |  |  |  |     |     +--PROA_SYNY3
+|     |  |        |  |  |  |  +--| (82)
+|     |  |        |  |  |  |  |  |           +--P5CS_MESCR
+|     |  |        |  |  |  |  |  |        +--| (77)
+|     |  |        |  |  |  |  |  |        |  +--P5CS_ACTCH
+|     |  |        |  |  |  |  |  |     +--| (68)
+|     |  |        |  |  |  |  |  |     |  +--P5C1_ARATH
+|     |  |        |  |  |  |  |  |  +--| (100)
+|     |  |        |  |  |  |  |  |  |  +--P5CS_ORYSA
+|     |  |        |  |  |  |  |  +--| (95)
+|     |  |        |  |  |  |  |     |  +---P5CS_HUMAN
+|     |  |        |  |  |  |  |     +--| (93)
+|     |  |        |  |  |  |  |        +--P5CS_CAEEL
+|     |  |        |  |  |  +--| (95)
+|     |  |        |  |  |     +--PROA_METAC
+|     |  |        |  +--| (21)
+|     |  |        |     |           +--PROA_ECO57
+|     |  |        |     |        +--| (98)
+|     |  |        |     |        |  |  +--PROA_PHOLL
+|     |  |        |     |        |  +--| (96)
+|     |  |        |     |        |     +--PROA_SERMA
+|     |  |        |     |     +--| (98)
+|     |  |        |     |     |  |  +--PROA_HAEIN
+|     |  |        |     |     |  +--| (100)
+|     |  |        |     |     |     +--PROA_PASMU
+|     |  |        |     |  +--| (100)
+|     |  |        |     |  |  |  +--PROA_VIBCH
+|     |  |        |     |  |  +--| (47)
+|     |  |        |     |  |     +--PROA_SHEON
+|     |  |        |     +--| (100)
+|     |  |        |        +--PROA_DEIRA
+|     |  |     +--| (30)
+|     |  |     |  |                            +---------1ad3_A
+|     |  |     |  +----------------------------| (100)
+|     |  |     |                               +---------------------------1eyy_A
+|     |  |  +--| (21)
+|     |  |  |  |  +--PROA_NEIMA
+|     |  |  |  +--| (100)
+|     |  |  |     +--PROA_STRPN
+|     |  +--| (57)
+|     |     |     +--PROA_BIFLO
+|     |     |  +--| (70)
+|     |     |  |  |     +--PROA_MYCLE
+|     |     |  |  |  +--| (90)
+|     |     |  |  |  |  +--PROA_COREF
+|     |     |  |  +--| (86)
+|     |     |  |     +--PROA_STRAW
+|     |     +--| (42)
+|     |        +---PROA_TREPA
+|  +--| (49)
+|  |  +--PROA_CLOPE
++--| (78)
+|  |     +--PROA_CLOAB
+|  |  +--| (89)
+|  |  |  +--PROA_CLOTE
+|  +--| (82)
+|     +--PROA_THETN
+|
+|  +--PROA_GLOVI
++--| (85)
+   +--------Y461_SYNY3
+
+
+Consensus tree in newick format: 
+
+(1o20_A:0.4687412294,((((((PROA_BACAA:0.3548316640,(PROA_BACSU:0.3414693594,PROA_OCEIH:0.4277989449)93:0.1529890255)90:0.1352058248,PROA_BACHD:0.4489216964)79:0.2366083869,((((PROA_STRMU:0.2496148316,(PROA_STRP3:0.2270470071,PROA_STRA3:0.2129505428)71:0.0511229772)76:0.0337048422,PROA_STRTR:0.1826188630)100:0.1335103813,PROA_LACLA:0.3047390961)100:0.3221781898,((PROA_ENTFA:0.2403827289,PROA_LACPL:0.3907883915)89:0.1246658146,PROA_LISIN:0.3590128309)65:0.0925816236)77:0.0771258253)52:0.0493019829,((((((PROA_AQUAE:0.5871209464,PROA_LEPIN:1.0106281992)91:0.2335203929,(((((((PROA_PSEAE:0.1024255005,PROA_PSEPK:0.2485369731)99:0.1375492706,(PROA_CHRVO:0.2898746035,PROA_NITEU:0.2814209683)67:0.0663852725)52:0.0466316247,PROA_RALSO:0.3698319655)60:0.0781155461,PROA_BORBR:0.3960713762)100:0.1789271103,(((((PROA_RHILO:0.1964530597,PROA_BRUME:0.1938436531)88:0.0834099567,PROA_RHIME:0.2021317859)64:0.0537451405,PROA_AGRT5:0.1943436938)100:0.1574948188,PROA_BRAJA:0.3270235099)89:0.1412462879,PROA_CAUCR:0.4580723921)100:0.2896174072)100:0.1290748901,PROA_RHOBA:0.7042637129)93:0.0667806519,((PROA_MEIRU:0.3305457162,PROA_THETH:0.5280050650)100:0.3426812069,(PROA_XANAC:0.1858699625,PROA_XYLFA:0.2190082181)100:0.5048553442)96:0.1171541680)81:0.0389653514)72:0.0471204362,(((((PROA_WOLSU:0.5036125861,PROA_HELHP:0.7546340318)98:0.2146198448,PROA_CAMJE:1.2415033954)57:0.0772436181,(PROA_CHLTE:0.4441225638,PROA_BACTN:0.4886881609)100:0.7212203049)30:0.1038436087,((((PROA_SYNEL:0.2698134683,((PROA_SYNPX:0.2541469187,PROA_PROMM:0.1878414161)49:0.0409359995,(PROA_PROMA:0.2829832683,PROA_PROMP:0.6300543148)75:0.1908988955)100:0.4022974147)52:0.1118745160,(PROA_ANASP:0.2846606228,PROA_SYNY3:0.3219499647)88:0.0605610783)99:0.2416042756,((((P5CS_MESCR:0.1279141028,P5CS_ACTCH:0.1059045850)77:0.0297957860,P5C1_ARATH:0.1714636564)68:0.0262904007,P5CS_ORYSA:0.1435534869)100:0.6678278563,(P5CS_HUMAN:1.0888511324,P5CS_CAEEL:0.7801058108)93:0.4036012573)95:0.5284227114)82:0.0942596692,PROA_METAC:0.7782216372)95:0.3836772072)21:0.0397954410,((((PROA_ECO57:0.1987138505,(PROA_PHOLL:0.2007845483,PROA_SERMA:0.1155882760)96:0.1010356541)98:0.1298846415,(PROA_HAEIN:0.2050432956,PROA_PASMU:0.1295518928)100:0.2226119097)98:0.1229033378,(PROA_VIBCH:0.4002951624,PROA_SHEON:0.5241657972)47:0.0497670027)100:0.2033109728,PROA_DEIRA:0.7277731489)100:0.2467660527)21:0.0674269160)27:0.0827740658,(1ad3_A:2.8898345973,1eyy_A:7.7187072686)100:8.1319742273)30:0.0000028111,(PROA_NEIMA:0.1829357931,PROA_STRPN:0.2677795197)100:0.6206461695)21:0.0448105027,((PROA_BIFLO:0.8672200996,((PROA_MYCLE:0.3379162760,PROA_COREF:0.5654140309)90:0.2302663050,PROA_STRAW:0.3663073297)86:0.1400070397)70:0.0723117616,PROA_TREPA:1.1248736224)42:0.1185522361)57:0.1114079009)66:0.0956922153,PROA_CLOPE:0.3837213157)49:0.0418795071,((PROA_CLOAB:0.3512412130,PROA_CLOTE:0.3700051835)89:0.0892441210,PROA_THETN:0.3690025979)82:0.0782096819)78:0.1746627345,(PROA_GLOVI:0.2803891780,Y461_SYNY3:2.5822763814)85:0.4234019412);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20003.treefile -m "LG+G4{0.992759}" --length 902
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20003.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20003.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:40:37 2026
+Total CPU time used: 1326.504592 seconds (0h:22m:6s)
+Total wall-clock time used: 337.359381 seconds (0h:5m:37s)
+

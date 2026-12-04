@@ -1,0 +1,55 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=8;
+TAXLABELS
+[1] '1evu_A'
+[2] '1g0d_A'
+[3] '1l9m_A'
+[4] 'TGM5_HUMAN'
+[5] 'TGM4_HUMAN'
+[6] 'EP42_HUMAN'
+[7] 'ANNU_SCHAM'
+[8] 'TGMH_TACTR'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=8 nsplits=32;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	96	 3 4,
+	100	 6,
+	39	 3 4 6,
+	89	 1 5 7 8,
+	100	 5,
+	83	 1 7 8,
+	100	 7,
+	66	 1 8,
+	100	 8,
+	100	 1,
+	57	 2 6,
+	7	 5 7,
+	31	 7 8,
+	7	 5 7 8,
+	3	 5 6,
+	10	 2 5 6,
+	1	 1 3 4 8,
+	0	 1 2 7 8,
+	2	 4 6,
+	1	 3 6,
+	2	 1 5 8,
+	2	 2 4 6,
+	1	 5 8,
+	2	 2 3 4,
+	2	 1 5,
+	0	 1 5 7,
+	0	 2 5,
+	0	 1 7,
+	0	 1 3 7 8,
+;
+END; [Splits]
+

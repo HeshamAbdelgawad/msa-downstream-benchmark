@@ -1,0 +1,237 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40042.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 31 sequences with 1095 amino-acid sites
+Number of constant sites: 217 (= 19.8174% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 217 (= 19.8174% of all sites)
+Number of parsimony informative sites: 269
+Number of distinct site patterns: 805
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4138
+
+ Category  Relative_rate  Proportion
+  1         0.2117         0.2500
+  2         0.5735         0.2500
+  3         1.0449         0.2500
+  4         2.1698         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21977.1401 (s.e. 855.8352)
+Unconstrained log-likelihood (without tree): -7133.8899
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 44074.2801
+Corrected Akaike information criterion (AICc) score: 44081.3594
+Bayesian information criterion (BIC) score: 44374.1907
+
+Total tree length (sum of branch lengths): 54.7471
+Sum of internal branch lengths: 13.1661 (24.0490% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Y432_LISMO' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------------------------Y432_LISMO
+|
+|                                                            +---------FOX2_CANTR
+|                                          +-----------------| (100)
+|                                          |                 +-----------1gz6_A
+|                                      +---| (43)
+|                                      |   +------------PHAB_ACISP
+|                                   +--| (33)
+|                                   |  +------------DHB8_HUMAN
+|                                +--| (32)
+|                                |  |  +-------FABG_HAEIN
+|                                |  +--| (45)
+|                                |     +------FABG_AQUAE
+|                             +--| (33)
+|                             |  |       +--FABG_CUPLA
+|                             |  +-------| (100)
+|                             |          +----FABG_ARATH
+|                         +---| (66)
+|                         |   +-------------FABG_MYCAV
+|                      +--| (28)
+|                      |  |              +-----BDHA_ALCEU
+|                      |  +--------------| (100)
+|                      |                 +-----BDHA_RHIME
+|                   +--| (23)
+|                   |  +--------------------1o5i_A
+|                +**| (12)
+|                |  |                 +----------------------YUSZ_BACSU
+|                |  |  +--------------| (99)
+|                |  |  |              +----------------------------1fds_
+|                |  +--| (16)
+|                |     |                         +-------------1a4u_A
+|                |     +-------------------------| (100)
+|                |                               +-------------ADHR_DROAM
+|             +--| (30)
+|             |  +--------------------1doh_A
+|          +--| (17)
+|          |  +----------------------1ae1_A
+|       +--| (15)
+|       |  |           +------------LVR_LEIAQ
+|       |  |        +--| (79)
+|       |  |        |  +--------------2hsd_A
+|       |  |     +--| (23)
+|       |  |     |  |                       +----------------1eny_
+|       |  |     |  +-----------------------| (100)
+|       |  |     |                          +-------------------FABI_BUCAP
+|       |  |  +--| (23)
+|       |  |  |  +---------------------------YUXG_BACSU
+|       |  +--| (32)
+|       |     |  +---------Y325_THEMA
+|       |     +--| (30)
+|       |        |  +------------HCDR_XANP2
+|       |        +--| (44)
+|       |           +--------------------Y4VI_RHISN
+|   +---| (35)
+|   |   |     +-----------------1cyd_A
+|   |   +-----| (74)
+|   |         +------------------1h5q_A
++---| (65)
+|   +-------------------LIMC_RHOER
+|
++---------------------------------DHS1_MOUSE
+
+Tree in newick format:
+
+(Y432_LISMO:2.0725831683,((((((((((((((FOX2_CANTR:0.8336449944,1gz6_A:1.0006827215)100:1.5523781400,PHAB_ACISP:1.0993120493)43:0.3371378072,DHB8_HUMAN:1.1051173825)33:0.2374888465,(FABG_HAEIN:0.6915338284,FABG_AQUAE:0.5928760388)45:0.1638726688)32:0.1331408370,(FABG_CUPLA:0.1124711572,FABG_ARATH:0.4788217661)100:0.7309985643)33:0.1007748055,FABG_MYCAV:1.1882150062)66:0.3619156018,(BDHA_ALCEU:0.5457313622,BDHA_RHIME:0.4918127660)100:1.2589408370)28:0.1023460066,1o5i_A:1.7748860899)23:0.1100628351,((YUSZ_BACSU:1.8885479417,1fds_:2.3912928166)99:1.2644164950,(1a4u_A:1.1759009741,ADHR_DROAM:1.1668219936)100:2.1466024620)16:0.1454811252)12:0.0000028682,1doh_A:1.7469303779)30:0.1331178632,1ae1_A:1.9101955065)17:0.0826209880,((((LVR_LEIAQ:1.1237583052,2hsd_A:1.2804921751)79:0.2483497180,(1eny_:1.4592684059,FABI_BUCAP:1.6488690504)100:2.0243786360)23:0.0808076546,YUXG_BACSU:2.3340597695)23:0.0972606204,(Y325_THEMA:0.8920460480,(HCDR_XANP2:1.1387509987,Y4VI_RHISN:1.7762925452)44:0.1848554671)30:0.1518958336)32:0.2557150006)15:0.0579487868,(1cyd_A:1.5507983875,1h5q_A:1.6260712044)74:0.4960192114)35:0.3417549631,LIMC_RHOER:1.6910037726)65:0.3658386147,DHS1_MOUSE:2.7922365870);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21977.971544
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------------------------Y432_LISMO
+|
+|                                                       +---------FOX2_CANTR
+|                                    +------------------| (100)
+|                                    |                  +-----------1gz6_A
+|                                +---| (43)
+|                                |   +------------PHAB_ACISP
+|                             +--| (33)
+|                             |  +------------DHB8_HUMAN
+|                          +--| (32)
+|                          |  |  +-------FABG_HAEIN
+|                          |  +--| (45)
+|                          |     +------FABG_AQUAE
+|                       +--| (33)
+|                       |  |        +--FABG_CUPLA
+|                       |  +--------| (100)
+|                       |           +----FABG_ARATH
+|                   +---| (66)
+|                   |   +-------------FABG_MYCAV
+|                +--| (10)
+|                |  |              +-----BDHA_ALCEU
+|                |  |    +---------| (100)
+|                |  |    |         +-----BDHA_RHIME
+|                |  +----| (39)
+|                |       |                       +------------1a4u_A
+|                |       +-----------------------| (100)
+|                |                               +--------------ADHR_DROAM
+|             +--| (16)
+|             |  +--------------------1o5i_A
+|          +--| (12)
+|          |  |                +----------------------YUSZ_BACSU
+|          |  +----------------| (99)
+|          |                   +----------------------------1fds_
+|       +--| (30)
+|       |  +--------------------1doh_A
+|   +---| (35)
+|   |   |              +------------LVR_LEIAQ
+|   |   |           +--| (79)
+|   |   |           |  +--------------2hsd_A
+|   |   |        +--| (23)
+|   |   |        |  |                       +----------------1eny_
+|   |   |        |  +-----------------------| (100)
+|   |   |        |                          +-------------------FABI_BUCAP
+|   |   |     +--| (23)
+|   |   |     |  +---------------------------YUXG_BACSU
+|   |   |  +--| (32)
+|   |   |  |  |  +---------Y325_THEMA
+|   |   |  |  +--| (30)
+|   |   |  |     |  +------------HCDR_XANP2
+|   |   |  |     +--| (44)
+|   |   |  |        +--------------------Y4VI_RHISN
+|   |   +--| (10)
+|   |      |       +-----------------1cyd_A
+|   |      |  +----| (74)
+|   |      |  |    +------------------1h5q_A
+|   |      +--| (20)
+|   |         +--------------------1ae1_A
++---| (65)
+|   +-------------------LIMC_RHOER
+|
++--------------------------------DHS1_MOUSE
+
+
+Consensus tree in newick format: 
+
+(Y432_LISMO:2.0822597026,((((((((((((FOX2_CANTR:0.8430901985,1gz6_A:1.0017072312)100:1.5549187736,PHAB_ACISP:1.0989534821)43:0.3364970407,DHB8_HUMAN:1.1140309460)33:0.2344451638,(FABG_HAEIN:0.7005151655,FABG_AQUAE:0.5939411720)45:0.1627137544)32:0.1313353268,(FABG_CUPLA:0.1127558211,FABG_ARATH:0.4806566395)100:0.7361220102)33:0.1199270473,FABG_MYCAV:1.1808228194)66:0.3447091758,((BDHA_ALCEU:0.5137267782,BDHA_RHIME:0.5303961468)100:0.8645118665,(1a4u_A:1.1134375896,ADHR_DROAM:1.2270524332)100:2.0115172016)39:0.4347785984)10:0.0834180767,1o5i_A:1.7855252804)16:0.1421691810,(YUSZ_BACSU:1.8833202850,1fds_:2.4085527337)99:1.3973720607)12:0.0000029035,1doh_A:1.7151310793)30:0.1675135726,(((((LVR_LEIAQ:1.1124717335,2hsd_A:1.2972067208)79:0.2537574173,(1eny_:1.4622899365,FABI_BUCAP:1.6608631283)100:2.0203568144)23:0.0815245097,YUXG_BACSU:2.3384698783)23:0.0884217106,(Y325_THEMA:0.8963804730,(HCDR_XANP2:1.1378648646,Y4VI_RHISN:1.7900393297)44:0.1854054755)30:0.1657953742)32:0.2601450452,((1cyd_A:1.5156923053,1h5q_A:1.6259286231)74:0.4403723746,1ae1_A:1.7778760708)20:0.1803792207)10:0.0329505424)35:0.4011705818,LIMC_RHOER:1.7058083790)65:0.3501290440,DHS1_MOUSE:2.7712133631);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40042.treefile -m "LG+G4{1.41376}" --length 1095
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40042.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40042.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:29:18 2026
+Total CPU time used: 965.972892 seconds (0h:16m:5s)
+Total wall-clock time used: 243.971277 seconds (0h:4m:3s)
+

@@ -1,0 +1,191 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20002.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 20 sequences with 2228 amino-acid sites
+Number of constant sites: 373 (= 16.7415% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 373 (= 16.7415% of all sites)
+Number of parsimony informative sites: 518
+Number of distinct site patterns: 1667
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9512
+
+ Category  Relative_rate  Proportion
+  1         0.1271         0.2500
+  2         0.4616         0.2500
+  3         0.9914         0.2500
+  4         2.4199         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31630.6810 (s.e. 566.9475)
+Unconstrained log-likelihood (without tree): -15925.7499
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 63337.3620
+Corrected Akaike information criterion (AICc) score: 63338.7161
+Bayesian information criterion (BIC) score: 63554.2987
+
+Total tree length (sum of branch lengths): 154.0377
+Sum of internal branch lengths: 72.2131 (46.8801% of tree length)
+
+WARNING: 6 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '1awj_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1awj_
+|
+|           +--STK_HYDAT
+|        +--| (74)
+|        |  |  +--SRC1_XENLA
+|        |  +--| (86)
+|        |     +--FGR_HUMAN
+|     +--| (76)
+|     |  +--SR42_DROME
+|  +--| (69)
+|  |  |  +--ABL_DROME
+|  |  +--| (97)
+|  |     +--ABL1_CAEEL
++--| (95)
+|  |           +--STAC_HUMAN
+|  |      +----| (64)
+|  |      |    |                       +---------PIG1_BOVIN
+|  |      |    |             +---------| (57)
+|  |      |    |             |         +---------1ihv_A
+|  |      |    |          +--| (46)
+|  |      |    |          |  |   +---------NPH1_CANFA
+|  |      |    |          |  +---| (29)
+|  |      |    |          |      |       +--SS81_YEAST
+|  |      |    |          |      +-------| (58)
+|  |      |    |          |              |         +---OPHL_HUMAN
+|  |      |    |          |              +---------| (75)
+|  |      |    |          |                        +----SNX9_MOUSE
+|  |      |    |   +------| (68)
+|  |      |    |   |      +**CC15_SCHPO
+|  |      |    +---| (60)
+|  |      |        |    +---------ARH6_HUMAN
+|  |      |        +----| (84)
+|  |      |             +-----1hjd_A
+|  |   +--| (59)
+|  |   |  +---1ycs_B
+|  +---| (84)
+|      +---PEXD_YEAST
+|
++--BTK_HUMAN
+
+Tree in newick format:
+
+(1awj_:3.6414624969,((((STK_HYDAT:0.8535696183,(SRC1_XENLA:0.5097921787,FGR_HUMAN:0.6152871049)86:0.3611803969)74:0.3736310147,SR42_DROME:0.9729067471)76:0.6634573562,(ABL_DROME:1.0048164800,ABL1_CAEEL:3.4599565549)97:1.8354264150)69:1.2326404740,(((STAC_HUMAN:3.2194094056,((((PIG1_BOVIN:9.9999980205,1ihv_A:9.9999981655)57:9.9999984810,(NPH1_CANFA:9.9999981600,(SS81_YEAST:1.5350292598,(OPHL_HUMAN:4.3262792250,SNX9_MOUSE:5.5715319022)75:9.9999987420)58:8.6894608160)29:4.1317648040)46:3.1042904790,CC15_SCHPO:0.0000020415)68:7.3061408760,(ARH6_HUMAN:9.9999988712,1hjd_A:6.4387779529)84:4.9258929160)60:4.4311393350)64:5.4661646210,1ycs_B:4.3612345623)59:3.6028125420,PEXD_YEAST:4.4480247074)84:4.2493382140)95:1.8397170500,BTK_HUMAN:0.8665847565);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31630.679650
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1awj_
+|
+|           +--STK_HYDAT
+|        +--| (74)
+|        |  |  +--SRC1_XENLA
+|        |  +--| (86)
+|        |     +--FGR_HUMAN
+|     +--| (76)
+|     |  +--SR42_DROME
+|  +--| (69)
+|  |  |  +--ABL_DROME
+|  |  +--| (97)
+|  |     +--ABL1_CAEEL
++--| (95)
+|  |           +--STAC_HUMAN
+|  |      +----| (64)
+|  |      |    |                       +---------PIG1_BOVIN
+|  |      |    |             +---------| (57)
+|  |      |    |             |         +---------1ihv_A
+|  |      |    |          +--| (46)
+|  |      |    |          |  |   +---------NPH1_CANFA
+|  |      |    |          |  +---| (29)
+|  |      |    |          |      |       +--SS81_YEAST
+|  |      |    |          |      +-------| (58)
+|  |      |    |          |              |         +---OPHL_HUMAN
+|  |      |    |          |              +---------| (75)
+|  |      |    |          |                        +----SNX9_MOUSE
+|  |      |    |   +------| (68)
+|  |      |    |   |      +--CC15_SCHPO
+|  |      |    +---| (60)
+|  |      |        |    +---------ARH6_HUMAN
+|  |      |        +----| (84)
+|  |      |             +-----1hjd_A
+|  |   +--| (59)
+|  |   |  +---1ycs_B
+|  +---| (84)
+|      +---PEXD_YEAST
+|
++--BTK_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1awj_:3.6437139749,((((STK_HYDAT:0.8534539909,(SRC1_XENLA:0.5097211254,FGR_HUMAN:0.6151854065)86:0.3610979984)74:0.3736632478,SR42_DROME:0.9726412701)76:0.6633270209,(ABL_DROME:1.0055242227,ABL1_CAEEL:3.4590333962)97:1.8348267845)69:1.2454129557,(((STAC_HUMAN:3.2160722602,((((PIG1_BOVIN:9.9999987085,1ihv_A:9.9999987159)57:9.9999988511,(NPH1_CANFA:9.9999986766,(SS81_YEAST:1.5527392698,(OPHL_HUMAN:4.2938435965,SNX9_MOUSE:5.6214358034)75:9.9999980342)58:8.6315110278)29:4.1599141627)46:3.0422997080,CC15_SCHPO:0.0000027309)68:7.3465556107,(ARH6_HUMAN:9.9999988711,1hjd_A:6.4331019310)84:4.9523720342)60:4.4083504244)64:5.4723052081,1ycs_B:4.3611704419)59:3.5978278688,PEXD_YEAST:4.4517966137)84:4.2489128148)95:1.8273006758,BTK_HUMAN:0.8618361458);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20002.treefile -m "LG+G4{0.951227}" --length 2228
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20002.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20002.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:37:42 2026
+Total CPU time used: 651.274714 seconds (0h:10m:51s)
+Total wall-clock time used: 165.7944379 seconds (0h:2m:45s)
+

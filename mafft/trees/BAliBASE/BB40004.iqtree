@@ -1,0 +1,378 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB40004.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 67 sequences with 1596 amino-acid sites
+Number of constant sites: 597 (= 37.406% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 597 (= 37.406% of all sites)
+Number of parsimony informative sites: 550
+Number of distinct site patterns: 1046
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3876
+
+ Category  Relative_rate  Proportion
+  1         0.2074         0.2500
+  2         0.5687         0.2500
+  3         1.0431         0.2500
+  4         2.1808         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -57247.9552 (s.e. 1974.9696)
+Unconstrained log-likelihood (without tree): -10297.4114
+Number of free parameters (#branches + #model parameters): 132
+Akaike information criterion (AIC) score: 114759.9105
+Corrected Akaike information criterion (AICc) score: 114783.9105
+Bayesian information criterion (BIC) score: 115469.4443
+
+Total tree length (sum of branch lengths): 41.9109
+Sum of internal branch lengths: 11.7042 (27.9264% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a4s_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1a4s_A
+|
+|                                          +--1a4z_A
+|                                       +--| (100)
+|                                       |  +--DHA5_HUMAN
+|                                    +--| (27)
+|                                    |  |  +----DHAL_ENCBU
+|                                    |  +--| (65)
+|                                    |     |   +--CROM_OCTDO
+|                                    |     +---| (100)
+|                                    |         +--CROM_OMMSL
+|                                 +--| (63)
+|                                 |  |     +--DHA1_BOVIN
+|                                 |  |  +--| (32)
+|                                 |  |  |  +--DHA2_HUMAN
+|                                 |  +--| (80)
+|                                 |     +---DHA6_HUMAN
+|                              +--| (100)
+|                              |  +-------DHAY_YEAST
+|                           +--| (64)
+|                           |  |                 +--DHAL_ALTAL
+|                           |  |              +--| (100)
+|                           |  |              |  +--DHAL_CLAHE
+|                           |  |           +--| (100)
+|                           |  |           |  +--DHAL_ASPNG
+|                           |  |        +--| (93)
+|                           |  |        |  +-----YF19_SCHPO
+|                           |  |     +--| (89)
+|                           |  |     |  |     +----DHA5_YEAST
+|                           |  |     |  |  +--| (94)
+|                           |  |     |  |  |  +---DHA4_YEAST
+|                           |  |     |  +--| (100)
+|                           |  |     |     +-------DHA6_YEAST
+|                           |  |  +--| (61)
+|                           |  |  |  +------DHAL_AGABI
+|                           |  +--| (74)
+|                           |     +----------DHA2_YEAST
+|                        +--| (87)
+|                        |  |  +--------DHAM_LEITA
+|                        |  +--| (60)
+|                        |     +----------FTDH_HUMAN
+|                     +--| (86)
+|                     |  |           +---ALDB_ECOLI
+|                     |  |        +--| (100)
+|                     |  |        |  |  +--DHA2_ALCEU
+|                     |  |        |  +--| (93)
+|                     |  |        |     |     +--DHAL_DEIRA
+|                     |  |        |     |  +--| (35)
+|                     |  |        |     |  |  +--DHAL_RHORU
+|                     |  |        |     +--| (68)
+|                     |  |        |        |     +--DHAL_MYCTU
+|                     |  |        |        |  +--| (100)
+|                     |  |        |        |  |  +--THCA_RHOER
+|                     |  |        |        +--| (99)
+|                     |  |        |           +--DHAL_STRCO
+|                     |  +--------| (100)
+|                     |           +---DHAL_VIBCH
+|                  +--| (42)
+|                  |  |  +------------DHAL_ECOLI
+|                  |  +--| (47)
+|                  |     |  +------------FEAB_ECOLI
+|                  |     +--| (59)
+|                  |        +--------------YDCW_ECOLI
+|               +--| (57)
+|               |  |              +--DHAB_ARATH
+|               |  |           +--| (90)
+|               |  |           |  +--DHAB_AMAHP
+|               |  |     +-----| (100)
+|               |  |     |     +---DHAB_HORVU
+|               |  |  +--| (99)
+|               |  |  |  +------------DHAB_SCHPO
+|               |  +--| (94)
+|               |     +---------DHAB_BACSU
+|            +--| (29)
+|            |  |                        +--ROCA_OCEIH
+|            |  |                     +--| (99)
+|            |  |                     |  +----ROCA_STAAM
+|            |  |              +------| (100)
+|            |  |              |      |        +--ROCA_BACAA
+|            |  |              |      |     +--| (100)
+|            |  |              |      |     |  +--ROCA_BACSU
+|            |  |              |      |  +--| (58)
+|            |  |              |      |  |  +--ROC1_BACHD
+|            |  |              |      +--| (94)
+|            |  |              |         +--ROC2_BACSU
+|            |  |        +-----| (99)
+|            |  |        |     |                        +---PUT2_EMENI
+|            |  |        |     |                     +--| (89)
+|            |  |        |     |                     |  +-------PUT2_YEAST
+|            |  |        |     |                  +--| (55)
+|            |  |        |     |                  |  +----PUT2_SCHPO
+|            |  |        |     |               +--| (91)
+|            |  |        |     |               |  +-----PUT2_AGABI
+|            |  |        |     |  +------------| (100)
+|            |  |        |     |  |            +------PUT2_HUMAN
+|            |  |        |     +--| (85)
+|            |  |        |        |                +---PUTA_ECOLI
+|            |  |        |        +----------------| (100)
+|            |  |        |                         +-----PUTA_RHIME
+|            |  |     +--| (56)
+|            |  |     |  +----------------MMSA_BACSU
+|            |  |  +--| (88)
+|            |  |  |  |        +---DHAL_BACST
+|            |  |  |  |  +-----| (100)
+|            |  |  |  |  |     +--DHA1_BACSU
+|            |  |  |  +--| (72)
+|            |  |  |     +-------------------GAPN_MAIZE
+|            |  +--| (96)
+|            |     |        +--------------ALDA_ECOLI
+|            |     |     +--| (92)
+|            |     |     |  |        +---GABD_ECOLI
+|            |     |     |  |     +--| (75)
+|            |     |     |  |     |  +-------GABD_RHISN
+|            |     |     |  +-----| (100)
+|            |     |     |        +-------SSDH_HUMAN
+|            |     |  +--| (32)
+|            |     |  |  |  +------------------------------------YM00_YEAST
+|            |     |  |  +--| (26)
+|            |     |  |     |      +--------GABD_DEIRA
+|            |     |  |     +------| (100)
+|            |     |  |            |  +---------GABD_SYNY3
+|            |     |  |            +--| (93)
+|            |     |  |               +-----------YNEI_ECOLI
+|            |     +--| (78)
+|            |        +------------------XYLC_PSEPU
+|        +---| (100)
+|        |   +-------------DMPC_PSESP
+|     +--| (70)
+|     |  +------DHAB_RHIME
++-----| (100)
+|     +-----DHAB_ECOLI
+|
++--DHAG_HUMAN
+
+Tree in newick format:
+
+(1a4s_A:0.2368048348,(((((((((((((1a4z_A:0.1438154182,DHA5_HUMAN:0.2149491771)100:0.1478993475,(DHAL_ENCBU:0.3268665221,(CROM_OCTDO:0.1373635553,CROM_OMMSL:0.1396475841)100:0.2999127126)65:0.0731481864)27:0.0313413924,((DHA1_BOVIN:0.1993081022,DHA2_HUMAN:0.1834149794)32:0.0325588458,DHA6_HUMAN:0.2611249679)80:0.0586535038)63:0.1144833954,DHAY_YEAST:0.5312404003)100:0.1595642890,((((((DHAL_ALTAL:0.1864026009,DHAL_CLAHE:0.1087902907)100:0.1546092844,DHAL_ASPNG:0.1775690613)100:0.1183394175,YF19_SCHPO:0.4012092138)93:0.0722452393,((DHA5_YEAST:0.3436493249,DHA4_YEAST:0.2543908192)94:0.0999681712,DHA6_YEAST:0.5622196854)100:0.1829061812)89:0.0754486644,DHAL_AGABI:0.5004841216)61:0.0447585090,DHA2_YEAST:0.7420922990)74:0.1007585122)64:0.0872829350,(DHAM_LEITA:0.6125147119,FTDH_HUMAN:0.7047599924)60:0.0822264292)87:0.1222111057,((ALDB_ECOLI:0.2574060599,(DHA2_ALCEU:0.1325377406,((DHAL_DEIRA:0.1437019581,DHAL_RHORU:0.1956244892)35:0.0284408928,((DHAL_MYCTU:0.1530857957,THCA_RHOER:0.1032694433)100:0.0596385647,DHAL_STRCO:0.1589270051)99:0.0848163300)68:0.0469772565)93:0.0884724633)100:0.1542573754,DHAL_VIBCH:0.3039008974)100:0.6102216031)86:0.0994494968,(DHAL_ECOLI:0.8547357606,(FEAB_ECOLI:0.8673826581,YDCW_ECOLI:0.9576680162)59:0.0993583014)47:0.0904606853)42:0.0481802030,((((DHAB_ARATH:0.1141079087,DHAB_AMAHP:0.1438331641)90:0.0597437040,DHAB_HORVU:0.2655996362)100:0.3918046817,DHAB_SCHPO:0.8292957637)99:0.2056170456,DHAB_BACSU:0.6657157814)94:0.1785359517)57:0.0761528419,((((((ROCA_OCEIH:0.1953292429,ROCA_STAAM:0.3191857062)99:0.1021845903,(((ROCA_BACAA:0.1795351375,ROCA_BACSU:0.2216010494)100:0.0908703040,ROC1_BACHD:0.1843987127)58:0.0331914019,ROC2_BACSU:0.1823020653)94:0.0857534832)100:0.4493780293,(((((PUT2_EMENI:0.2925918271,PUT2_YEAST:0.5426974807)89:0.1183741941,PUT2_SCHPO:0.3500783091)55:0.0816309977,PUT2_AGABI:0.4098204265)91:0.2193026791,PUT2_HUMAN:0.4908859306)100:0.8422536548,(PUTA_ECOLI:0.3092266032,PUTA_RHIME:0.4218228283)100:1.1040766680)85:0.2337808070)99:0.4396531434,MMSA_BACSU:1.0806323327)56:0.0952495437,((DHAL_BACST:0.2607619871,DHA1_BACSU:0.2422606404)100:0.4373545430,GAPN_MAIZE:1.3310173570)72:0.1384730989)88:0.1736436315,(((ALDA_ECOLI:1.0114304816,((GABD_ECOLI:0.2825461371,GABD_RHISN:0.5307476783)75:0.0826162293,SSDH_HUMAN:0.5493311605)100:0.3940926755)92:0.1507113452,(YM00_YEAST:2.4081026346,(GABD_DEIRA:0.6289682798,(GABD_SYNY3:0.6650178780,YNEI_ECOLI:0.7755983838)93:0.2370813965)100:0.4655818650)26:0.0617119612)32:0.0927044605,XYLC_PSEPU:1.2145407655)78:0.1278140153)96:0.2010819740)29:0.0576944073,DMPC_PSESP:0.8987495695)100:0.2953360111,DHAB_RHIME:0.4720276853)70:0.0796320566,DHAB_ECOLI:0.4275692468)100:0.4325388070,DHAG_HUMAN:0.2125268055);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -57248.371213
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1a4s_A
+|
+|                                        +--1a4z_A
+|                                     +--| (100)
+|                                     |  +--DHA5_HUMAN
+|                                  +--| (63)
+|                                  |  |        +--DHA1_BOVIN
+|                                  |  |     +--| (41)
+|                                  |  |     |  +---DHA6_HUMAN
+|                                  |  |  +--| (80)
+|                                  |  |  |  +--DHA2_HUMAN
+|                                  |  +--| (30)
+|                                  |     |  +----DHAL_ENCBU
+|                                  |     +--| (65)
+|                                  |        |   +--CROM_OCTDO
+|                                  |        +---| (100)
+|                                  |            +--CROM_OMMSL
+|                               +--| (100)
+|                               |  +-------DHAY_YEAST
+|                            +--| (64)
+|                            |  |                 +--DHAL_ALTAL
+|                            |  |              +--| (100)
+|                            |  |              |  +--DHAL_CLAHE
+|                            |  |           +--| (100)
+|                            |  |           |  +--DHAL_ASPNG
+|                            |  |        +--| (93)
+|                            |  |        |  +-----YF19_SCHPO
+|                            |  |     +--| (89)
+|                            |  |     |  |     +----DHA5_YEAST
+|                            |  |     |  |  +--| (94)
+|                            |  |     |  |  |  +---DHA4_YEAST
+|                            |  |     |  +--| (100)
+|                            |  |     |     +-------DHA6_YEAST
+|                            |  |  +--| (61)
+|                            |  |  |  +-------DHAL_AGABI
+|                            |  +--| (74)
+|                            |     +----------DHA2_YEAST
+|                         +--| (87)
+|                         |  |  +--------DHAM_LEITA
+|                         |  +--| (60)
+|                         |     +----------FTDH_HUMAN
+|                      +--| (86)
+|                      |  |           +---ALDB_ECOLI
+|                      |  |        +--| (100)
+|                      |  |        |  |  +--DHA2_ALCEU
+|                      |  |        |  +--| (93)
+|                      |  |        |     |  +--DHAL_DEIRA
+|                      |  |        |     +--| (68)
+|                      |  |        |        |  +--DHAL_RHORU
+|                      |  |        |        +--| (37)
+|                      |  |        |           |     +--DHAL_MYCTU
+|                      |  |        |           |  +--| (100)
+|                      |  |        |           |  |  +--THCA_RHOER
+|                      |  |        |           +--| (99)
+|                      |  |        |              +--DHAL_STRCO
+|                      |  +--------| (100)
+|                      |           +---DHAL_VIBCH
+|                   +--| (42)
+|                   |  |  +------------DHAL_ECOLI
+|                   |  +--| (47)
+|                   |     |  +------------FEAB_ECOLI
+|                   |     +--| (59)
+|                   |        +--------------YDCW_ECOLI
+|                +--| (57)
+|                |  |              +--DHAB_ARATH
+|                |  |           +--| (90)
+|                |  |           |  +--DHAB_AMAHP
+|                |  |     +-----| (100)
+|                |  |     |     +---DHAB_HORVU
+|                |  |  +--| (99)
+|                |  |  |  +------------DHAB_SCHPO
+|                |  +--| (94)
+|                |     +---------DHAB_BACSU
+|             +--| (38)
+|             |  +-------------DMPC_PSESP
+|        +----| (100)
+|        |    |                         +--ROCA_OCEIH
+|        |    |                      +--| (99)
+|        |    |                      |  +----ROCA_STAAM
+|        |    |               +------| (100)
+|        |    |               |      |        +--ROCA_BACAA
+|        |    |               |      |     +--| (100)
+|        |    |               |      |     |  +--ROCA_BACSU
+|        |    |               |      |  +--| (58)
+|        |    |               |      |  |  +--ROC1_BACHD
+|        |    |               |      +--| (94)
+|        |    |               |         +--ROC2_BACSU
+|        |    |        +------| (99)
+|        |    |        |      |                        +---PUT2_EMENI
+|        |    |        |      |                     +--| (89)
+|        |    |        |      |                     |  +-------PUT2_YEAST
+|        |    |        |      |                  +--| (55)
+|        |    |        |      |                  |  +----PUT2_SCHPO
+|        |    |        |      |               +--| (91)
+|        |    |        |      |               |  +-----PUT2_AGABI
+|        |    |        |      |  +------------| (100)
+|        |    |        |      |  |            +------PUT2_HUMAN
+|        |    |        |      +--| (85)
+|        |    |        |         |                +----PUTA_ECOLI
+|        |    |        |         +----------------| (100)
+|        |    |        |                          +-----PUTA_RHIME
+|        |    |     +--| (56)
+|        |    |     |  +----------------MMSA_BACSU
+|        |    |  +--| (88)
+|        |    |  |  |        +---DHAL_BACST
+|        |    |  |  |  +-----| (100)
+|        |    |  |  |  |     +--DHA1_BACSU
+|        |    |  |  +--| (72)
+|        |    |  |     +--------------------GAPN_MAIZE
+|        |    +--| (96)
+|        |       |        +---------------ALDA_ECOLI
+|        |       |     +--| (92)
+|        |       |     |  |        +---GABD_ECOLI
+|        |       |     |  |     +--| (75)
+|        |       |     |  |     |  +-------GABD_RHISN
+|        |       |     |  +-----| (100)
+|        |       |     |        +-------SSDH_HUMAN
+|        |       |  +--| (42)
+|        |       |  |  |       +--------GABD_DEIRA
+|        |       |  |  +-------| (100)
+|        |       |  |          |  +---------GABD_SYNY3
+|        |       |  |          +--| (93)
+|        |       |  |             +-----------YNEI_ECOLI
+|        |       +--| (78)
+|        |          |  +----------------XYLC_PSEPU
+|        |          +--| (49)
+|        |             +------------------------------------YM00_YEAST
+|     +--| (70)
+|     |  +------DHAB_RHIME
++-----| (100)
+|     +-----DHAB_ECOLI
+|
++--DHAG_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1a4s_A:0.2301380348,((((((((((((1a4z_A:0.1345017831,DHA5_HUMAN:0.2166615350)100:0.1234924036,(((DHA1_BOVIN:0.1877420102,DHA6_HUMAN:0.2519613390)41:0.0354198798,DHA2_HUMAN:0.1817178704)80:0.0646908511,(DHAL_ENCBU:0.3215895215,(CROM_OCTDO:0.1322310828,CROM_OMMSL:0.1389332809)100:0.2916050401)65:0.0804367045)30:0.0516275894)63:0.0946172176,DHAY_YEAST:0.5107838609)100:0.1525429953,((((((DHAL_ALTAL:0.1826660473,DHAL_CLAHE:0.1062774298)100:0.1502285342,DHAL_ASPNG:0.1746659092)100:0.1158998911,YF19_SCHPO:0.3928056217)93:0.0709314558,((DHA5_YEAST:0.3377342958,DHA4_YEAST:0.2483622569)94:0.0990323420,DHA6_YEAST:0.5500973069)100:0.1798989191)89:0.0720565779,DHAL_AGABI:0.4923587633)61:0.0375265701,DHA2_YEAST:0.7343365952)74:0.1120356232)64:0.0788789348,(DHAM_LEITA:0.5943064210,FTDH_HUMAN:0.6935174792)60:0.0869881280)87:0.1159130021,((ALDB_ECOLI:0.2563072078,(DHA2_ALCEU:0.1310380970,(DHAL_DEIRA:0.1432220330,(DHAL_RHORU:0.1891160447,((DHAL_MYCTU:0.1520294988,THCA_RHOER:0.0990117538)100:0.0570585939,DHAL_STRCO:0.1585632828)99:0.0802678877)37:0.0294736710)68:0.0471573752)93:0.0838673677)100:0.1497108258,DHAL_VIBCH:0.2929909793)100:0.5894534831)86:0.0990413162,(DHAL_ECOLI:0.8322484577,(FEAB_ECOLI:0.8483134512,YDCW_ECOLI:0.9364104481)59:0.1024565261)47:0.0879599895)42:0.0429069926,((((DHAB_ARATH:0.1118191439,DHAB_AMAHP:0.1407718370)90:0.0575283019,DHAB_HORVU:0.2604403924)100:0.3801972982,DHAB_SCHPO:0.8132492434)99:0.2087088662,DHAB_BACSU:0.6430806347)94:0.1706216045)57:0.0689695066,DMPC_PSESP:0.9173492834)38:0.0417403886,((((((ROCA_OCEIH:0.1913095074,ROCA_STAAM:0.3124882468)99:0.1015542553,(((ROCA_BACAA:0.1760048939,ROCA_BACSU:0.2170070553)100:0.0890831245,ROC1_BACHD:0.1806370589)58:0.0327150587,ROC2_BACSU:0.1783733382)94:0.0824519990)100:0.4423083624,(((((PUT2_EMENI:0.2873879608,PUT2_YEAST:0.5321129037)89:0.1157184383,PUT2_SCHPO:0.3436362174)55:0.0801344511,PUT2_AGABI:0.4017560137)91:0.2137806409,PUT2_HUMAN:0.4823383810)100:0.8223274403,(PUTA_ECOLI:0.3069380548,PUTA_RHIME:0.4166515848)100:1.0852897602)85:0.2275623243)99:0.4301575491,MMSA_BACSU:1.0569366009)56:0.0936573678,((DHAL_BACST:0.2557645198,DHA1_BACSU:0.2366271777)100:0.4264713161,GAPN_MAIZE:1.3041974449)72:0.1341795199)88:0.1678389508,(((ALDA_ECOLI:0.9894019641,((GABD_ECOLI:0.2760245176,GABD_RHISN:0.5194485305)75:0.0811632576,SSDH_HUMAN:0.5380534809)100:0.3819191286)92:0.1523596338,(GABD_DEIRA:0.6046980134,(GABD_SYNY3:0.6481571577,YNEI_ECOLI:0.7567948719)93:0.2386881368)100:0.5113063824)42:0.0696555010,(XYLC_PSEPU:1.0592053029,YM00_YEAST:2.3139834138)49:0.1347239214)78:0.1481591480)96:0.1830186895)100:0.3085600301,DHAB_RHIME:0.4645489092)70:0.0767884875,DHAB_ECOLI:0.4203712933)100:0.4213372145,DHAG_HUMAN:0.2092333340);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB40004.treefile -m "LG+G4{1.38758}" --length 1596
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB40004.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB40004.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:10:23 2026
+Total CPU time used: 1984.677291 seconds (0h:33m:4s)
+Total wall-clock time used: 504.3279631 seconds (0h:8m:24s)
+

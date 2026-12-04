@@ -1,0 +1,126 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/HOMSTRAD/ndk.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 4 sequences with 153 amino-acid sites
+Number of constant sites: 57 (= 37.2549% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 57 (= 37.2549% of all sites)
+Number of parsimony informative sites: 6
+Number of distinct site patterns: 111
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6224
+
+ Category  Relative_rate  Proportion
+  1         0.0578         0.2500
+  2         0.3245         0.2500
+  3         0.8924         0.2500
+  4         2.7254         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1108.6290 (s.e. 41.4845)
+Unconstrained log-likelihood (without tree): -689.2427
+Number of free parameters (#branches + #model parameters): 6
+Akaike information criterion (AIC) score: 2229.2579
+Corrected Akaike information criterion (AICc) score: 2229.8333
+Bayesian information criterion (BIC) score: 2247.4406
+
+Total tree length (sum of branch lengths): 2.7880
+Sum of internal branch lengths: 0.0910 (3.2629% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1nueA' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----P1_1nueA
+|
+|  +--P1_1ndlA
++--| (55)
+|  +-------------------------------------------------------P1_1nlkR
+|
++-------------------------P1_1ndpA
+
+Tree in newick format:
+
+(P1_1nueA:0.1974502756,(P1_1ndlA:0.0662160606,P1_1nlkR:1.6575096990)55:0.0909707747,P1_1ndpA:0.7758897781);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1108.628969
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----P1_1nueA
+|
+|  +--P1_1ndlA
++--| (55)
+|  +-------------------------------------------------------P1_1nlkR
+|
++-------------------------P1_1ndpA
+
+
+Consensus tree in newick format: 
+
+(P1_1nueA:0.1976770073,(P1_1ndlA:0.0659154102,P1_1nlkR:1.6593790395)55:0.0911905429,P1_1ndpA:0.7761769236);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/HOMSTRAD/ndk.treefile -m "LG+G4{0.622448}" --length 153
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/HOMSTRAD/ndk.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/HOMSTRAD/ndk.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:42:39 2026
+Total CPU time used: 13.344868 seconds (0h:0m:13s)
+Total wall-clock time used: 3.519162893 seconds (0h:0m:3s)
+

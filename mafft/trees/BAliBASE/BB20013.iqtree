@@ -1,0 +1,222 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20013.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 28 sequences with 1155 amino-acid sites
+Number of constant sites: 280 (= 24.2424% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 280 (= 24.2424% of all sites)
+Number of parsimony informative sites: 573
+Number of distinct site patterns: 1021
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5417
+
+ Category  Relative_rate  Proportion
+  1         0.2317         0.2500
+  2         0.5954         0.2500
+  3         1.0528         0.2500
+  4         2.1202         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -28643.7240 (s.e. 738.9069)
+Unconstrained log-likelihood (without tree): -7890.9163
+Number of free parameters (#branches + #model parameters): 54
+Akaike information criterion (AIC) score: 57395.4480
+Corrected Akaike information criterion (AICc) score: 57400.8480
+Bayesian information criterion (BIC) score: 57668.2482
+
+Total tree length (sum of branch lengths): 28.5892
+Sum of internal branch lengths: 9.5309 (33.3373% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ct9_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----1ct9_A
+|
+|  +--ASNS_SCHPO
++--| (100)
+|  +--ASN1_YEAST
+|
+|     +--ASN1_LOTJA
+|  +--| (100)
+|  |  +--ASNS_MAIZE
++--| (59)
+   |  +--------ASNS_CRIGR
+   +--| (94)
+      |         +--------------ASN1_METJA
+      |      +--| (17)
+      |      |  |            +------ASNH_MYCTU
+      |      |  |     +------| (100)
+      |      |  |     |      +---ASNB_BACSU
+      |      |  |  +--| (37)
+      |      |  |  |  +-------------ASN2_METJA
+      |      |  +--| (27)
+      |      |     +-----------ASNO_BACSU
+      |   +--| (25)
+      |   |  |  +---------------ASNH_BACSU
+      |   |  +--| (41)
+      |   |     +---------------------------1jgt_A
+      +---| (98)
+          |                                                     +---PUR1_HAEIN
+          |                                                  +--| (93)
+          |                                                  |  +--PUR1_PSEAE
+          |                                          +-------| (100)
+          |                                          |       +----PUR1_SCHPO
+          |                                       +--| (48)
+          |                                       |  |    +--PUR1_PYRHO
+          |                                       |  +----| (100)
+          |                                       |       +--PUR1_PYRAB
+          |                                    +--| (42)
+          |                                    |  |        +--PUR1_BACSU
+          |                                    |  |     +--| (98)
+          |                                    |  |     |  +----PUR1_STAAM
+          |                                    |  |  +--| (46)
+          |                                    |  |  |  |  +------PUR1_RHIET
+          |                                    |  |  |  +--| (83)
+          |                                    |  |  |     +-----PUR1_SOYBN
+          |                                    |  +--| (79)
+          |                                    |     |     +--PUR1_SYNP7
+          |                                    |     |  +--| (100)
+          |                                    |     |  |  +--PUR1_SYNY3
+          |                                    |     +--| (100)
+          |                                    |        +-------PUR1_MYCLE
+          |                                 +--| (24)
+          |                                 |  +---PUR1_ARCFU
+          +---------------------------------| (100)
+                                            |  +--PUR1_METJA
+                                            +--| (63)
+                                               +-----PUR1_METTH
+
+Tree in newick format:
+
+(1ct9_A:0.5151549284,(ASNS_SCHPO:0.2280762699,ASN1_YEAST:0.3040279602)100:0.3691911575,((ASN1_LOTJA:0.2260065944,ASNS_MAIZE:0.1730747642)100:0.2383660577,(ASNS_CRIGR:0.9611189288,(((ASN1_METJA:1.5422465749,(((ASNH_MYCTU:0.7582411756,ASNB_BACSU:0.4771728056)100:0.7887923858,ASN2_METJA:1.4138128756)37:0.1689652186,ASNO_BACSU:1.2417513214)27:0.1419950956)17:0.1603696768,(ASNH_BACSU:1.6345150278,1jgt_A:2.8585077657)41:0.1625826718)25:0.2144969064,((((((PUR1_HAEIN:0.4553149164,PUR1_PSEAE:0.3243070980)93:0.1496865689,PUR1_SCHPO:0.5751669277)100:0.8125872650,(PUR1_PYRHO:0.1497580057,PUR1_PYRAB:0.1424119670)100:0.5053702237)48:0.1209546970,(((PUR1_BACSU:0.3685887150,PUR1_STAAM:0.5894724636)98:0.2472750116,(PUR1_RHIET:0.7190965466,PUR1_SOYBN:0.6063326478)83:0.1567723233)46:0.0904394347,((PUR1_SYNP7:0.2911323775,PUR1_SYNY3:0.2324581494)100:0.3204394729,PUR1_MYCLE:0.7950042875)100:0.2206320667)79:0.1507522708)42:0.0993644657,PUR1_ARCFU:0.4844775734)24:0.0385015687,(PUR1_METJA:0.3771903289,PUR1_METTH:0.6139232961)63:0.1168919541)100:3.3782525340)98:0.4281626689)94:0.3665212534)59:0.0835160334);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -28644.323660
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---1ct9_A
+|
+|  +--ASNS_SCHPO
++--| (100)
+|  +--ASN1_YEAST
+|
+|     +--ASN1_LOTJA
+|  +--| (100)
+|  |  +--ASNS_MAIZE
++--| (59)
+   |  +-------ASNS_CRIGR
+   +--| (94)
+      |          +------------ASN1_METJA
+      |       +--| (33)
+      |       |  |                                              +---PUR1_HAEIN
+      |       |  |                                           +--| (93)
+      |       |  |                                           |  +--PUR1_PSEAE
+      |       |  |                                    +------| (100)
+      |       |  |                                    |      +----PUR1_SCHPO
+      |       |  |                                 +--| (48)
+      |       |  |                                 |  |   +--PUR1_PYRHO
+      |       |  |                                 |  +---| (100)
+      |       |  |                                 |      +--PUR1_PYRAB
+      |       |  |                              +--| (42)
+      |       |  |                              |  |        +--PUR1_BACSU
+      |       |  |                              |  |     +--| (98)
+      |       |  |                              |  |     |  +----PUR1_STAAM
+      |       |  |                              |  |  +--| (46)
+      |       |  |                              |  |  |  |  +-----PUR1_RHIET
+      |       |  |                              |  |  |  +--| (83)
+      |       |  |                              |  |  |     +----PUR1_SOYBN
+      |       |  |                              |  +--| (79)
+      |       |  |                              |     |     +--PUR1_SYNP7
+      |       |  |                              |     |  +--| (100)
+      |       |  |                              |     |  |  +--PUR1_SYNY3
+      |       |  |                              |     +--| (100)
+      |       |  |                              |        +------PUR1_MYCLE
+      |       |  +------------------------------| (100)
+      |       |                                 |     +--PUR1_METJA
+      |       |                                 |  +--| (63)
+      |       |                                 |  |  +----PUR1_METTH
+      |       |                                 +--| (27)
+      |       |                                    +---PUR1_ARCFU
+      |    +--| (29)
+      |    |  |            +------ASNH_MYCTU
+      |    |  |     +------| (100)
+      |    |  |     |      +---ASNB_BACSU
+      |    |  |  +--| (37)
+      |    |  |  |  +------------ASN2_METJA
+      |    |  +--| (27)
+      |    |     +----------ASNO_BACSU
+      +----| (98)
+           |  +--------------ASNH_BACSU
+           +--| (41)
+              +-------------------------1jgt_A
+
+
+Consensus tree in newick format: 
+
+(1ct9_A:0.5165397170,(ASNS_SCHPO:0.2281173989,ASN1_YEAST:0.3047039206)100:0.3702471516,((ASN1_LOTJA:0.2258919922,ASNS_MAIZE:0.1737370544)100:0.2367929571,(ASNS_CRIGR:0.9578284476,(((ASN1_METJA:1.3948151458,(((((PUR1_HAEIN:0.4569076014,PUR1_PSEAE:0.3239028884)93:0.1493990447,PUR1_SCHPO:0.5764535010)100:0.8170171380,(PUR1_PYRHO:0.1503229308,PUR1_PYRAB:0.1422979830)100:0.5039058355)48:0.1213233996,(((PUR1_BACSU:0.3693198716,PUR1_STAAM:0.5905403494)98:0.2478531934,(PUR1_RHIET:0.7208338903,PUR1_SOYBN:0.6073022174)83:0.1564013877)46:0.0877163081,((PUR1_SYNP7:0.2915024665,PUR1_SYNY3:0.2327923286)100:0.3212069224,PUR1_MYCLE:0.7938998046)100:0.2240067289)79:0.1524988675)42:0.1019210355,((PUR1_METJA:0.3780541824,PUR1_METTH:0.6149890230)63:0.1529711423,PUR1_ARCFU:0.4857586882)27:0.0000029758)100:3.3544796550)33:0.1790263337,(((ASNH_MYCTU:0.7590220215,ASNB_BACSU:0.4785517373)100:0.7797606763,ASN2_METJA:1.4299928400)37:0.1746761449,ASNO_BACSU:1.2464739274)27:0.1584260524)29:0.1489948767,(ASNH_BACSU:1.6403681154,1jgt_A:2.8722209239)41:0.1633728360)98:0.6161433022)94:0.3734296107)59:0.0854777448);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20013.treefile -m "LG+G4{1.54175}" --length 1155
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20013.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20013.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:15:42 2026
+Total CPU time used: 1129.330625 seconds (0h:18m:49s)
+Total wall-clock time used: 684.6500759 seconds (0h:11m:24s)
+

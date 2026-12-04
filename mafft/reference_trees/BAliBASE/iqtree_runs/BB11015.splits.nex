@@ -1,0 +1,26 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=4;
+TAXLABELS
+[1] '1ldg_'
+[2] '1hyh_A'
+[3] '1b8p_A'
+[4] '1emd_'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=4 nsplits=7;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	93	 1 2,
+	100	 1,
+	7	 1 4,
+	0	 1 3,
+;
+END; [Splits]
+

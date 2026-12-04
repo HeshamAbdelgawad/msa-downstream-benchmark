@@ -1,0 +1,370 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20037.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 65 sequences with 1022 amino-acid sites
+Number of constant sites: 284 (= 27.7886% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 284 (= 27.7886% of all sites)
+Number of parsimony informative sites: 557
+Number of distinct site patterns: 797
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1076
+
+ Category  Relative_rate  Proportion
+  1         0.1579         0.2500
+  2         0.5069         0.2500
+  3         1.0158         0.2500
+  4         2.3195         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -55130.5042 (s.e. 1679.6633)
+Unconstrained log-likelihood (without tree): -6463.7311
+Number of free parameters (#branches + #model parameters): 128
+Akaike information criterion (AIC) score: 110517.0083
+Corrected Akaike information criterion (AICc) score: 110553.9893
+Bayesian information criterion (BIC) score: 111147.9865
+
+Total tree length (sum of branch lengths): 86.1230
+Sum of internal branch lengths: 26.4408 (30.7012% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '3grs_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--3grs_
+|
+|                                  +--1bhy_
+|                              +---| (100)
+|                              |   |        +--DLDH_BUCAI
+|                              |   |     +--| (100)
+|                              |   |     |  +--DLDH_BUCAP
+|                              |   |  +--| (100)
+|                              |   |  |  +--DLDH_BUCBP
+|                              |   +--| (87)
+|                              |      +--DLDH_ECOLI
+|                           +--| (66)
+|                           |  |        +--DLD1_BACST
+|                           |  |     +--| (56)
+|                           |  |     |  +--DLDH_STAAM
+|                           |  |  +--| (100)
+|                           |  |  |  +--DLD1_BACSU
+|                           |  +--| (65)
+|                           |     |  +--DLDH_HALVO
+|                           |     +--| (91)
+|                           |        +-----DLD1_PSEPU
+|                        +--| (49)
+|                        |  |        +--DLDH_PEA
+|                        |  |     +--| (84)
+|                        |  |     |  |     +--DLHD_MANSE
+|                        |  |     |  |  +--| (100)
+|                        |  |     |  |  |  +--DLDH_CANFA
+|                        |  |     |  +--| (100)
+|                        |  |     |     |  +--DLDH_YEAST
+|                        |  |     |     +--| (100)
+|                        |  |     |        +--DLDH_SCHPO
+|                        |  |  +--| (33)
+|                        |  |  |  |     +--DLD3_PSEPU
+|                        |  |  |  |  +--| (58)
+|                        |  |  |  |  |  +---DLDH_ALCEU
+|                        |  |  |  +--| (47)
+|                        |  |  |     +--DLDH_RHOCA
+|                        |  +--| (100)
+|                        |     +--DLDH_TRYBB
+|                     +--| (45)
+|                     |  |        +----DLDH_CHLTE
+|                     |  |     +--| (88)
+|                     |  |     |  +----DLDH_MYCLE
+|                     |  |  +--| (43)
+|                     |  |  |  +---DLD2_BACSU
+|                     |  +--| (89)
+|                     |     +------DLD3_BACSU
+|                  +--| (67)
+|                  |  |      +--DLDH_MYCPN
+|                  |  +------| (100)
+|                  |         +--DLDH_MYCGE
+|               +--| (74)
+|               |  +-------DLDH_SYNY3
+|            +--| (73)
+|            |  |       +----STHA_MYCTU
+|            |  |  +----| (100)
+|            |  |  |    |   +--STHA_AZOVI
+|            |  |  |    +---| (100)
+|            |  |  |        +--STHA_VIBCH
+|            |  +--| (38)
+|            |     |                +--------------------------------1fcd_A
+|            |     |             +--| (56)
+|            |     |             |  |     +-------------------1gv4_A
+|            |     |             |  +-----| (96)
+|            |     |             |        +------------1d7y_A
+|            |     |     +-------| (83)
+|            |     |     |       +---------------1nhp_
+|            |     +-----| (93)
+|            |           |      +------------------------------2tmd_A
+|            |           +------| (71)
+|            |                  +------------------1vdc_
+|        +---| (100)
+|        |   |  +----------YKGC_ECOLI
+|        |   +--| (91)
+|        |      |     +--MERA_SHEPU
+|        |      |  +--| (100)
+|        |      |  |  |  +--MERA_ACICA
+|        |      |  |  +--| (100)
+|        |      |  |     +--MERA_THIFE
+|        |      +--| (100)
+|        |         |  +---MERA_STRLI
+|        |         +--| (82)
+|        |            |  +--MERA_BACCE
+|        |            +--| (100)
+|        |               +--MERA_STAEP
+|     +--| (94)
+|     |  |        +--TYTR_TRYBB
+|     |  |  +-----| (100)
+|     |  |  |     |  +--TYTR_CRIFA
+|     |  |  |     +--| (99)
+|     |  |  |        +--TYTR_LEIDO
+|     |  +--| (80)
+|     |     |  +--GSHR_PSEAE
+|     |     +--| (84)
+|     |        |        +--GSHC_SPIOL
+|     |        |     +--| (100)
+|     |        |     |  +--GSHR_BRARP
+|     |        |  +--| (100)
+|     |        |  |  +--GSHR_ORYSA
+|     |        +--| (98)
+|     |           |     +--GSHC_TOBAC
+|     |           |  +--| (69)
+|     |           |  |  +--GSHC_ARATH
+|     |           +--| (100)
+|     |              +--GSHC_PEA
+|  +--| (100)
+|  |  |            +--TXN2_BOVIN
+|  |  |         +--| (100)
+|  |  |         |  +--TXN2_RAT
+|  |  |      +--| (31)
+|  |  |      |  +----GSHR_CAEEL
+|  |  |   +--| (40)
+|  |  |   |  |  +--TRX1_DROME
+|  |  |   |  +--| (100)
+|  |  |   |     +--TRX2_DROME
+|  |  +---| (100)
+|  |      |     +--TRX1_BOVIN
+|  |      |  +--| (99)
+|  |      |  |  +---TRXB_CAEEL
+|  |      +--| (58)
+|  |         +-----TRXB_PLAF5
++--| (50)
+|  |  +--GSHR_ECOLI
+|  +--| (100)
+|     +--GSHR_HAEIN
+|
+|  +--GSHR_SCHPO
++--| (100)
+   +--GSHR_YEAST
+
+Tree in newick format:
+
+(3grs_:0.7074147760,(((((((((((1bhy_:0.6008263495,(((DLDH_BUCAI:0.2032987189,DLDH_BUCAP:0.4230609295)100:0.1690491952,DLDH_BUCBP:0.7025853361)100:0.4303292981,DLDH_ECOLI:0.1834690118)87:0.2235185392)100:0.8014782316,(((DLD1_BACST:0.1978866732,DLDH_STAAM:0.3468771920)56:0.0536061098,DLD1_BACSU:0.1460848792)100:0.5357771344,(DLDH_HALVO:0.7614043460,DLD1_PSEPU:1.2561488377)91:0.2360975883)65:0.1584221316)66:0.2015818700,(((DLDH_PEA:0.5257408587,((DLHD_MANSE:0.5030620072,DLDH_CANFA:0.3526535963)100:0.2388303141,(DLDH_YEAST:0.4891129265,DLDH_SCHPO:0.4357856132)100:0.1997123200)100:0.1729316663)84:0.1032813871,((DLD3_PSEPU:0.5417351425,DLDH_ALCEU:0.9442790865)58:0.1594763179,DLDH_RHOCA:0.7058977857)47:0.1214978552)33:0.0711146106,DLDH_TRYBB:0.6349064211)100:0.4471851941)49:0.1081753899,(((DLDH_CHLTE:1.0438674835,DLDH_MYCLE:1.1053018113)88:0.2713682780,DLD2_BACSU:0.8817693115)43:0.0958116964,DLD3_BACSU:1.3958006567)89:0.2048887711)45:0.1574100475,(DLDH_MYCPN:0.1972388011,DLDH_MYCGE:0.3475163750)100:1.4839283180)67:0.1618122261,DLDH_SYNY3:1.5966785155)74:0.2607306586,((STHA_MYCTU:1.0227800881,(STHA_AZOVI:0.5082434462,STHA_VIBCH:0.4136335344)100:0.9062151490)100:1.0798716850,(((1fcd_A:6.4625671910,(1gv4_A:4.0255256299,1d7y_A:2.7159727894)96:1.2705070990)56:0.5111203713,1nhp_:3.1536008609)83:1.5914066680,(2tmd_A:6.2361722063,1vdc_:3.8748866135)71:1.4634482890)93:1.2799232130)38:0.1159801683)73:0.1970610780,(YKGC_ECOLI:2.3199096535,((MERA_SHEPU:0.5449558702,(MERA_ACICA:0.2451194939,MERA_THIFE:0.2414627267)100:0.3965831553)100:0.6400969983,(MERA_STRLI:0.8834332718,(MERA_BACCE:0.4722848434,MERA_STAEP:0.3650800523)100:0.4618806427)82:0.2397856046)100:0.6329515610)91:0.3907489288)100:0.8343943038,((TYTR_TRYBB:0.2778366092,(TYTR_CRIFA:0.1351890880,TYTR_LEIDO:0.2765705961)99:0.2286584098)100:1.1781133860,(GSHR_PSEAE:0.7149710004,(((GSHC_SPIOL:0.1453961837,GSHR_BRARP:0.2350154753)100:0.1970790344,GSHR_ORYSA:0.2248065370)100:0.4754361267,((GSHC_TOBAC:0.2095737092,GSHC_ARATH:0.2142021427)69:0.0896527156,GSHC_PEA:0.2186423022)100:0.5767613648)98:0.2279577769)84:0.2167500495)80:0.1866961495)94:0.2755101998,((((TXN2_BOVIN:0.1448986825,TXN2_RAT:0.2266449750)100:0.4373867919,GSHR_CAEEL:1.1084481658)31:0.1281431369,(TRX1_DROME:0.1865445578,TRX2_DROME:0.3411405914)100:0.5399184314)40:0.0936541250,((TRX1_BOVIN:0.4127446833,TRXB_CAEEL:0.8303965287)99:0.2667162223,TRXB_PLAF5:1.1870830601)58:0.0546220751)100:0.9303643927)100:0.3228522267,(GSHR_ECOLI:0.2362148174,GSHR_HAEIN:0.3178557293)100:0.4033052739)50:0.1548043573,(GSHR_SCHPO:0.7407583920,GSHR_YEAST:0.5812459145)100:0.3764530137);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -55130.915806
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--3grs_
+|
+|                                  +--1bhy_
+|                              +---| (100)
+|                              |   |        +--DLDH_BUCAI
+|                              |   |     +--| (100)
+|                              |   |     |  +--DLDH_BUCAP
+|                              |   |  +--| (100)
+|                              |   |  |  +--DLDH_BUCBP
+|                              |   +--| (87)
+|                              |      +--DLDH_ECOLI
+|                           +--| (66)
+|                           |  |        +--DLD1_BACST
+|                           |  |     +--| (56)
+|                           |  |     |  +--DLDH_STAAM
+|                           |  |  +--| (100)
+|                           |  |  |  +--DLD1_BACSU
+|                           |  +--| (65)
+|                           |     |  +--DLDH_HALVO
+|                           |     +--| (91)
+|                           |        +-----DLD1_PSEPU
+|                        +--| (49)
+|                        |  |        +--DLDH_PEA
+|                        |  |     +--| (84)
+|                        |  |     |  |     +--DLHD_MANSE
+|                        |  |     |  |  +--| (100)
+|                        |  |     |  |  |  +--DLDH_CANFA
+|                        |  |     |  +--| (100)
+|                        |  |     |     |  +--DLDH_YEAST
+|                        |  |     |     +--| (100)
+|                        |  |     |        +--DLDH_SCHPO
+|                        |  |  +--| (33)
+|                        |  |  |  |     +--DLD3_PSEPU
+|                        |  |  |  |  +--| (58)
+|                        |  |  |  |  |  +---DLDH_ALCEU
+|                        |  |  |  +--| (47)
+|                        |  |  |     +--DLDH_RHOCA
+|                        |  +--| (100)
+|                        |     +--DLDH_TRYBB
+|                     +--| (45)
+|                     |  |     +----DLDH_CHLTE
+|                     |  |  +--| (88)
+|                     |  |  |  +----DLDH_MYCLE
+|                     |  +--| (89)
+|                     |     |  +---DLD2_BACSU
+|                     |     +--| (46)
+|                     |        +-----DLD3_BACSU
+|                  +--| (67)
+|                  |  |      +--DLDH_MYCPN
+|                  |  +------| (100)
+|                  |         +--DLDH_MYCGE
+|               +--| (74)
+|               |  +-------DLDH_SYNY3
+|            +--| (73)
+|            |  |       +----STHA_MYCTU
+|            |  |  +----| (100)
+|            |  |  |    |   +--STHA_AZOVI
+|            |  |  |    +---| (100)
+|            |  |  |        +--STHA_VIBCH
+|            |  +--| (38)
+|            |     |                +--------------------------------1fcd_A
+|            |     |             +--| (56)
+|            |     |             |  |     +-------------------1gv4_A
+|            |     |             |  +-----| (96)
+|            |     |             |        +------------1d7y_A
+|            |     |     +-------| (83)
+|            |     |     |       +---------------1nhp_
+|            |     +-----| (93)
+|            |           |      +-------------------------------2tmd_A
+|            |           +------| (71)
+|            |                  +------------------1vdc_
+|        +---| (100)
+|        |   |  +----------YKGC_ECOLI
+|        |   +--| (91)
+|        |      |     +--MERA_SHEPU
+|        |      |  +--| (100)
+|        |      |  |  |  +--MERA_ACICA
+|        |      |  |  +--| (100)
+|        |      |  |     +--MERA_THIFE
+|        |      +--| (100)
+|        |         |  +---MERA_STRLI
+|        |         +--| (82)
+|        |            |  +--MERA_BACCE
+|        |            +--| (100)
+|        |               +--MERA_STAEP
+|     +--| (94)
+|     |  |       +--TYTR_TRYBB
+|     |  |  +----| (100)
+|     |  |  |    |  +--TYTR_CRIFA
+|     |  |  |    +--| (99)
+|     |  |  |       +--TYTR_LEIDO
+|     |  +--| (80)
+|     |     |  +--GSHR_PSEAE
+|     |     +--| (84)
+|     |        |        +--GSHC_SPIOL
+|     |        |     +--| (100)
+|     |        |     |  +--GSHR_BRARP
+|     |        |  +--| (100)
+|     |        |  |  +--GSHR_ORYSA
+|     |        +--| (98)
+|     |           |     +--GSHC_TOBAC
+|     |           |  +--| (69)
+|     |           |  |  +--GSHC_ARATH
+|     |           +--| (100)
+|     |              +--GSHC_PEA
+|  +--| (100)
+|  |  |            +--TXN2_BOVIN
+|  |  |         +--| (100)
+|  |  |         |  +--TXN2_RAT
+|  |  |      +--| (28)
+|  |  |      |  |  +--TRX1_DROME
+|  |  |      |  +--| (100)
+|  |  |      |     +--TRX2_DROME
+|  |  |   +--| (55)
+|  |  |   |  |     +--TRX1_BOVIN
+|  |  |   |  |  +--| (99)
+|  |  |   |  |  |  +---TRXB_CAEEL
+|  |  |   |  +--| (58)
+|  |  |   |     +-----TRXB_PLAF5
+|  |  +---| (100)
+|  |      +----GSHR_CAEEL
++--| (50)
+|  |  +--GSHR_ECOLI
+|  +--| (100)
+|     +--GSHR_HAEIN
+|
+|  +--GSHR_SCHPO
++--| (100)
+   +--GSHR_YEAST
+
+
+Consensus tree in newick format: 
+
+(3grs_:0.7116167549,(((((((((((1bhy_:0.5954347692,(((DLDH_BUCAI:0.2020995348,DLDH_BUCAP:0.4203254364)100:0.1676304254,DLDH_BUCBP:0.6987471617)100:0.4283653817,DLDH_ECOLI:0.1818519014)87:0.2236545179)100:0.7983641329,(((DLD1_BACST:0.1966703194,DLDH_STAAM:0.3445093778)56:0.0536564247,DLD1_BACSU:0.1447177113)100:0.5305644661,(DLDH_HALVO:0.7576815837,DLD1_PSEPU:1.2480515131)91:0.2373833153)65:0.1572559762)66:0.2029659326,(((DLDH_PEA:0.5238953006,((DLHD_MANSE:0.4997513880,DLDH_CANFA:0.3500540928)100:0.2363897097,(DLDH_YEAST:0.4868283037,DLDH_SCHPO:0.4329740105)100:0.1988539566)100:0.1717726193)84:0.1033580669,((DLD3_PSEPU:0.5393978308,DLDH_ALCEU:0.9365169554)58:0.1586824675,DLDH_RHOCA:0.7009794975)47:0.1203537469)33:0.0685210799,DLDH_TRYBB:0.6315613165)100:0.4431565995)49:0.1111382328,((DLDH_CHLTE:1.0341267696,DLDH_MYCLE:1.1151577899)88:0.2798943073,(DLD2_BACSU:0.8592719895,DLD3_BACSU:1.3566690610)46:0.0905421735)89:0.2212785417)45:0.1549547197,(DLDH_MYCPN:0.1968441489,DLDH_MYCGE:0.3445302778)100:1.4802251842)67:0.1567498003,DLDH_SYNY3:1.5874173744)74:0.2605625485,((STHA_MYCTU:1.0173225498,(STHA_AZOVI:0.5071816447,STHA_VIBCH:0.4099429123)100:0.9039302404)100:1.0701094055,(((1fcd_A:6.4500224048,(1gv4_A:4.0117383672,1d7y_A:2.6961681339)96:1.2536927060)56:0.5120377226,1nhp_:3.1335203000)83:1.5864219249,(2tmd_A:6.2275271290,1vdc_:3.8547853165)71:1.4614749829)93:1.2675141569)38:0.1290259871)73:0.1916515295,(YKGC_ECOLI:2.3057802284,((MERA_SHEPU:0.5438211652,(MERA_ACICA:0.2441258192,MERA_THIFE:0.2400524111)100:0.3933098939)100:0.6376828049,(MERA_STRLI:0.8786361262,(MERA_BACCE:0.4707734828,MERA_STAEP:0.3629524863)100:0.4584916056)82:0.2385838934)100:0.6332154663)91:0.3880842353)100:0.8127525087,((TYTR_TRYBB:0.2789106727,(TYTR_CRIFA:0.1350897534,TYTR_LEIDO:0.2742565987)99:0.2235888518)100:1.1658367684,(GSHR_PSEAE:0.7041766564,(((GSHC_SPIOL:0.1442219925,GSHR_BRARP:0.2340034835)100:0.1958580658,GSHR_ORYSA:0.2237093419)100:0.4741530022,((GSHC_TOBAC:0.2082544609,GSHC_ARATH:0.2130851146)69:0.0893265073,GSHC_PEA:0.2169579900)100:0.5731064203)98:0.2330371446)84:0.2189583257)80:0.1951758474)94:0.2845042726,((((TXN2_BOVIN:0.1403145745,TXN2_RAT:0.2289287063)100:0.4966399068,(TRX1_DROME:0.1927549917,TRX2_DROME:0.3314142942)100:0.5371982855)28:0.0902460989,((TRX1_BOVIN:0.4047574845,TRXB_CAEEL:0.8297031778)99:0.2720346949,TRXB_PLAF5:1.2070695918)58:0.0763220390)55:0.2000579846,GSHR_CAEEL:0.9914172389)100:0.7968087672)100:0.3066256885,(GSHR_ECOLI:0.2317998921,GSHR_HAEIN:0.3187799200)100:0.4227173777)50:0.1236694744,(GSHR_SCHPO:0.7340192401,GSHR_YEAST:0.5807534016)100:0.3727047651);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20037.treefile -m "LG+G4{1.10756}" --length 1022
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20037.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20037.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:51:44 2026
+Total CPU time used: 1117.386269 seconds (0h:18m:37s)
+Total wall-clock time used: 284.9915581 seconds (0h:4m:44s)
+

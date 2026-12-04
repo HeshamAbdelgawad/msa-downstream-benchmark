@@ -1,0 +1,234 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB20023.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 31 sequences with 333 amino-acid sites
+Number of constant sites: 60 (= 18.018% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 60 (= 18.018% of all sites)
+Number of parsimony informative sites: 212
+Number of distinct site patterns: 322
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.1384
+
+ Category  Relative_rate  Proportion
+  1         0.3092         0.2500
+  2         0.6690         0.2500
+  3         1.0731         0.2500
+  4         1.9487         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11973.8442 (s.e. 468.2269)
+Unconstrained log-likelihood (without tree): -1917.8157
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 24067.6883
+Corrected Akaike information criterion (AICc) score: 24094.6001
+Bayesian information criterion (BIC) score: 24296.1769
+
+Total tree length (sum of branch lengths): 29.5479
+Sum of internal branch lengths: 6.7298 (22.7758% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ags_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ags_A
+|
+|                     +-------------1oe7_A
+|                  +--| (79)
+|                  |  |  +----------2gsq_
+|                  |  +--| (50)
+|                  |     |        +---GTS1_ASCSU
+|                  |     |     +--| (73)
+|                  |     |     |  |  +--GTS7_CAEEL
+|                  |     |     |  +--| (100)
+|                  |     |     |     +---GTS9_CAEEL
+|                  |     |  +--| (92)
+|                  |     |  |  +------GTS3_CAEEL
+|                  |     +--| (63)
+|                  |        +--------GTS1_BLAGE
+|        +---------| (100)
+|        |         |               +--10gs_A
+|        |         |            +--| (74)
+|        |         |            |  +--GTP1_BUFBU
+|        |         |        +---| (100)
+|        |         |        |   +---GTP2_BUFBU
+|        |         |     +--| (98)
+|        |         |     |  +----GTP_DIRIM
+|        |         |  +--| (64)
+|        |         |  |  |   +-----------GT26_SCHMA
+|        |         |  |  +---| (90)
+|        |         |  |      |   +------------------------1nhy_A
+|        |         |  |      +---| (88)
+|        |         |  |          |        +-------------1ljr_A
+|        |         |  |          |   +----| (71)
+|        |         |  |          |   |    +-------------------------1g6w_A
+|        |         |  |          +---| (89)
+|        |         |  |              |   +----------------1eem_A
+|        |         |  |              +---| (49)
+|        |         |  |                  +---------------------1k0m_A
+|        |         +--| (67)
+|        |            +----------1okt_A
+|     +--| (87)
+|     |  |        +--GTA3_RAT
+|     |  |     +--| (68)
+|     |  |     |  +--GTA3_CHICK
+|     |  |  +--| (74)
+|     |  |  |  |  +--GTA1_ANTST
+|     |  |  |  +--| (92)
+|     |  |  |     +--GTA4_HUMAN
+|     |  +--| (65)
+|     |     |  +--GTA2_CHICK
+|     |     +--| (58)
+|     |        +--GTA1_CHICK
+|  +--| (59)
+|  |  |  +--GTC1_RAT
+|  |  +--| (44)
+|  |     +--GTC_RABIT
++--| (30)
+|  +--GTA1_RABIT
+|
+|  +--GTA1_BOVIN
++--| (74)
+   |  +--GTA1_MOUSE
+   +--| (69)
+      +--GTA1_CAVPO
+
+Tree in newick format:
+
+(1ags_A:0.1023417680,(((((1oe7_A:1.4672125230,(2gsq_:1.1669508399,(((GTS1_ASCSU:0.4803031799,(GTS7_CAEEL:0.2057279874,GTS9_CAEEL:0.4826289496)100:0.3911211275)73:0.2513775731,GTS3_CAEEL:0.7409710417)92:0.3183143905,GTS1_BLAGE:0.9522253761)63:0.1591559478)50:0.1459461247)79:0.2155780637,(((((10gs_A:0.3562395633,GTP1_BUFBU:0.2201388902)74:0.1925377283,GTP2_BUFBU:0.4152789026)100:0.4450161329,GTP_DIRIM:0.5892889304)98:0.3269434955,(GT26_SCHMA:1.2137086403,(1nhy_A:2.5168176674,((1ljr_A:1.4903659517,1g6w_A:2.6362188669)71:0.5248777986,(1eem_A:1.7254318660,1k0m_A:2.2528627918)49:0.4092118295)89:0.4867573231)88:0.4092766624)90:0.4270448520)64:0.1857541972,1okt_A:1.1882212550)67:0.1159062890)100:1.0513968110,(((GTA3_RAT:0.2832181128,GTA3_CHICK:0.1963868465)68:0.0595196760,(GTA1_ANTST:0.2876980427,GTA4_HUMAN:0.3906077549)92:0.0823101697)74:0.0593700274,(GTA2_CHICK:0.1635878194,GTA1_CHICK:0.2587680736)58:0.0529391033)65:0.0735487378)87:0.1194179445,(GTC1_RAT:0.1902454942,GTC_RABIT:0.1501625673)44:0.0223611444)59:0.0502398113,GTA1_RABIT:0.1546170522)30:0.0218764627,(GTA1_BOVIN:0.0738319786,(GTA1_MOUSE:0.1781296202,GTA1_CAVPO:0.2879693071)69:0.0597048386)74:0.0722715236);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11973.844318
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ags_A
+|
+|                     +-------------1oe7_A
+|                  +--| (79)
+|                  |  |  +----------2gsq_
+|                  |  +--| (50)
+|                  |     |        +---GTS1_ASCSU
+|                  |     |     +--| (73)
+|                  |     |     |  |  +--GTS7_CAEEL
+|                  |     |     |  +--| (100)
+|                  |     |     |     +---GTS9_CAEEL
+|                  |     |  +--| (92)
+|                  |     |  |  +------GTS3_CAEEL
+|                  |     +--| (63)
+|                  |        +--------GTS1_BLAGE
+|        +---------| (100)
+|        |         |               +--10gs_A
+|        |         |            +--| (74)
+|        |         |            |  +--GTP1_BUFBU
+|        |         |        +---| (100)
+|        |         |        |   +---GTP2_BUFBU
+|        |         |     +--| (98)
+|        |         |     |  +----GTP_DIRIM
+|        |         |  +--| (64)
+|        |         |  |  |   +-----------GT26_SCHMA
+|        |         |  |  +---| (90)
+|        |         |  |      |   +------------------------1nhy_A
+|        |         |  |      +---| (88)
+|        |         |  |          |        +-------------1ljr_A
+|        |         |  |          |   +----| (71)
+|        |         |  |          |   |    +-------------------------1g6w_A
+|        |         |  |          +---| (89)
+|        |         |  |              |   +----------------1eem_A
+|        |         |  |              +---| (49)
+|        |         |  |                  +---------------------1k0m_A
+|        |         +--| (67)
+|        |            +----------1okt_A
+|     +--| (87)
+|     |  |        +--GTA3_RAT
+|     |  |     +--| (68)
+|     |  |     |  +--GTA3_CHICK
+|     |  |  +--| (74)
+|     |  |  |  |  +--GTA1_ANTST
+|     |  |  |  +--| (92)
+|     |  |  |     +--GTA4_HUMAN
+|     |  +--| (65)
+|     |     |  +--GTA2_CHICK
+|     |     +--| (58)
+|     |        +--GTA1_CHICK
+|  +--| (59)
+|  |  |  +--GTC1_RAT
+|  |  +--| (44)
+|  |     +--GTC_RABIT
++--| (30)
+|  +--GTA1_RABIT
+|
+|  +--GTA1_BOVIN
++--| (74)
+   |  +--GTA1_MOUSE
+   +--| (69)
+      +--GTA1_CAVPO
+
+
+Consensus tree in newick format: 
+
+(1ags_A:0.1023066316,(((((1oe7_A:1.4658468670,(2gsq_:1.1659095580,(((GTS1_ASCSU:0.4801353288,(GTS7_CAEEL:0.2057309662,GTS9_CAEEL:0.4822360000)100:0.3907370486)73:0.2512203109,GTS3_CAEEL:0.7404029425)92:0.3182997339,GTS1_BLAGE:0.9513093437)63:0.1591389169)50:0.1459715898)79:0.2155285734,(((((10gs_A:0.3560425657,GTP1_BUFBU:0.2199243824)74:0.1923447343,GTP2_BUFBU:0.4151020465)100:0.4445968206,GTP_DIRIM:0.5889059665)98:0.3269761580,(GT26_SCHMA:1.2130985423,(1nhy_A:2.5146130361,((1ljr_A:1.4895891097,1g6w_A:2.6337881788)71:0.5243376061,(1eem_A:1.7223385408,1k0m_A:2.2507059189)49:0.4116813261)89:0.4858711880)88:0.4096868754)90:0.4264056859)64:0.1856514539,1okt_A:1.1870738029)67:0.1158949801)100:1.0505505998,(((GTA3_RAT:0.2830768989,GTA3_CHICK:0.1962988385)68:0.0595145181,(GTA1_ANTST:0.2875320801,GTA4_HUMAN:0.3904017766)92:0.0823274752)74:0.0593436628,(GTA2_CHICK:0.1635088149,GTA1_CHICK:0.2586238214)58:0.0529552820)65:0.0739647126)87:0.1190204952,(GTC1_RAT:0.1901633318,GTC_RABIT:0.1500977279)44:0.0223668063)59:0.0502119017,GTA1_RABIT:0.1545507716)30:0.0218728900,(GTA1_BOVIN:0.0738003719,(GTA1_MOUSE:0.1780513808,GTA1_CAVPO:0.2878451079)69:0.0597063967)74:0.0722466375);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB20023.treefile -m "LG+G4{2.13835}" --length 333
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB20023.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB20023.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:16:50 2026
+Total CPU time used: 592.521654 seconds (0h:9m:52s)
+Total wall-clock time used: 411.5710621 seconds (0h:6m:51s)
+

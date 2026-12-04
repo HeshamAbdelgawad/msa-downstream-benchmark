@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40040.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 30 sequences with 2458 amino-acid sites
+Number of constant sites: 1018 (= 41.4158% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1018 (= 41.4158% of all sites)
+Number of parsimony informative sites: 320
+Number of distinct site patterns: 978
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7872
+
+ Category  Relative_rate  Proportion
+  1         0.0928         0.2500
+  2         0.4019         0.2500
+  3         0.9533         0.2500
+  4         2.5519         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27280.8078 (s.e. 827.4667)
+Unconstrained log-likelihood (without tree): -14433.1448
+Number of free parameters (#branches + #model parameters): 58
+Akaike information criterion (AIC) score: 54677.6155
+Corrected Akaike information criterion (AICc) score: 54680.4684
+Bayesian information criterion (BIC) score: 55014.4275
+
+Total tree length (sum of branch lengths): 65.4974
+Sum of internal branch lengths: 20.1224 (30.7225% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '12ca_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--12ca_
+|
+|                                      +--1jcz_A
+|                                +-----| (100)
+|                                |     +--CAHC_RABIT
+|                             +--| (76)
+|                             |  +-------CAHE_HUMAN
+|                          +--| (94)
+|                          |  |              +--CAH9_MOUSE
+|                          |  |  +-----------| (100)
+|                          |  |  |           +---CAH9_HUMAN
+|                          |  +--| (73)
+|                          |     |        +--CAH6_HUMAN
+|                          |     |     +--| (94)
+|                          |     |     |  +--CAH6_BOVIN
+|                          |     +-----| (99)
+|                          |           +-----CAH6_MOUSE
+|                       +--| (36)
+|                       |  |            +---1znc_A
+|                       |  |  +---------| (100)
+|                       |  |  |         +--CAH4_RABIT
+|                       |  +--| (76)
+|                       |     +-----------CAHF_MOUSE
+|                    +--| (54)
+|                    |  |  +---------------------------PTPG_CHICK
+|                    |  +--| (69)
+|                    |     +-----------------------------------------PTPZ_HUMAN
+|                 +--| (50)
+|                 |  |       +----------------1kop_A
+|                 |  +-------| (69)
+|                 |          +---------------------------------CAH_DUNSA
+|              +--| (80)
+|              |  |      +----------CAH3_CAEEL
+|              |  +------| (97)
+|              |         +-------------CAH5_CAEEL
+|           +--| (98)
+|           |  |  +------------CAH8_HUMAN
+|           |  +--| (59)
+|           |     |                 +--CAHA_HUMAN
+|           |     |        +--------| (100)
+|           |     |        |        +-----CAHB_HUMAN
+|           |     +--------| (100)
+|           |              +-------------CAH2_CAEEL
+|        +--| (84)
+|        |  |        +--CAH5_HUMAN
+|        |  |     +--| (82)
+|        |  |     |  +--CAH5_MOUSE
+|        |  +-----| (100)
+|        |        +--CA5B_HUMAN
+|     +--| (99)
+|     |  |  +--CAH2_TRIHK
+|     |  +--| (73)
+|     |     +--CAHZ_BRARE
+|  +--| (79)
+|  |  +--CAH2_CHICK
++--| (84)
+|  +--CAH2_BOVIN
+|
++--CAH2_MOUSE
+
+Tree in newick format:
+
+(12ca_:0.1987965227,((((((((((((1jcz_A:0.2754087198,CAHC_RABIT:0.3919068998)100:1.2224889840,CAHE_HUMAN:1.4302860520)76:0.5029110021,((CAH9_MOUSE:0.4069698465,CAH9_HUMAN:0.7296050127)100:2.1350550790,((CAH6_HUMAN:0.6378240984,CAH6_BOVIN:0.4058898821)94:0.2247559735,CAH6_MOUSE:1.1883616600)99:1.0539532420)73:0.6791533043)94:0.5423051284,((1znc_A:0.7588038795,CAH4_RABIT:0.4752655192)100:1.7853075890,CAHF_MOUSE:2.2064633152)76:0.6088990292)36:0.1887751825,(PTPG_CHICK:5.0272738844,PTPZ_HUMAN:7.4322829107)69:0.5363289291)54:0.3303217372,(1kop_A:3.1027079100,CAH_DUNSA:6.0749741939)69:1.4687962480)50:0.3518882496,(CAH3_CAEEL:1.9984529647,CAH5_CAEEL:2.4523055872)97:1.3199476450)80:0.4121306645,(CAH8_HUMAN:2.3328416156,((CAHA_HUMAN:0.4649758155,CAHB_HUMAN:1.2199746703)100:1.6194767680,CAH2_CAEEL:2.5064815897)100:1.5861483570)59:0.4146050518)98:0.5321742576,((CAH5_HUMAN:0.2684868630,CAH5_MOUSE:0.5274482915)82:0.3974887178,CA5B_HUMAN:0.6652855819)100:1.1519130740)84:0.2531184282,(CAH2_TRIHK:0.3935939488,CAHZ_BRARE:0.5055429643)73:0.1655157417)99:0.3387079599,CAH2_CHICK:0.5978318121)79:0.2122093463,CAH2_BOVIN:0.3082747812)84:0.0880514406,CAH2_MOUSE:0.3906517170);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27280.807033
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--12ca_
+|
+|                                       +--1jcz_A
+|                                +------| (100)
+|                                |      +--CAHC_RABIT
+|                             +--| (76)
+|                             |  +-------CAHE_HUMAN
+|                          +--| (94)
+|                          |  |              +--CAH9_MOUSE
+|                          |  |  +-----------| (100)
+|                          |  |  |           +---CAH9_HUMAN
+|                          |  +--| (73)
+|                          |     |        +--CAH6_HUMAN
+|                          |     |     +--| (94)
+|                          |     |     |  +--CAH6_BOVIN
+|                          |     +-----| (99)
+|                          |           +-----CAH6_MOUSE
+|                       +--| (36)
+|                       |  |            +---1znc_A
+|                       |  |  +---------| (100)
+|                       |  |  |         +--CAH4_RABIT
+|                       |  +--| (76)
+|                       |     +-----------CAHF_MOUSE
+|                    +--| (54)
+|                    |  |  +---------------------------PTPG_CHICK
+|                    |  +--| (69)
+|                    |     +-----------------------------------------PTPZ_HUMAN
+|                 +--| (50)
+|                 |  |       +----------------1kop_A
+|                 |  +-------| (69)
+|                 |          +---------------------------------CAH_DUNSA
+|              +--| (80)
+|              |  |      +----------CAH3_CAEEL
+|              |  +------| (97)
+|              |         +-------------CAH5_CAEEL
+|           +--| (98)
+|           |  |  +------------CAH8_HUMAN
+|           |  +--| (59)
+|           |     |                 +--CAHA_HUMAN
+|           |     |        +--------| (100)
+|           |     |        |        +-----CAHB_HUMAN
+|           |     +--------| (100)
+|           |              +-------------CAH2_CAEEL
+|        +--| (84)
+|        |  |        +--CAH5_HUMAN
+|        |  |     +--| (82)
+|        |  |     |  +--CAH5_MOUSE
+|        |  +-----| (100)
+|        |        +--CA5B_HUMAN
+|     +--| (99)
+|     |  |  +--CAH2_TRIHK
+|     |  +--| (73)
+|     |     +--CAHZ_BRARE
+|  +--| (79)
+|  |  +--CAH2_CHICK
++--| (84)
+|  +--CAH2_BOVIN
+|
++--CAH2_MOUSE
+
+
+Consensus tree in newick format: 
+
+(12ca_:0.1990436513,((((((((((((1jcz_A:0.2755657365,CAHC_RABIT:0.3931087752)100:1.2253708360,CAHE_HUMAN:1.4335291708)76:0.5031810893,((CAH9_MOUSE:0.4076921368,CAH9_HUMAN:0.7308309492)100:2.1392850237,((CAH6_HUMAN:0.6390245579,CAH6_BOVIN:0.4069316206)94:0.2250412522,CAH6_MOUSE:1.1911893211)99:1.0559510860)73:0.6810188700)94:0.5432390668,((1znc_A:0.7596589137,CAH4_RABIT:0.4767010197)100:1.7892467809,CAHF_MOUSE:2.2107767738)76:0.6095846439)36:0.1887797653,(PTPG_CHICK:5.0239673748,PTPZ_HUMAN:7.4439643570)69:0.5352883109)54:0.3304052126,(1kop_A:3.1117459236,CAH_DUNSA:6.0868071735)69:1.4641780169)50:0.3528262132,(CAH3_CAEEL:2.0014991506,CAH5_CAEEL:2.4568221126)97:1.3204260223)80:0.4129112908,(CAH8_HUMAN:2.3376282035,((CAHA_HUMAN:0.4648450985,CAHB_HUMAN:1.2222673086)100:1.6229654547,CAH2_CAEEL:2.5098373124)100:1.5874716888)59:0.4135324929)98:0.5329870402,((CAH5_HUMAN:0.2687063004,CAH5_MOUSE:0.5282530386)82:0.3982869692,CA5B_HUMAN:0.6658533404)100:1.1533829736)84:0.2536613885,(CAH2_TRIHK:0.3940625614,CAHZ_BRARE:0.5063437494)73:0.1656121437)99:0.3391282105,CAH2_CHICK:0.5986444733)79:0.2124896179,CAH2_BOVIN:0.3086797831)84:0.0881429311,CAH2_MOUSE:0.3911820134);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40040.treefile -m "LG+G4{0.787165}" --length 2458
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40040.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40040.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:27:09 2026
+Total CPU time used: 524.655193 seconds (0h:8m:44s)
+Total wall-clock time used: 133.4479659 seconds (0h:2m:13s)
+

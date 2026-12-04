@@ -1,0 +1,262 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB30009.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 38 sequences with 320 amino-acid sites
+Number of constant sites: 23 (= 7.1875% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 23 (= 7.1875% of all sites)
+Number of parsimony informative sites: 243
+Number of distinct site patterns: 319
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.7818
+
+ Category  Relative_rate  Proportion
+  1         0.3716         0.2500
+  2         0.7187         0.2500
+  3         1.0812         0.2500
+  4         1.8285         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10045.9437 (s.e. 358.6996)
+Unconstrained log-likelihood (without tree): -1844.4764
+Number of free parameters (#branches + #model parameters): 74
+Akaike information criterion (AIC) score: 20239.8874
+Corrected Akaike information criterion (AICc) score: 20285.1936
+Bayesian information criterion (BIC) score: 20518.7432
+
+Total tree length (sum of branch lengths): 21.6338
+Sum of internal branch lengths: 13.7399 (63.5112% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1hst_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1hst_A
+|
++--H5A_XENLA
+|
+|     +--H1D_STRPU
+|  +--| (60)
+|  |  |  +--H12_CAEEL
+|  |  +--| (100)
+|  |     +--H11_CAEEL
++--| (100)
+   |           +--H1_TIGCA
+   |        +--| (73)
+   |        |  |                                                        +--1aoy_
+   |        |  |                                                     +--| (54)
+   |        |  |                                                     |  |  +--ARGR_HAEIN
+   |        |  |                                                     |  +--| (83)
+   |        |  |                                                     |     +--ARGR_PASMU
+   |        |  |                                 +-------------------| (100)
+   |        |  |                                 |                   +--ARGR_SHEON
+   |        |  |                              +--| (40)
+   |        |  |                              |  +--TRPR_HAEIN
+   |        |  |                          +---| (62)
+   |        |  |                          |   +--TRPR_PASMU
+   |        |  |                       +--| (62)
+   |        |  |                       |  |    +--TRPR_CHLTR
+   |        |  |                       |  +----| (97)
+   |        |  |                       |       +--TRPR_CHLCV
+   |        |  |                    +--| (74)
+   |        |  |                    |  |  +--1jhg_A
+   |        |  |                    |  +--| (100)
+   |        |  |                    |     +--TRPR_YERPE
+   |        |  +--------------------| (100)
+   |        |                       |     +--TRPR_VIBPA
+   |        |                       |  +--| (78)
+   |        |                       |  |  +--TRPR_VIBVU
+   |        |                       +--| (77)
+   |        |                          +--TRPR_VIBCH
+   |     +--| (29)
+   |     |  |        +--H1G_STRPU
+   |     |  |     +--| (100)
+   |     |  |     |  +--H1B_STRPU
+   |     |  |  +--| (24)
+   |     |  |  |  |  +--H1A_PLADU
+   |     |  |  |  +--| (85)
+   |     |  |  |     |  +--H1_PARAN
+   |     |  |  |     +--| (100)
+   |     |  |  |        +--H1_ECHCR
+   |     |  +--| (31)
+   |     |     +---H1E_STRPU
+   |  +--| (69)
+   |  |  |        +--H1_DROHY
+   |  |  |     +--| (100)
+   |  |  |     |  +--H11_DROVI
+   |  |  |  +--| (100)
+   |  |  |  |  +--H1_DROME
+   |  |  +--| (73)
+   |  |     |     +--H1E_CHIPA
+   |  |     |  +--| (90)
+   |  |     |  |  +--H11_GLYBA
+   |  |     +--| (98)
+   |  |        +--H12_GLYBA
+   +--| (67)
+      |     +--H11_BOVIN
+      |  +--| (83)
+      |  |  |  +--H11_MOUSE
+      |  |  +--| (99)
+      |  |     +--H11_HUMAN
+      +--| (100)
+         |     +--H101_CHICK
+         |  +--| (74)
+         |  |  |  +--H1B_XENLA
+         |  |  +--| (100)
+         |  |     +--H1A_XENLA
+         +--| (61)
+            +--H1_ONCMY
+
+Tree in newick format:
+
+(1hst_A:0.2192337511,H5A_XENLA:0.1224828545,((H1D_STRPU:0.3860299977,(H12_CAEEL:0.3413890490,H11_CAEEL:0.1708588876)100:0.2870509348)60:0.0694526525,((((H1_TIGCA:0.0153516618,(((((((1aoy_:0.1576144399,(ARGR_HAEIN:0.1865770105,ARGR_PASMU:0.1905442983)83:0.1886083287)54:0.0475903144,ARGR_SHEON:0.1348486649)100:3.1952902280,TRPR_HAEIN:0.1574926249)40:0.0766726172,TRPR_PASMU:0.1128389735)62:0.7774880771,(TRPR_CHLTR:0.2942024061,TRPR_CHLCV:0.4024209402)97:0.8096241724)62:0.1106129875,(1jhg_A:0.1726508079,TRPR_YERPE:0.2913665924)100:0.4048775076)74:0.3421622199,((TRPR_VIBPA:0.2807127600,TRPR_VIBVU:0.1286034761)78:0.0963495661,TRPR_VIBCH:0.1855124303)77:0.1799486061)100:3.2910288040)73:0.2835736022,(((H1G_STRPU:0.1171177484,H1B_STRPU:0.1549442129)100:0.2134350563,(H1A_PLADU:0.4370844948,(H1_PARAN:0.1036883202,H1_ECHCR:0.3497609018)100:0.2761206023)85:0.3376162454)24:0.0669539130,H1E_STRPU:0.6323669202)31:0.0880184202)29:0.0708793678,(((H1_DROHY:0.0925020307,H11_DROVI:0.1606304645)100:0.1034147400,H1_DROME:0.2259746754)100:0.4388894530,((H1E_CHIPA:0.1683795402,H11_GLYBA:0.3752637010)90:0.0954915959,H12_GLYBA:0.1588434055)98:0.1486366051)73:0.0747906542)69:0.1364194509,((H11_BOVIN:0.1302021926,(H11_MOUSE:0.1217328513,H11_HUMAN:0.1357867629)99:0.1138367457)83:0.0889541656,((H101_CHICK:0.1861461798,(H1B_XENLA:0.1079852887,H1A_XENLA:0.1450919815)100:0.1624946893)74:0.0502912550,H1_ONCMY:0.1396704401)61:0.0343750312)100:0.4105056030)67:0.0927035595)100:0.5757229865);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10046.653307
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1hst_A
+|
++--H5A_XENLA
+|
+|     +--H1D_STRPU
+|  +--| (60)
+|  |  |  +--H12_CAEEL
+|  |  +--| (100)
+|  |     +--H11_CAEEL
++--| (100)
+   |           +--H1_TIGCA
+   |        +--| (73)
+   |        |  |                                                     +--1aoy_
+   |        |  |                                                  +--| (54)
+   |        |  |                                                  |  |  +--ARGR_HAEIN
+   |        |  |                                                  |  +--| (83)
+   |        |  |                                                  |     +--ARGR_PASMU
+   |        |  |                              +-------------------| (100)
+   |        |  |                              |                   +--ARGR_SHEON
+   |        |  |                          +---| (62)
+   |        |  |                          |   |  +--TRPR_PASMU
+   |        |  |                          |   +--| (48)
+   |        |  |                          |      +--TRPR_HAEIN
+   |        |  |                       +--| (62)
+   |        |  |                       |  |    +--TRPR_CHLTR
+   |        |  |                       |  +----| (97)
+   |        |  |                       |       +--TRPR_CHLCV
+   |        |  |                    +--| (74)
+   |        |  |                    |  |  +--1jhg_A
+   |        |  |                    |  +--| (100)
+   |        |  |                    |     +--TRPR_YERPE
+   |        |  +--------------------| (100)
+   |        |                       |     +--TRPR_VIBPA
+   |        |                       |  +--| (78)
+   |        |                       |  |  +--TRPR_VIBVU
+   |        |                       +--| (77)
+   |        |                          +--TRPR_VIBCH
+   |     +--| (29)
+   |     |  |        +--H1G_STRPU
+   |     |  |     +--| (100)
+   |     |  |     |  +--H1B_STRPU
+   |     |  |  +--| (34)
+   |     |  |  |  +---H1E_STRPU
+   |     |  +--| (31)
+   |     |     |  +--H1A_PLADU
+   |     |     +--| (85)
+   |     |        |  +--H1_PARAN
+   |     |        +--| (100)
+   |     |           +--H1_ECHCR
+   |  +--| (69)
+   |  |  |        +--H1_DROHY
+   |  |  |     +--| (100)
+   |  |  |     |  +--H11_DROVI
+   |  |  |  +--| (100)
+   |  |  |  |  +--H1_DROME
+   |  |  +--| (73)
+   |  |     |     +--H1E_CHIPA
+   |  |     |  +--| (90)
+   |  |     |  |  +--H11_GLYBA
+   |  |     +--| (98)
+   |  |        +--H12_GLYBA
+   +--| (67)
+      |     +--H11_BOVIN
+      |  +--| (83)
+      |  |  |  +--H11_MOUSE
+      |  |  +--| (99)
+      |  |     +--H11_HUMAN
+      +--| (100)
+         |     +--H101_CHICK
+         |  +--| (74)
+         |  |  |  +--H1B_XENLA
+         |  |  +--| (100)
+         |  |     +--H1A_XENLA
+         +--| (61)
+            +--H1_ONCMY
+
+
+Consensus tree in newick format: 
+
+(1hst_A:0.2187064584,H5A_XENLA:0.1238666230,((H1D_STRPU:0.3880731885,(H12_CAEEL:0.3415098101,H11_CAEEL:0.1718415690)100:0.2849147268)60:0.0672149763,((((H1_TIGCA:0.0000021030,((((((1aoy_:0.1580693854,(ARGR_HAEIN:0.1866505443,ARGR_PASMU:0.1906576249)83:0.1887907499)54:0.0489426377,ARGR_SHEON:0.1337953635)100:3.1650654317,(TRPR_PASMU:0.1290378379,TRPR_HAEIN:0.2169877450)48:0.0588650704)62:0.7178765064,(TRPR_CHLTR:0.2972347799,TRPR_CHLCV:0.4005514448)97:0.8049751193)62:0.1163721954,(1jhg_A:0.1670878808,TRPR_YERPE:0.2973886635)100:0.4082112317)74:0.3317480493,((TRPR_VIBPA:0.2809497337,TRPR_VIBVU:0.1288111923)78:0.0951891094,TRPR_VIBCH:0.1867861398)77:0.1899427723)100:3.3247980279)73:0.3022854365,(((H1G_STRPU:0.1242415883,H1B_STRPU:0.1492560981)100:0.2176752567,H1E_STRPU:0.6412709307)34:0.0606682256,(H1A_PLADU:0.4378196149,(H1_PARAN:0.1089898546,H1_ECHCR:0.3452285699)100:0.2862791424)85:0.3436039234)31:0.0855827503)29:0.0721358004,(((H1_DROHY:0.0924880698,H11_DROVI:0.1611956563)100:0.1032506627,H1_DROME:0.2274014423)100:0.4369879916,((H1E_CHIPA:0.1684741353,H11_GLYBA:0.3753368530)90:0.0956111143,H12_GLYBA:0.1601845248)98:0.1502570532)73:0.0725029480)69:0.1363049570,((H11_BOVIN:0.1302954986,(H11_MOUSE:0.1217699595,H11_HUMAN:0.1363461569)99:0.1137263832)83:0.0892207307,((H101_CHICK:0.1871363871,(H1B_XENLA:0.1082987461,H1A_XENLA:0.1452978015)100:0.1616527937)74:0.0504384771,H1_ONCMY:0.1403610493)61:0.0345165228)100:0.4066911445)67:0.0958892680)100:0.5784038599);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB30009.treefile -m "LG+G4{2.78176}" --length 320
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB30009.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB30009.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:35:36 2026
+Total CPU time used: 378.052062 seconds (0h:6m:18s)
+Total wall-clock time used: 96.245713 seconds (0h:1m:36s)
+

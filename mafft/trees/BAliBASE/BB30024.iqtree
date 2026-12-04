@@ -1,0 +1,386 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB30024.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 69 sequences with 1334 amino-acid sites
+Number of constant sites: 230 (= 17.2414% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 230 (= 17.2414% of all sites)
+Number of parsimony informative sites: 885
+Number of distinct site patterns: 1228
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1996
+
+ Category  Relative_rate  Proportion
+  1         0.1750         0.2500
+  2         0.5295         0.2500
+  3         1.0265         0.2500
+  4         2.2690         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -51443.1635 (s.e. 1463.3012)
+Unconstrained log-likelihood (without tree): -9394.6980
+Number of free parameters (#branches + #model parameters): 136
+Akaike information criterion (AIC) score: 103158.3270
+Corrected Akaike information criterion (AICc) score: 103189.4582
+Bayesian information criterion (BIC) score: 103864.9745
+
+Total tree length (sum of branch lengths): 57.1038
+Sum of internal branch lengths: 21.3132 (37.3237% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1fnc_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---1fnc_
+|
++--FENR_SPISP
+|
+|                                 +---1fdr_
+|                          +------| (100)
+|                          |      |     +--FENR_BUCAP
+|                          |      |  +--| (100)
+|                          |      |  |  +--FENR_BUCAI
+|                          |      +--| (87)
+|                          |         +---FENR_BUCBP
+|                 +--------| (100)
+|                 |        +-----------FENR_AZOVI
++-----------------| (100)
+                  |     +----------1krh_A
+                  |  +--| (65)
+                  |  |  |                  +----1qfj_A
+                  |  |  |               +--| (98)
+                  |  |  |               |  +--FRE_VIBFI
+                  |  |  |        +------| (100)
+                  |  |  |        |      +----LUXG_VIBFI
+                  |  |  |     +--| (64)
+                  |  |  |     |  +---------RFBI_SALTY
+                  |  |  |  +--| (91)
+                  |  |  |  |  +------------NDOR_PSEPU
+                  |  |  +--| (74)
+                  |  |     +-----------MMOC_METCA
+                  +--| (43)
+                     |                         +----1cqx_A
+                     |                     +---| (97)
+                     |                     |   |     +---HMPA_BACSU
+                     |                     |   |  +--| (100)
+                     |                     |   |  |  +---------FHP_YEAST
+                     |                     |   +--| (84)
+                     |                     |      |         +--HMPA_ECOLI
+                     |                     |      |      +--| (93)
+                     |                     |      |      |  +--HMPA_ERWCH
+                     |                     |      |   +--| (95)
+                     |                     |      |   |  +--HMPA_VIBPA
+                     |                     |      +---| (100)
+                     |                     |          +------HMPA_VIBCH
+                     |     +---------------| (100)
+                     |     |               +---------------FHP_CANNO
+                     |  +--| (55)
+                     |  |  |                                 +-----1ep1_B
+                     |  |  |                              +--| (97)
+                     |  |  |                              |  |  +--PYRK_STRPN
+                     |  |  |                              |  +--| (96)
+                     |  |  |                              |     +--PYRK_STRMU
+                     |  |  |                           +--| (73)
+                     |  |  |                           |  +---PYRK_ENTFA
+                     |  |  |                        +--| (91)
+                     |  |  |                        |  +-----PYRK_LISIN
+                     |  |  |                     +--| (97)
+                     |  |  |                     |  |  +--PYRK_BACCL
+                     |  |  |                     |  +--| (93)
+                     |  |  |                     |     |     +--PYRK_BACAA
+                     |  |  |                     |     |  +--| (64)
+                     |  |  |                     |     |  |  +---PYRK_BACHD
+                     |  |  |                     |     +--| (60)
+                     |  |  |                     |        +---PYRK_BACSU
+                     |  |  |                  +--| (100)
+                     |  |  |                  |  +-----PYRK_FUSNN
+                     |  |  |               +--| (55)
+                     |  |  |               |  |  +-----PYRK_THETN
+                     |  |  |               |  +--| (81)
+                     |  |  |               |     +-----------PYRK_AQUAE
+                     |  |  |            +--| (99)
+                     |  |  |            |  |    +----PYRK_CLOAB
+                     |  |  |            |  +----| (100)
+                     |  |  |            |       +----PYRK_CLOPE
+                     |  |  |         +--| (80)
+                     |  |  |         |  +------------PYRK_THEMA
+                     |  |  +---------| (100)
+                     |  |            |  +-------PYRK_ARCFU
+                     |  |            +--| (84)
+                     |  |               |             +--PYRK_PYRFU
+                     |  |               |        +----| (100)
+                     |  |               |        |    +--PYRK_PYRAB
+                     |  |               |     +--| (76)
+                     |  |               |     |  +-----------PYRK_METKA
+                     |  |               |  +--| (55)
+                     |  |               |  |  |      +--PYRK_THEVO
+                     |  |               |  |  +------| (100)
+                     |  |               |  |         +---PYRK_THEAC
+                     |  |               +--| (55)
+                     |  |                  +-----PYRK_METAC
+                     +--| (30)
+                        |                     +----1ndh_
+                        |                  +--| (41)
+                        |                  |  |  +-----NIA_VOLCA
+                        |                  |  +--| (48)
+                        |                  |     +-------NIA_PHYIN
+                        |               +--| (97)
+                        |               |  |        +--NIA2_MAIZE
+                        |               |  |     +--| (100)
+                        |               |  |     |  +--NIA7_HORVU
+                        |               |  |  +--| (48)
+                        |               |  |  |  |  +--NIA3_MAIZE
+                        |               |  |  |  +--| (99)
+                        |               |  |  |     +--NIA1_HORVU
+                        |               |  +--| (100)
+                        |               |     |  +--NIA_SPIOL
+                        |               |     +--| (100)
+                        |               |        |                 +--NIA1_PHAVU
+                        |               |        |              +--| (99)
+                        |               |        |              |  +--NIA1_SOYBN
+                        |               |        |           +--| (97)
+                        |               |        |           |  +--NIA_LOTJA
+                        |               |        |        +--| (55)
+                        |               |        |        |  |  +--NIA1_ARATH
+                        |               |        |        |  +--| (100)
+                        |               |        |        |     +--NIA2_ARATH
+                        |               |        |     +--| (47)
+                        |               |        |     |  |  +--NIA_BETVE
+                        |               |        |     |  +--| (80)
+                        |               |        |     |     +--NIA_CUCMA
+                        |               |        |  +--| (33)
+                        |               |        |  |  +--NIA_CICIN
+                        |               |        +--| (66)
+                        |               |           +--NIA1_TOBAC
+                        +---------------| (100)
+                                        |           +--NIA_LEPMC
+                                        |        +--| (100)
+                                        |        |  |  +--NIA_ASPNG
+                                        |        |  +--| (100)
+                                        |        |     +--NIA_EMENI
+                                        |     +--| (100)
+                                        |     |  |     +--NIA_FUSOX
+                                        |     |  |  +--| (97)
+                                        |     |  |  |  +--NIA_BEABA
+                                        |     |  +--| (76)
+                                        |     |     +---NIA_NEUCR
+                                        |  +--| (100)
+                                        |  |  +------NIA_PICAN
+                                        +--| (98)
+                                           +--------NIA_USTMA
+
+Tree in newick format:
+
+(1fnc_:0.5047231201,FENR_SPISP:0.2964391721,(((1fdr_:0.4408818856,((FENR_BUCAP:0.1440952950,FENR_BUCAI:0.1751230525)100:0.1850375245,FENR_BUCBP:0.4181864714)87:0.1273260361)100:0.7276131775,FENR_AZOVI:1.2811140641)100:0.9439799801,((1krh_A:1.1613699964,(((((1qfj_A:0.5769013717,FRE_VIBFI:0.3944050085)98:0.3824585451,LUXG_VIBFI:0.5664410873)100:0.7357167870,RFBI_SALTY:1.0304051687)64:0.4050976269,NDOR_PSEPU:1.3259061854)91:0.3941361376,MMOC_METCA:1.2825040745)74:0.2723465060)65:0.3069162704,((((1cqx_A:0.5243320506,((HMPA_BACSU:0.4879107754,FHP_YEAST:1.0198172946)100:0.3365706317,(((HMPA_ECOLI:0.2767870057,HMPA_ERWCH:0.3773661601)93:0.1401942353,HMPA_VIBPA:0.4043818132)95:0.2075048548,HMPA_VIBCH:0.7670997828)100:0.4632272038)84:0.1131424922)97:0.4999649813,FHP_CANNO:1.6685674586)100:1.6372525070,(((((((((1ep1_B:0.6548852140,(PYRK_STRPN:0.3584404562,PYRK_STRMU:0.2743339002)96:0.1695584164)97:0.1812437313,PYRK_ENTFA:0.4797962783)73:0.1257376370,PYRK_LISIN:0.6628877885)91:0.1205209993,(PYRK_BACCL:0.3201175937,((PYRK_BACAA:0.3057744504,PYRK_BACHD:0.4464369221)64:0.0980626822,PYRK_BACSU:0.4165158543)60:0.0651532211)93:0.1002496433)97:0.1960055446,PYRK_FUSNN:0.6252619176)100:0.2833482721,(PYRK_THETN:0.6753313432,PYRK_AQUAE:1.2549650913)81:0.2049494689)55:0.0930290833,(PYRK_CLOAB:0.5999364350,PYRK_CLOPE:0.5407435415)100:0.5507580654)99:0.3757269496,PYRK_THEMA:1.3478641645)80:0.3627297489,(PYRK_ARCFU:0.8862459230,((((PYRK_PYRFU:0.2675691937,PYRK_PYRAB:0.1550839349)100:0.5792055710,PYRK_METKA:1.2314062242)76:0.2613575429,(PYRK_THEVO:0.2222451540,PYRK_THEAC:0.4774161658)100:0.7561371876)55:0.1142352420,PYRK_METAC:0.6245718829)55:0.1623790241)84:0.3457833626)100:1.0926522170)55:0.3468479478,(((1ndh_:0.5283877092,(NIA_VOLCA:0.6571483559,NIA_PHYIN:0.9139081514)48:0.1004014034)41:0.0498358393,(((NIA2_MAIZE:0.1913053976,NIA7_HORVU:0.0935073620)100:0.1772882582,(NIA3_MAIZE:0.3205814584,NIA1_HORVU:0.1440260136)99:0.0846347005)48:0.0570394391,(NIA_SPIOL:0.1743011632,((((((NIA1_PHAVU:0.1537600857,NIA1_SOYBN:0.1285954620)99:0.0461712451,NIA_LOTJA:0.1347393007)97:0.0556779045,(NIA1_ARATH:0.1657638376,NIA2_ARATH:0.1427124335)100:0.0968331377)55:0.0232693869,(NIA_BETVE:0.1606418175,NIA_CUCMA:0.1335267072)80:0.0260377777)47:0.0258408623,NIA_CICIN:0.1794876156)33:0.0198677017,NIA1_TOBAC:0.1293727899)66:0.0526543655)100:0.1362322823)100:0.3659264110)97:0.3516731605,((((NIA_LEPMC:0.3103804561,(NIA_ASPNG:0.1536446498,NIA_EMENI:0.2105210678)100:0.2633771992)100:0.1269540198,((NIA_FUSOX:0.3502530489,NIA_BEABA:0.2947019333)97:0.0960956919,NIA_NEUCR:0.4371918261)76:0.0808207174)100:0.3474523198,NIA_PICAN:0.7467884892)100:0.2386344701,NIA_USTMA:0.9827425157)98:0.2215962918)100:1.6423444200)30:0.1933147222)43:0.1275210535)100:1.8415803720);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -51444.018277
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----1fnc_
+|
++--FENR_SPISP
+|
+|                                 +---1fdr_
+|                          +------| (100)
+|                          |      |     +--FENR_BUCAP
+|                          |      |  +--| (100)
+|                          |      |  |  +--FENR_BUCAI
+|                          |      +--| (87)
+|                          |         +---FENR_BUCBP
+|                 +--------| (100)
+|                 |        +-----------FENR_AZOVI
++-----------------| (100)
+                  |     +----------1krh_A
+                  |  +--| (65)
+                  |  |  |                  +----1qfj_A
+                  |  |  |               +--| (98)
+                  |  |  |               |  +--FRE_VIBFI
+                  |  |  |        +------| (100)
+                  |  |  |        |      +----LUXG_VIBFI
+                  |  |  |     +--| (64)
+                  |  |  |     |  +---------RFBI_SALTY
+                  |  |  |  +--| (91)
+                  |  |  |  |  +-----------NDOR_PSEPU
+                  |  |  +--| (74)
+                  |  |     +-----------MMOC_METCA
+                  +--| (43)
+                     |                        +----1cqx_A
+                     |                    +---| (97)
+                     |                    |   |     +---HMPA_BACSU
+                     |                    |   |  +--| (100)
+                     |                    |   |  |  +---------FHP_YEAST
+                     |                    |   +--| (84)
+                     |                    |      |         +--HMPA_ECOLI
+                     |                    |      |      +--| (93)
+                     |                    |      |      |  +--HMPA_ERWCH
+                     |                    |      |   +--| (95)
+                     |                    |      |   |  +--HMPA_VIBPA
+                     |                    |      +---| (100)
+                     |                    |          +------HMPA_VIBCH
+                     |     +--------------| (100)
+                     |     |              +---------------FHP_CANNO
+                     |  +--| (55)
+                     |  |  |                                 +-----1ep1_B
+                     |  |  |                              +--| (97)
+                     |  |  |                              |  |  +--PYRK_STRPN
+                     |  |  |                              |  +--| (96)
+                     |  |  |                              |     +--PYRK_STRMU
+                     |  |  |                           +--| (73)
+                     |  |  |                           |  +---PYRK_ENTFA
+                     |  |  |                        +--| (91)
+                     |  |  |                        |  +-----PYRK_LISIN
+                     |  |  |                     +--| (97)
+                     |  |  |                     |  |  +--PYRK_BACCL
+                     |  |  |                     |  +--| (93)
+                     |  |  |                     |     |     +--PYRK_BACAA
+                     |  |  |                     |     |  +--| (64)
+                     |  |  |                     |     |  |  +---PYRK_BACHD
+                     |  |  |                     |     +--| (60)
+                     |  |  |                     |        +---PYRK_BACSU
+                     |  |  |                  +--| (100)
+                     |  |  |                  |  +-----PYRK_FUSNN
+                     |  |  |               +--| (55)
+                     |  |  |               |  |  +-----PYRK_THETN
+                     |  |  |               |  +--| (81)
+                     |  |  |               |     +-----------PYRK_AQUAE
+                     |  |  |            +--| (99)
+                     |  |  |            |  |    +----PYRK_CLOAB
+                     |  |  |            |  +----| (100)
+                     |  |  |            |       +----PYRK_CLOPE
+                     |  |  |         +--| (80)
+                     |  |  |         |  +------------PYRK_THEMA
+                     |  |  +---------| (100)
+                     |  |            |  +-------PYRK_ARCFU
+                     |  |            +--| (84)
+                     |  |               |             +--PYRK_PYRFU
+                     |  |               |        +----| (100)
+                     |  |               |        |    +--PYRK_PYRAB
+                     |  |               |     +--| (76)
+                     |  |               |     |  +-----------PYRK_METKA
+                     |  |               |  +--| (55)
+                     |  |               |  |  |      +--PYRK_THEVO
+                     |  |               |  |  +------| (100)
+                     |  |               |  |         +---PYRK_THEAC
+                     |  |               +--| (55)
+                     |  |                  +-----PYRK_METAC
+                     +--| (30)
+                        |                     +----1ndh_
+                        |                  +--| (41)
+                        |                  |  |  +-----NIA_VOLCA
+                        |                  |  +--| (48)
+                        |                  |     +-------NIA_PHYIN
+                        |               +--| (97)
+                        |               |  |     +--NIA2_MAIZE
+                        |               |  |  +--| (100)
+                        |               |  |  |  +--NIA7_HORVU
+                        |               |  +--| (100)
+                        |               |     |     +--NIA3_MAIZE
+                        |               |     |  +--| (99)
+                        |               |     |  |  +--NIA1_HORVU
+                        |               |     +--| (52)
+                        |               |        |  +--NIA_SPIOL
+                        |               |        +--| (100)
+                        |               |           |                 +--NIA1_PHAVU
+                        |               |           |              +--| (99)
+                        |               |           |              |  +--NIA1_SOYBN
+                        |               |           |           +--| (97)
+                        |               |           |           |  +--NIA_LOTJA
+                        |               |           |        +--| (55)
+                        |               |           |        |  |  +--NIA1_ARATH
+                        |               |           |        |  +--| (100)
+                        |               |           |        |     +--NIA2_ARATH
+                        |               |           |     +--| (47)
+                        |               |           |     |  |  +--NIA_BETVE
+                        |               |           |     |  +--| (80)
+                        |               |           |     |     +--NIA_CUCMA
+                        |               |           |  +--| (33)
+                        |               |           |  |  +--NIA_CICIN
+                        |               |           +--| (66)
+                        |               |              +--NIA1_TOBAC
+                        +---------------| (100)
+                                        |           +--NIA_LEPMC
+                                        |        +--| (100)
+                                        |        |  |  +--NIA_ASPNG
+                                        |        |  +--| (100)
+                                        |        |     +--NIA_EMENI
+                                        |     +--| (100)
+                                        |     |  |     +--NIA_FUSOX
+                                        |     |  |  +--| (97)
+                                        |     |  |  |  +--NIA_BEABA
+                                        |     |  +--| (76)
+                                        |     |     +---NIA_NEUCR
+                                        |  +--| (100)
+                                        |  |  +------NIA_PICAN
+                                        +--| (98)
+                                           +--------NIA_USTMA
+
+
+Consensus tree in newick format: 
+
+(1fnc_:0.5039727576,FENR_SPISP:0.2864707244,(((1fdr_:0.4347002483,((FENR_BUCAP:0.1422739775,FENR_BUCAI:0.1720989668)100:0.1818180976,FENR_BUCBP:0.4118966535)87:0.1248351104)100:0.7198943085,FENR_AZOVI:1.2652176729)100:0.9367238637,((1krh_A:1.1448672524,(((((1qfj_A:0.5691050705,FRE_VIBFI:0.3878850866)98:0.3779643000,LUXG_VIBFI:0.5562603175)100:0.7210097985,RFBI_SALTY:1.0199513647)64:0.3987989131,NDOR_PSEPU:1.3035959464)91:0.3938209411,MMOC_METCA:1.2577202306)74:0.2695299495)65:0.2928067923,((((1cqx_A:0.5142922260,((HMPA_BACSU:0.4817352463,FHP_YEAST:1.0064731963)100:0.3325363529,(((HMPA_ECOLI:0.2729759334,HMPA_ERWCH:0.3718664513)93:0.1384122779,HMPA_VIBPA:0.3979781346)95:0.2054678320,HMPA_VIBCH:0.7552933233)100:0.4567495185)84:0.1133183566)97:0.4960546394,FHP_CANNO:1.6458556868)100:1.6036225554,(((((((((1ep1_B:0.6433432297,(PYRK_STRPN:0.3520460059,PYRK_STRMU:0.2705699039)96:0.1670863065)97:0.1781771917,PYRK_ENTFA:0.4718974605)73:0.1242785713,PYRK_LISIN:0.6510412921)91:0.1192753311,(PYRK_BACCL:0.3154145539,((PYRK_BACAA:0.3016687024,PYRK_BACHD:0.4390065411)64:0.0966291912,PYRK_BACSU:0.4100927045)60:0.0627479685)93:0.0987950357)97:0.1935303847,PYRK_FUSNN:0.6153370923)100:0.2796046091,(PYRK_THETN:0.6621329892,PYRK_AQUAE:1.2347076115)81:0.2022923722)55:0.0927753989,(PYRK_CLOAB:0.5884884578,PYRK_CLOPE:0.5327344144)100:0.5424654535)99:0.3718818447,PYRK_THEMA:1.3265492644)80:0.3631186971,(PYRK_ARCFU:0.8721807273,((((PYRK_PYRFU:0.2638327074,PYRK_PYRAB:0.1527358237)100:0.5711907632,PYRK_METKA:1.2130706790)76:0.2572505833,(PYRK_THEVO:0.2201066363,PYRK_THEAC:0.4684971380)100:0.7436337524)55:0.1125480822,PYRK_METAC:0.6133498797)55:0.1606208282)84:0.3356375640)100:1.0865024557)55:0.3628250996,(((1ndh_:0.5452346378,(NIA_VOLCA:0.6506564755,NIA_PHYIN:0.8987485253)48:0.0747269301)41:0.0592219227,((NIA2_MAIZE:0.1870873794,NIA7_HORVU:0.0945679330)100:0.1314677504,((NIA3_MAIZE:0.3184382921,NIA1_HORVU:0.1415979169)99:0.0833400045,(NIA_SPIOL:0.1746309327,((((((NIA1_PHAVU:0.1519749869,NIA1_SOYBN:0.1269489922)99:0.0454881369,NIA_LOTJA:0.1331191854)97:0.0554444769,(NIA1_ARATH:0.1640750048,NIA2_ARATH:0.1412085194)100:0.0955267092)55:0.0232623005,(NIA_BETVE:0.1588692640,NIA_CUCMA:0.1320226397)80:0.0256452007)47:0.0253766408,NIA_CICIN:0.1775539045)33:0.0199851923,NIA1_TOBAC:0.1276190321)66:0.0503597486)100:0.1816295804)52:0.0539699267)100:0.3650692393)97:0.3527651045,((((NIA_LEPMC:0.3079969875,(NIA_ASPNG:0.1517164722,NIA_EMENI:0.2080759722)100:0.2589193070)100:0.1267254394,((NIA_FUSOX:0.3469096828,NIA_BEABA:0.2908127445)97:0.0952206535,NIA_NEUCR:0.4308945689)76:0.0776588814)100:0.3394451986,NIA_PICAN:0.7417301468)100:0.2276516646,NIA_USTMA:0.9772254951)98:0.2150906697)100:1.6597180953)30:0.1735895527)43:0.1267996498)100:1.8229952326);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB30024.treefile -m "LG+G4{1.19958}" --length 1334
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB30024.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB30024.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 00:59:38 2026
+Total CPU time used: 2320.894865 seconds (0h:38m:40s)
+Total wall-clock time used: 589.974534 seconds (0h:9m:49s)
+

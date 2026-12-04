@@ -1,0 +1,350 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB50006.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 60 sequences with 2882 amino-acid sites
+Number of constant sites: 1203 (= 41.7418% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1203 (= 41.7418% of all sites)
+Number of parsimony informative sites: 986
+Number of distinct site patterns: 1972
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.9682
+
+ Category  Relative_rate  Proportion
+  1         0.2894         0.2500
+  2         0.6516         0.2500
+  3         1.0692         0.2500
+  4         1.9898         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -73791.7302 (s.e. 1976.5326)
+Unconstrained log-likelihood (without tree): -20386.8351
+Number of free parameters (#branches + #model parameters): 118
+Akaike information criterion (AIC) score: 147819.4603
+Corrected Akaike information criterion (AICc) score: 147829.6246
+Bayesian information criterion (BIC) score: 148523.4766
+
+Total tree length (sum of branch lengths): 51.9151
+Sum of internal branch lengths: 15.8786 (30.5857% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1bvz_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------1bvz_A
+|
+|        +-----------NEP1_THEVU
+|     +--| (54)
+|     |  |          +--APU_THESA
+|     |  +----------| (100)
+|     |             +--APU_THEET
+|  +--| (98)
+|  |  +--------------------MALZ_ECOLI
++--| (100)
+|  |                      +-----------------------------1g5a_A
+|  |                  +---| (95)
+|  |                  |   |     +-------TRES_PIMSR
+|  |                  |   +-----| (100)
+|  |                  |         +------TRES_THETH
+|  |              +---| (100)
+|  |              |   |                +------MAL2_DROME
+|  |              |   |           +----| (100)
+|  |              |   |           |    +--------MALT_AEDAE
+|  |              |   |  +--------| (100)
+|  |              |   |  |        +--------MAL1_APIME
+|  |              |   +--| (83)
+|  |              |      |  +--------------AGLA_RHIME
+|  |              |      +--| (90)
+|  |              |         |         +------O16G_BACCO
+|  |              |         |      +--| (60)
+|  |              |         |      |  +---------1m53_A
+|  |              |         +------| (100)
+|  |              |                |    +-------MALT_CANAL
+|  |              |                +----| (100)
+|  |              |                     |       +--MAYS_YEAST
+|  |              |                     |    +--| (99)
+|  |              |                     |    |  +---MA1S_YEAST
+|  |              |                     +----| (100)
+|  |              |                          +---MAXS_YEAST
+|  |         +----| (99)
+|  |         |    |    +----------AMY3_DICTH
+|  |         |    +----| (100)
+|  |         |         +-----------AMY_BACME
+|  |      +--| (66)
+|  |      |  |                       +------------1eh9_A
+|  |      |  |           +-----------| (100)
+|  |      |  |           |           |        +------TREZ_ARTRM
+|  |      |  |           |           |     +--| (90)
+|  |      |  |           |           |     |  |  +--TREZ_ARTSQ
+|  |      |  |           |           |     |  +--| (100)
+|  |      |  |           |           |     |     +---TREZ_BREHE
+|  |      |  |           |           +-----| (100)
+|  |      |  |           |                 +------TREZ_MYCTU
+|  |      |  |      +----| (88)
+|  |      |  |      |    +-----------------------------1m7x_A
+|  |      |  +------| (99)
+|  |      |         |                          +----1bf2_
+|  |      |         +--------------------------| (100)
+|  |      |                                    +---ISOA_FLASP
+|  |   +--| (58)
+|  |   |  |                                        +----2aaa_
+|  |   |  |                                     +--| (100)
+|  |   |  |                                     |  +--AMYA_ASPAW
+|  |   |  |                                  +--| (79)
+|  |   |  |                                  |  +-----AMY1_LIPKO
+|  |   |  |                               +--| (100)
+|  |   |  |                               |  |  +--AMY2_DEBOC
+|  |   |  |                               |  +--| (100)
+|  |   |  |                               |     |  +---AMY1_DEBOC
+|  |   |  |                               |     +--| (80)
+|  |   |  |                               |        +---AMY1_SACFI
+|  |   |  |                            +--| (57)
+|  |   |  |                            |  |   +-----------AMY4_SCHPO
+|  |   |  |                            |  +---| (98)
+|  |   |  |                            |      +------------AMY1_SCHPO
+|  |   |  |                         +--| (61)
+|  |   |  |                         |  |   +---------------AMY2_SCHPO
+|  |   |  |                         |  +---| (100)
+|  |   |  |                         |      +---------AMY3_SCHPO
+|  |   |  |               +---------| (100)
+|  |   |  |               |         +---------------YQ29_SCHPO
+|  |   |  |            +--| (85)
+|  |   |  |            |  +-----------AMYB_PAEPO
+|  |   |  |         +--| (47)
+|  |   |  |         |  |                         +--1pam_A
+|  |   |  |         |  |                      +--| (73)
+|  |   |  |         |  |                      |  |  +--AMY_BACCI
+|  |   |  |         |  |                      |  +--| (65)
+|  |   |  |         |  |                      |     +--CDGT_BACCI
+|  |   |  |         |  |                   +--| (74)
+|  |   |  |         |  |                   |  |  +--CDG1_PAEMA
+|  |   |  |         |  |                   |  +--| (100)
+|  |   |  |         |  |                   |     +--CDG2_PAEMA
+|  |   |  |         |  |                +--| (59)
+|  |   |  |         |  |                |  +--CDGT_THETU
+|  |   |  |         |  |            +---| (100)
+|  |   |  |         |  |            |   |  +--CDGT_BACST
+|  |   |  |         |  |            |   +--| (99)
+|  |   |  |         |  |            |      |    +--CDGT_BACOH
+|  |   |  |         |  |            |      +----| (100)
+|  |   |  |         |  |            |           +--CDGT_BACS2
+|  |   |  |         |  |        +---| (96)
+|  |   |  |         |  |        |   +-------AMYM_BACST
+|  |   |  |         |  +--------| (98)
+|  |   |  |         |           +-------------CDGT_KLEOX
+|  |   |  |      +--| (37)
+|  |   |  |      |  +--------------------AMY_STRLI
+|  |   |  |  +---| (82)
+|  |   |  |  |   |   +---------------------------1bag_
+|  |   |  |  |   +---| (30)
+|  |   |  |  |       +------------------------------------1jdc_
+|  |   |  +--| (73)
+|  |   |     +------------------------1h3g_A
+|  +---| (100)
+|      +------------------------AMY2_DICTH
+|
+|        +---NEPU_BACST
+|     +--| (92)
+|     |  +------AMYM_BACAD
+|  +--| (100)
+|  |  +--------CDAS_BACSH
++--| (60)
+   +--------CDAS_THEET
+
+Tree in newick format:
+
+(1bvz_A:0.5909847723,(((NEP1_THEVU:0.7669469274,(APU_THESA:0.2111446810,APU_THEET:0.1868007407)100:0.7002355240)54:0.1772495512,MALZ_ECOLI:1.2905848746)98:0.2055001004,((((((1g5a_A:1.8294179185,(TRES_PIMSR:0.4992764052,TRES_THETH:0.4607824621)100:0.4048161429)95:0.2976246873,(((MAL2_DROME:0.4333038100,MALT_AEDAE:0.5565676711)100:0.3156038426,MAL1_APIME:0.5891527366)100:0.5559692231,(AGLA_RHIME:0.9439952575,((O16G_BACCO:0.4571915138,1m53_A:0.6433513158)60:0.1487292537,(MALT_CANAL:0.4801862494,((MAYS_YEAST:0.1303223386,MA1S_YEAST:0.2720480078)99:0.1606891686,MAXS_YEAST:0.2755479622)100:0.3442219113)100:0.3395320986)100:0.4355423999)90:0.2001407000)83:0.1743853715)100:0.2936976884,(AMY3_DICTH:0.7018980440,AMY_BACME:0.7532349214)100:0.3578665224)99:0.3473528902,(((1eh9_A:0.7929668224,((TREZ_ARTRM:0.4277157739,(TREZ_ARTSQ:0.1227801302,TREZ_BREHE:0.2578794976)100:0.1982086225)90:0.1810895802,TREZ_MYCTU:0.4603368903)100:0.3637028629)100:0.7545213362,1m7x_A:1.8134755679)88:0.3408826380,(1bf2_:0.3290800766,ISOA_FLASP:0.2537500056)100:1.6342902160)99:0.4736817733)66:0.1877161848,(((((((((((2aaa_:0.3451854360,AMYA_ASPAW:0.1679773503)100:0.2012291150,AMY1_LIPKO:0.3614787834)79:0.1017405098,(AMY2_DEBOC:0.1901377729,(AMY1_DEBOC:0.2522617983,AMY1_SACFI:0.2787669544)80:0.0745072025)100:0.1593005931)100:0.2369499396,(AMY4_SCHPO:0.7536233680,AMY1_SCHPO:0.8017713337)98:0.2830121718)57:0.1200832630,(AMY2_SCHPO:0.9915113021,AMY3_SCHPO:0.6487630857)100:0.2911286749)61:0.1660400601,YQ29_SCHPO:0.9733002211)100:0.6247314663,AMYB_PAEPO:0.7502508988)85:0.1901124914,((((((1pam_A:0.2049629242,(AMY_BACCI:0.1351416870,CDGT_BACCI:0.1744847274)65:0.0280584731)73:0.0376783542,(CDG1_PAEMA:0.1886457043,CDG2_PAEMA:0.1516494648)100:0.1296586968)74:0.0667426870,CDGT_THETU:0.1458787407)59:0.0345912882,(CDGT_BACST:0.2077203433,(CDGT_BACOH:0.1043802525,CDGT_BACS2:0.1227192621)100:0.3088854196)99:0.1210845413)100:0.2879427206,AMYM_BACST:0.5290409652)96:0.2455775984,CDGT_KLEOX:0.8620783543)98:0.5492018952)47:0.1997083519,AMY_STRLI:1.3107069070)37:0.0806424276,(1bag_:1.6962305009,1jdc_:2.2312321001)30:0.2416901160)82:0.2563647836,1h3g_A:1.5468672548)73:0.1904843475)58:0.1174958356,AMY2_DICTH:1.5535775045)100:0.2753175326)100:0.2056719584,(((NEPU_BACST:0.2517043968,AMYM_BACAD:0.4552767020)92:0.1650061128,CDAS_BACSH:0.5755459884)100:0.2107233394,CDAS_THEET:0.5429337238)60:0.0839654073);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -73793.030480
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------1bvz_A
+|
+|        +-----------NEP1_THEVU
+|     +--| (54)
+|     |  |          +--APU_THESA
+|     |  +----------| (100)
+|     |             +--APU_THEET
+|  +--| (98)
+|  |  +--------------------MALZ_ECOLI
++--| (100)
+|  |                      +-----------------------------1g5a_A
+|  |                  +---| (95)
+|  |                  |   |     +-------TRES_PIMSR
+|  |                  |   +-----| (100)
+|  |                  |         +------TRES_THETH
+|  |              +---| (100)
+|  |              |   |                +------MAL2_DROME
+|  |              |   |           +----| (100)
+|  |              |   |           |    +--------MALT_AEDAE
+|  |              |   |  +--------| (100)
+|  |              |   |  |        +--------MAL1_APIME
+|  |              |   +--| (83)
+|  |              |      |  +--------------AGLA_RHIME
+|  |              |      +--| (90)
+|  |              |         |         +------O16G_BACCO
+|  |              |         |      +--| (60)
+|  |              |         |      |  +---------1m53_A
+|  |              |         +------| (100)
+|  |              |                |    +-------MALT_CANAL
+|  |              |                +----| (100)
+|  |              |                     |       +--MAYS_YEAST
+|  |              |                     |    +--| (99)
+|  |              |                     |    |  +---MA1S_YEAST
+|  |              |                     +----| (100)
+|  |              |                          +---MAXS_YEAST
+|  |         +----| (99)
+|  |         |    |    +----------AMY3_DICTH
+|  |         |    +----| (100)
+|  |         |         +-----------AMY_BACME
+|  |      +--| (66)
+|  |      |  |                       +------------1eh9_A
+|  |      |  |           +-----------| (100)
+|  |      |  |           |           |        +------TREZ_ARTRM
+|  |      |  |           |           |     +--| (90)
+|  |      |  |           |           |     |  |  +--TREZ_ARTSQ
+|  |      |  |           |           |     |  +--| (100)
+|  |      |  |           |           |     |     +---TREZ_BREHE
+|  |      |  |           |           +-----| (100)
+|  |      |  |           |                 +------TREZ_MYCTU
+|  |      |  |      +----| (88)
+|  |      |  |      |    +-----------------------------1m7x_A
+|  |      |  +------| (99)
+|  |      |         |                          +----1bf2_
+|  |      |         +--------------------------| (100)
+|  |      |                                    +---ISOA_FLASP
+|  |   +--| (58)
+|  |   |  |                                          +----2aaa_
+|  |   |  |                                       +--| (100)
+|  |   |  |                                       |  +--AMYA_ASPAW
+|  |   |  |                                    +--| (79)
+|  |   |  |                                    |  +-----AMY1_LIPKO
+|  |   |  |                                 +--| (100)
+|  |   |  |                                 |  |  +--AMY2_DEBOC
+|  |   |  |                                 |  +--| (100)
+|  |   |  |                                 |     |  +---AMY1_DEBOC
+|  |   |  |                                 |     +--| (80)
+|  |   |  |                                 |        +---AMY1_SACFI
+|  |   |  |                              +--| (57)
+|  |   |  |                              |  |   +-----------AMY4_SCHPO
+|  |   |  |                              |  +---| (98)
+|  |   |  |                              |      +------------AMY1_SCHPO
+|  |   |  |                           +--| (61)
+|  |   |  |                           |  |   +---------------AMY2_SCHPO
+|  |   |  |                           |  +---| (100)
+|  |   |  |                           |      +---------AMY3_SCHPO
+|  |   |  |                 +---------| (100)
+|  |   |  |                 |         +---------------YQ29_SCHPO
+|  |   |  |              +--| (85)
+|  |   |  |              |  +-----------AMYB_PAEPO
+|  |   |  |           +--| (47)
+|  |   |  |           |  |                         +--1pam_A
+|  |   |  |           |  |                      +--| (73)
+|  |   |  |           |  |                      |  |  +--AMY_BACCI
+|  |   |  |           |  |                      |  +--| (65)
+|  |   |  |           |  |                      |     +--CDGT_BACCI
+|  |   |  |           |  |                   +--| (74)
+|  |   |  |           |  |                   |  |  +--CDG1_PAEMA
+|  |   |  |           |  |                   |  +--| (100)
+|  |   |  |           |  |                   |     +--CDG2_PAEMA
+|  |   |  |           |  |                +--| (59)
+|  |   |  |           |  |                |  +--CDGT_THETU
+|  |   |  |           |  |            +---| (100)
+|  |   |  |           |  |            |   |  +--CDGT_BACST
+|  |   |  |           |  |            |   +--| (99)
+|  |   |  |           |  |            |      |    +--CDGT_BACOH
+|  |   |  |           |  |            |      +----| (100)
+|  |   |  |           |  |            |           +--CDGT_BACS2
+|  |   |  |           |  |        +---| (96)
+|  |   |  |           |  |        |   +-------AMYM_BACST
+|  |   |  |           |  +--------| (98)
+|  |   |  |           |           +-------------CDGT_KLEOX
+|  |   |  |        +--| (37)
+|  |   |  |        |  +--------------------AMY_STRLI
+|  |   |  |     +--| (33)
+|  |   |  |     |  +----------------------------------------1jdc_
+|  |   |  |  +--| (82)
+|  |   |  |  |  +-------------------------------1bag_
+|  |   |  +--| (73)
+|  |   |     +------------------------1h3g_A
+|  +---| (100)
+|      +------------------------AMY2_DICTH
+|
+|        +---NEPU_BACST
+|     +--| (92)
+|     |  +------AMYM_BACAD
+|  +--| (100)
+|  |  +--------CDAS_BACSH
++--| (60)
+   +--------CDAS_THEET
+
+
+Consensus tree in newick format: 
+
+(1bvz_A:0.5907700264,(((NEP1_THEVU:0.7667094311,(APU_THESA:0.2111290512,APU_THEET:0.1867686499)100:0.7003026811)54:0.1771967026,MALZ_ECOLI:1.2898578884)98:0.2054117002,((((((1g5a_A:1.8286750923,(TRES_PIMSR:0.4990036963,TRES_THETH:0.4608250958)100:0.4046212370)95:0.2972045851,(((MAL2_DROME:0.4332169365,MALT_AEDAE:0.5563250262)100:0.3157582908,MAL1_APIME:0.5887798081)100:0.5559827174,(AGLA_RHIME:0.9436879663,((O16G_BACCO:0.4571768351,1m53_A:0.6431293923)60:0.1486656501,(MALT_CANAL:0.4800421030,((MAYS_YEAST:0.1303081240,MA1S_YEAST:0.2719405473)99:0.1606464896,MAXS_YEAST:0.2754326871)100:0.3441233989)100:0.3393161897)100:0.4355440388)90:0.1999904379)83:0.1745616971)100:0.2953315839,(AMY3_DICTH:0.7016416255,AMY_BACME:0.7532301473)100:0.3559074841)99:0.3474127685,(((1eh9_A:0.7927595763,((TREZ_ARTRM:0.4276142999,(TREZ_ARTSQ:0.1227449599,TREZ_BREHE:0.2578191948)100:0.1981335852)90:0.1810778396,TREZ_MYCTU:0.4601878545)100:0.3634520865)100:0.7532291922,1m7x_A:1.8114590437)88:0.3452269890,(1bf2_:0.3265421161,ISOA_FLASP:0.2562162480)100:1.6311946141)99:0.4728488842)66:0.1881073744,((((((((((((2aaa_:0.3449425303,AMYA_ASPAW:0.1679454354)100:0.2011084587,AMY1_LIPKO:0.3612956730)79:0.1016901827,(AMY2_DEBOC:0.1900494507,(AMY1_DEBOC:0.2521745059,AMY1_SACFI:0.2786348729)80:0.0745005803)100:0.1592655496)100:0.2369011149,(AMY4_SCHPO:0.7535120939,AMY1_SCHPO:0.8015141388)98:0.2829103861)57:0.1201102232,(AMY2_SCHPO:0.9913959880,AMY3_SCHPO:0.6483513755)100:0.2907753391)61:0.1661500536,YQ29_SCHPO:0.9729312878)100:0.6244940127,AMYB_PAEPO:0.7500351677)85:0.1892238206,((((((1pam_A:0.2049059183,(AMY_BACCI:0.1350651637,CDGT_BACCI:0.1744539715)65:0.0280812287)73:0.0376455400,(CDG1_PAEMA:0.1886059258,CDG2_PAEMA:0.1516060959)100:0.1296787672)74:0.0666917561,CDGT_THETU:0.1458419489)59:0.0346767061,(CDGT_BACST:0.2076969604,(CDGT_BACOH:0.1043702018,CDGT_BACS2:0.1226774150)100:0.3088133329)99:0.1209512958)100:0.2877748290,AMYM_BACST:0.5290319433)96:0.2447931728,CDGT_KLEOX:0.8626295342)98:0.5499221615)47:0.1981192871,AMY_STRLI:1.3090615591)37:0.0732703354,1jdc_:2.4602717165)33:0.0389280651,1bag_:1.9166356785)82:0.2339348863,1h3g_A:1.5505600610)73:0.1889899112)58:0.1160507015,AMY2_DICTH:1.5537893582)100:0.2748123545)100:0.2059062330,(((NEPU_BACST:0.2515324302,AMYM_BACAD:0.4552785240)92:0.1650450672,CDAS_BACSH:0.5753739420)100:0.2106792887,CDAS_THEET:0.5427611521)60:0.0841993165);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB50006.treefile -m "LG+G4{1.96816}" --length 2882
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB50006.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB50006.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:45:44 2026
+Total CPU time used: 2380.732863 seconds (0h:39m:40s)
+Total wall-clock time used: 603.2025459 seconds (0h:10m:3s)
+

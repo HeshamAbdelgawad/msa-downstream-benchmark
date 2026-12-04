@@ -1,0 +1,353 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB20031.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 60 sequences with 541 amino-acid sites
+Number of constant sites: 266 (= 49.1682% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 266 (= 49.1682% of all sites)
+Number of parsimony informative sites: 208
+Number of distinct site patterns: 333
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0632
+
+ Category  Relative_rate  Proportion
+  1         0.1494         0.2500
+  2         0.4950         0.2500
+  3         1.0097         0.2500
+  4         2.3459         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21927.4820 (s.e. 1192.7460)
+Unconstrained log-likelihood (without tree): -2848.9065
+Number of free parameters (#branches + #model parameters): 118
+Akaike information criterion (AIC) score: 44090.9641
+Corrected Akaike information criterion (AICc) score: 44157.5138
+Bayesian information criterion (BIC) score: 44597.5875
+
+Total tree length (sum of branch lengths): 57.7570
+Sum of internal branch lengths: 14.6172 (25.3081% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0018) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '4tmk_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--4tmk_A
+|
+|                          +--KTHY_THETN
+|                       +--| (28)
+|                       |  +---KTHY_ANASP
+|                    +--| (52)
+|                    |  |           +--KTHY_CHLTE
+|                    |  |        +--| (41)
+|                    |  |        |  |        +--KTHY_MYCGE
+|                    |  |        |  |     +--| (97)
+|                    |  |        |  |     |  +--KTHY_MYCPN
+|                    |  |        |  |  +--| (62)
+|                    |  |        |  |  |  |   +--KTHY_HELPJ
+|                    |  |        |  |  |  +---| (100)
+|                    |  |        |  |  |      +--KTHY_CAMJE
+|                    |  |        |  +--| (48)
+|                    |  |        |     +----KTHY_MYCPU
+|                    |  |     +--| (51)
+|                    |  |     |  +----KTHY_RICCN
+|                    |  |  +--| (9)
+|                    |  |  |  +--KTHY_THEMA
+|                    |  +--| (15)
+|                    |     |                 +--KTHY_METAC
+|                    |     |              +--| (100)
+|                    |     |              |  +---KTHY_HALN1
+|                    |     |           +--| (15)
+|                    |     |           |  +------KTHY_THEVO
+|                    |     |        +--| (8)
+|                    |     |        |  +---KTHY_PYRAE
+|                    |     |     +--| (23)
+|                    |     |     |  |  +--KTHY_ARCFU
+|                    |     |     |  +--| (82)
+|                    |     |     |     +----KTHY_XYLFA
+|                    |     |  +--| (41)
+|                    |     |  |  |           +--KTHY_PYRHO
+|                    |     |  |  |        +**| (27)
+|                    |     |  |  |        |  +-----------------------------------------1kgd_A
+|                    |     |  |  |     +--| (51)
+|                    |     |  |  |     |  +--KTHY_PYRAB
+|                    |     |  |  |  +--| (55)
+|                    |     |  |  |  |  +--KTHY_PYRFU
+|                    |     |  |  +--| (39)
+|                    |     |  |     |        +--KTH1_SULSO
+|                    |     |  |     |     +--| (99)
+|                    |     |  |     |     |  +--KTH1_SULTO
+|                    |     |  |     |  +--| (33)
+|                    |     |  |     |  |  +------KTHY_TREPA
+|                    |     |  |     +--| (38)
+|                    |     |  |        +----KTHY_METTH
+|                    |     +--| (40)
+|                    |        |  +--KTHY_AQUAE
+|                    |        +--| (29)
+|                    |           |                 +--------------------------------1bif_
+|                    |           +-----------------| (82)
+|                    |                             +--------------1dvr_A
+|                 +--| (68)
+|                 |  |     +--KTHY_LACLA
+|                 |  |  +--| (63)
+|                 |  |  |  |  +--KTHY_STRP3
+|                 |  |  |  +--| (68)
+|                 |  |  |     +--KTHY_STRPN
+|                 |  +--| (99)
+|                 |     |           +--KTHY_BACSU
+|                 |     |        +--| (77)
+|                 |     |        |  +--KTHY_BACHD
+|                 |     |     +--| (68)
+|                 |     |     |  |  +--KTHY_STAEP
+|                 |     |     |  +--| (100)
+|                 |     |     |     +--KTHY_STAAM
+|                 |     |  +--| (64)
+|                 |     |  |  +--KTHY_LISIN
+|                 |     +--| (30)
+|                 |        +--KTHY_LACPL
+|              +--| (34)
+|              |  |     +--KTHY_CHLMU
+|              |  |  +--| (100)
+|              |  |  |  +--KTHY_CHLTR
+|              |  +--| (100)
+|              |     |  +--KTHY_CHLCV
+|              |     +--| (77)
+|              |        +--KTHY_CHLPN
+|           +--| (38)
+|           |  +--KTHY_DEIRA
+|        +--| (67)
+|        |  |  +--KTHY_CAUCR
+|        |  +--| (98)
+|        |     |  +--KTHY_BRUME
+|        |     +--| (100)
+|        |        |     +--KTHY_AGRT5
+|        |        |  +--| (86)
+|        |        |  |  +--KTHY_RHIME
+|        |        +--| (66)
+|        |           +--KTHY_RHILO
+|     +--| (86)
+|     |  |     +--KTHY_PSESM
+|     |  |  +--| (99)
+|     |  |  |  +--KTHY_PSEAE
+|     |  +--| (89)
+|     |     |  +--KTHY_RALSO
+|     |     +--| (97)
+|     |        +--KTHY_NEIMA
+|  +--| (38)
+|  |  |     +--KTHY_VIBCH
+|  |  |  +--| (100)
+|  |  |  |  +--KTHY_VIBPA
+|  |  +--| (67)
+|  |     |  +--KTHY_HAEIN
+|  |     +--| (99)
+|  |        +--KTHY_PASMU
++--| (70)
+|  |  +--KTHY_WIGBR
+|  +--| (86)
+|     |  +--KTHY_BUCBP
+|     +--| (99)
+|        |  +--KTHY_BUCAI
+|        +--| (98)
+|           +--KTHY_BUCAP
+|
++--KTHY_YERPE
+
+Tree in newick format:
+
+(4tmk_A:0.3026879498,(((((((((KTHY_THETN:0.5320388189,KTHY_ANASP:0.8199770456)28:0.0965898485,((((KTHY_CHLTE:0.6320985622,(((KTHY_MYCGE:0.3047704134,KTHY_MYCPN:0.3199810326)97:0.7094466147,(KTHY_HELPJ:0.4962766976,KTHY_CAMJE:0.5209519728)100:0.8566353503)62:0.2601108346,KTHY_MYCPU:1.1343212085)48:0.0475408351)41:0.0572366103,KTHY_RICCN:1.0623542562)51:0.0970228927,KTHY_THEMA:0.5060140570)9:0.0887990039,((((((KTHY_METAC:0.4011777208,KTHY_HALN1:0.7954777670)100:0.5121210457,KTHY_THEVO:1.4788696233)15:0.1116458631,KTHY_PYRAE:0.8222972204)8:0.0798877487,(KTHY_ARCFU:0.5797892197,KTHY_XYLFA:0.9978356517)82:0.2198701987)23:0.0857053147,((((KTHY_PYRHO:0.1072539976,1kgd_A:8.3424124246)27:0.0000023002,KTHY_PYRAB:0.1029978646)51:0.1902426717,KTHY_PYRFU:0.1755640339)55:0.3562942395,(((KTH1_SULSO:0.4703195648,KTH1_SULTO:0.4867501452)99:0.3671898346,KTHY_TREPA:1.5169225754)33:0.0962093001,KTHY_METTH:1.1174945290)38:0.1197768456)39:0.0481918863)41:0.2729668756,(KTHY_AQUAE:0.2774020028,(1bif_:6.6831038744,1dvr_A:3.1082848271)82:3.5664414890)29:0.2402865102)40:0.1061427957)15:0.0401614096)52:0.1146117690,((KTHY_LACLA:0.3531216500,(KTHY_STRP3:0.3360131526,KTHY_STRPN:0.2994987256)68:0.1222951868)63:0.1228825466,((((KTHY_BACSU:0.4052926894,KTHY_BACHD:0.2884584673)77:0.0758234443,(KTHY_STAEP:0.1441711578,KTHY_STAAM:0.1753298778)100:0.3471091288)68:0.0625521428,KTHY_LISIN:0.6777636000)64:0.0833934968,KTHY_LACPL:0.5616865883)30:0.0572129490)99:0.3226656899)68:0.1061958053,((KTHY_CHLMU:0.1229007377,KTHY_CHLTR:0.2291278306)100:0.2229248150,(KTHY_CHLCV:0.2171159217,KTHY_CHLPN:0.4374929826)77:0.0766559227)100:0.6026114402)34:0.0926828842,KTHY_DEIRA:0.6050352291)38:0.1020580848,(KTHY_CAUCR:0.3178576266,(KTHY_BRUME:0.3037909824,((KTHY_AGRT5:0.2282914925,KTHY_RHIME:0.1987219805)86:0.1353479656,KTHY_RHILO:0.3114888480)66:0.0834861758)100:0.3279286652)98:0.2953226931)67:0.0817392342,((KTHY_PSESM:0.0786910651,KTHY_PSEAE:0.1484392240)99:0.1881305792,(KTHY_RALSO:0.3555994788,KTHY_NEIMA:0.5486162867)97:0.2730712164)89:0.2227840619)86:0.5848062054,((KTHY_VIBCH:0.1372261063,KTHY_VIBPA:0.1532976575)100:0.1567264116,(KTHY_HAEIN:0.1029626455,KTHY_PASMU:0.1982100324)99:0.1773343564)67:0.0627500564)38:0.0513816785,(KTHY_WIGBR:0.2306910787,(KTHY_BUCBP:0.4488100073,(KTHY_BUCAI:0.1552458821,KTHY_BUCAP:0.1830353527)98:0.1842821115)99:0.3650212832)86:0.2285932915)70:0.0602800181,KTHY_YERPE:0.0903906314);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21929.613131
+Robinson-Foulds distance between ML tree and consensus tree: 18
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--4tmk_A
+|
+|                             +--KTHY_THETN
+|                          +--| (28)
+|                          |  +---KTHY_ANASP
+|                       +--| (20)
+|                       |  +--KTHY_THEMA
+|                    +--| (25)
+|                    |  |     +--KTHY_CHLTE
+|                    |  |  +--| (41)
+|                    |  |  |  |        +--KTHY_MYCGE
+|                    |  |  |  |     +--| (97)
+|                    |  |  |  |     |  +--KTHY_MYCPN
+|                    |  |  |  |  +--| (62)
+|                    |  |  |  |  |  |   +--KTHY_HELPJ
+|                    |  |  |  |  |  +---| (100)
+|                    |  |  |  |  |      +--KTHY_CAMJE
+|                    |  |  |  +--| (48)
+|                    |  |  |     +----KTHY_MYCPU
+|                    |  +--| (51)
+|                    |     +----KTHY_RICCN
+|                 +--| (52)
+|                 |  |                 +--KTHY_METAC
+|                 |  |              +--| (100)
+|                 |  |              |  +---KTHY_HALN1
+|                 |  |           +--| (30)
+|                 |  |           |  +---KTHY_PYRAE
+|                 |  |        +--| (23)
+|                 |  |        |  |     +--KTHY_ARCFU
+|                 |  |        |  |  +--| (82)
+|                 |  |        |  |  |  +----KTHY_XYLFA
+|                 |  |        |  +--| (30)
+|                 |  |        |     +------KTHY_THEVO
+|                 |  |     +--| (41)
+|                 |  |     |  |           +--KTHY_PYRHO
+|                 |  |     |  |        +--| (68)
+|                 |  |     |  |        |  +--KTHY_PYRAB
+|                 |  |     |  |     +--| (51)
+|                 |  |     |  |     |  +-----------------------------------------1kgd_A
+|                 |  |     |  |  +--| (55)
+|                 |  |     |  |  |  +--KTHY_PYRFU
+|                 |  |     |  +--| (39)
+|                 |  |     |     |        +--KTH1_SULSO
+|                 |  |     |     |     +--| (99)
+|                 |  |     |     |     |  +--KTH1_SULTO
+|                 |  |     |     |  +--| (33)
+|                 |  |     |     |  |  +------KTHY_TREPA
+|                 |  |     |     +--| (38)
+|                 |  |     |        +----KTHY_METTH
+|                 |  |  +--| (45)
+|                 |  |  |  |                  +--------------------------------1bif_
+|                 |  |  |  +------------------| (82)
+|                 |  |  |                     +-----------------1dvr_A
+|                 |  +--| (40)
+|                 |     +--KTHY_AQUAE
+|              +--| (68)
+|              |  |        +--KTHY_LACLA
+|              |  |     +--| (63)
+|              |  |     |  |  +--KTHY_STRP3
+|              |  |     |  +--| (68)
+|              |  |     |     +--KTHY_STRPN
+|              |  |  +--| (61)
+|              |  |  |  +--KTHY_LACPL
+|              |  +--| (99)
+|              |     |        +--KTHY_BACSU
+|              |     |     +--| (77)
+|              |     |     |  +--KTHY_BACHD
+|              |     |  +--| (68)
+|              |     |  |  |  +--KTHY_STAEP
+|              |     |  |  +--| (100)
+|              |     |  |     +--KTHY_STAAM
+|              |     +--| (64)
+|              |        +--KTHY_LISIN
+|           +--| (26)
+|           |  +--KTHY_DEIRA
+|        +--| (67)
+|        |  |     +--KTHY_CAUCR
+|        |  |  +--| (98)
+|        |  |  |  |  +--KTHY_BRUME
+|        |  |  |  +--| (100)
+|        |  |  |     |     +--KTHY_AGRT5
+|        |  |  |     |  +--| (86)
+|        |  |  |     |  |  +--KTHY_RHIME
+|        |  |  |     +--| (66)
+|        |  |  |        +--KTHY_RHILO
+|        |  +--| (47)
+|        |     |     +--KTHY_CHLMU
+|        |     |  +--| (100)
+|        |     |  |  +--KTHY_CHLTR
+|        |     +--| (100)
+|        |        |  +--KTHY_CHLCV
+|        |        +--| (77)
+|        |           +--KTHY_CHLPN
+|     +--| (86)
+|     |  |     +--KTHY_PSESM
+|     |  |  +--| (99)
+|     |  |  |  +--KTHY_PSEAE
+|     |  +--| (89)
+|     |     |  +--KTHY_RALSO
+|     |     +--| (97)
+|     |        +--KTHY_NEIMA
+|  +--| (38)
+|  |  |     +--KTHY_VIBCH
+|  |  |  +--| (100)
+|  |  |  |  +--KTHY_VIBPA
+|  |  +--| (67)
+|  |     |  +--KTHY_HAEIN
+|  |     +--| (99)
+|  |        +--KTHY_PASMU
++--| (70)
+|  |  +--KTHY_WIGBR
+|  +--| (86)
+|     |  +--KTHY_BUCBP
+|     +--| (99)
+|        |  +--KTHY_BUCAI
+|        +--| (98)
+|           +--KTHY_BUCAP
+|
++--KTHY_YERPE
+
+
+Consensus tree in newick format: 
+
+(4tmk_A:0.3005883953,((((((((((KTHY_THETN:0.5418723647,KTHY_ANASP:0.8074153659)28:0.0590168888,KTHY_THEMA:0.5418037449)20:0.0325184202,((KTHY_CHLTE:0.6376153575,(((KTHY_MYCGE:0.3020199043,KTHY_MYCPN:0.3217187195)97:0.6831472014,(KTHY_HELPJ:0.5042157333,KTHY_CAMJE:0.5086544875)100:0.8821139435)62:0.2550549272,KTHY_MYCPU:1.1318853483)48:0.0521971288)41:0.0492063193,KTHY_RICCN:1.0809170097)51:0.1309721044)25:0.0766836545,((((((KTHY_METAC:0.3890207302,KTHY_HALN1:0.8061757108)100:0.6163404627,KTHY_PYRAE:0.8490114051)30:0.0434768951,((KTHY_ARCFU:0.5694048939,KTHY_XYLFA:0.9941597817)82:0.1486504795,KTHY_THEVO:1.5242118350)30:0.1164216463)23:0.0826712544,((((KTHY_PYRHO:0.1079059475,KTHY_PYRAB:0.1020341714)68:0.0000025041,1kgd_A:8.1382234910)51:0.1896793075,KTHY_PYRFU:0.1747243888)55:0.3648503072,(((KTH1_SULSO:0.4735690216,KTH1_SULTO:0.4812526295)99:0.3494986127,KTHY_TREPA:1.5261590025)33:0.0968585776,KTHY_METTH:1.1177191254)38:0.1179091209)39:0.0617960594)41:0.1225050751,(1bif_:6.3336487190,1dvr_A:3.5276796732)82:3.7081739216)45:0.1604339365,KTHY_AQUAE:0.5044458729)40:0.0911266379)52:0.1118219959,(((KTHY_LACLA:0.3555813015,(KTHY_STRP3:0.3270450281,KTHY_STRPN:0.3086571018)68:0.1209791829)63:0.0892089830,KTHY_LACPL:0.5740310484)61:0.0790806607,(((KTHY_BACSU:0.4015140556,KTHY_BACHD:0.2909017373)77:0.0865834301,(KTHY_STAEP:0.1427864656,KTHY_STAAM:0.1757956273)100:0.3367866927)68:0.0703749259,KTHY_LISIN:0.6870418586)64:0.0942269902)99:0.3024053218)68:0.1715650009,KTHY_DEIRA:0.6145506846)26:0.0577610079,((KTHY_CAUCR:0.3617792033,(KTHY_BRUME:0.3090581585,((KTHY_AGRT5:0.2306922309,KTHY_RHIME:0.1963481609)86:0.1316014289,KTHY_RHILO:0.3115971539)66:0.0807240558)100:0.2917275286)98:0.2822590727,((KTHY_CHLMU:0.1252052742,KTHY_CHLTR:0.2260701642)100:0.2347087223,(KTHY_CHLCV:0.2217482482,KTHY_CHLPN:0.4264668678)77:0.0636828726)100:0.5977582114)47:0.0667511933)67:0.1107521866,((KTHY_PSESM:0.0728477830,KTHY_PSEAE:0.1534373195)99:0.2153916017,(KTHY_RALSO:0.3540601949,KTHY_NEIMA:0.5496286300)97:0.2472986057)89:0.2236133737)86:0.6011255220,((KTHY_VIBCH:0.1378002189,KTHY_VIBPA:0.1522548315)100:0.1557286063,(KTHY_HAEIN:0.1039554571,KTHY_PASMU:0.1968955742)99:0.1772520495)67:0.0590054536)38:0.0518252932,(KTHY_WIGBR:0.2302177590,(KTHY_BUCBP:0.4480753596,(KTHY_BUCAI:0.1544346780,KTHY_BUCAP:0.1829841520)98:0.1840311637)99:0.3635992855)86:0.2245594169)70:0.0634002082,KTHY_YERPE:0.0911924534);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB20031.treefile -m "LG+G4{1.0632}" --length 541
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20031.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB20031.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 00:47:49 2026
+Total CPU time used: 780.573085 seconds (0h:13m:0s)
+Total wall-clock time used: 198.1860931 seconds (0h:3m:18s)
+

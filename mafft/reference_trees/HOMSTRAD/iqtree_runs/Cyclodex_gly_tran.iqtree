@@ -1,0 +1,134 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/HOMSTRAD/Cyclodex_gly_tran.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 6 sequences with 708 amino-acid sites
+Number of constant sites: 257 (= 36.2994% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 257 (= 36.2994% of all sites)
+Number of parsimony informative sites: 160
+Number of distinct site patterns: 455
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5020
+
+ Category  Relative_rate  Proportion
+  1         0.2256         0.2500
+  2         0.5889         0.2500
+  3         1.0505         0.2500
+  4         2.1350         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5982.8623 (s.e. 117.9530)
+Unconstrained log-likelihood (without tree): -3967.0643
+Number of free parameters (#branches + #model parameters): 10
+Akaike information criterion (AIC) score: 11985.7245
+Corrected Akaike information criterion (AICc) score: 11986.0402
+Bayesian information criterion (BIC) score: 12031.3490
+
+Total tree length (sum of branch lengths): 1.8365
+Sum of internal branch lengths: 0.2532 (13.7874% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1pama' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---P1_1pama
+|
++--P1_1d3ca
+|
+|      +-------P1_1cgt
++------| (100)
+       |     +------P1_1ciu
+       |  +--| (53)
+       |  |  +---------------P1_1cyg
+       +--| (83)
+          +-----------------------------------------------P1_1qhpa
+
+Tree in newick format:
+
+(P1_1pama:0.0747774533,P1_1d3ca:0.0487191134,(P1_1cgt:0.1609248413,((P1_1ciu:0.1396641499,P1_1cyg:0.2905795348)53:0.0471710794,P1_1qhpa:0.8686345940)83:0.0670207784)100:0.1390149455);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5982.862275
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---P1_1pama
+|
++--P1_1d3ca
+|
+|      +-------P1_1cgt
++------| (100)
+       |     +------P1_1ciu
+       |  +--| (53)
+       |  |  +---------------P1_1cyg
+       +--| (83)
+          +-----------------------------------------------P1_1qhpa
+
+
+Consensus tree in newick format: 
+
+(P1_1pama:0.0747759117,P1_1d3ca:0.0487191051,(P1_1cgt:0.1609291267,((P1_1ciu:0.1396919009,P1_1cyg:0.2905533001)53:0.0471220930,P1_1qhpa:0.8686552906)83:0.0670420560)100:0.1390128001);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/HOMSTRAD/Cyclodex_gly_tran.treefile -m "LG+G4{1.50196}" --length 708
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/HOMSTRAD/Cyclodex_gly_tran.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/HOMSTRAD/Cyclodex_gly_tran.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:37:00 2026
+Total CPU time used: 38.325797 seconds (0h:0m:38s)
+Total wall-clock time used: 9.927832127 seconds (0h:0m:9s)
+

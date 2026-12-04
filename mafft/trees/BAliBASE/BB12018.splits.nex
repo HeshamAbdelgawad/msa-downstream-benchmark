@@ -1,0 +1,25 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=4;
+TAXLABELS
+[1] '1a8i_'
+[2] '1ahp_A'
+[3] 'PHSM_STRPN'
+[4] 'PHS2_SOLTU'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=4 nsplits=6;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	98	 1 4,
+	100	 4,
+	100	 1,
+	2	 1 3,
+;
+END; [Splits]
+

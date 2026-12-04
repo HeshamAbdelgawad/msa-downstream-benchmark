@@ -1,0 +1,277 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/HOMSTRAD/glob.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 41 sequences with 175 amino-acid sites
+Number of constant sites: 12 (= 6.85714% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 12 (= 6.85714% of all sites)
+Number of parsimony informative sites: 149
+Number of distinct site patterns: 175
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.2110
+
+ Category  Relative_rate  Proportion
+  1         0.3172         0.2500
+  2         0.6757         0.2500
+  3         1.0745         0.2500
+  4         1.9326         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8524.8191 (s.e. 332.5167)
+Unconstrained log-likelihood (without tree): -903.8375
+Number of free parameters (#branches + #model parameters): 80
+Akaike information criterion (AIC) score: 17209.6381
+Corrected Akaike information criterion (AICc) score: 17347.5105
+Bayesian information criterion (BIC) score: 17462.8210
+
+Total tree length (sum of branch lengths): 25.9925
+Sum of internal branch lengths: 8.9579 (34.4634% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0057) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1bina' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------P1_1bina
+|
++--P1_1lh1
+|
+|                            +---P1_1hlm
+|                     +------| (98)
+|                     |      +--P1_1hlb
++---------------------| (100)
+                      |                        +--P1_2mm1
+                      |                     +--| (98)
+                      |                     |  |  +--P1_1pmba
+                      |                     |  +**| (38)
+                      |                     |     |        +--P1_1ymb
+                      |                     |     |     +--| (77)
+                      |                     |     |     |  +--P1_1emy
+                      |                     |     |  +--| (67)
+                      |                     |     |  |  +--P1_1a6m
+                      |                     |     +--| (73)
+                      |                     |        +--P1_1mbs
+                      |                +----| (100)
+                      |                |    +--P1_1lht
+                      |         +------| (100)
+                      |         |      +------P1_1myt
+                      |      +--| (12)
+                      |      |  |  +---------------P1_2hbg
+                      |      |  +--| (14)
+                      |      |     |    +--------------P1_1itha
+                      |      |     +----| (48)
+                      |      |          +-------------------P1_1ecd
+                      +------| (60)
+                             |                              +--P1_2pghb
+                             |                           +--| (59)
+                             |                           |  +--P1_2mhbb
+                             |                        +--| (100)
+                             |                        |  |  +--P1_2hhbb
+                             |                        |  +**| (48)
+                             |                        |     |  +--P1_1hdab
+                             |                        |     +--| (98)
+                             |                        |        +--P1_1hdsb
+                             |                     +--| (59)
+                             |                     |  +--P1_1fdhg
+                             |                  +--| (93)
+                             |                  |  +--P1_1a9we
+                             |               +--| (88)
+                             |               |  +--P1_1a4fb
+                             |            +--| (96)
+                             |            |  |     +--P1_1spgb
+                             |            |  |  +--| (92)
+                             |            |  |  |  +---P1_1hbhb
+                             |            |  +--| (100)
+                             |            |     +--P1_1outb
+                             |         +--| (87)
+                             |         |  +-------------P1_1cg5b
+                             |     +---| (98)
+                             |     |   |              +---P1_1spga
+                             |     |   |           +--| (91)
+                             |     |   |           |  +--P1_1outa
+                             |     |   |        +--| (98)
+                             |     |   |        |  +---P1_1pbxa
+                             |     |   |     +--| (76)
+                             |     |   |     |  |              +--P1_1hdaa
+                             |     |   |     |  |           +--| (74)
+                             |     |   |     |  |           |  +--P1_1hdsa
+                             |     |   |     |  |        +--| (61)
+                             |     |   |     |  |        |  +--P1_2pgha
+                             |     |   |     |  |     +--| (68)
+                             |     |   |     |  |     |  +--P1_2hhba
+                             |     |   |     |  |  +--| (100)
+                             |     |   |     |  |  |  +--P1_2mhba
+                             |     |   |     |  +--| (99)
+                             |     |   |     |     +--P1_1a4fa
+                             |     |   |  +--| (98)
+                             |     |   |  |  +--P1_1hbra
+                             |     |   +--| (75)
+                             |     |      +--------P1_1cg5a
+                             |  +--| (33)
+                             |  |  |     +------P1_2lhb
+                             |  |  +-----| (45)
+                             |  |        +----------------P1_1mba
+                             +--| (27)
+                                +---------------------P1_3sdha
+
+Tree in newick format:
+
+(P1_1bina:0.6471602495,P1_1lh1:0.0509833884,((P1_1hlm:0.3642675175,P1_1hlb:0.1874518604)98:0.6516657048,(((((P1_2mm1:0.0525099819,(P1_1pmba:0.0238923541,(((P1_1ymb:0.0209342243,P1_1emy:0.1232449664)77:0.0165541785,P1_1a6m:0.1059908011)67:0.0173992037,P1_1mbs:0.0972853446)73:0.0299234539)38:0.0018758339)98:0.1702370181,P1_1lht:0.2290800001)100:0.4496841739,P1_1myt:0.6354970155)100:0.6488020355,(P1_2hbg:1.4530780639,(P1_1itha:1.3259822090,P1_1ecd:1.7912601185)48:0.4487321117)14:0.2437014126)12:0.0650362670,((((((((((P1_2pghb:0.0957248508,P1_2mhbb:0.1228260514)59:0.0347316884,(P1_2hhbb:0.0750341633,(P1_1hdab:0.0584002639,P1_1hdsb:0.2288831877)98:0.0687431204)48:0.0000022597)100:0.1579361882,P1_1fdhg:0.1471703252)59:0.0231267961,P1_1a9we:0.0903635590)93:0.1314415628,P1_1a4fb:0.1288370092)88:0.1331090417,((P1_1spgb:0.2297550367,P1_1hbhb:0.3673916085)92:0.1270808112,P1_1outb:0.2511452321)100:0.2717216433)96:0.1770368402,P1_1cg5b:1.2244748949)87:0.1676154008,(((((P1_1spga:0.3851598153,P1_1outa:0.1773277362)91:0.1107071174,P1_1pbxa:0.4234944533)98:0.1836144223,(((((P1_1hdaa:0.0439952502,P1_1hdsa:0.1597902420)74:0.0261291626,P1_2pgha:0.0934158056)61:0.0211934262,P1_2hhba:0.0852338733)68:0.0121919229,P1_2mhba:0.0698067107)100:0.1353493666,P1_1a4fa:0.2311470561)99:0.1406922003)76:0.1353963165,P1_1hbra:0.2560991292)98:0.2461633594,P1_1cg5a:0.8365529792)75:0.1190149087)98:0.3679836695,(P1_2lhb:0.6632309787,P1_1mba:1.4936269302)45:0.5392309024)33:0.1541765023,P1_3sdha:1.9871045795)27:0.0867164784)60:0.6878572433)100:1.9553130220);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8526.201594
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------P1_1bina
+|
++--P1_1lh1
+|
+|                             +---P1_1hlm
+|                     +-------| (98)
+|                     |       +--P1_1hlb
++---------------------| (100)
+                      |                               +--P1_2mm1
+                      |                            +--| (51)
+                      |                            |  +--P1_1pmba
+                      |                         +--| (98)
+                      |                         |  |        +--P1_1ymb
+                      |                         |  |     +--| (77)
+                      |                         |  |     |  +--P1_1emy
+                      |                         |  |  +--| (67)
+                      |                         |  |  |  +--P1_1a6m
+                      |                         |  +--| (73)
+                      |                         |     +--P1_1mbs
+                      |                    +----| (100)
+                      |                    |    +--P1_1lht
+                      |            +-------| (100)
+                      |            |       +------P1_1myt
+                      |         +--| (13)
+                      |         |  |                              +--P1_2pghb
+                      |         |  |                           +--| (59)
+                      |         |  |                           |  +--P1_2mhbb
+                      |         |  |                        +--| (100)
+                      |         |  |                        |  |  +--P1_2hhbb
+                      |         |  |                        |  +--| (48)
+                      |         |  |                        |     |  +--P1_1hdab
+                      |         |  |                        |     +--| (98)
+                      |         |  |                        |        +--P1_1hdsb
+                      |         |  |                     +--| (59)
+                      |         |  |                     |  +--P1_1fdhg
+                      |         |  |                  +--| (93)
+                      |         |  |                  |  +--P1_1a9we
+                      |         |  |               +--| (88)
+                      |         |  |               |  +--P1_1a4fb
+                      |         |  |            +--| (96)
+                      |         |  |            |  |     +--P1_1spgb
+                      |         |  |            |  |  +--| (92)
+                      |         |  |            |  |  |  +---P1_1hbhb
+                      |         |  |            |  +--| (100)
+                      |         |  |            |     +--P1_1outb
+                      |         |  |         +--| (87)
+                      |         |  |         |  +-------------P1_1cg5b
+                      |         |  |     +---| (98)
+                      |         |  |     |   |              +---P1_1spga
+                      |         |  |     |   |           +--| (91)
+                      |         |  |     |   |           |  +--P1_1outa
+                      |         |  |     |   |        +--| (98)
+                      |         |  |     |   |        |  +----P1_1pbxa
+                      |         |  |     |   |     +--| (76)
+                      |         |  |     |   |     |  |              +--P1_1hdaa
+                      |         |  |     |   |     |  |           +--| (74)
+                      |         |  |     |   |     |  |           |  +--P1_1hdsa
+                      |         |  |     |   |     |  |        +--| (61)
+                      |         |  |     |   |     |  |        |  +--P1_2pgha
+                      |         |  |     |   |     |  |     +--| (68)
+                      |         |  |     |   |     |  |     |  +--P1_2hhba
+                      |         |  |     |   |     |  |  +--| (100)
+                      |         |  |     |   |     |  |  |  +--P1_2mhba
+                      |         |  |     |   |     |  +--| (99)
+                      |         |  |     |   |     |     +--P1_1a4fa
+                      |         |  |     |   |  +--| (98)
+                      |         |  |     |   |  |  +--P1_1hbra
+                      |         |  |     |   +--| (75)
+                      |         |  |     |      +---------P1_1cg5a
+                      |         |  |  +--| (33)
+                      |         |  |  |  |     +------P1_2lhb
+                      |         |  |  |  +-----| (45)
+                      |         |  |  |        +-----------------P1_1mba
+                      |         |  +--| (27)
+                      |         |     +-----------------------P1_3sdha
+                      |      +--| (16)
+                      |      |  |      +---------------P1_1itha
+                      |      |  +------| (48)
+                      |      |         +--------------------P1_1ecd
+                      +------| (60)
+                             +-----------------P1_2hbg
+
+
+Consensus tree in newick format: 
+
+(P1_1bina:0.6409053577,P1_1lh1:0.0585931842,((P1_1hlm:0.3917360103,P1_1hlb:0.1612339791)98:0.6930280352,(((((((P1_2mm1:0.0543908516,P1_1pmba:0.0241996347)51:0.0000027550,(((P1_1ymb:0.0209826548,P1_1emy:0.1234631412)77:0.0165386538,P1_1a6m:0.1063623323)67:0.0172562509,P1_1mbs:0.0976341797)73:0.0300102591)98:0.1764458271,P1_1lht:0.2254567910)100:0.4491868476,P1_1myt:0.6369620662)100:0.6800414118,((((((((((P1_2pghb:0.0959180136,P1_2mhbb:0.1231118021)59:0.0348153535,(P1_2hhbb:0.0752001967,(P1_1hdab:0.0585572663,P1_1hdsb:0.2293905741)98:0.0689010351)48:0.0000022597)100:0.1581882187,P1_1fdhg:0.1475363387)59:0.0230486532,P1_1a9we:0.0907090925)93:0.1311061981,P1_1a4fb:0.1296808375)88:0.1337099030,((P1_1spgb:0.2298314643,P1_1hbhb:0.3685912700)92:0.1276008721,P1_1outb:0.2520454275)100:0.2720000783)96:0.1736654097,P1_1cg5b:1.2327855781)87:0.1676426125,(((((P1_1spga:0.3858747565,P1_1outa:0.1774010417)91:0.1112320176,P1_1pbxa:0.4241876055)98:0.1831088189,(((((P1_1hdaa:0.0440579820,P1_1hdsa:0.1599601775)74:0.0261574824,P1_2pgha:0.0935044304)61:0.0212396514,P1_2hhba:0.0853259101)68:0.0121513933,P1_2mhba:0.0699912513)100:0.1358200463,P1_1a4fa:0.2312740777)99:0.1418282624)76:0.1311947618,P1_1hbra:0.2601578679)98:0.2462026327,P1_1cg5a:0.8393477216)75:0.1221833396)98:0.3680923551,(P1_2lhb:0.6565347685,P1_1mba:1.5098183158)45:0.5484972487)33:0.1561543430,P1_3sdha:2.0113965868)27:0.1036183006)13:0.0836744788,(P1_1itha:1.3672775959,P1_1ecd:1.8187624837)48:0.5850457507)16:0.0882622029,P1_2hbg:1.5681030243)60:0.5901279533)100:1.9025402641);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/HOMSTRAD/glob.treefile -m "LG+G4{2.21102}" --length 175
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/HOMSTRAD/glob.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/HOMSTRAD/glob.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:56:00 2026
+Total CPU time used: 539.853823 seconds (0h:8m:59s)
+Total wall-clock time used: 276.403707 seconds (0h:4m:36s)
+

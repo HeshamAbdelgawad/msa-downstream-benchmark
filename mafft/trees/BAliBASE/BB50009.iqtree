@@ -1,0 +1,222 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/mafft/BAliBASE/BB50009.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 28 sequences with 848 amino-acid sites
+Number of constant sites: 182 (= 21.4623% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 182 (= 21.4623% of all sites)
+Number of parsimony informative sites: 482
+Number of distinct site patterns: 744
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4562
+
+ Category  Relative_rate  Proportion
+  1         0.2185         0.2500
+  2         0.5811         0.2500
+  3         1.0477         0.2500
+  4         2.1527         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23577.0584 (s.e. 635.0012)
+Unconstrained log-likelihood (without tree): -5491.0692
+Number of free parameters (#branches + #model parameters): 54
+Akaike information criterion (AIC) score: 47262.1169
+Corrected Akaike information criterion (AICc) score: 47269.6074
+Bayesian information criterion (BIC) score: 47518.2324
+
+Total tree length (sum of branch lengths): 28.8006
+Sum of internal branch lengths: 10.4011 (36.1143% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1b70_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**1b70_A
+|
++**1pys_A
+|
+|  +--SYFA_DEIRA
++--| (100)
+   |            +--SYFA_MYCBO
+   |         +--| (91)
+   |         |  +--SYFA_COREF
+   |     +---| (100)
+   |     |   +---SYFA_BIFLO
+   |  +--| (59)
+   |  |  |  +---SYFA_THETN
+   |  |  +--| (78)
+   |  |     |  +--SYFA_SYNY3
+   |  |     +--| (100)
+   |  |        +--SYFA_SYNEL
+   +--| (100)
+      |                    +--------SYFA_ARATH
+      |                 +--| (84)
+      |                 |  +--------SYFA_HALN1
+      |              +--| (37)
+      |              |  |  +-----SYFA_PYRAB
+      |              |  +--| (85)
+      |              |     |     +--SYFA_TREPA
+      |              |     +-----| (100)
+      |              |           +----SYFA_BORBU
+      |           +--| (64)
+      |           |  |  +-------SYFA_PYRAE
+      |           |  +--| (91)
+      |           |     |  +----SYFA_AERPE
+      |           |     +--| (84)
+      |           |        |  +--SYFA_SULTO
+      |           |        +--| (99)
+      |           |           +--SYFA_SULSO
+      +-----------| (100)
+                  |              +--SYFA_THEVO
+                  |     +--------| (100)
+                  |     |        +--SYFA_THEAC
+                  |  +--| (13)
+                  |  |  |     +--SYFA_METAC
+                  |  |  |  +--| (100)
+                  |  |  |  |  +--SYFA_ARCFU
+                  |  |  +--| (46)
+                  |  |     |  +---SYFA_METKA
+                  |  |     +--| (65)
+                  |  |        +----SYFA_METTH
+                  +--| (24)
+                     |  +----SYFA_METJA
+                     +--| (27)
+                        |                       +------------1asz_B
+                        |          +------------| (99)
+                        |          |            +--------1lyl_A
+                        +----------| (98)
+                                   +---------------------------1adj_A
+
+Tree in newick format:
+
+(1b70_A:0.0000021518,1pys_A:0.0000020117,(SYFA_DEIRA:0.4377776490,((((SYFA_MYCBO:0.3820078782,SYFA_COREF:0.2668998089)91:0.1855648942,SYFA_BIFLO:0.5664565818)100:0.4961074099,(SYFA_THETN:0.5542870237,(SYFA_SYNY3:0.1700154063,SYFA_SYNEL:0.2539564642)100:0.4261757890)78:0.1656180947)59:0.0274036423,((((SYFA_ARATH:1.0795125991,SYFA_HALN1:1.0868355807)84:0.2516054029,(SYFA_PYRAB:0.7684302639,(SYFA_TREPA:0.4450443994,SYFA_BORBU:0.6259790194)100:0.8215759512)85:0.1954394490)37:0.0498231212,(SYFA_PYRAE:1.0256217641,(SYFA_AERPE:0.6325137998,(SYFA_SULTO:0.2730401026,SYFA_SULSO:0.4688043497)99:0.3512512593)84:0.1656735210)91:0.2761303216)64:0.0955440665,(((SYFA_THEVO:0.2845203643,SYFA_THEAC:0.2961002466)100:1.0653115580,((SYFA_METAC:0.4035857348,SYFA_ARCFU:0.4633762903)100:0.2808327659,(SYFA_METKA:0.5110372736,SYFA_METTH:0.6213128792)65:0.0803243968)46:0.1087301409)13:0.0453682402,(SYFA_METJA:0.6290055206,((1asz_B:1.6431337612,1lyl_A:1.1675426946)99:1.5667629250,1adj_A:3.3426627607)98:1.3684345330)27:0.1208558874)24:0.0612320785)100:1.4597007110)100:0.3347788201)100:0.4008821411);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23577.679371
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1b70_A
+|
++--1pys_A
+|
+|  +--SYFA_DEIRA
++--| (100)
+   |            +--SYFA_MYCBO
+   |         +--| (91)
+   |         |  +--SYFA_COREF
+   |     +---| (100)
+   |     |   +----SYFA_BIFLO
+   |  +--| (59)
+   |  |  |  +----SYFA_THETN
+   |  |  +--| (78)
+   |  |     |  +--SYFA_SYNY3
+   |  |     +--| (100)
+   |  |        +--SYFA_SYNEL
+   +--| (100)
+      |                   +--------SYFA_ARATH
+      |                +--| (84)
+      |                |  +--------SYFA_HALN1
+      |             +--| (64)
+      |             |  |     +-----SYFA_PYRAB
+      |             |  |  +--| (85)
+      |             |  |  |  |      +---SYFA_TREPA
+      |             |  |  |  +------| (100)
+      |             |  |  |         +----SYFA_BORBU
+      |             |  +--| (39)
+      |             |     |  +--------SYFA_PYRAE
+      |             |     +--| (91)
+      |             |        |  +----SYFA_AERPE
+      |             |        +--| (84)
+      |             |           |  +--SYFA_SULTO
+      |             |           +--| (99)
+      |             |              +---SYFA_SULSO
+      |          +--| (41)
+      |          |  |              +--SYFA_THEVO
+      |          |  |     +--------| (100)
+      |          |  |     |        +--SYFA_THEAC
+      |          |  |  +--| (31)
+      |          |  |  |  +-----SYFA_METJA
+      |          |  +--| (16)
+      |          |     |     +--SYFA_METAC
+      |          |     |  +--| (100)
+      |          |     |  |  +---SYFA_ARCFU
+      |          |     +--| (46)
+      |          |        |  +---SYFA_METKA
+      |          |        +--| (65)
+      |          |           +----SYFA_METTH
+      +----------| (100)
+                 |                        +-------------1asz_B
+                 |          +-------------| (99)
+                 |          |             +---------1lyl_A
+                 +----------| (98)
+                            +-----------------------------1adj_A
+
+
+Consensus tree in newick format: 
+
+(1b70_A:0.0000021518,1pys_A:0.0000022693,(SYFA_DEIRA:0.4325904347,((((SYFA_MYCBO:0.3806993178,SYFA_COREF:0.2663477990)91:0.1852131477,SYFA_BIFLO:0.5646772949)100:0.4969481196,(SYFA_THETN:0.5512808936,(SYFA_SYNY3:0.1699720573,SYFA_SYNEL:0.2526968605)100:0.4247033136)78:0.1619983150)59:0.0472523629,((((SYFA_ARATH:1.0655453777,SYFA_HALN1:1.0955222276)84:0.2497727734,((SYFA_PYRAB:0.7615488525,(SYFA_TREPA:0.4485075658,SYFA_BORBU:0.6198642429)100:0.8275431740)85:0.1896799745,(SYFA_PYRAE:1.0053297065,(SYFA_AERPE:0.6266307151,(SYFA_SULTO:0.2711771584,SYFA_SULSO:0.4681023814)99:0.3534077874)84:0.1720409559)91:0.2570399279)39:0.0735117915)64:0.1191812302,(((SYFA_THEVO:0.2800373101,SYFA_THEAC:0.2985262335)100:0.9973971520,SYFA_METJA:0.6923715064)31:0.0951675951,((SYFA_METAC:0.4021855794,SYFA_ARCFU:0.4625628089)100:0.2794006430,(SYFA_METKA:0.5110689139,SYFA_METTH:0.6156237064)65:0.0843447588)46:0.1250482188)16:0.0304509988)41:0.2037535960,((1asz_B:1.6390598919,1lyl_A:1.1712870332)99:1.6021922443,1adj_A:3.3578657234)98:1.2725945430)100:1.2616323727)100:0.3175801305)100:0.4041465911);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/mafft/BAliBASE/BB50009.treefile -m "LG+G4{1.45621}" --length 848
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/mafft/BAliBASE/BB50009.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/mafft/BAliBASE/BB50009.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 01:41:22 2026
+Total CPU time used: 655.407654 seconds (0h:10m:55s)
+Total wall-clock time used: 258.632139 seconds (0h:4m:18s)
+

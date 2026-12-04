@@ -1,0 +1,38 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=8;
+TAXLABELS
+[1] '1al2_ac'
+[2] 'POLG_CXA21'
+[3] 'POLG_EC16H'
+[4] 'POLG_HRV1A'
+[5] 'POLG_HRV89'
+[6] 'POLG_TMEVB'
+[7] 'POLG_HPAV2'
+[8] 'POLG_EC22H'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=8 nsplits=15;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	100	 5,
+	100	 4 5,
+	8	 3 4 5,
+	100	 6,
+	100	 7,
+	100	 8,
+	100	 7 8,
+	100	 6 7 8,
+	100	 1 2,
+	100	 1,
+	91	 1 2 3,
+	1	 1 2 4 5,
+;
+END; [Splits]
+

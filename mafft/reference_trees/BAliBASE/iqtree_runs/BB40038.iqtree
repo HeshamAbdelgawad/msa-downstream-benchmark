@@ -1,0 +1,202 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB40038.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 23 sequences with 3541 amino-acid sites
+Number of constant sites: 2801 (= 79.1019% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 2801 (= 79.1019% of all sites)
+Number of parsimony informative sites: 133
+Number of distinct site patterns: 716
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.8379
+
+ Category  Relative_rate  Proportion
+  1         0.2731         0.2500
+  2         0.6366         0.2500
+  3         1.0653         0.2500
+  4         2.0249         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18986.8170 (s.e. 499.7765)
+Unconstrained log-likelihood (without tree): -15963.9733
+Number of free parameters (#branches + #model parameters): 44
+Akaike information criterion (AIC) score: 38061.6340
+Corrected Akaike information criterion (AICc) score: 38062.7667
+Bayesian information criterion (BIC) score: 38333.2093
+
+Total tree length (sum of branch lengths): 41.1437
+Sum of internal branch lengths: 15.2759 (37.1281% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1tlk_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---1tlk_
+|
+|              +-----------------CNEX_MOUSE
+|    +---------| (50)
+|    |         +------------2ncm_
++----| (21)
+|    +-----------------------------------TRIO_HUMAN
+|
+|       +--------APG1_HUMAN
+|    +--| (58)
+|    |  +-------------------------ROR2_HUMAN
++----| (12)
+     |                                                      +--HV3I_HUMAN
+     |                                            +---------| (98)
+     |                                            |         +--HV3A_HUMAN
+     |                                         +--| (50)
+     |                                         |  |       +--VPR1_MOUSE
+     |                                         |  +-------| (100)
+     |                                         |          +--VPRE_HUMAN
+     |                                      +--| (46)
+     |                                      |  |        +--1a7n_L
+     |                                      |  |     +--| (68)
+     |                                      |  |     |  +--KV5A_MOUSE
+     |                                      |  +-----| (97)
+     |                                      |        +-----LV4A_HUMAN
+     |                                   +--| (36)
+     |                                   |  |  +-----TVB5_MOUSE
+     |                                   |  +--| (95)
+     |                                   |     +----------TVB2_MOUSE
+     |                                +--| (21)
+     |                                |  |        +--TVA3_MOUSE
+     |                                |  |     +--| (99)
+     |                                |  |     |  +--TVA1_RABIT
+     |                                |  |  +--| (99)
+     |                                |  |  |  |  +--TVA1_MOUSE
+     |                                |  |  |  +--| (100)
+     |                                |  |  |     +--TVA3_HUMAN
+     |                                |  +--| (84)
+     |                                |     +---------TVA1_HUMAN
+     |                             +--| (21)
+     |                             |  +--TVA2_MOUSE
+     |                          +--| (18)
+     |                          |  +---TVA2_HUMAN
+     +--------------------------| (98)
+                                +**1d9k_A
+
+Tree in newick format:
+
+(1tlk_:0.7006823499,((CNEX_MOUSE:2.7231667892,2ncm_:1.9748999888)50:1.5037851900,TRIO_HUMAN:5.4330749988)21:0.8645718608,((APG1_HUMAN:1.3403786378,ROR2_HUMAN:3.8431275634)58:0.2905857822,((((((((HV3I_HUMAN:0.2726372357,HV3A_HUMAN:0.4406754764)98:1.5684096060,(VPR1_MOUSE:0.1149213841,VPRE_HUMAN:0.3034241717)100:1.3130901670)50:0.2726106370,((1a7n_L:0.4449673310,KV5A_MOUSE:0.4245832196)68:0.2584702446,LV4A_HUMAN:0.9995533177)97:0.8996411992)46:0.3704960577,(TVB5_MOUSE:0.9552414688,TVB2_MOUSE:1.7029979238)95:0.5455786106)36:0.2950165156,(((TVA3_MOUSE:0.2643083040,TVA1_RABIT:0.4314710193)99:0.3234794130,(TVA1_MOUSE:0.3209889969,TVA3_HUMAN:0.4283520782)100:0.4203615248)99:0.3028248204,TVA1_HUMAN:1.5707584783)84:0.1786181406)21:0.2625360283,TVA2_MOUSE:0.5547189328)21:0.5201451145,TVA2_HUMAN:0.6228883649)18:0.3181568636,1d9k_A:0.0000028799)98:4.0212614590)12:0.7462223206);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18987.256925
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----1tlk_
+|
+|               +--------------------CNEX_MOUSE
+|       +-------| (50)
+|       |       +-------------2ncm_
++-------| (50)
+|       |        +------------------------------TRIO_HUMAN
+|       +--------| (37)
+|                |                                       +--HV3I_HUMAN
+|                |                            +----------| (98)
+|                |                            |          +--HV3A_HUMAN
+|                |                         +--| (50)
+|                |                         |  |        +--VPR1_MOUSE
+|                |                         |  +--------| (100)
+|                |                         |           +--VPRE_HUMAN
+|                |                      +--| (46)
+|                |                      |  |        +--1a7n_L
+|                |                      |  |     +--| (68)
+|                |                      |  |     |  +--KV5A_MOUSE
+|                |                      |  +-----| (97)
+|                |                      |        +------LV4A_HUMAN
+|                +----------------------| (98)
+|                                       |           +--1d9k_A
+|                                       |        +--| (78)
+|                                       |        |  +---TVA2_HUMAN
+|                                       |     +--| (64)
+|                                       |     |  +---TVA2_MOUSE
+|                                       |  +--| (58)
+|                                       |  |  |        +--TVA3_MOUSE
+|                                       |  |  |     +--| (99)
+|                                       |  |  |     |  +--TVA1_RABIT
+|                                       |  |  |  +--| (99)
+|                                       |  |  |  |  |  +--TVA1_MOUSE
+|                                       |  |  |  |  +--| (100)
+|                                       |  |  |  |     +--TVA3_HUMAN
+|                                       |  |  +--| (84)
+|                                       |  |     +----------TVA1_HUMAN
+|                                       +--| (39)
+|                                          |   +------TVB5_MOUSE
+|                                          +---| (95)
+|                                              +-----------TVB2_MOUSE
+|
+|     +--------APG1_HUMAN
++-----| (58)
+      +----------------------------ROR2_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1tlk_:0.8078432036,((CNEX_MOUSE:2.9631967388,2ncm_:1.9027198541)50:1.1242252779,(TRIO_HUMAN:4.3425169967,((((HV3I_HUMAN:0.2588321137,HV3A_HUMAN:0.4609009002)98:1.5609639861,(VPR1_MOUSE:0.1102773951,VPRE_HUMAN:0.3096421489)100:1.3527247957)50:0.2973886731,((1a7n_L:0.4456323175,KV5A_MOUSE:0.4290397254)68:0.2509511637,LV4A_HUMAN:1.0106025241)97:0.9082879528)46:0.2810631411,((((1d9k_A:0.3138651486,TVA2_HUMAN:0.6473824451)78:0.4892493225,TVA2_MOUSE:0.5647368161)64:0.2549682954,(((TVA3_MOUSE:0.2656471191,TVA1_RABIT:0.4322802980)99:0.3246280227,(TVA1_MOUSE:0.3223571318,TVA3_HUMAN:0.4285449512)100:0.4182215754)99:0.3036327770,TVA1_HUMAN:1.5731015085)84:0.1941166541)58:0.2764774106,(TVB5_MOUSE:0.9769546432,TVB2_MOUSE:1.7028661489)95:0.5849925980)39:0.0810843634)98:3.1789930442)37:1.2490618709)50:1.1159578011,(APG1_HUMAN:1.3336321595,ROR2_HUMAN:3.9549499763)58:0.8791251204);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB40038.treefile -m "LG+G4{1.83785}" --length 3541
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40038.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB40038.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:24:55 2026
+Total CPU time used: 373.760986 seconds (0h:6m:13s)
+Total wall-clock time used: 95.40857387 seconds (0h:1m:35s)
+

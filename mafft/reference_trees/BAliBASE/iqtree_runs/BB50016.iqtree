@@ -1,0 +1,183 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/reference_alignments/BAliBASE/BB50016.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 1989 amino-acid sites
+Number of constant sites: 827 (= 41.5787% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 827 (= 41.5787% of all sites)
+Number of parsimony informative sites: 463
+Number of distinct site patterns: 1297
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8109
+
+ Category  Relative_rate  Proportion
+  1         0.0979         0.2500
+  2         0.4115         0.2500
+  3         0.9599         0.2500
+  4         2.5307         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27948.0696 (s.e. 603.4559)
+Unconstrained log-likelihood (without tree): -13203.4520
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 55964.1391
+Corrected Akaike information criterion (AICc) score: 55965.3571
+Bayesian information criterion (BIC) score: 56154.3823
+
+Total tree length (sum of branch lengths): 84.3005
+Sum of internal branch lengths: 24.1298 (28.6236% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'ST11_YEAST' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------------------------------ST11_YEAST
+|
+|                +----------------------PKN5_MYXXA
+|     +----------| (71)
+|     |          +------------------------------------------SMA6_CAEEL
+|  +--| (34)
+|  |  |                    +----------------YAK1_YEAST
+|  |  |        +-----------| (100)
+|  |  |        |           |     +------------AFC3_ARATH
+|  |  |        |           +-----| (77)
+|  |  |        |                 |             +------DSK1_SCHPO
+|  |  |        |                 +-------------| (100)
+|  |  |        |                               |   +---ST23_HUMAN
+|  |  |        |                               +---| (97)
+|  |  |        |                                   +------YKD5_CAEEL
+|  |  |     +--| (57)
+|  |  |     |  |            +--KSGT_ARATH
+|  |  |     |  +------------| (100)
+|  |  |     |               +--1gng_A
+|  |  +-----| (83)
+|  |        |     +------------CC2C_DROME
+|  |        |  +--| (46)
+|  |        |  |  +---------------------KC21_YEAST
+|  |        +--| (78)
+|  |           +--------------MPK5_ARATH
++--| (26)
+|  |         +-------------KBN8_YEAST
+|  +---------| (100)
+|            |    +--------------NPH1_ARATH
+|            +----| (99)
+|                 |       +--KI82_YEAST
+|                 +-------| (100)
+|                         +-----KN8R_YEAST
+|
++----------------MRK3_HUMAN
+
+Tree in newick format:
+
+(ST11_YEAST:7.2258500407,(((PKN5_MYXXA:5.4247635954,SMA6_CAEEL:9.9999989594)71:2.7328578490,(((YAK1_YEAST:3.9176018312,(AFC3_ARATH:3.0262347570,(DSK1_SCHPO:1.7795010152,(ST23_HUMAN:1.0001928079,YKD5_CAEEL:1.7112339552)97:0.9633293673)100:3.2549557900)77:1.4632402990)100:2.7998843440,(KSGT_ARATH:0.6099375647,1gng_A:0.6915377059)100:3.0986721590)57:0.3819148703,((CC2C_DROME:3.1838341939,KC21_YEAST:5.0831392412)46:0.3155882170,MPK5_ARATH:3.5505752092)78:0.8945709568)83:1.5751361760)34:0.5675066346,(KBN8_YEAST:3.3998803211,(NPH1_ARATH:3.4740668819,(KI82_YEAST:0.5592853403,KN8R_YEAST:1.4356545900)100:1.9605707850)99:1.3310881520)100:2.3796299150)26:0.4108837608,MRK3_HUMAN:4.0973501138);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27948.152282
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------------------------------ST11_YEAST
+|
+|                +----------------------PKN5_MYXXA
+|     +----------| (71)
+|     |          +------------------------------------------SMA6_CAEEL
+|  +--| (34)
+|  |  |                    +----------------YAK1_YEAST
+|  |  |        +-----------| (100)
+|  |  |        |           |     +------------AFC3_ARATH
+|  |  |        |           +-----| (77)
+|  |  |        |                 |             +------DSK1_SCHPO
+|  |  |        |                 +-------------| (100)
+|  |  |        |                               |   +---ST23_HUMAN
+|  |  |        |                               +---| (97)
+|  |  |        |                                   +------YKD5_CAEEL
+|  |  |     +--| (57)
+|  |  |     |  |            +--KSGT_ARATH
+|  |  |     |  +------------| (100)
+|  |  |     |               +--1gng_A
+|  |  +-----| (83)
+|  |        |     +-------------CC2C_DROME
+|  |        |  +--| (47)
+|  |        |  |  +--------------MPK5_ARATH
+|  |        +--| (78)
+|  |           +---------------------KC21_YEAST
++--| (26)
+|  |         +-------------KBN8_YEAST
+|  +---------| (100)
+|            |    +--------------NPH1_ARATH
+|            +----| (99)
+|                 |       +--KI82_YEAST
+|                 +-------| (100)
+|                         +-----KN8R_YEAST
+|
++----------------MRK3_HUMAN
+
+
+Consensus tree in newick format: 
+
+(ST11_YEAST:7.2789981020,(((PKN5_MYXXA:5.4290205743,SMA6_CAEEL:9.9999984010)71:2.7348132105,(((YAK1_YEAST:3.9413472937,(AFC3_ARATH:3.0244315430,(DSK1_SCHPO:1.7869296743,(ST23_HUMAN:1.0028178007,YKD5_CAEEL:1.7162431248)97:0.9682145248)100:3.2878096284)77:1.4663164128)100:2.8002158755,(KSGT_ARATH:0.6160726700,1gng_A:0.6900420545)100:3.1273330858)57:0.3848700859,((CC2C_DROME:3.2641605490,MPK5_ARATH:3.5582530528)47:0.3370764142,KC21_YEAST:5.0537239034)78:0.8468535398)83:1.5319320422)34:0.5695913246,(KBN8_YEAST:3.4158455174,(NPH1_ARATH:3.4786208285,(KI82_YEAST:0.5764044614,KN8R_YEAST:1.4235118561)100:1.9655275527)99:1.3370395868)100:2.3768776486)26:0.4129196927,MRK3_HUMAN:4.1097307848);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/trees/reference_runs/BAliBASE/BB50016.treefile -m "LG+G4{0.810926}" --length 1989
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50016.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/reference_alignments/BAliBASE/BB50016.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 01:37:13 2026
+Total CPU time used: 353.00096 seconds (0h:5m:53s)
+Total wall-clock time used: 89.95985198 seconds (0h:1m:29s)
+
