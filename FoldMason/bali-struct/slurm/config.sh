@@ -3,7 +3,11 @@
 # Edit the top block; the rest should be left alone.
 
 # --- edit these ---------------------------------------------------------------
+# Dataset: balibase (default), homstrad or quantest2. Each gets its own WORK folder; the
+# ESMFold weights are shared (they stay in the BAliBASE WORK folder's hf/).
+DATASET=${DATASET:-balibase}
 ARIES_DIR=${ARIES_DIR:-$HOME/ARIES}                       # your clone of Singh-Lab/ARIES
+QT2_INPUTS=${QT2_INPUTS:-$HOME/quantest2/input}           # QuanTest2 <case>.fa (not part of ARIES)
 # WORK holds the ESMFold weights (8.4GB) and every output (~1GB). Network scratch if your
 # account has it (200GB, not backed up); otherwise, e.g. class accounts, the home folder.
 if [[ -z "${WORK:-}" ]]; then
@@ -38,23 +42,42 @@ FOLD_THROTTLE=${FOLD_THROTTLE:-8}     # max concurrent tasks (%N on --array)
 FOLD_TIME=${FOLD_TIME:-08:00:00}
 FOLD_CPUS=${FOLD_CPUS:-4}             # CPUs per fold task (the GPU does the work; 1 is enough)
 FM_CPUS=${FM_CPUS:-8}                 # CPUs per FoldMason task; the class/default QoS allows 4
-FM_THROTTLE=${FM_THROTTLE:-32}        # max concurrent FoldMason tasks
+FM_THROTTLE=${FM_THROTTLE:-32}        # (unused since FoldMason runs as FM_WORKERS tasks)
+FM_WORKERS=${FM_WORKERS:-4}           # FoldMason tasks; task t aligns families t, t+W, ... Each array
+                                      # task counts toward the QoS limit on submitted jobs: keep it small
+FM_TIME=${FM_TIME:-08:00:00}          # per task; a rerun skips families already aligned
 CHUNK_SIZE=${CHUNK_SIZE:-64}          # ESMFold trunk chunking; lower = less memory, slower
 
 # --- derived ------------------------------------------------------------------
 SCRIPTS=${SCRIPTS:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}   # where the .py files live
 export MODEL=${MODEL:-facebook/esmfold_v1}
-INPUTS=$ARIES_DIR/datasets/BAliBASE/inputs
+# the BAliBASE WORK folder (weights live here). Strip a dataset suffix first: the jobs source this
+# file again with WORK already set to <base>_homstrad (exported by submit_all.sh's environment),
+# which would otherwise give <base>_homstrad_homstrad and a second 8 GB copy of the weights.
+BASE_WORK=${WORK%_homstrad}; BASE_WORK=${BASE_WORK%_quantest2}
+case $DATASET in
+  balibase)  INPUTS=$ARIES_DIR/datasets/BAliBASE/inputs ;;
+  homstrad)  INPUTS=$ARIES_DIR/datasets/HOMSTRAD/inputs; WORK=${BASE_WORK}_homstrad ;;
+  quantest2) INPUTS=$QT2_INPUTS;                         WORK=${BASE_WORK}_quantest2 ;;
+  *) echo "unknown DATASET=$DATASET (balibase, homstrad or quantest2)" >&2; return 1 2>/dev/null || exit 1 ;;
+esac
 REFS=$ARIES_DIR/datasets/BAliBASE/reference_outputs
 XML=$ARIES_DIR/datasets/BAliBASE/xml
 LOGS=$WORK/logs
+# QuanTest2 (151 families x 1,000 sequences, ~25M residues) is folded family by family on
+# node-local disk, aligned there, and only the alignments are kept: its structures would need
+# ~15 GB, more than a 30 GB home folder has free.
+QT2_THROTTLE=${QT2_THROTTLE:-4}       # GPU tasks at once (the class partition allows 4 GPUs)
+QT2_WORKERS=${QT2_WORKERS:-4}         # GPU tasks; task t takes families t, t+W, ... and resubmits itself
+QT2_TIME=${QT2_TIME:-08:00:00}        # per task: it starts a family only if the slowest so far still fits
+QT2_FAM_EST=${QT2_FAM_EST:-10800}     # seconds to allow a family until one has been timed
 
 # Home is only 30GB on Nexus, and HuggingFace defaults to ~/.cache — that fills
 # it up fast and then every job fails on a confusing write error. Keep the model
 # weights on network scratch, where all array tasks can share one copy.
-export HF_HOME=$WORK/hf
-export TORCH_HOME=$WORK/torch
-export PIP_CACHE_DIR=$WORK/pip          # ~/.cache/pip is otherwise several GB
+export HF_HOME=$BASE_WORK/hf
+export TORCH_HOME=$BASE_WORK/torch
+export PIP_CACHE_DIR=$BASE_WORK/pip          # ~/.cache/pip is otherwise several GB
 export TOKENIZERS_PARALLELISM=false
 
 # One-time, so conda stops writing to home at all:

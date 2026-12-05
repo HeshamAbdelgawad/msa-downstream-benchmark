@@ -262,3 +262,30 @@ Two silent-failure modes this guards, both handled in the scorer:
 - ESMFold predicts a single chain per sequence with no MSA input; quality on
   the shortest and most divergent sequences is the weakest link in the pipeline,
   which is why pLDDT and LDDT are worth recording as covariates.
+
+## Other datasets: HOMSTRAD and QuanTest2
+
+`DATASET` selects the inputs; each dataset gets its own WORK folder (`<WORK>_homstrad`,
+`<WORK>_quantest2`) and all share the ESMFold weights already in `<WORK>/hf`.
+
+```bash
+source ~/bali-struct/config.sh            # your CONDA_ENV / PARTITION / WORK exports
+cd ~/bali-struct/slurm
+DATASET=homstrad  ./submit_all.sh         # stages 1-4 (ARIES HOMSTRAD inputs)
+DATASET=quantest2 ./submit_all.sh         # needs ~/quantest2/input (see foldmason_trees/README.md)
+```
+- Input sequences are cleaned before folding: `*`, `/`, `-`, `.` are dropped (HOMSTRAD's PIR
+  terminators and chain breaks). Headers that are not safe file names (HOMSTRAD's `P1;1bif`) are
+  stored as `s00001.pdb`, ...; `rename_msa.py` restores the headers in FoldMason's output.
+- **QuanTest2** (151 families x 1,000 sequences, 25.4 M residues) is too big to keep every
+  structure in a 30 GB home folder (~15 GB of PDB files). `02q_fold_align.sbatch` folds a family
+  onto node-local disk, runs FoldMason there and keeps only the alignments and LDDT. It runs as
+  `QT2_WORKERS` (4) GPU tasks, task t taking families t, t+4, ...; a task about to run out of time
+  submits a fresh copy of itself for the rest. Test first with
+  `DATASET=quantest2 QT2_MAX_FAMS=1 ./submit_all.sh` (one family per task).
+  At BAliBASE's measured rate this is roughly 190-340 GPU hours (2-3.5 days on the class
+  partition's 4 GPUs); a resubmission skips families already aligned.
+- Every array task counts toward the QoS limit on submitted jobs, so stage 4 (FoldMason) also runs
+  as a few workers (`FM_WORKERS`, 4), not one task per family. `./submit_all.sh foldmason [JOBID]`
+  submits stage 4 alone, after JOBID if given.
+- Stage 5 (the ARIES scorer) runs for BAliBASE only; score every dataset with `foldmason_trees`.

@@ -7,6 +7,10 @@
 #   GPU_TYPE=rtxa6000 CHUNK_SIZE=128 ./submit_all.sh
 #   ./submit_all.sh plan                    # stage 1 only (work list + weights)
 #   ./submit_all.sh test                    # one fold shard, after `plan` has finished
+#   DATASET=homstrad ./submit_all.sh        # HOMSTRAD (stages 1-4; score with foldmason_trees)
+#   DATASET=quantest2 ./submit_all.sh       # QuanTest2: plan, then QT2_WORKERS GPU tasks fold + align
+#   DATASET=quantest2 QT2_MAX_FAMS=1 ./submit_all.sh   # QuanTest2 test: one family per GPU task
+#   DATASET=homstrad ./submit_all.sh foldmason [JOBID] # stage 4 alone (after JOBID, if given)
 set -euo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 source "$HERE/config.sh"
@@ -15,9 +19,21 @@ export BALI_SLURM_DIR=$HERE      # the job scripts read config.sh from here (see
 SB=(--partition="$PARTITION" --account="$ACCOUNT")
 [[ -n "${QOS:-}" ]] && SB+=(--qos="$QOS")
 
-echo "partition=$PARTITION account=$ACCOUNT qos=${QOS:-<none>} gpu=$GPU_TYPE"
+echo "dataset=$DATASET partition=$PARTITION account=$ACCOUNT qos=${QOS:-<none>} gpu=$GPU_TYPE"
+echo "inputs=$INPUTS"
 echo "work=$WORK"
 echo
+[[ -d "$INPUTS" ]] || { echo "no input folder $INPUTS" >&2; exit 1; }
+NFAM=$(ls "$INPUTS" | grep -cE '\.(fasta|fa)$')
+# Array tasks each count toward the QoS limit on submitted jobs, so FoldMason and QuanTest2 run as a
+# few workers (task t takes families t, t+W, ...), never one task per family.
+FMW=$(( FM_WORKERS < NFAM ? FM_WORKERS : NFAM ))
+submit_foldmason () {   # stage 4; $1: job to wait for (optional)
+  local dep=()
+  [[ -n ${1:-} ]] && dep=(--dependency=afterok:"$1")
+  FM_WORKERS=$FMW sbatch --parsable "${SB[@]}" -D "$LOGS" "${dep[@]}" --cpus-per-task="$FM_CPUS" \
+      --time="$FM_TIME" --array=0-$((FMW - 1)) --export=ALL "$HERE/04_foldmason.sbatch"
+}
 
 case "${1:-all}" in
   plan)
@@ -31,13 +47,32 @@ case "${1:-all}" in
           "$HERE/02_fold.sbatch")
     echo "fold test       : $jt   (shard 0 of $FOLD_SHARDS, 1 h)"
     exit 0 ;;
+  foldmason)
+    j4=$(submit_foldmason "${2:-}")
+    echo "foldmason       : $j4   ($FMW tasks of $FM_CPUS CPUs${2:+, after job $2})"
+    exit 0 ;;
   all) ;;
-  *) echo "usage: $0 [all|plan|test]" >&2; exit 1 ;;
+  *) echo "usage: $0 [all|plan|test|foldmason [JOBID]]" >&2; exit 1 ;;
 esac
 
 # --- 1. plan + prefetch weights (CPU) ----------------------------------------
 j1=$(sbatch --parsable "${SB[@]}" -D "$LOGS" "$HERE/01_plan_prefetch.sbatch")
 echo "plan            : $j1"
+
+if [[ $DATASET == quantest2 ]]; then
+  # fold + align one family per GPU task; nothing else to chain
+  W=$(( QT2_WORKERS < NFAM ? QT2_WORKERS : NFAM ))
+  export QT2_WORKERS=$W QT2_MAX_FAMS=${QT2_MAX_FAMS:-0}
+  # the workers resubmit themselves with these same options
+  export QT2_SBATCH="${SB[*]} -D $LOGS --gres=gpu:$GPU_TYPE:1 --cpus-per-task=${FM_CPUS:-4} --time=$QT2_TIME"
+  read -ra QOPTS <<< "$QT2_SBATCH"
+  jq=$(sbatch --parsable "${QOPTS[@]}" --dependency=afterok:"$j1" \
+        --array=0-$((W - 1))%"$QT2_THROTTLE" --export=ALL "$HERE/02q_fold_align.sbatch")
+  echo "fold + align    : $jq   ($W GPU tasks; task t takes families t, t+$W, ...)"
+  if (( QT2_MAX_FAMS > 0 )); then echo "                  test: at most $QT2_MAX_FAMS families per task"; fi
+  echo; echo "watch:   squeue -u $USER"; echo "logs:    $LOGS"; echo "results: $WORK/msa/"
+  exit 0
+fi
 
 # --- 2. fold (GPU array) ------------------------------------------------------
 # The array range must be known at submit time, so the shard count is fixed here
@@ -59,11 +94,15 @@ j3=$(sbatch --parsable "${SB[@]}" -D "$LOGS" --dependency=afterok:"$j2" "$HERE/0
 echo "assemble        : $j3"
 
 # --- 4. FoldMason (CPU array, one task per family) ----------------------------
-# Family count is only known after stage 1, so submit the array at the documented
-# 218-family ceiling and let tasks past the end exit cleanly (04 handles that).
-j4=$(sbatch --parsable "${SB[@]}" -D "$LOGS" --dependency=afterok:"$j3" \
-      --cpus-per-task="$FM_CPUS" --array=0-217%"$FM_THROTTLE" "$HERE/04_foldmason.sbatch")
-echo "foldmason       : $j4   (array 0-217%$FM_THROTTLE, $FM_CPUS CPUs each)"
+# One task per input family (an upper bound: families over --max-len are skipped by stage 1,
+# and tasks past the end of families.tsv exit cleanly).
+j4=$(submit_foldmason "$j3")
+echo "foldmason       : $j4   ($FMW tasks of $FM_CPUS CPUs; task t aligns families t, t+$FMW, ...)"
+if [[ $DATASET != balibase ]]; then
+  echo; echo "watch:   squeue -u $USER"; echo "logs:    $LOGS"
+  echo "results: $WORK/msa/   (score with foldmason_trees: its scorer covers $DATASET)"
+  exit 0
+fi
 
 # --- 5. score (CPU) -----------------------------------------------------------
 # `afterany`, not `afterok`: a single unalignable family should not stop you from

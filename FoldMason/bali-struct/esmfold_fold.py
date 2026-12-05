@@ -10,13 +10,31 @@ three modes so the GPU part can run as a SLURM array job.
             and skips anything already cached.
   assemble  CPU. Hard-link cache entries into structures/<FAMILY>/<HEADER>.pdb,
             which is what FoldMason consumes.
+  fold_family  GPU. Fold one family's sequences straight into a folder (no cache),
+            for datasets too large to keep every structure (QuanTest2: 151 x 1,000).
+
+Sequences are cleaned before folding: '*', '/', '-', '.' and whitespace (HOMSTRAD's chain-break
+and PIR terminator markers) are dropped. A header that is not a safe file name (HOMSTRAD's
+"P1;1bif") gets a stand-in name s00001, ...; names.tsv beside the structures maps it back.
 
 BAliBASE reuses sequences across families: on the comparable subset that is
 4,729 sequence instances but only 3,082 distinct sequences, so folding unique
 sequences saves about a third of the GPU time. The cache also means a preempted
 scavenger job loses at most one sequence.
 """
-import argparse, hashlib, os, shutil, sys, time
+import argparse, hashlib, os, re, shutil, sys, time
+
+SAFE = re.compile(r"[A-Za-z0-9_.-]+")
+
+
+def clean_seq(seq):
+    """Residue letters only: drop gap, chain-break and terminator markers."""
+    return re.sub(r"[*/.\-\s]", "", seq)
+
+
+def safe_names(recs):
+    """[(file stem, original header)]: the header itself where it is a safe file name."""
+    return [(name if SAFE.fullmatch(name) else f"s{i:05d}", name) for i, (name, _) in enumerate(recs, 1)]
 
 
 def read_fasta(path):
@@ -41,7 +59,7 @@ def read_fasta(path):
 def families(inputs, max_len):
     """Yield (family, records) for families whose longest sequence fits max_len."""
     for fname in sorted(f for f in os.listdir(inputs) if f.endswith((".fasta", ".fa"))):
-        recs = read_fasta(os.path.join(inputs, fname))
+        recs = [(n, clean_seq(q)) for n, q in read_fasta(os.path.join(inputs, fname))]
         longest = max(len(s) for _, s in recs)
         yield os.path.splitext(fname)[0], recs, longest <= max_len
 
@@ -124,6 +142,29 @@ def do_fold(args):
     if not rows:
         return
 
+    tok, model, dev = load_model(args, rows)
+    t0, done, oom = time.time(), 0, []
+    for h, seq in rows:
+        final = os.path.join(cache, h + ".pdb")
+        if os.path.exists(final):          # another shard or an earlier attempt got it
+            continue
+        if fold_to(tok, model, dev, args, seq, final):
+            done += 1
+        else:
+            oom.append((h, len(seq)))
+        if done and done % 25 == 0:
+            el = time.time() - t0
+            print(f"  {done} folded, {el/60:.1f} min, {el/done:.1f} s/seq", flush=True)
+
+    print(f"shard {args.shard_id} finished: {done} folded, {len(oom)} OOM, "
+          f"{(time.time()-t0)/60:.1f} min", flush=True)
+    if oom:
+        with open(os.path.join(args.out, f"oom.shard{args.shard_id}.tsv"), "w") as fh:
+            for h, n in oom:
+                fh.write(f"{h}\t{n}\n")
+
+
+def load_model(args, rows):
     import torch
     from transformers import AutoTokenizer, EsmForProteinFolding
 
@@ -149,39 +190,75 @@ def do_fold(args):
     odd = sorted({c for _, s in rows for c in s.upper() if c not in ESM_RESIDUES & vocab})
     if odd:
         print(f"non-standard letters in this shard, folded as X: {odd}", flush=True)
+    return tok, model, dev
 
-    t0, done, oom = time.time(), 0, []
-    for h, seq in rows:
-        final = os.path.join(cache, h + ".pdb")
-        if os.path.exists(final):          # another shard or an earlier attempt got it
-            continue
-        try:
-            enc, _ = encode_for_esm(tok, seq)
-            enc = {k: v.to(dev) for k, v in enc.items()}
-            kw = {} if args.num_recycles is None else {"num_recycles": args.num_recycles}
-            with torch.no_grad():
-                out = model(**enc, **kw)
-            pdb = model.output_to_pdb(out)[0]
-            # write-then-rename: a preempted job never leaves a half-written PDB
-            tmp = f"{final}.{os.getpid()}.part"
-            with open(tmp, "w") as fh:
-                fh.write(pdb)
-            os.replace(tmp, final)
-            done += 1
-        except torch.cuda.OutOfMemoryError:
-            torch.cuda.empty_cache()
-            oom.append((h, len(seq)))
-            print(f"  OOM at length {len(seq)} ({h})", file=sys.stderr, flush=True)
-        if done and done % 25 == 0:
+
+def fold_to(tok, model, dev, args, seq, final):
+    """Fold one sequence into the PDB file `final`; False on CUDA out-of-memory."""
+    import torch
+    try:
+        enc, _ = encode_for_esm(tok, seq)
+        enc = {k: v.to(dev) for k, v in enc.items()}
+        kw = {} if args.num_recycles is None else {"num_recycles": args.num_recycles}
+        with torch.no_grad():
+            out = model(**enc, **kw)
+        pdb = model.output_to_pdb(out)[0]
+        # write-then-rename: a preempted job never leaves a half-written PDB
+        tmp = f"{final}.{os.getpid()}.part"
+        with open(tmp, "w") as fh:
+            fh.write(pdb)
+        os.replace(tmp, final)
+        return True
+    except torch.cuda.OutOfMemoryError:
+        torch.cuda.empty_cache()
+        print(f"  OOM at length {len(seq)} ({os.path.basename(final)})", file=sys.stderr, flush=True)
+        return False
+
+
+def write_names(folder, pairs):
+    with open(os.path.join(folder, "names.tsv"), "w") as fh:
+        fh.write("file\theader\n")
+        for stem, name in pairs:
+            fh.write(f"{stem}\t{name}\n")
+
+
+# ----------------------------------------------------------- fold_family ----
+
+def do_fold_family(args):
+    """Fold one family into --dest/<name>.pdb (no shared cache), with names.tsv."""
+    fam_recs = None
+    for fam, recs, ok in families(args.inputs, args.max_len):
+        if fam == args.family:
+            fam_recs = recs
+            if not ok:
+                sys.exit(f"{fam}: a sequence is longer than --max-len {args.max_len}")
+            break
+    if fam_recs is None:
+        sys.exit(f"family {args.family} not found in {args.inputs}")
+    os.makedirs(args.dest, exist_ok=True)
+    pairs = safe_names(fam_recs)
+    write_names(args.dest, pairs)
+    todo = [(stem, seq) for (stem, _), (_, seq) in zip(pairs, fam_recs)
+            if not os.path.exists(os.path.join(args.dest, stem + ".pdb"))]
+    print(f"{args.family}: {len(fam_recs)} sequences, {len(todo)} left to fold", flush=True)
+    if not todo:
+        return
+    tok, model, dev = load_model(args, todo)
+    t0, done, oom, by_seq = time.time(), 0, [], {}
+    for stem, seq in todo:
+        final = os.path.join(args.dest, stem + ".pdb")
+        if seq in by_seq:                                  # same sequence twice in the family
+            shutil.copyfile(by_seq[seq], final); continue
+        if fold_to(tok, model, dev, args, seq, final):
+            done += 1; by_seq[seq] = final
+        else:
+            oom.append((stem, len(seq)))
+        if done and done % 100 == 0:
             el = time.time() - t0
-            print(f"  {done} folded, {el/60:.1f} min, {el/done:.1f} s/seq", flush=True)
-
-    print(f"shard {args.shard_id} finished: {done} folded, {len(oom)} OOM, "
-          f"{(time.time()-t0)/60:.1f} min", flush=True)
+            print(f"  {done} folded, {el/60:.1f} min, {el/done:.2f} s/seq", flush=True)
+    print(f"{args.family}: {done} folded, {len(oom)} OOM, {(time.time()-t0)/60:.1f} min", flush=True)
     if oom:
-        with open(os.path.join(args.out, f"oom.shard{args.shard_id}.tsv"), "w") as fh:
-            for h, n in oom:
-                fh.write(f"{h}\t{n}\n")
+        sys.exit(f"{len(oom)} sequences ran out of GPU memory: " + ", ".join(f"{s} ({n} aa)" for s, n in oom[:5]))
 
 
 # -------------------------------------------------------------- assemble ----
@@ -200,11 +277,13 @@ def do_assemble(args):
         fam_dir = os.path.join(root, fam)
         os.makedirs(fam_dir, exist_ok=True)
         missing = []
-        for name, seq in recs:
+        pairs = safe_names(recs)
+        write_names(fam_dir, pairs)
+        for (stem, name), (_, seq) in zip(pairs, recs):
             src = os.path.join(cache, sha1(seq) + ".pdb")
-            # FoldMason names each structure after the file stem, so the stem must
-            # be exactly the FASTA header or the MSA cannot be mapped back for scoring.
-            dst = os.path.join(fam_dir, f"{name}.pdb")
+            # FoldMason names each structure after the file stem: the stem is the FASTA header
+            # where that is a safe file name, else a stand-in that names.tsv maps back.
+            dst = os.path.join(fam_dir, f"{stem}.pdb")
             if not os.path.exists(src):
                 missing.append(name)
                 continue
@@ -233,7 +312,9 @@ def do_assemble(args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["plan", "fold", "assemble"])
+    ap.add_argument("mode", choices=["plan", "fold", "assemble", "fold_family"])
+    ap.add_argument("--family", help="fold_family: the family to fold")
+    ap.add_argument("--dest", help="fold_family: folder for its PDB files (node-local disk)")
     ap.add_argument("--inputs", help="datasets/BAliBASE/inputs (plan, assemble)")
     ap.add_argument("--out", required=True, help="work directory on network scratch")
     ap.add_argument("--max-len", type=int, default=1022,
@@ -245,9 +326,12 @@ def main():
     ap.add_argument("--model", default="facebook/esmfold_v1")
     args = ap.parse_args()
 
-    if args.mode in ("plan", "assemble") and not args.inputs:
+    if args.mode in ("plan", "assemble", "fold_family") and not args.inputs:
         ap.error(f"--inputs is required for mode {args.mode}")
-    {"plan": do_plan, "fold": do_fold, "assemble": do_assemble}[args.mode](args)
+    if args.mode == "fold_family" and not (args.family and args.dest):
+        ap.error("fold_family needs --family and --dest")
+    {"plan": do_plan, "fold": do_fold, "assemble": do_assemble,
+     "fold_family": do_fold_family}[args.mode](args)
 
 
 if __name__ == "__main__":

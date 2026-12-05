@@ -15,6 +15,8 @@ source "${BALI_SLURM_DIR:-$SLURM_SUBMIT_DIR}/config.sh"
 activate_env "$CONDA_ENV"
 
 cd "$ARIES_DIR"
+# Python looks for imports next to the script, not in the current folder: add ARIES itself
+export PYTHONPATH="$ARIES_DIR${PYTHONPATH:+:$PYTHONPATH}"
 python "$SCRIPTS/score_structural_msa.py" \
     --inputs "$INPUTS" --refs "$REFS" \
     --pred "$WORK/msa" --pred-suffix _aa.fa \
