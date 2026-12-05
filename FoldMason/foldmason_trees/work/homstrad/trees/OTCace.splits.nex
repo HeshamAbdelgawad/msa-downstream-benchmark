@@ -1,0 +1,29 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=5;
+TAXLABELS
+[1] 'P1_3csua'
+[2] 'P1_2otca'
+[3] 'P1_1orta'
+[4] 'P1_1a1s'
+[5] 'P1_1otha'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=5 nsplits=9;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	98	 2 3,
+	100	 5,
+	91	 1 4,
+	100	 4,
+	100	 1,
+	9	 4 5,
+	2	 1 2,
+;
+END; [Splits]
+

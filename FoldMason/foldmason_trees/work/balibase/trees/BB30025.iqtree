@@ -1,0 +1,409 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30025.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 74 sequences with 604 amino-acid sites
+Number of constant sites: 102 (= 16.8874% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 102 (= 16.8874% of all sites)
+Number of parsimony informative sites: 310
+Number of distinct site patterns: 553
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.7166
+
+ Category  Relative_rate  Proportion
+  1         0.2569         0.2500
+  2         0.6210         0.2500
+  3         1.0610         0.2500
+  4         2.0611         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19515.2925 (s.e. 778.1492)
+Unconstrained log-likelihood (without tree): -3754.8801
+Number of free parameters (#branches + #model parameters): 146
+Akaike information criterion (AIC) score: 39322.5851
+Corrected Akaike information criterion (AICc) score: 39416.5107
+Bayesian information criterion (BIC) score: 39965.5069
+
+Total tree length (sum of branch lengths): 66.7570
+Sum of internal branch lengths: 30.2024 (45.2423% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0017) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1j0f_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1j0f_A
+|
++**SH3N_HUMAN
+|
+|           +--------SH3B_DROME
+|        +--| (47)
+|        |  |      +--SH3M_HUMAN
+|        |  |   +--| (40)
+|        |  |   |  |  +--SH3B_HUMAN
+|        |  |   |  +--| (25)
+|        |  |   |     |                             +---1kng_A
+|        |  |   |     |                        +----| (100)
+|        |  |   |     |                        |    +---CYCY_RHILV
+|        |  |   |     |                     +--| (81)
+|        |  |   |     |                     |  |           +--DSBE_PSEFL
+|        |  |   |     |                     |  |        +--| (99)
+|        |  |   |     |                     |  |        |  +--DSBE_PSEAE
+|        |  |   |     |                     |  |     +--| (60)
+|        |  |   |     |                     |  |     |  |        +--DSBE_YERPE
+|        |  |   |     |                     |  |     |  |     +--| (86)
+|        |  |   |     |                     |  |     |  |     |  |  +--DSBE_ECOLI
+|        |  |   |     |                     |  |     |  |     |  +--| (83)
+|        |  |   |     |                     |  |     |  |     |     +--DSBE_PANCI
+|        |  |   |     |                     |  |     |  |  +--| (99)
+|        |  |   |     |                     |  |     |  |  |  |  +--DSBE_VIBCH
+|        |  |   |     |                     |  |     |  |  |  +--| (68)
+|        |  |   |     |                     |  |     |  |  |     |  +--DSBE_HAEIN
+|        |  |   |     |                     |  |     |  |  |     +--| (99)
+|        |  |   |     |                     |  |     |  |  |        +--DSBE_PASMU
+|        |  |   |     |                     |  |     |  +--| (47)
+|        |  |   |     |                     |  |     |     |   +--NRFX_HAEIN
+|        |  |   |     |                     |  |     |     +---| (100)
+|        |  |   |     |                     |  |     |         +--NRFX_PASMU
+|        |  |   |     |                     |  |  +--| (67)
+|        |  |   |     |                     |  |  |  +-------DSBE_XYLFA
+|        |  |   |     |                     |  +--| (97)
+|        |  |   |     |                     |     +----DSBE_CHRVI
+|        |  |   |     |         +-----------| (96)
+|        |  |   |     |         |           |  +----CCMG_PARDE
+|        |  |   |     |         |           +--| (88)
+|        |  |   |     |         |              +--HELX_RHOCA
+|        |  |   |     |    +----| (53)
+|        |  |   |     |    |    |    +--RESA_BACAA
+|        |  |   |     |    |    +----| (92)
+|        |  |   |     |    |         |     +--RESA_BACHD
+|        |  |   |     |    |         |  +--| (32)
+|        |  |   |     |    |         |  |  +---------RESA_OCEIH
+|        |  |   |     |    |         +--| (35)
+|        |  |   |     |    |            +--RESA_BACSU
+|        |  |   |     +----| (58)
+|        |  |   |          +--------------TYPX_TRYBB
+|        |  +---| (51)
+|        |      +--SH3L_HUMAN
+|     +--| (19)
+|     |  +--THI2_CORNE
++-----| (89)
+      |                                                               +--1grx_
+      |                                                            +--| (87)
+      |                                                            |  +--GLR1_SALTY
+      |                                        +-------------------| (100)
+      |                                        |                   +--GLRX_HAEIN
+      |                                     +--| (38)
+      |                                     |  +--GLRX_RICPR
+      |                                  +--| (74)
+      |                                  |  |                   +--1b4q_A
+      |                                  |  |                +--| (97)
+      |                                  |  |                |  +--GLRX_BOVIN
+      |                                  |  |            +---| (100)
+      |                                  |  |            |   +---GLRX_CHICK
+      |                                  |  |         +--| (83)
+      |                                  |  |         |  |  +-----GLR2_SCHPO
+      |                                  |  |         |  +--| (78)
+      |                                  |  |         |     +---GLR1_SCHPO
+      |                                  |  |     +---| (88)
+      |                                  |  |     |   |        +--GLRX_RICCO
+      |                                  |  |     |   |     +--| (89)
+      |                                  |  |     |   |     |  +--GLRX_VERFO
+      |                                  |  |     |   |  +--| (58)
+      |                                  |  |     |   |  |  +--GLRX_LYCES
+      |                                  |  |     |   +--| (83)
+      |                                  |  |     |      +--GLRX_ORYSA
+      |                                  |  |  +--| (30)
+      |                                  |  |  |  +----GLRX_NEIMA
+      |                                  |  +--| (46)
+      |                                  |     +--GLRX_PSEAE
+      |                               +--| (50)
+      |                               |  +**GLR3_ECOLI
+      |                    +----------| (88)
+      |                    |          +**1fov_A
+      |                 +--| (41)
+      |                 |  +--------TXL2_HUMAN
+      |              +--| (22)
+      |              |  |                  +--1mek_
+      |              |  |  +---------------| (99)
+      |              |  |  |               +-------------------TXN4_HUMAN
+      |              |  +**| (18)
+      |              |     |      +--THH1_ARATH
+      |              |     |   +--| (77)
+      |              |     |   |  +--THH2_TOBAC
+      |              |     +---| (91)
+      |              |         +--THH1_TOBAC
+      |           +--| (44)
+      |           |  |        +---THIO_MYCGA
+      |           |  |     +--| (97)
+      |           |  |     |  |    +--THIO_MYCGE
+      |           |  |     |  +----| (100)
+      |           |  |     |       +--THIO_MYCPN
+      |           |  |  +--| (53)
+      |           |  |  |  |        +--TRX2_YEAST
+      |           |  |  |  |     +--| (43)
+      |           |  |  |  |     |  +------THIO_ECHGR
+      |           |  |  |  |  +--| (74)
+      |           |  |  |  |  |  +--TRX1_YEAST
+      |           |  |  |  +--| (79)
+      |           |  |  |     +---THIO_EMENI
+      |           |  +--| (72)
+      |           |     |  +----THIO_COPCM
+      |           |     +--| (72)
+      |           |        |  +--THIO_ICTPU
+      |           |        +--| (79)
+      |           |           +------THI3_DICDI
+      |        +--| (44)
+      |        |  |    +--THIO_CHLPN
+      |        |  +----| (97)
+      |        |       +--THIO_CHLCV
+      |     +--| (38)
+      |     |  |     +--THIM_CHLRE
+      |     |  |  +--| (76)
+      |     |  |  |  |     +--THIM_PEA
+      |     |  |  |  |  +--| (70)
+      |     |  |  |  |  |  |  +--THIM_SPIOL
+      |     |  |  |  |  |  +--| (34)
+      |     |  |  |  |  |     |  +--THIM_ORYSA
+      |     |  |  |  |  |     +--| (100)
+      |     |  |  |  |  |        +--THIM_MAIZE
+      |     |  |  |  +--| (82)
+      |     |  |  |     |  +---THM4_ARATH
+      |     |  |  |     +--| (92)
+      |     |  |  |        |  +--THIM_BRANA
+      |     |  |  |        +--| (100)
+      |     |  |  |           +--THM2_ARATH
+      |     |  +--| (82)
+      |     |     +--THIO_GRIPA
+      |  +--| (25)
+      |  |  +----THIO_BUCAI
+      +--| (33)
+         +---THIO_RHORU
+
+Tree in newick format:
+
+(1j0f_A:0.0531504810,SH3N_HUMAN:0.0000028848,(((SH3B_DROME:1.3322385219,((SH3M_HUMAN:0.3461958905,(SH3B_HUMAN:0.1090825802,(((((1kng_A:0.7046073618,CYCY_RHILV:0.5875088208)100:0.8199561136,((((DSBE_PSEFL:0.3740529896,DSBE_PSEAE:0.1136128891)99:0.3035916263,(((DSBE_YERPE:0.1888001905,(DSBE_ECOLI:0.2026182684,DSBE_PANCI:0.1949523602)83:0.1077724470)86:0.0955809811,(DSBE_VIBCH:0.2662469338,(DSBE_HAEIN:0.2472879814,DSBE_PASMU:0.1756492147)99:0.3249551831)68:0.0579894182)99:0.4743055943,(NRFX_HAEIN:0.4626475639,NRFX_PASMU:0.3065957268)100:0.7098575278)47:0.1278265577)60:0.1642404625,DSBE_XYLFA:1.2810536044)67:0.1399601146,DSBE_CHRVI:0.8655297685)97:0.4854533416)81:0.2020953090,(CCMG_PARDE:0.7729567296,HELX_RHOCA:0.5392483597)88:0.2830212411)96:1.7870557950,(RESA_BACAA:0.4445486524,((RESA_BACHD:0.3583676252,RESA_OCEIH:1.4790923557)32:0.1571338457,RESA_BACSU:0.4615621490)35:0.1069241028)92:0.7783694216)53:0.7441814536,TYPX_TRYBB:2.1855250162)58:0.7702955055)25:0.2264215302)40:0.1434924500,SH3L_HUMAN:0.2058149773)51:0.5854360597)47:0.1309966677,THI2_CORNE:0.3983819326)19:0.2498739527,(((((((((((((1grx_:0.2920863065,GLR1_SALTY:0.0446863797)87:0.1182127317,GLRX_HAEIN:0.2070453169)100:3.0158738010,GLRX_RICPR:0.5467220873)38:0.1533518115,((((((1b4q_A:0.1691201889,GLRX_BOVIN:0.0781223748)97:0.3452168363,GLRX_CHICK:0.6356310156)100:0.5981970847,(GLR2_SCHPO:0.8989372575,GLR1_SCHPO:0.6299930264)78:0.1792454492)83:0.2819933025,(((GLRX_RICCO:0.1196620829,GLRX_VERFO:0.1585925504)89:0.1164353785,GLRX_LYCES:0.1653279919)58:0.0799747570,GLRX_ORYSA:0.1624409307)83:0.3842799641)88:0.6119408005,GLRX_NEIMA:0.8612249478)30:0.0725100665,GLRX_PSEAE:0.3520719710)46:0.2516814254)74:0.4815834855,GLR3_ECOLI:0.0000023121)50:0.0151034542,1fov_A:0.0000029719)88:1.6933831540,TXL2_HUMAN:1.3132078266)41:0.4557305613,((1mek_:0.5558762538,TXN4_HUMAN:3.0282262371)99:2.4391467330,((THH1_ARATH:0.1716078416,THH2_TOBAC:0.1927463399)77:0.1089107851,THH1_TOBAC:0.2622289160)91:0.6739266892)18:0.0000020217)22:0.2815701604,(((THIO_MYCGA:0.5896090310,(THIO_MYCGE:0.2806045619,THIO_MYCPN:0.2769343253)100:0.8496690450)97:0.4486073046,(((TRX2_YEAST:0.1945437989,THIO_ECHGR:1.1096417116)43:0.0359134729,TRX1_YEAST:0.1025945886)74:0.4229938422,THIO_EMENI:0.6796711276)79:0.2765336757)53:0.1098749256,(THIO_COPCM:0.7656994150,(THIO_ICTPU:0.5452965556,THI3_DICDI:1.1248375804)79:0.1649173727)72:0.1990537855)72:0.2523628273)44:0.5158470091,(THIO_CHLPN:0.1654276230,THIO_CHLCV:0.3269009368)97:0.8342656944)44:0.3063465930,((THIM_CHLRE:0.4640734182,((THIM_PEA:0.4744647266,(THIM_SPIOL:0.4840309091,(THIM_ORYSA:0.1578492939,THIM_MAIZE:0.3178542155)100:0.5091526548)34:0.0757171465)70:0.1835712802,(THM4_ARATH:0.6779835179,(THIM_BRANA:0.2556203794,THM2_ARATH:0.2194190058)100:0.4491327659)92:0.2493200222)82:0.2018052830)76:0.1785424841,THIO_GRIPA:0.4265777114)82:0.2037989406)38:0.2572163396,THIO_BUCAI:0.7597065972)25:0.0558881689,THIO_RHORU:0.6523759035)33:0.0703276873)89:1.0164625650);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19515.961623
+Robinson-Foulds distance between ML tree and consensus tree: 16
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1j0f_A
+|
++--SH3N_HUMAN
+|
+|        +--------SH3B_DROME
+|     +--| (47)
+|     |  |        +--SH3M_HUMAN
+|     |  |     +--| (51)
+|     |  |     |  +--SH3B_HUMAN
+|     |  |  +--| (45)
+|     |  |  |  +--SH3L_HUMAN
+|     |  +--| (51)
+|     |     |                           +---1kng_A
+|     |     |                      +----| (100)
+|     |     |                      |    +---CYCY_RHILV
+|     |     |                   +--| (81)
+|     |     |                   |  |           +--DSBE_PSEFL
+|     |     |                   |  |        +--| (99)
+|     |     |                   |  |        |  +--DSBE_PSEAE
+|     |     |                   |  |     +--| (60)
+|     |     |                   |  |     |  |        +--DSBE_YERPE
+|     |     |                   |  |     |  |     +--| (86)
+|     |     |                   |  |     |  |     |  |  +--DSBE_ECOLI
+|     |     |                   |  |     |  |     |  +--| (83)
+|     |     |                   |  |     |  |     |     +--DSBE_PANCI
+|     |     |                   |  |     |  |  +--| (99)
+|     |     |                   |  |     |  |  |  |  +--DSBE_VIBCH
+|     |     |                   |  |     |  |  |  +--| (68)
+|     |     |                   |  |     |  |  |     |  +--DSBE_HAEIN
+|     |     |                   |  |     |  |  |     +--| (99)
+|     |     |                   |  |     |  |  |        +--DSBE_PASMU
+|     |     |                   |  |     |  +--| (47)
+|     |     |                   |  |     |     |   +--NRFX_HAEIN
+|     |     |                   |  |     |     +---| (100)
+|     |     |                   |  |     |         +--NRFX_PASMU
+|     |     |                   |  |  +--| (67)
+|     |     |                   |  |  |  +-------DSBE_XYLFA
+|     |     |                   |  +--| (97)
+|     |     |                   |     +-----DSBE_CHRVI
+|     |     |       +-----------| (96)
+|     |     |       |           |  +----CCMG_PARDE
+|     |     |       |           +--| (88)
+|     |     |       |              +--HELX_RHOCA
+|     |     |   +---| (53)
+|     |     |   |   |      +--RESA_BACAA
+|     |     |   |   |   +--| (44)
+|     |     |   |   |   |  |  +--RESA_BACHD
+|     |     |   |   |   |  +--| (47)
+|     |     |   |   |   |     +--RESA_BACSU
+|     |     |   |   +---| (92)
+|     |     |   |       +--------RESA_OCEIH
+|     |     +---| (58)
+|     |         +--------------TYPX_TRYBB
++-----| (89)
+      |                                                                     +--1grx_
+      |                                                                  +--| (87)
+      |                                                                  |  +--GLR1_SALTY
+      |                                             +--------------------| (100)
+      |                                             |                    +--GLRX_HAEIN
+      |                                          +--| (38)
+      |                                          |  +--GLRX_RICPR
+      |                                       +--| (74)
+      |                                       |  |                   +--1b4q_A
+      |                                       |  |                +--| (97)
+      |                                       |  |                |  +--GLRX_BOVIN
+      |                                       |  |            +---| (100)
+      |                                       |  |            |   +---GLRX_CHICK
+      |                                       |  |         +--| (83)
+      |                                       |  |         |  |  +-----GLR2_SCHPO
+      |                                       |  |         |  +--| (78)
+      |                                       |  |         |     +---GLR1_SCHPO
+      |                                       |  |     +---| (88)
+      |                                       |  |     |   |        +--GLRX_RICCO
+      |                                       |  |     |   |     +--| (89)
+      |                                       |  |     |   |     |  +--GLRX_VERFO
+      |                                       |  |     |   |  +--| (58)
+      |                                       |  |     |   |  |  +--GLRX_LYCES
+      |                                       |  |     |   +--| (83)
+      |                                       |  |     |      +--GLRX_ORYSA
+      |                                       |  |  +--| (30)
+      |                                       |  |  |  +----GLRX_NEIMA
+      |                                       |  +--| (46)
+      |                                       |     +--GLRX_PSEAE
+      |                                    +--| (50)
+      |                                    |  +--GLR3_ECOLI
+      |                          +---------| (88)
+      |                          |         +--1fov_A
+      |                       +--| (41)
+      |                       |  +---------TXL2_HUMAN
+      |                    +--| (38)
+      |                    |  |      +--THH1_ARATH
+      |                    |  |   +--| (77)
+      |                    |  |   |  +--THH2_TOBAC
+      |                    |  +---| (91)
+      |                    |      +--THH1_TOBAC
+      |                 +--| (46)
+      |                 |  |        +---THIO_MYCGA
+      |                 |  |     +--| (97)
+      |                 |  |     |  |    +--THIO_MYCGE
+      |                 |  |     |  +----| (100)
+      |                 |  |     |       +--THIO_MYCPN
+      |                 |  |  +--| (53)
+      |                 |  |  |  |        +--TRX2_YEAST
+      |                 |  |  |  |     +--| (43)
+      |                 |  |  |  |     |  +------THIO_ECHGR
+      |                 |  |  |  |  +--| (74)
+      |                 |  |  |  |  |  +--TRX1_YEAST
+      |                 |  |  |  +--| (79)
+      |                 |  |  |     +---THIO_EMENI
+      |                 |  +--| (72)
+      |                 |     |  +----THIO_COPCM
+      |                 |     +--| (72)
+      |                 |        |  +--THIO_ICTPU
+      |                 |        +--| (79)
+      |                 |           +------THI3_DICDI
+      |              +--| (44)
+      |              |  |               +---1mek_
+      |              |  +---------------| (99)
+      |              |                  +------------------TXN4_HUMAN
+      |           +--| (44)
+      |           |  |    +--THIO_CHLPN
+      |           |  +----| (97)
+      |           |       +--THIO_CHLCV
+      |        +--| (38)
+      |        |  |     +--THIM_CHLRE
+      |        |  |  +--| (76)
+      |        |  |  |  |        +--THIM_PEA
+      |        |  |  |  |     +--| (37)
+      |        |  |  |  |     |  +--THIM_SPIOL
+      |        |  |  |  |  +--| (70)
+      |        |  |  |  |  |  |  +--THIM_ORYSA
+      |        |  |  |  |  |  +--| (100)
+      |        |  |  |  |  |     +--THIM_MAIZE
+      |        |  |  |  +--| (82)
+      |        |  |  |     |  +---THM4_ARATH
+      |        |  |  |     +--| (92)
+      |        |  |  |        |  +--THIM_BRANA
+      |        |  |  |        +--| (100)
+      |        |  |  |           +--THM2_ARATH
+      |        |  +--| (82)
+      |        |     +--THIO_GRIPA
+      |     +--| (25)
+      |     |  +----THIO_BUCAI
+      |  +--| (33)
+      |  |  +---THIO_RHORU
+      +--| (55)
+         +--THI2_CORNE
+
+
+Consensus tree in newick format: 
+
+(1j0f_A:0.0531166042,SH3N_HUMAN:0.0000025883,((SH3B_DROME:1.3472956390,(((SH3M_HUMAN:0.3463924350,SH3B_HUMAN:0.3303253077)51:0.1353708903,SH3L_HUMAN:0.2137398300)45:0.0000020585,(((((1kng_A:0.7097359118,CYCY_RHILV:0.5830756376)100:0.8174045751,((((DSBE_PSEFL:0.3720013255,DSBE_PSEAE:0.1144508968)99:0.3064409429,(((DSBE_YERPE:0.1894711724,(DSBE_ECOLI:0.2019738344,DSBE_PANCI:0.1947242008)83:0.1065174687)86:0.0941252078,(DSBE_VIBCH:0.2647015921,(DSBE_HAEIN:0.2464355027,DSBE_PASMU:0.1756362501)99:0.3244153635)68:0.0593622543)99:0.4739390736,(NRFX_HAEIN:0.4601055512,NRFX_PASMU:0.3055972429)100:0.7053486801)47:0.1235668641)60:0.1626164572,DSBE_XYLFA:1.2745431566)67:0.1396575552,DSBE_CHRVI:0.8674654832)97:0.4915150839)81:0.2224651598,(CCMG_PARDE:0.7638015240,HELX_RHOCA:0.5425409848)88:0.2460618915)96:1.7975254466,((RESA_BACAA:0.4607611704,(RESA_BACHD:0.4662710053,RESA_BACSU:0.4709013376)47:0.1210154333)44:0.1542312139,RESA_OCEIH:1.3671979380)92:0.6876499334)53:0.6918969520,TYPX_TRYBB:2.2096003218)58:0.6757597689)51:0.5736744614)47:0.3935673020,(((((((((((((((1grx_:0.2918616621,GLR1_SALTY:0.0446110576)87:0.1180213396,GLRX_HAEIN:0.2070549063)100:3.0187507663,GLRX_RICPR:0.5531433827)38:0.1450999787,((((((1b4q_A:0.1692652323,GLRX_BOVIN:0.0780147870)97:0.3459347788,GLRX_CHICK:0.6350304500)100:0.5980735756,(GLR2_SCHPO:0.8997099719,GLR1_SCHPO:0.6295598083)78:0.1796892427)83:0.2828409288,(((GLRX_RICCO:0.1196114120,GLRX_VERFO:0.1587448856)89:0.1164449066,GLRX_LYCES:0.1653677814)58:0.0803323381,GLRX_ORYSA:0.1620737687)83:0.3846530150)88:0.6122197365,GLRX_NEIMA:0.8610860052)30:0.0723109386,GLRX_PSEAE:0.3515126406)46:0.2522196073)74:0.4820350705,GLR3_ECOLI:0.0000026349)50:0.0150917761,1fov_A:0.0000024285)88:1.5583514141,TXL2_HUMAN:1.5478107551)41:0.0592852975,((THH1_ARATH:0.1722632619,THH2_TOBAC:0.1907323732)77:0.1146085157,THH1_TOBAC:0.2582762003)91:0.6925021932)38:0.2668261690,(((THIO_MYCGA:0.5879478098,(THIO_MYCGE:0.2810328660,THIO_MYCPN:0.2789125475)100:0.8511156485)97:0.4497426963,(((TRX2_YEAST:0.1943579647,THIO_ECHGR:1.1081328353)43:0.0417372335,TRX1_YEAST:0.0976169019)74:0.4190339706,THIO_EMENI:0.6889253807)79:0.2751563695)53:0.1146663300,(THIO_COPCM:0.7704762006,(THIO_ICTPU:0.5488944846,THI3_DICDI:1.1234289307)79:0.1624336342)72:0.1855198590)72:0.2612618762)46:0.3250384680,(1mek_:0.7035256391,TXN4_HUMAN:2.7908373707)99:2.3237672698)44:0.2387164491,(THIO_CHLPN:0.1712917024,THIO_CHLCV:0.3218299123)97:0.8099748591)44:0.3269884332,((THIM_CHLRE:0.4558087734,(((THIM_PEA:0.4797209285,THIM_SPIOL:0.4908077836)37:0.1031298501,(THIM_ORYSA:0.1820808448,THIM_MAIZE:0.2969626982)100:0.4810404946)70:0.1526343789,(THM4_ARATH:0.7015698485,(THIM_BRANA:0.2534608668,THM2_ARATH:0.2210943686)100:0.4212158151)92:0.2800110840)82:0.2043112002)76:0.1808876537,THIO_GRIPA:0.4210280776)82:0.2190629872)38:0.2554384011,THIO_BUCAI:0.7668231385)25:0.0487976021,THIO_RHORU:0.6596632851)33:0.2733141904,THI2_CORNE:0.4355305913)55:0.1866977152)89:1.0010327507);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30025.treefile -m "LG+G4{1.7166}" --length 604
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30025.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30025.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:37:09 2026
+Total CPU time used: 1882.39244 seconds (0h:31m:22s)
+Total wall-clock time used: 475.3449261 seconds (0h:7m:55s)
+

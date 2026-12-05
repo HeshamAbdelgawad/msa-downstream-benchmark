@@ -1,0 +1,290 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20017.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 45 sequences with 812 amino-acid sites
+Number of constant sites: 78 (= 9.60591% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 78 (= 9.60591% of all sites)
+Number of parsimony informative sites: 613
+Number of distinct site patterns: 788
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8204
+
+ Category  Relative_rate  Proportion
+  1         0.0999         0.2500
+  2         0.4152         0.2500
+  3         0.9625         0.2500
+  4         2.5224         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -41754.5078 (s.e. 964.7063)
+Unconstrained log-likelihood (without tree): -5399.8789
+Number of free parameters (#branches + #model parameters): 88
+Akaike information criterion (AIC) score: 83685.0156
+Corrected Akaike information criterion (AICc) score: 83706.6809
+Bayesian information criterion (BIC) score: 84098.5716
+
+Total tree length (sum of branch lengths): 41.4492
+Sum of internal branch lengths: 11.4374 (27.5938% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1pg3_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1pg3_A
+|
+|              +--ACS2_PSEAE
+|           +--| (100)
+|           |  +--ACS2_PSEPK
+|        +--| (79)
+|        |  +--ACSA_PRB01
+|     +--| (99)
+|     |  |     +--ACSA_LEPIN
+|     |  |  +--| (46)
+|     |  |  |  |                 +--ACSA_SYNEL
+|     |  |  |  |              +--| (100)
+|     |  |  |  |              |  +--ACSA_SYNY3
+|     |  |  |  |           +--| (66)
+|     |  |  |  |           |  |  +--ACSA_RHOBA
+|     |  |  |  |           |  +--| (96)
+|     |  |  |  |           |     +--ACSA_CHLTE
+|     |  |  |  |        +--| (83)
+|     |  |  |  |        |  +--ACSA_DEIRA
+|     |  |  |  |     +--| (46)
+|     |  |  |  |     |  |     +--ACSA_STRAW
+|     |  |  |  |     |  |  +--| (100)
+|     |  |  |  |     |  |  |  +--ACSA_MYCBO
+|     |  |  |  |     |  +--| (67)
+|     |  |  |  |     |     |        +--ACSA_PYRAE
+|     |  |  |  |     |     |     +--| (77)
+|     |  |  |  |     |     |     |  |                  +------------------------------1lci_
+|     |  |  |  |     |     |     |  +------------------| (100)
+|     |  |  |  |     |     |     |                     +----------------------------1amu_A
+|     |  |  |  |     |     |  +--| (54)
+|     |  |  |  |     |     |  |  |   +----YZ68_PSEAE
+|     |  |  |  |     |     |  |  +---| (100)
+|     |  |  |  |     |     |  |      +----PRPE_ECOLI
+|     |  |  |  |     |     +--| (73)
+|     |  |  |  |     |        +----ACSA_METSO
+|     |  |  |  |  +--| (32)
+|     |  |  |  |  |  |     +--ACSA_PASMU
+|     |  |  |  |  |  |  +--| (74)
+|     |  |  |  |  |  |  |  +--ACSA_NITEU
+|     |  |  |  |  |  +--| (100)
+|     |  |  |  |  |     +--ACSA_ALCEU
+|     |  |  |  +--| (100)
+|     |  |  |     |  +--ACSA_CAMJE
+|     |  |  |     +--| (100)
+|     |  |  |        +--ACSA_HELPY
+|     |  +--| (85)
+|     |     |     +--ACSA_DROME
+|     |     |  +--| (100)
+|     |     |  |  +--ACSA_HUMAN
+|     |     +--| (64)
+|     |        |        +--ACSA_PHYBL
+|     |        |     +--| (58)
+|     |        |     |  +--ACSA_COPCI
+|     |        |  +--| (100)
+|     |        |  |  |        +--ACSA_EMENI
+|     |        |  |  |     +--| (100)
+|     |        |  |  |     |  +--ACSA_NEUCR
+|     |        |  |  |  +--| (83)
+|     |        |  |  |  |  |  +--ACS2_KLULA
+|     |        |  |  |  |  +--| (86)
+|     |        |  |  |  |     |  +--ACSA_CANAL
+|     |        |  |  |  |     +--| (100)
+|     |        |  |  |  |        |  +--ACS1_YEAST
+|     |        |  |  |  |        +--| (100)
+|     |        |  |  |  |           +--ACS1_KLULA
+|     |        |  |  +--| (99)
+|     |        |  |     +--ACSA_SCHPO
+|     |        +--| (100)
+|     |           |  +---ACSA_CRYPV
+|     |           +--| (77)
+|     |              +---AC2L_HUMAN
+|  +--| (100)
+|  |  |     +--ACSA_BRAJA
+|  |  |  +--| (31)
+|  |  |  |  |     +--ACSA_XANAC
+|  |  |  |  |  +--| (100)
+|  |  |  |  |  |  +--ACSA_XYLFA
+|  |  |  |  +--| (73)
+|  |  |  |     +--ACSA_CAUCR
+|  |  +--| (62)
+|  |     |  +--ACS2_RHIME
+|  |     +--| (42)
+|  |        +--ACSA_RHOCA
++--| (98)
+|  |  +--ACSA_SHEON
+|  +--| (82)
+|     +--ACS1_PSEAE
+|
++--ACSA_VIBCH
+
+Tree in newick format:
+
+(1pg3_A:0.2678894793,(((((ACS2_PSEAE:0.1563632045,ACS2_PSEPK:0.2258935541)100:0.1754518062,ACSA_PRB01:0.5667412522)79:0.0868227945,((ACSA_LEPIN:0.5107245488,((((((ACSA_SYNEL:0.1873520762,ACSA_SYNY3:0.1847759695)100:0.2337973411,(ACSA_RHOBA:0.5221565618,ACSA_CHLTE:0.4998617196)96:0.1272466485)66:0.0476684831,ACSA_DEIRA:0.6500549239)83:0.0659462137,((ACSA_STRAW:0.2955008401,ACSA_MYCBO:0.4436679719)100:0.3747192246,(((ACSA_PYRAE:0.4841256671,(1lci_:6.2715668577,1amu_A:5.8866753753)100:3.9239454190)77:0.2162909992,(YZ68_PSEAE:1.1675004650,PRPE_ECOLI:1.0207575000)100:0.8886811764)54:0.1063892486,ACSA_METSO:1.0788838878)73:0.1381280077)67:0.0961319082)46:0.0740824622,((ACSA_PASMU:0.4527820024,ACSA_NITEU:0.3010222113)74:0.1004175213,ACSA_ALCEU:0.3234559462)100:0.3356508077)32:0.1239371820,(ACSA_CAMJE:0.3008521307,ACSA_HELPY:0.3041210651)100:0.6032642579)100:0.2797796649)46:0.0869335642,((ACSA_DROME:0.4789953103,ACSA_HUMAN:0.4068034060)100:0.4141093482,(((ACSA_PHYBL:0.3625494060,ACSA_COPCI:0.3743347905)58:0.0712153126,(((ACSA_EMENI:0.1141109676,ACSA_NEUCR:0.3167833918)100:0.2015307302,(ACS2_KLULA:0.4870205881,(ACSA_CANAL:0.2555520728,(ACS1_YEAST:0.1776653893,ACS1_KLULA:0.2779946301)100:0.2926024331)100:0.1983033207)86:0.1074631913)83:0.0999318263,ACSA_SCHPO:0.5522735100)99:0.1611638323)100:0.2951724708,(ACSA_CRYPV:0.8402011214,AC2L_HUMAN:0.8308072613)77:0.1202569955)100:0.2189598250)64:0.1107606063)85:0.0911368500)99:0.1308072695,((ACSA_BRAJA:0.2357874165,((ACSA_XANAC:0.1147725220,ACSA_XYLFA:0.1877695209)100:0.2583438317,ACSA_CAUCR:0.4100165213)73:0.0913572813)31:0.0516648268,(ACS2_RHIME:0.2973223539,ACSA_RHOCA:0.4368249098)42:0.0386912952)62:0.0783449827)100:0.1419263236,(ACSA_SHEON:0.2742464512,ACS1_PSEAE:0.2665493660)82:0.0760113723)98:0.1023865675,ACSA_VIBCH:0.2106740144);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -41755.891668
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1pg3_A
+|
+|              +--ACS2_PSEAE
+|           +--| (100)
+|           |  +--ACS2_PSEPK
+|        +--| (79)
+|        |  +--ACSA_PRB01
+|     +--| (99)
+|     |  |     +--ACSA_LEPIN
+|     |  |  +--| (46)
+|     |  |  |  |              +--ACSA_SYNEL
+|     |  |  |  |           +--| (100)
+|     |  |  |  |           |  +--ACSA_SYNY3
+|     |  |  |  |        +--| (66)
+|     |  |  |  |        |  |  +--ACSA_RHOBA
+|     |  |  |  |        |  +--| (96)
+|     |  |  |  |        |     +--ACSA_CHLTE
+|     |  |  |  |     +--| (83)
+|     |  |  |  |     |  +--ACSA_DEIRA
+|     |  |  |  |  +--| (46)
+|     |  |  |  |  |  |     +--ACSA_STRAW
+|     |  |  |  |  |  |  +--| (100)
+|     |  |  |  |  |  |  |  +--ACSA_MYCBO
+|     |  |  |  |  |  +--| (67)
+|     |  |  |  |  |     |        +--ACSA_PYRAE
+|     |  |  |  |  |     |     +--| (77)
+|     |  |  |  |  |     |     |  |                   +-------------------------------1lci_
+|     |  |  |  |  |     |     |  +-------------------| (100)
+|     |  |  |  |  |     |     |                      +-----------------------------1amu_A
+|     |  |  |  |  |     |  +--| (54)
+|     |  |  |  |  |     |  |  |   +----YZ68_PSEAE
+|     |  |  |  |  |     |  |  +---| (100)
+|     |  |  |  |  |     |  |      +----PRPE_ECOLI
+|     |  |  |  |  |     +--| (73)
+|     |  |  |  |  |        +----ACSA_METSO
+|     |  |  |  +--| (100)
+|     |  |  |     |     +--ACSA_CAMJE
+|     |  |  |     |  +--| (100)
+|     |  |  |     |  |  +--ACSA_HELPY
+|     |  |  |     +--| (50)
+|     |  |  |        |     +--ACSA_PASMU
+|     |  |  |        |  +--| (74)
+|     |  |  |        |  |  +--ACSA_NITEU
+|     |  |  |        +--| (100)
+|     |  |  |           +--ACSA_ALCEU
+|     |  +--| (85)
+|     |     |     +--ACSA_DROME
+|     |     |  +--| (100)
+|     |     |  |  +--ACSA_HUMAN
+|     |     +--| (64)
+|     |        |        +--ACSA_PHYBL
+|     |        |     +--| (58)
+|     |        |     |  +--ACSA_COPCI
+|     |        |  +--| (100)
+|     |        |  |  |        +--ACSA_EMENI
+|     |        |  |  |     +--| (100)
+|     |        |  |  |     |  +--ACSA_NEUCR
+|     |        |  |  |  +--| (83)
+|     |        |  |  |  |  |  +--ACS2_KLULA
+|     |        |  |  |  |  +--| (86)
+|     |        |  |  |  |     |  +--ACSA_CANAL
+|     |        |  |  |  |     +--| (100)
+|     |        |  |  |  |        |  +--ACS1_YEAST
+|     |        |  |  |  |        +--| (100)
+|     |        |  |  |  |           +--ACS1_KLULA
+|     |        |  |  +--| (99)
+|     |        |  |     +--ACSA_SCHPO
+|     |        +--| (100)
+|     |           |  +---ACSA_CRYPV
+|     |           +--| (77)
+|     |              +---AC2L_HUMAN
+|  +--| (100)
+|  |  |     +--ACSA_BRAJA
+|  |  |  +--| (55)
+|  |  |  |  |  +--ACS2_RHIME
+|  |  |  |  +--| (42)
+|  |  |  |     +--ACSA_RHOCA
+|  |  +--| (62)
+|  |     |     +--ACSA_XANAC
+|  |     |  +--| (100)
+|  |     |  |  +--ACSA_XYLFA
+|  |     +--| (73)
+|  |        +--ACSA_CAUCR
++--| (98)
+|  |  +--ACSA_SHEON
+|  +--| (82)
+|     +--ACS1_PSEAE
+|
++--ACSA_VIBCH
+
+
+Consensus tree in newick format: 
+
+(1pg3_A:0.2666277742,(((((ACS2_PSEAE:0.1547378662,ACS2_PSEPK:0.2251435761)100:0.1725624749,ACSA_PRB01:0.5598617134)79:0.0878515967,((ACSA_LEPIN:0.5208265420,(((((ACSA_SYNEL:0.1829133505,ACSA_SYNY3:0.1868218356)100:0.2361004466,(ACSA_RHOBA:0.5174119728,ACSA_CHLTE:0.4987012212)96:0.1238957556)66:0.0465138866,ACSA_DEIRA:0.6434671362)83:0.0707045978,((ACSA_STRAW:0.2949012384,ACSA_MYCBO:0.4399122435)100:0.3693298582,(((ACSA_PYRAE:0.4855901859,(1lci_:6.2586139253,1amu_A:5.8673448592)100:3.9101013418)77:0.2131733093,(YZ68_PSEAE:1.1605751316,PRPE_ECOLI:1.0162329735)100:0.8776267517)54:0.1015424673,ACSA_METSO:1.0831544516)73:0.1397494760)67:0.0876408737)46:0.0715766685,((ACSA_CAMJE:0.3078517612,ACSA_HELPY:0.2922042023)100:0.6105314471,((ACSA_PASMU:0.4465921557,ACSA_NITEU:0.3011183351)74:0.1043168063,ACSA_ALCEU:0.3161844360)100:0.2740602250)50:0.1046020592)100:0.3494367117)46:0.0877069903,((ACSA_DROME:0.4764062652,ACSA_HUMAN:0.4057833236)100:0.4050961929,(((ACSA_PHYBL:0.3587066946,ACSA_COPCI:0.3724146309)58:0.0690288412,(((ACSA_EMENI:0.1138105125,ACSA_NEUCR:0.3137521698)100:0.1996579522,(ACS2_KLULA:0.4833646459,(ACSA_CANAL:0.2533353050,(ACS1_YEAST:0.1763209155,ACS1_KLULA:0.2757535507)100:0.2903108457)100:0.1952048224)86:0.1068257181)83:0.0974526474,ACSA_SCHPO:0.5494251005)99:0.1617289935)100:0.2895951784,(ACSA_CRYPV:0.8302357189,AC2L_HUMAN:0.8172320637)77:0.1272832418)100:0.2229185577)64:0.1036126383)85:0.0901266927)99:0.1206432262,((ACSA_BRAJA:0.2525144334,(ACS2_RHIME:0.2914238985,ACSA_RHOCA:0.4331460277)42:0.0428935886)55:0.0605111133,((ACSA_XANAC:0.1123820960,ACSA_XYLFA:0.1884034254)100:0.2735233335,ACSA_CAUCR:0.3939850886)73:0.0889571851)62:0.0619769869)100:0.1383200547,(ACSA_SHEON:0.2704375819,ACS1_PSEAE:0.2656783225)82:0.0767542281)98:0.1039023808,ACSA_VIBCH:0.2082764314);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB20017.treefile -m "LG+G4{0.820412}" --length 812
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20017.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20017.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 23:35:39 2026
+Total CPU time used: 764.891242 seconds (0h:12m:44s)
+Total wall-clock time used: 194.629972 seconds (0h:3m:14s)
+

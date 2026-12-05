@@ -1,0 +1,234 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30002.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 31 sequences with 998 amino-acid sites
+Number of constant sites: 84 (= 8.41683% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 84 (= 8.41683% of all sites)
+Number of parsimony informative sites: 686
+Number of distinct site patterns: 976
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5325
+
+ Category  Relative_rate  Proportion
+  1         0.2303         0.2500
+  2         0.5939         0.2500
+  3         1.0523         0.2500
+  4         2.1236         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31373.7789 (s.e. 678.5650)
+Unconstrained log-likelihood (without tree): -6857.8948
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 62867.5577
+Corrected Akaike information criterion (AICc) score: 62875.3699
+Bayesian information criterion (BIC) score: 63161.9029
+
+Total tree length (sum of branch lengths): 32.0906
+Sum of internal branch lengths: 15.9747 (49.7800% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1h4q_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1h4q_A
+|
+|             +--1nj8_A
+|          +--| (91)
+|          |  |  +--SYP_METTH
+|          |  +--| (93)
+|          |     +---SYP_ARCFU
+|     +----| (100)
+|     |    |                        +-----------1evk_A
+|     |    |          +-------------| (100)
+|     |    |          |             |       +--SYT_PYRAB
+|     |    |          |             +-------| (100)
+|     |    |          |                     +--SYT_METAC
+|     |    +----------| (100)
+|     |               |                                       +--1ati_A
+|     |               |                                    +--| (100)
+|     |               |                                    |  +--SYG_DEIRA
+|     |               |                              +-----| (100)
+|     |               |                              |     |        +--SYG_STAAM
+|     |               |                              |     |     +--| (96)
+|     |               |                              |     |     |  |  +--SYG_UREPA
+|     |               |                              |     |     |  +--| (100)
+|     |               |                              |     |     |     |    +--SYG_MYCPN
+|     |               |                              |     |     |     +----| (100)
+|     |               |                              |     |     |          +--SYG_MYCGE
+|     |               |                              |     |  +--| (66)
+|     |               |                              |     |  |  |  +--SYG_STRCO
+|     |               |                              |     |  |  +--| (100)
+|     |               |                              |     |  |     +--SYG_MYCTU
+|     |               |                              |     +--| (82)
+|     |               |                              |        |  +--SYG_BORBU
+|     |               |                              |        +--| (100)
+|     |               |                              |           +--SYG_TREPA
+|     |               |                           +--| (34)
+|     |               |                           |  |         +--SYG_YEAST
+|     |               |                           |  |      +--| (100)
+|     |               |                           |  |      |  +--SYG_SCHPO
+|     |               |                           |  |   +--| (87)
+|     |               |                           |  |   |  |     +--SYG_CAEEL
+|     |               |                           |  |   |  |  +--| (69)
+|     |               |                           |  |   |  |  |  +--SYG_BOMMO
+|     |               |                           |  |   |  +--| (100)
+|     |               |                           |  |   |     +--SYG_HUMAN
+|     |               |                           |  +---| (100)
+|     |               |                           |      +--SYG_ARATH
+|     |               |                        +--| (31)
+|     |               |                        |  +---SYG_ARCFU
+|     |               |                     +--| (26)
+|     |               |                     |  |  +--SYG_PYRAB
+|     |               |                     |  +--| (56)
+|     |               |                     |     +----SYG_AERPE
+|     |               |                  +--| (41)
+|     |               |                  |  +--SYG_METKA
+|     |               +------------------| (100)
+|     |                                  +--SYG_METTH
+|  +--| (66)
+|  |  +--SYP_CLOST
++--| (99)
+|  +---SYP_BORBU
+|
++--SYP_MYCLE
+
+Tree in newick format:
+
+(1h4q_A:0.3774915655,((((1nj8_A:0.4358673943,(SYP_METTH:0.4112992458,SYP_ARCFU:0.7005973167)93:0.1198218167)91:0.2771670220,((1evk_A:2.0022030227,(SYT_PYRAB:0.3690757608,SYT_METAC:0.5878022596)100:1.3640646390)100:2.3277785240,(((((((1ati_A:0.4767645376,SYG_DEIRA:0.3313500094)100:0.4574236557,(((SYG_STAAM:0.4921674110,(SYG_UREPA:0.4152946750,(SYG_MYCPN:0.2841379408,SYG_MYCGE:0.2303064098)100:0.8272315858)100:0.3350116029)96:0.2167656005,(SYG_STRCO:0.2158391716,SYG_MYCTU:0.4259079269)100:0.3841053646)66:0.0870403913,(SYG_BORBU:0.4454962410,SYG_TREPA:0.5905784306)100:0.2655424797)82:0.1278646161)100:1.0437073580,(((SYG_YEAST:0.4302248330,SYG_SCHPO:0.3338016903)100:0.2864554605,((SYG_CAEEL:0.4970684722,SYG_BOMMO:0.3009054693)69:0.0904515710,SYG_HUMAN:0.3446109242)100:0.2896491465)87:0.1722169120,SYG_ARATH:0.5830823166)100:0.6594577232)34:0.1271908237,SYG_ARCFU:0.6596745465)31:0.1064081587,(SYG_PYRAB:0.4976374772,SYG_AERPE:0.9394111958)56:0.1654949247)26:0.0818606694,SYG_METKA:0.4376745123)41:0.1042095870,SYG_METTH:0.4748041406)100:3.0984409170)100:1.7517360740)100:0.8729166198,SYP_CLOST:0.5068299560)66:0.1109096795,SYP_BORBU:0.6975862162)99:0.2237511119,SYP_MYCLE:0.6204133699);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31373.772760
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1h4q_A
+|
+|             +--1nj8_A
+|          +--| (91)
+|          |  |  +--SYP_METTH
+|          |  +--| (93)
+|          |     +---SYP_ARCFU
+|     +----| (100)
+|     |    |                        +-----------1evk_A
+|     |    |          +-------------| (100)
+|     |    |          |             |       +--SYT_PYRAB
+|     |    |          |             +-------| (100)
+|     |    |          |                     +--SYT_METAC
+|     |    +----------| (100)
+|     |               |                                       +--1ati_A
+|     |               |                                    +--| (100)
+|     |               |                                    |  +--SYG_DEIRA
+|     |               |                              +-----| (100)
+|     |               |                              |     |        +--SYG_STAAM
+|     |               |                              |     |     +--| (96)
+|     |               |                              |     |     |  |  +--SYG_UREPA
+|     |               |                              |     |     |  +--| (100)
+|     |               |                              |     |     |     |    +--SYG_MYCPN
+|     |               |                              |     |     |     +----| (100)
+|     |               |                              |     |     |          +--SYG_MYCGE
+|     |               |                              |     |  +--| (66)
+|     |               |                              |     |  |  |  +--SYG_STRCO
+|     |               |                              |     |  |  +--| (100)
+|     |               |                              |     |  |     +--SYG_MYCTU
+|     |               |                              |     +--| (82)
+|     |               |                              |        |  +--SYG_BORBU
+|     |               |                              |        +--| (100)
+|     |               |                              |           +--SYG_TREPA
+|     |               |                           +--| (34)
+|     |               |                           |  |         +--SYG_YEAST
+|     |               |                           |  |      +--| (100)
+|     |               |                           |  |      |  +--SYG_SCHPO
+|     |               |                           |  |   +--| (87)
+|     |               |                           |  |   |  |     +--SYG_CAEEL
+|     |               |                           |  |   |  |  +--| (69)
+|     |               |                           |  |   |  |  |  +--SYG_BOMMO
+|     |               |                           |  |   |  +--| (100)
+|     |               |                           |  |   |     +--SYG_HUMAN
+|     |               |                           |  +---| (100)
+|     |               |                           |      +--SYG_ARATH
+|     |               |                        +--| (31)
+|     |               |                        |  +---SYG_ARCFU
+|     |               |                     +--| (26)
+|     |               |                     |  |  +--SYG_PYRAB
+|     |               |                     |  +--| (56)
+|     |               |                     |     +----SYG_AERPE
+|     |               |                  +--| (41)
+|     |               |                  |  +--SYG_METKA
+|     |               +------------------| (100)
+|     |                                  +--SYG_METTH
+|  +--| (66)
+|  |  +--SYP_CLOST
++--| (99)
+|  +---SYP_BORBU
+|
++--SYP_MYCLE
+
+
+Consensus tree in newick format: 
+
+(1h4q_A:0.3774525813,((((1nj8_A:0.4357804155,(SYP_METTH:0.4112199183,SYP_ARCFU:0.7005031018)93:0.1198626978)91:0.2774834275,((1evk_A:2.0045350911,(SYT_PYRAB:0.3686098893,SYT_METAC:0.5881831637)100:1.3614207631)100:2.3289744300,(((((((1ati_A:0.4766999449,SYG_DEIRA:0.3312274206)100:0.4572562363,(((SYG_STAAM:0.4921042507,(SYG_UREPA:0.4152660875,(SYG_MYCPN:0.2840777341,SYG_MYCGE:0.2302582581)100:0.8270969438)100:0.3349098830)96:0.2167058750,(SYG_STRCO:0.2158446110,SYG_MYCTU:0.4257889989)100:0.3839805856)66:0.0870823338,(SYG_BORBU:0.4454233013,SYG_TREPA:0.5904540727)100:0.2654837088)82:0.1279860175)100:1.0432872086,(((SYG_YEAST:0.4301952096,SYG_SCHPO:0.3337518395)100:0.2864699267,((SYG_CAEEL:0.4970180070,SYG_BOMMO:0.3008507267)69:0.0904804130,SYG_HUMAN:0.3445632377)100:0.2895624032)87:0.1722065729,SYG_ARATH:0.5830005380)100:0.6595270856)34:0.1270317480,SYG_ARCFU:0.6598147925)31:0.1064939689,(SYG_PYRAB:0.4976424621,SYG_AERPE:0.9390884756)56:0.1654025755)26:0.0815620075,SYG_METKA:0.4372016504)41:0.1309530373,SYG_METTH:0.4495519159)100:3.0917146245)100:1.7513026433)100:0.8727181425,SYP_CLOST:0.5068523467)66:0.1108650739,SYP_BORBU:0.6975790534)99:0.2236993895,SYP_MYCLE:0.6203836747);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30002.treefile -m "LG+G4{1.53247}" --length 998
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30002.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30002.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 23:52:04 2026
+Total CPU time used: 596.716465 seconds (0h:9m:56s)
+Total wall-clock time used: 151.720562 seconds (0h:2m:31s)
+

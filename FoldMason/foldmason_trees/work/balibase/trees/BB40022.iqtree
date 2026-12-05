@@ -1,0 +1,166 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40022.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 14 sequences with 1212 amino-acid sites
+Number of constant sites: 167 (= 13.7789% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 167 (= 13.7789% of all sites)
+Number of parsimony informative sites: 176
+Number of distinct site patterns: 1118
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.2414
+
+ Category  Relative_rate  Proportion
+  1         0.1825         0.2500
+  2         0.5390         0.2500
+  3         1.0308         0.2500
+  4         2.2478         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13340.7728 (s.e. 207.7684)
+Unconstrained log-likelihood (without tree): -8434.5842
+Number of free parameters (#branches + #model parameters): 26
+Akaike information criterion (AIC) score: 26733.5457
+Corrected Akaike information criterion (AICc) score: 26734.7305
+Bayesian information criterion (BIC) score: 26866.1464
+
+Total tree length (sum of branch lengths): 38.6578
+Sum of internal branch lengths: 23.4307 (60.6105% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a0h_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------1a0h_A
+|
+|         +--1b2i_A
+|      +--| (18)
+|      |  +----1bht_A
+|   +--| (21)
+|   |  |    +**1i71_A
+|   |  +----| (41)
+|   |       |          +----ROR1_DROME
+|   |       +----------| (99)
+|   |                  +---ROR1_HUMAN
++---| (52)
+|   |  +-------1nl1_A
+|   +--| (24)
+|      +--5hpg_A
+|
+|                                                   +----1kdu_
+|                                            +------| (98)
+|                                            |      +--1pk2_
+|                           +----------------| (100)
+|                           |                +--NETR_HUMAN
+|    +----------------------| (100)
+|    |                      +**HGFA_HUMAN
++----| (75)
+     |            +------KRM2_HUMAN
+     +------------| (99)
+                  +--KRM1_HUMAN
+
+Tree in newick format:
+
+(1a0h_A:2.4767096071,(((1b2i_A:0.6153389902,1bht_A:1.3125286361)18:0.4803405886,(1i71_A:0.0000028041,(ROR1_DROME:1.4558969459,ROR1_HUMAN:1.0298000406)99:2.9279349740)41:1.4021194010)21:0.1364498826,(1nl1_A:2.2646282020,5hpg_A:0.7804798164)24:0.1332159018)52:1.2169069540,((((1kdu_:1.4505737816,1pk2_:0.2516908704)98:1.8828696960,NETR_HUMAN:0.9526916376)100:4.3299100650,HGFA_HUMAN:0.0000020575)100:6.0634157180,(KRM2_HUMAN:1.7791078214,KRM1_HUMAN:0.8576507275)99:3.3768451550)75:1.4806679100);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13340.772785
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------1a0h_A
+|
+|         +--1b2i_A
+|      +--| (18)
+|      |  +----1bht_A
+|   +--| (21)
+|   |  |    +--1i71_A
+|   |  +----| (41)
+|   |       |          +----ROR1_DROME
+|   |       +----------| (99)
+|   |                  +---ROR1_HUMAN
++---| (52)
+|   |  +-------1nl1_A
+|   +--| (24)
+|      +--5hpg_A
+|
+|                                                   +----1kdu_
+|                                            +------| (98)
+|                                            |      +--1pk2_
+|                           +----------------| (100)
+|                           |                +--NETR_HUMAN
+|    +----------------------| (100)
+|    |                      +--HGFA_HUMAN
++----| (75)
+     |            +------KRM2_HUMAN
+     +------------| (99)
+                  +--KRM1_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1a0h_A:2.4788802812,(((1b2i_A:0.6163356605,1bht_A:1.3136241035)18:0.4802034483,(1i71_A:0.0000026923,(ROR1_DROME:1.4502032998,ROR1_HUMAN:1.0387225194)99:2.9244278279)41:1.4044505110)21:0.1355638171,(1nl1_A:2.2669835865,5hpg_A:0.7818611727)24:0.1334783311)52:1.2167246545,((((1kdu_:1.4497953556,1pk2_:0.2523429387)98:1.8786669149,NETR_HUMAN:0.9514453165)100:4.3400613592,HGFA_HUMAN:0.0000021386)100:6.0699775314,(KRM2_HUMAN:1.7888527007,KRM1_HUMAN:0.8510154975)99:3.3819798264)75:1.4772246074);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB40022.treefile -m "LG+G4{1.24136}" --length 1212
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40022.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40022.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:38:54 2026
+Total CPU time used: 270.436576 seconds (0h:4m:30s)
+Total wall-clock time used: 68.33446383 seconds (0h:1m:8s)
+

@@ -1,0 +1,209 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30007.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 24 sequences with 478 amino-acid sites
+Number of constant sites: 62 (= 12.9707% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 62 (= 12.9707% of all sites)
+Number of parsimony informative sites: 162
+Number of distinct site patterns: 436
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3745
+
+ Category  Relative_rate  Proportion
+  1         0.2053         0.2500
+  2         0.5662         0.2500
+  3         1.0421         0.2500
+  4         2.1864         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6966.4753 (s.e. 210.8717)
+Unconstrained log-likelihood (without tree): -2881.3890
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 14024.9506
+Corrected Akaike information criterion (AICc) score: 14034.9831
+Bayesian information criterion (BIC) score: 14216.7527
+
+Total tree length (sum of branch lengths): 29.2525
+Sum of internal branch lengths: 13.0982 (44.7763% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0021) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1i7h_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1i7h_A
+|
+|              +----FER5_AQUAE
+|     +--------| (87)
+|     |        |                   +--1krh_A
+|     |        |                +--| (15)
+|     |        |                |  |                   +--FER1_ANASP
+|     |        |                |  |                +--| (51)
+|     |        |                |  |                |  |  +--FER_LEUGL
+|     |        |                |  |                |  +--| (63)
+|     |        |                |  |                |     +--FER1_RAPSA
+|     |        |                |  |             +**| (31)
+|     |        |                |  |             |  +--FER_APHSA
+|     |        |                |  +-------------| (43)
+|     |        |                |                |  +--FER_SPIMA
+|     |        |                |                +--| (41)
+|     |        |                |                   |  +--FER_MARPO
+|     |        |                |                   +--| (28)
+|     |        |                |                      +--FER_RHOPL
+|     |        |             +--| (10)
+|     |        |             |  +--CBDC_BURCE
+|     |        +-------------| (53)
+|     |                      |           +---------YFAE_ECOLI
+|     |                      |        +--| (62)
+|     |                      |        |  +------------------FER3_MAIZE
+|     |                      +--------| (87)
+|     |                               +-----HCR_ECOLI
+|  +--| (76)
+|  |  |          +--FDX2_RICCN
+|  |  |       +--| (71)
+|  |  |       |  |  +-----ADX_CHICK
+|  |  |       |  +--| (59)
+|  |  |       |     +--------ADXH_DROME
+|  |  |    +--| (69)
+|  |  |    |  +--ADRX_YEAST
+|  |  +----| (95)
+|  |       |    +----PUTX_PSEPU
+|  |       +----| (98)
+|  |            +-------TERP_PSESP
++--| (88)
+|  +--FER_HAEIN
+|
+|     +--FER_BUCAI
+|  +--| (99)
+|  |  +--FER_BUCAP
++--| (95)
+   +--FER_BUCBP
+
+Tree in newick format:
+
+(1i7h_A:0.0800570867,(((FER5_AQUAE:0.7859461609,(((1krh_A:0.3213187574,(((FER1_ANASP:0.1002546317,(FER_LEUGL:0.4392865820,FER1_RAPSA:0.3106377624)63:0.1002694322)51:0.0482833385,FER_APHSA:0.3245264072)31:0.0000029214,(FER_SPIMA:0.0640449077,(FER_MARPO:0.3072412174,FER_RHOPL:0.4727358287)28:0.0826957366)41:0.1099910535)43:2.3505295930)15:0.2726627805,CBDC_BURCE:0.3810299436)10:0.4690925812,((YFAE_ECOLI:1.7130463027,FER3_MAIZE:3.0198298769)62:0.6162076335,HCR_ECOLI:0.9791130974)87:1.4310746150)53:2.3398961610)87:1.4492498470,(((FDX2_RICCN:0.3798673272,(ADX_CHICK:1.0830510140,ADXH_DROME:1.4514258912)59:0.1319634971)71:0.3081782128,ADRX_YEAST:0.5470130752)69:0.3782971116,(PUTX_PSEPU:0.9295070098,TERP_PSESP:1.3400130817)98:0.8958446228)95:0.8915466033)76:0.3347783620,FER_HAEIN:0.3596816863)88:0.2129327929,((FER_BUCAI:0.2621731941,FER_BUCAP:0.1526728297)99:0.2253655252,FER_BUCBP:0.3498072279)95:0.4493174743);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6966.684544
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1i7h_A
+|
+|              +---FER5_AQUAE
+|     +--------| (87)
+|     |        |          +--1krh_A
+|     |        |      +---| (64)
+|     |        |      |   |  +--CBDC_BURCE
+|     |        |      |   +--| (57)
+|     |        |      |      |             +---------YFAE_ECOLI
+|     |        |      |      |          +--| (62)
+|     |        |      |      |          |  +-----------------FER3_MAIZE
+|     |        |      |      +----------| (87)
+|     |        |      |                 +-----HCR_ECOLI
+|     |        +------| (53)
+|     |               |              +--FER1_ANASP
+|     |               |           +--| (51)
+|     |               |           |  |  +--FER_LEUGL
+|     |               |           |  +--| (63)
+|     |               |           |     +--FER1_RAPSA
+|     |               |        +--| (31)
+|     |               |        |  +--FER_APHSA
+|     |               +--------| (43)
+|     |                        |  +--FER_SPIMA
+|     |                        +--| (41)
+|     |                           |  +--FER_MARPO
+|     |                           +--| (28)
+|     |                              +--FER_RHOPL
+|  +--| (76)
+|  |  |          +--FDX2_RICCN
+|  |  |       +--| (71)
+|  |  |       |  |  +-----ADX_CHICK
+|  |  |       |  +--| (59)
+|  |  |       |     +-------ADXH_DROME
+|  |  |    +--| (69)
+|  |  |    |  +--ADRX_YEAST
+|  |  +----| (95)
+|  |       |    +----PUTX_PSEPU
+|  |       +----| (98)
+|  |            +-------TERP_PSESP
++--| (88)
+|  +--FER_HAEIN
+|
+|     +--FER_BUCAI
+|  +--| (99)
+|  |  +--FER_BUCAP
++--| (95)
+   +--FER_BUCBP
+
+
+Consensus tree in newick format: 
+
+(1i7h_A:0.0806303817,(((FER5_AQUAE:0.6925882403,((1krh_A:0.3412912101,(CBDC_BURCE:0.3975832881,((YFAE_ECOLI:1.7157392838,FER3_MAIZE:3.0416687695)62:0.6216061821,HCR_ECOLI:0.9947033328)87:1.8390500718)57:0.2327762967)64:0.8161228498,(((FER1_ANASP:0.1001501781,(FER_LEUGL:0.4388571694,FER1_RAPSA:0.3104350716)63:0.1001282493)51:0.0483546763,FER_APHSA:0.3242559488)31:0.0000022013,(FER_SPIMA:0.0639690012,(FER_MARPO:0.3069526605,FER_RHOPL:0.4723995936)28:0.0826428066)41:0.1098218049)43:1.5329350443)53:1.2121540518)87:1.5886025951,(((FDX2_RICCN:0.3816040048,(ADX_CHICK:1.0893788410,ADXH_DROME:1.4550861766)59:0.1330195025)71:0.3075631181,ADRX_YEAST:0.5517216412)69:0.3864480822,(PUTX_PSEPU:0.9342107992,TERP_PSESP:1.3497625718)98:0.8970128428)95:0.9219351377)76:0.3205358942,FER_HAEIN:0.3655264199)88:0.2098298536,((FER_BUCAI:0.2636566822,FER_BUCAP:0.1533213122)99:0.2266917551,FER_BUCBP:0.3518966947)95:0.4518136881);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30007.treefile -m "LG+G4{1.3745}" --length 478
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30007.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30007.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:28:46 2026
+Total CPU time used: 421.930139 seconds (0h:7m:1s)
+Total wall-clock time used: 106.4482272 seconds (0h:1m:46s)
+

@@ -1,0 +1,198 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40028.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 22 sequences with 859 amino-acid sites
+Number of constant sites: 346 (= 40.2794% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 346 (= 40.2794% of all sites)
+Number of parsimony informative sites: 241
+Number of distinct site patterns: 580
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.7610
+
+ Category  Relative_rate  Proportion
+  1         0.0872         0.2500
+  2         0.3909         0.2500
+  3         0.9455         0.2500
+  4         2.5763         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13700.3718 (s.e. 524.1528)
+Unconstrained log-likelihood (without tree): -5126.6704
+Number of free parameters (#branches + #model parameters): 42
+Akaike information criterion (AIC) score: 27484.7435
+Corrected Akaike information criterion (AICc) score: 27489.1700
+Bayesian information criterion (BIC) score: 27684.4858
+
+Total tree length (sum of branch lengths): 25.6703
+Sum of internal branch lengths: 7.3106 (28.4788% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1a53_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------------1a53_
+|
+|                                  +---------1vc4_A
+|                          +-------| (100)
+|                          |       +----------TRPC_DEIRA
+|                   +------| (91)
+|                   |      +-------------TRC2_STRCO
+|               +---| (56)
+|               |   |                         +--1jcm_P
+|               |   |                   +-----| (100)
+|               |   |                   |     +--TRPC_YERPE
+|               |   |     +-------------| (100)
+|               |   |     |             +------------------TRPC_CORGL
+|               |   |  +--| (57)
+|               |   |  |  |          +---TRPC_RHIME
+|               |   |  |  |   +------| (100)
+|               |   |  |  |   |      +-----TRPC_BRAJA
+|               |   |  |  +---| (97)
+|               |   |  |      +-----------TRC2_RALSO
+|               |   +--| (56)
+|               |      |        +------TRPC_SYNY3
+|               |      +--------| (100)
+|               |               +------------TRPC_ARATH
+|            +--| (29)
+|            |  +------------------TRPG_SCHPO
+|         +--| (39)
+|         |  |          +---------TRPC_BACAA
+|         |  |       +--| (65)
+|         |  |       |  |             +---TRPC_STAEP
+|         |  |       |  +-------------| (100)
+|         |  |       |                +------TRPC_STAAC
+|         |  |  +----| (88)
+|         |  |  |    |   +--------TRPC_STRPN
+|         |  |  |    +---| (91)
+|         |  |  |        +---------TRPC_LISIN
+|         |  +--| (28)
+|         |     +--------------------TRPC_AQUAE
+|      +--| (42)
+|      |  +------------------------1i4n_A
++------| (81)
+|      +---------------------TRPC_METTM
+|
++---------------------------------TRPC_AERPE
+
+Tree in newick format:
+
+(1a53_:1.1759556999,(((((((1vc4_A:0.6786923610,TRPC_DEIRA:0.7353154160)100:0.5416489723,TRC2_STRCO:0.8957351277)91:0.4489693815,((((1jcm_P:0.2002123613,TRPC_YERPE:0.1981580544)100:0.4282742391,TRPC_CORGL:1.2259448516)100:0.9399543805,((TRPC_RHIME:0.3020471006,TRPC_BRAJA:0.4350556017)100:0.4681051705,TRC2_RALSO:0.7865377140)97:0.2696028528)57:0.1464941774,(TRPC_SYNY3:0.4532266847,TRPC_ARATH:0.8388433397)100:0.5945082529)56:0.1399611013)56:0.2573127799,TRPG_SCHPO:1.2428511870)29:0.1189976015,(((TRPC_BACAA:0.6786501575,(TRPC_STAEP:0.3054833605,TRPC_STAAC:0.4545343397)100:0.9306146846)65:0.2293101455,(TRPC_STRPN:0.5882555173,TRPC_LISIN:0.6693098021)91:0.2764181105)88:0.3677720802,TRPC_AQUAE:1.3209048053)28:0.2161353038)39:0.2210233679,1i4n_A:1.6315695089)42:0.2220665976,TRPC_METTM:1.4018094547)81:0.4934258123,TRPC_AERPE:2.1406232060);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13700.371863
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------------1a53_
+|
+|                                  +---------1vc4_A
+|                          +-------| (100)
+|                          |       +----------TRPC_DEIRA
+|                   +------| (91)
+|                   |      +-------------TRC2_STRCO
+|               +---| (56)
+|               |   |                         +--1jcm_P
+|               |   |                   +-----| (100)
+|               |   |                   |     +--TRPC_YERPE
+|               |   |     +-------------| (100)
+|               |   |     |             +------------------TRPC_CORGL
+|               |   |  +--| (57)
+|               |   |  |  |          +---TRPC_RHIME
+|               |   |  |  |   +------| (100)
+|               |   |  |  |   |      +-----TRPC_BRAJA
+|               |   |  |  +---| (97)
+|               |   |  |      +-----------TRC2_RALSO
+|               |   +--| (56)
+|               |      |        +------TRPC_SYNY3
+|               |      +--------| (100)
+|               |               +------------TRPC_ARATH
+|            +--| (29)
+|            |  +------------------TRPG_SCHPO
+|         +--| (39)
+|         |  |          +---------TRPC_BACAA
+|         |  |       +--| (65)
+|         |  |       |  |             +---TRPC_STAEP
+|         |  |       |  +-------------| (100)
+|         |  |       |                +------TRPC_STAAC
+|         |  |  +----| (88)
+|         |  |  |    |   +--------TRPC_STRPN
+|         |  |  |    +---| (91)
+|         |  |  |        +---------TRPC_LISIN
+|         |  +--| (28)
+|         |     +--------------------TRPC_AQUAE
+|      +--| (42)
+|      |  +------------------------1i4n_A
++------| (81)
+|      +---------------------TRPC_METTM
+|
++---------------------------------TRPC_AERPE
+
+
+Consensus tree in newick format: 
+
+(1a53_:1.1756524226,(((((((1vc4_A:0.6788882075,TRPC_DEIRA:0.7349932655)100:0.5415624219,TRC2_STRCO:0.8951892099)91:0.4493019068,((((1jcm_P:0.2004406612,TRPC_YERPE:0.1979267829)100:0.4279808572,TRPC_CORGL:1.2262142386)100:0.9399891351,((TRPC_RHIME:0.3017664214,TRPC_BRAJA:0.4351595903)100:0.4681196243,TRC2_RALSO:0.7861988941)97:0.2694742684)57:0.1464898357,(TRPC_SYNY3:0.4528719233,TRPC_ARATH:0.8390773711)100:0.5946601940)56:0.1395826032)56:0.2576589384,TRPG_SCHPO:1.2424987879)29:0.1189150744,(((TRPC_BACAA:0.6788023184,(TRPC_STAEP:0.3060197235,TRPC_STAAC:0.4541526280)100:0.9304467587)65:0.2291158354,(TRPC_STRPN:0.5882469109,TRPC_LISIN:0.6692434732)91:0.2765762945)88:0.3674412862,TRPC_AQUAE:1.3210305043)28:0.2161791366)39:0.2209887442,1i4n_A:1.6310891112)42:0.2222478387,TRPC_METTM:1.4013373728)81:0.4938573138,TRPC_AERPE:2.1402399222);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB40028.treefile -m "LG+G4{0.760965}" --length 859
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40028.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40028.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:45:37 2026
+Total CPU time used: 261.869259 seconds (0h:4m:21s)
+Total wall-clock time used: 66.25051188 seconds (0h:1m:6s)
+

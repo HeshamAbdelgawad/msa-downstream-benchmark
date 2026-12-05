@@ -1,0 +1,475 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20039.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 91 sequences with 602 amino-acid sites
+Number of constant sites: 90 (= 14.9502% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 90 (= 14.9502% of all sites)
+Number of parsimony informative sites: 443
+Number of distinct site patterns: 577
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8191
+
+ Category  Relative_rate  Proportion
+  1         0.0996         0.2500
+  2         0.4147         0.2500
+  3         0.9621         0.2500
+  4         2.5235         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -49020.8907 (s.e. 1667.1579)
+Unconstrained log-likelihood (without tree): -3813.0922
+Number of free parameters (#branches + #model parameters): 180
+Akaike information criterion (AIC) score: 98401.7814
+Corrected Akaike information criterion (AICc) score: 98556.5557
+Bayesian information criterion (BIC) score: 99193.8277
+
+Total tree length (sum of branch lengths): 96.1988
+Sum of internal branch lengths: 32.0822 (33.3499% of tree length)
+
+WARNING: 3 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '4enl_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--4enl_
+|
++--ENO1_CANAL
+|
+|  +--ENO_ALTAL
++--| (75)
+   |  +--ERR1_YEAST
+   +--| (51)
+      |     +--EN11_SCHPO
+      |  +--| (100)
+      |  |  +--EN12_SCHPO
+      +--| (71)
+         |     +--ENO_NEOFR
+         |  +--| (55)
+         |  |  +--ENO_CUNEL
+         +--| (100)
+            |        +--ENO_CAEEL
+            |     +--| (50)
+            |     |  |  +--ENOA_ALLMI
+            |     |  +--| (42)
+            |     |     |  +--ENO_DROME
+            |     |     +--| (96)
+            |     |        +--ENO_HOMGA
+            |  +--| (59)
+            |  |  |  +--ENO_FASHE
+            |  |  +--| (100)
+            |  |     +--ENO_SCHJA
+            +--| (100)
+               |  +--ENO_LOLPE
+               +--| (53)
+                  |     +--ENO1_HEVBR
+                  |  +--| (81)
+                  |  |  +--ENO_CHLRE
+                  +--| (88)
+                     |     +--ENO_PLAFA
+                     |  +--| (70)
+                     |  |  |           +--ENO_METJA
+                     |  |  |        +--| (64)
+                     |  |  |        |  +--ENO_PYRAB
+                     |  |  |     +--| (49)
+                     |  |  |     |  |  +--ENO_METAC
+                     |  |  |     |  +--| (64)
+                     |  |  |     |     |        +--ENO_SULTO
+                     |  |  |     |     |     +--| (100)
+                     |  |  |     |     |     |  +--ENO_SULSO
+                     |  |  |     |     |  +--| (100)
+                     |  |  |     |     |  |  +--ENO_AERPE
+                     |  |  |     |     +--| (87)
+                     |  |  |     |        |     +--ENO_METTH
+                     |  |  |     |        |  +--| (69)
+                     |  |  |     |        |  |  |                            +--------------1fhu_A
+                     |  |  |     |        |  |  |                         +--| (55)
+                     |  |  |     |        |  |  |                         |  +-------1jpd_X
+                     |  |  |     |        |  |  |                 +-------| (66)
+                     |  |  |     |        |  |  |                 |       |          +-----------------1bqg_
+                     |  |  |     |        |  |  |                 |       +----------| (95)
+                     |  |  |     |        |  |  |                 |                  +----------2mnr_
+                     |  |  |     |        |  |  +-----------------| (97)
+                     |  |  |     |        |  |                    +----------------1kcz_A
+                     |  |  |     |        +--| (93)
+                     |  |  |     |           |     +--ENO_PYRAE
+                     |  |  |     |           |  +--| (89)
+                     |  |  |     |           |  |  +--ENO_THEAC
+                     |  |  |     |           +--| (25)
+                     |  |  |     |              |  +--ENO_HALN1
+                     |  |  |     |              +--| (91)
+                     |  |  |     |                 +--ENO_HALMA
+                     |  |  |  +--| (53)
+                     |  |  |  |  +--ENO_METKA
+                     |  |  +--| (100)
+                     |  |     |              +--ENO_SYNY3
+                     |  |     |           +--| (100)
+                     |  |     |           |  |  +--ENO_SYNEL
+                     |  |     |           |  +--| (72)
+                     |  |     |           |     +--ENO_ANASP
+                     |  |     |        +--| (60)
+                     |  |     |        |  |     +--ENO_CHLCV
+                     |  |     |        |  |  +--| (88)
+                     |  |     |        |  |  |  +--ENO_CHLTR
+                     |  |     |        |  +--| (100)
+                     |  |     |        |     +--ENO_CHLPN
+                     |  |     |     +--| (61)
+                     |  |     |     |  |           +--ENO_THETN
+                     |  |     |     |  |        +--| (97)
+                     |  |     |     |  |        |  |  +--ENO_CLOPE
+                     |  |     |     |  |        |  +--| (93)
+                     |  |     |     |  |        |     +--ENO_CLOAB
+                     |  |     |     |  |     +--| (76)
+                     |  |     |     |  |     |  |           +--ENO_BACHD
+                     |  |     |     |  |     |  |        +--| (94)
+                     |  |     |     |  |     |  |        |  +--ENO_LISMO
+                     |  |     |     |  |     |  |     +--| (61)
+                     |  |     |     |  |     |  |     |  +--ENO_ENTFA
+                     |  |     |     |  |     |  |  +--| (92)
+                     |  |     |     |  |     |  |  |  |     +--ENO_BACFR
+                     |  |     |     |  |     |  |  |  |  +--| (97)
+                     |  |     |     |  |     |  |  |  |  |  |  +--ENO_STAAM
+                     |  |     |     |  |     |  |  |  |  |  +--| (89)
+                     |  |     |     |  |     |  |  |  |  |     +--ENOA_LACLA
+                     |  |     |     |  |     |  |  |  +--| (63)
+                     |  |     |     |  |     |  |  |     +--ENOA_LACPL
+                     |  |     |     |  |     |  +--| (39)
+                     |  |     |     |  |     |     |        +--ENO_LEPIN
+                     |  |     |     |  |     |     |     +--| (80)
+                     |  |     |     |  |     |     |     |  |  +--ENO_BORBU
+                     |  |     |     |  |     |     |     |  +--| (78)
+                     |  |     |     |  |     |     |     |     +--ENO2_CHLTE
+                     |  |     |     |  |     |     |  +--| (45)
+                     |  |     |     |  |     |     |  |  |              +--ENO_RALSO
+                     |  |     |     |  |     |     |  |  |           +--| (58)
+                     |  |     |     |  |     |     |  |  |           |  +--ENO_NEIMA
+                     |  |     |     |  |     |     |  |  |        +--| (82)
+                     |  |     |     |  |     |     |  |  |        |  +--ENO_NITEU
+                     |  |     |     |  |     |     |  |  |     +--| (71)
+                     |  |     |     |  |     |     |  |  |     |  |  +--ENO1_PSESM
+                     |  |     |     |  |     |     |  |  |     |  +--| (100)
+                     |  |     |     |  |     |     |  |  |     |     |  +--ENO_AERHY
+                     |  |     |     |  |     |     |  |  |     |     +--| (100)
+                     |  |     |     |  |     |     |  |  |     |        |     +--ENO_BUCAI
+                     |  |     |     |  |     |     |  |  |     |        |  +--| (40)
+                     |  |     |     |  |     |     |  |  |     |        |  |  +--ENO_WIGBR
+                     |  |     |     |  |     |     |  |  |     |        +--| (100)
+                     |  |     |     |  |     |     |  |  |     |           +--ENO_BUCBP
+                     |  |     |     |  |     |     |  |  |  +--| (85)
+                     |  |     |     |  |     |     |  |  |  |  +--ENO_XANAC
+                     |  |     |     |  |     |     |  |  +--| (83)
+                     |  |     |     |  |     |     |  |     |           +--ENO_AGRT5
+                     |  |     |     |  |     |     |  |     |        +--| (86)
+                     |  |     |     |  |     |     |  |     |        |  +--ENO_BARHE
+                     |  |     |     |  |     |     |  |     |     +--| (86)
+                     |  |     |     |  |     |     |  |     |     |  +--ENO_CAUCR
+                     |  |     |     |  |     |     |  |     |  +--| (60)
+                     |  |     |     |  |     |     |  |     |  |  +--ENO2_STRCO
+                     |  |     |     |  |     |     |  |     +--| (98)
+                     |  |     |     |  |     |     |  |        +--ENO_ZYMMO
+                     |  |     |     |  |     |     +--| (50)
+                     |  |     |     |  |     |        +--ENO_FUSNN
+                     |  |     |     |  |  +--| (58)
+                     |  |     |     |  |  |  |  +--ENO_DESVM
+                     |  |     |     |  |  |  +--| (85)
+                     |  |     |     |  |  |     +--ENO_TREPA
+                     |  |     |     |  +--| (53)
+                     |  |     |     |     |        +--ENO_AQUAE
+                     |  |     |     |     |     +--| (68)
+                     |  |     |     |     |     |  +--ENO_THEMA
+                     |  |     |     |     |  +--| (45)
+                     |  |     |     |     |  |  +--ENO_DEIRA
+                     |  |     |     |     +--| (36)
+                     |  |     |     |        |     +--ENO_CAMJE
+                     |  |     |     |        |  +--| (100)
+                     |  |     |     |        |  |  +--ENO_HELPJ
+                     |  |     |     |        +--| (85)
+                     |  |     |     |           |           +--ENO_MYCPN
+                     |  |     |     |           |        +--| (100)
+                     |  |     |     |           |        |  +--ENO_MYCGE
+                     |  |     |     |           |     +--| (91)
+                     |  |     |     |           |     |  +--ENO_MYCPE
+                     |  |     |     |           |  +--| (80)
+                     |  |     |     |           |  |  +--ENO_UREPA
+                     |  |     |     |           +--| (78)
+                     |  |     |     |              +--ENO_MYCPU
+                     |  |     |  +--| (80)
+                     |  |     |  |  |     +--ENO1_CHLTE
+                     |  |     |  |  |  +--| (90)
+                     |  |     |  |  |  |  +--ENO2_PSESM
+                     |  |     |  |  +--| (87)
+                     |  |     |  |     |  +--ENOB_LACPL
+                     |  |     |  |     +--| (100)
+                     |  |     |  |        +--ENOB_LACLA
+                     |  |     +--| (88)
+                     |  |        |        +--ENO1_STRCO
+                     |  |        |     +--| (64)
+                     |  |        |     |  +--ENO_MYCLE
+                     |  |        |  +--| (81)
+                     |  |        |  |  +--ENO_COREF
+                     |  |        +--| (92)
+                     |  |           +--ENO_BIFLO
+                     +--| (62)
+                        |  +--ENO_MASBA
+                        +--| (97)
+                           +--ENO1_ENTHI
+
+Tree in newick format:
+
+(4enl_:0.1238307458,ENO1_CANAL:0.1730398399,(ENO_ALTAL:0.2342480264,(ERR1_YEAST:0.3317241785,((EN11_SCHPO:0.1460051203,EN12_SCHPO:0.4022235660)100:0.1739573055,((ENO_NEOFR:0.1602669601,ENO_CUNEL:0.1818837751)55:0.0319248567,(((ENO_CAEEL:0.2223192267,(ENOA_ALLMI:0.1996715880,(ENO_DROME:0.1586452143,ENO_HOMGA:0.1597086019)96:0.0698435366)42:0.0231998027)50:0.0186135711,(ENO_FASHE:0.2544799112,ENO_SCHJA:0.1300193640)100:0.0836838597)59:0.0224286554,(ENO_LOLPE:0.1985563022,((ENO1_HEVBR:0.2057091954,ENO_CHLRE:0.2681003865)81:0.0785447049,((ENO_PLAFA:0.2763617145,((((ENO_METJA:0.2739962327,ENO_PYRAB:0.1978936808)64:0.0869610280,(ENO_METAC:0.4111013707,(((ENO_SULTO:0.2875382854,ENO_SULSO:0.4320064848)100:0.4990752420,ENO_AERPE:0.4588421749)100:0.2721216715,((ENO_METTH:0.1154197306,(((1fhu_A:8.7162219181,1jpd_X:4.7712156294)55:2.0121801160,(1bqg_:9.9999981170,2mnr_:6.3482578719)95:6.4490843840)66:4.4396494340,1kcz_A:9.8029511900)97:9.9999981660)69:0.3454708595,((ENO_PYRAE:0.9429881527,ENO_THEAC:0.8836973470)89:0.2140852332,(ENO_HALN1:0.2336585282,ENO_HALMA:0.2542219763)91:0.4900742912)25:0.0824766684)93:0.6633112969)87:0.0943026414)64:0.0574828767)49:0.0508311052,ENO_METKA:0.3614630950)53:0.0802144523,(((((ENO_SYNY3:0.2242924465,(ENO_SYNEL:0.1924127100,ENO_ANASP:0.1887389819)72:0.0561440578)100:0.1819862029,((ENO_CHLCV:0.0864039553,ENO_CHLTR:0.1826511752)88:0.0585507262,ENO_CHLPN:0.1819732297)100:0.5098637784)60:0.0612077609,((((ENO_THETN:0.1493863874,(ENO_CLOPE:0.1984331639,ENO_CLOAB:0.1538895717)93:0.0780012917)97:0.0883403250,((((ENO_BACHD:0.1572953988,ENO_LISMO:0.1327681066)94:0.0709665193,ENO_ENTFA:0.1362054724)61:0.0350606954,((ENO_BACFR:0.3310195069,(ENO_STAAM:0.1378215555,ENOA_LACLA:0.1531264822)89:0.0407449628)97:0.0908576964,ENOA_LACPL:0.3196161817)63:0.0250852215)92:0.0980963625,(((ENO_LEPIN:0.3113845808,(ENO_BORBU:0.2990968112,ENO2_CHLTE:0.2896301812)78:0.0475214698)80:0.0339884699,(((((ENO_RALSO:0.1617851528,ENO_NEIMA:0.2442554516)58:0.0400725507,ENO_NITEU:0.3031690915)82:0.0597892089,(ENO1_PSESM:0.1926057482,(ENO_AERHY:0.0970964421,((ENO_BUCAI:0.1918129742,ENO_WIGBR:0.3540060881)40:0.0604942780,ENO_BUCBP:0.3703286221)100:0.1440411964)100:0.1438864298)100:0.2062896418)71:0.0416545990,ENO_XANAC:0.4094787179)85:0.0306470414,((((ENO_AGRT5:0.0967546920,ENO_BARHE:0.2658417201)86:0.0662978507,ENO_CAUCR:0.2281685400)86:0.0687233147,ENO2_STRCO:0.5008481988)60:0.0389342802,ENO_ZYMMO:0.2712704290)98:0.1213488422)83:0.0534499317)45:0.0197786359,ENO_FUSNN:0.3661847620)50:0.0293387754)39:0.0121238238)76:0.0575824088,(ENO_DESVM:0.3833857213,ENO_TREPA:0.4937239450)85:0.0967340564)58:0.0621642432,(((ENO_AQUAE:0.3124642909,ENO_THEMA:0.2709639359)68:0.0631045490,ENO_DEIRA:0.4224453885)45:0.0132844579,((ENO_CAMJE:0.3468357069,ENO_HELPJ:0.3245258193)100:0.1956313564,((((ENO_MYCPN:0.1238265443,ENO_MYCGE:0.1580293347)100:0.2226589105,ENO_MYCPE:0.3748430471)91:0.1366844376,ENO_UREPA:0.7600126465)80:0.1242598044,ENO_MYCPU:0.4894667982)78:0.0620658689)85:0.0978376140)36:0.0287104476)53:0.0531455658)61:0.0293963105,((ENO1_CHLTE:0.4469614517,ENO2_PSESM:0.4818485088)90:0.0910087272,(ENOB_LACPL:0.4246903369,ENOB_LACLA:0.2572335405)100:0.3506453928)87:0.0720176908)80:0.0636524663,(((ENO1_STRCO:0.2177427024,ENO_MYCLE:0.3580803175)64:0.0611646874,ENO_COREF:0.2095502336)81:0.0767356987,ENO_BIFLO:0.4765104525)92:0.0676421686)88:0.1203414230)100:0.3746904096)70:0.0514544006,(ENO_MASBA:0.2561724062,ENO1_ENTHI:0.3292783844)97:0.1115390225)62:0.0668471243)88:0.0422873062)53:0.0148710060)100:0.1144735045)100:0.0981575720)71:0.0506980958)51:0.0129295550)75:0.0449735312);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -49020.950971
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--4enl_
+|
++--ENO1_CANAL
+|
+|  +--ENO_ALTAL
++--| (75)
+   |  +--ERR1_YEAST
+   +--| (51)
+      |     +--EN11_SCHPO
+      |  +--| (100)
+      |  |  +--EN12_SCHPO
+      +--| (71)
+         |     +--ENO_NEOFR
+         |  +--| (55)
+         |  |  +--ENO_CUNEL
+         +--| (100)
+            |        +--ENO_CAEEL
+            |     +--| (50)
+            |     |  |  +--ENOA_ALLMI
+            |     |  +--| (42)
+            |     |     |  +--ENO_DROME
+            |     |     +--| (96)
+            |     |        +--ENO_HOMGA
+            |  +--| (59)
+            |  |  |  +--ENO_FASHE
+            |  |  +--| (100)
+            |  |     +--ENO_SCHJA
+            +--| (100)
+               |  +--ENO_LOLPE
+               +--| (53)
+                  |     +--ENO1_HEVBR
+                  |  +--| (81)
+                  |  |  +--ENO_CHLRE
+                  +--| (88)
+                     |     +--ENO_PLAFA
+                     |  +--| (70)
+                     |  |  |           +--ENO_METJA
+                     |  |  |        +--| (64)
+                     |  |  |        |  +--ENO_PYRAB
+                     |  |  |     +--| (49)
+                     |  |  |     |  |  +--ENO_METAC
+                     |  |  |     |  +--| (64)
+                     |  |  |     |     |        +--ENO_SULTO
+                     |  |  |     |     |     +--| (100)
+                     |  |  |     |     |     |  +--ENO_SULSO
+                     |  |  |     |     |  +--| (100)
+                     |  |  |     |     |  |  +--ENO_AERPE
+                     |  |  |     |     +--| (87)
+                     |  |  |     |        |        +--ENO_METTH
+                     |  |  |     |        |     +--| (69)
+                     |  |  |     |        |     |  |                            +--------------1fhu_A
+                     |  |  |     |        |     |  |                         +--| (55)
+                     |  |  |     |        |     |  |                         |  +-------1jpd_X
+                     |  |  |     |        |     |  |                 +-------| (66)
+                     |  |  |     |        |     |  |                 |       |          +-----------------1bqg_
+                     |  |  |     |        |     |  |                 |       +----------| (95)
+                     |  |  |     |        |     |  |                 |                  +----------2mnr_
+                     |  |  |     |        |     |  +-----------------| (97)
+                     |  |  |     |        |     |                    +----------------1kcz_A
+                     |  |  |     |        |  +--| (27)
+                     |  |  |     |        |  |  |  +--ENO_HALN1
+                     |  |  |     |        |  |  +--| (91)
+                     |  |  |     |        |  |     +--ENO_HALMA
+                     |  |  |     |        +--| (93)
+                     |  |  |     |           |  +--ENO_PYRAE
+                     |  |  |     |           +--| (89)
+                     |  |  |     |              +--ENO_THEAC
+                     |  |  |  +--| (53)
+                     |  |  |  |  +--ENO_METKA
+                     |  |  +--| (100)
+                     |  |     |              +--ENO_SYNY3
+                     |  |     |           +--| (100)
+                     |  |     |           |  |  +--ENO_SYNEL
+                     |  |     |           |  +--| (72)
+                     |  |     |           |     +--ENO_ANASP
+                     |  |     |        +--| (60)
+                     |  |     |        |  |     +--ENO_CHLCV
+                     |  |     |        |  |  +--| (88)
+                     |  |     |        |  |  |  +--ENO_CHLTR
+                     |  |     |        |  +--| (100)
+                     |  |     |        |     +--ENO_CHLPN
+                     |  |     |     +--| (61)
+                     |  |     |     |  |           +--ENO_THETN
+                     |  |     |     |  |        +--| (97)
+                     |  |     |     |  |        |  |  +--ENO_CLOPE
+                     |  |     |     |  |        |  +--| (93)
+                     |  |     |     |  |        |     +--ENO_CLOAB
+                     |  |     |     |  |     +--| (76)
+                     |  |     |     |  |     |  |           +--ENO_BACHD
+                     |  |     |     |  |     |  |        +--| (94)
+                     |  |     |     |  |     |  |        |  +--ENO_LISMO
+                     |  |     |     |  |     |  |     +--| (61)
+                     |  |     |     |  |     |  |     |  +--ENO_ENTFA
+                     |  |     |     |  |     |  |  +--| (92)
+                     |  |     |     |  |     |  |  |  |     +--ENO_BACFR
+                     |  |     |     |  |     |  |  |  |  +--| (97)
+                     |  |     |     |  |     |  |  |  |  |  |  +--ENO_STAAM
+                     |  |     |     |  |     |  |  |  |  |  +--| (89)
+                     |  |     |     |  |     |  |  |  |  |     +--ENOA_LACLA
+                     |  |     |     |  |     |  |  |  +--| (63)
+                     |  |     |     |  |     |  |  |     +--ENOA_LACPL
+                     |  |     |     |  |     |  +--| (39)
+                     |  |     |     |  |     |     |        +--ENO_LEPIN
+                     |  |     |     |  |     |     |     +--| (80)
+                     |  |     |     |  |     |     |     |  |  +--ENO_BORBU
+                     |  |     |     |  |     |     |     |  +--| (78)
+                     |  |     |     |  |     |     |     |     +--ENO2_CHLTE
+                     |  |     |     |  |     |     |  +--| (45)
+                     |  |     |     |  |     |     |  |  |              +--ENO_RALSO
+                     |  |     |     |  |     |     |  |  |           +--| (58)
+                     |  |     |     |  |     |     |  |  |           |  +--ENO_NEIMA
+                     |  |     |     |  |     |     |  |  |        +--| (82)
+                     |  |     |     |  |     |     |  |  |        |  +--ENO_NITEU
+                     |  |     |     |  |     |     |  |  |     +--| (71)
+                     |  |     |     |  |     |     |  |  |     |  |  +--ENO1_PSESM
+                     |  |     |     |  |     |     |  |  |     |  +--| (100)
+                     |  |     |     |  |     |     |  |  |     |     |  +--ENO_AERHY
+                     |  |     |     |  |     |     |  |  |     |     +--| (100)
+                     |  |     |     |  |     |     |  |  |     |        |     +--ENO_BUCAI
+                     |  |     |     |  |     |     |  |  |     |        |  +--| (40)
+                     |  |     |     |  |     |     |  |  |     |        |  |  +--ENO_WIGBR
+                     |  |     |     |  |     |     |  |  |     |        +--| (100)
+                     |  |     |     |  |     |     |  |  |     |           +--ENO_BUCBP
+                     |  |     |     |  |     |     |  |  |  +--| (85)
+                     |  |     |     |  |     |     |  |  |  |  +--ENO_XANAC
+                     |  |     |     |  |     |     |  |  +--| (83)
+                     |  |     |     |  |     |     |  |     |           +--ENO_AGRT5
+                     |  |     |     |  |     |     |  |     |        +--| (86)
+                     |  |     |     |  |     |     |  |     |        |  +--ENO_BARHE
+                     |  |     |     |  |     |     |  |     |     +--| (86)
+                     |  |     |     |  |     |     |  |     |     |  +--ENO_CAUCR
+                     |  |     |     |  |     |     |  |     |  +--| (60)
+                     |  |     |     |  |     |     |  |     |  |  +--ENO2_STRCO
+                     |  |     |     |  |     |     |  |     +--| (98)
+                     |  |     |     |  |     |     |  |        +--ENO_ZYMMO
+                     |  |     |     |  |     |     +--| (50)
+                     |  |     |     |  |     |        +--ENO_FUSNN
+                     |  |     |     |  |  +--| (58)
+                     |  |     |     |  |  |  |  +--ENO_DESVM
+                     |  |     |     |  |  |  +--| (85)
+                     |  |     |     |  |  |     +--ENO_TREPA
+                     |  |     |     |  +--| (53)
+                     |  |     |     |     |        +--ENO_AQUAE
+                     |  |     |     |     |     +--| (68)
+                     |  |     |     |     |     |  +--ENO_THEMA
+                     |  |     |     |     |  +--| (45)
+                     |  |     |     |     |  |  +--ENO_DEIRA
+                     |  |     |     |     +--| (36)
+                     |  |     |     |        |     +--ENO_CAMJE
+                     |  |     |     |        |  +--| (100)
+                     |  |     |     |        |  |  +--ENO_HELPJ
+                     |  |     |     |        +--| (85)
+                     |  |     |     |           |           +--ENO_MYCPN
+                     |  |     |     |           |        +--| (100)
+                     |  |     |     |           |        |  +--ENO_MYCGE
+                     |  |     |     |           |     +--| (91)
+                     |  |     |     |           |     |  +--ENO_MYCPE
+                     |  |     |     |           |  +--| (80)
+                     |  |     |     |           |  |  +--ENO_UREPA
+                     |  |     |     |           +--| (78)
+                     |  |     |     |              +--ENO_MYCPU
+                     |  |     |  +--| (80)
+                     |  |     |  |  |     +--ENO1_CHLTE
+                     |  |     |  |  |  +--| (90)
+                     |  |     |  |  |  |  +--ENO2_PSESM
+                     |  |     |  |  +--| (87)
+                     |  |     |  |     |  +--ENOB_LACPL
+                     |  |     |  |     +--| (100)
+                     |  |     |  |        +--ENOB_LACLA
+                     |  |     +--| (88)
+                     |  |        |        +--ENO1_STRCO
+                     |  |        |     +--| (64)
+                     |  |        |     |  +--ENO_MYCLE
+                     |  |        |  +--| (81)
+                     |  |        |  |  +--ENO_COREF
+                     |  |        +--| (92)
+                     |  |           +--ENO_BIFLO
+                     +--| (62)
+                        |  +--ENO_MASBA
+                        +--| (97)
+                           +--ENO1_ENTHI
+
+
+Consensus tree in newick format: 
+
+(4enl_:0.1238801372,ENO1_CANAL:0.1731010941,(ENO_ALTAL:0.2343667609,(ERR1_YEAST:0.3318938747,((EN11_SCHPO:0.1460960306,EN12_SCHPO:0.4024114376)100:0.1740192251,((ENO_NEOFR:0.1603590992,ENO_CUNEL:0.1819298941)55:0.0319501923,(((ENO_CAEEL:0.2223693388,(ENOA_ALLMI:0.1997311340,(ENO_DROME:0.1587342805,ENO_HOMGA:0.1597400720)96:0.0698955333)42:0.0232084438)50:0.0186219642,(ENO_FASHE:0.2546250437,ENO_SCHJA:0.1300828363)100:0.0837368184)59:0.0224445408,(ENO_LOLPE:0.1986848069,((ENO1_HEVBR:0.2058071246,ENO_CHLRE:0.2681262445)81:0.0785318406,((ENO_PLAFA:0.2765111714,((((ENO_METJA:0.2734683097,ENO_PYRAB:0.1982285551)64:0.0872809161,(ENO_METAC:0.4092215965,(((ENO_SULTO:0.2862561031,ENO_SULSO:0.4338085482)100:0.4972642511,ENO_AERPE:0.4591436899)100:0.2695588149,(((ENO_METTH:0.2064408963,(((1fhu_A:8.6614053045,1jpd_X:4.8142906582)55:2.0226390940,(1bqg_:9.9999985641,2mnr_:6.3327461581)95:6.5052850452)66:4.4707250451,1kcz_A:9.5171173150)97:9.9999989498)69:0.2743965496,(ENO_HALN1:0.2350809651,ENO_HALMA:0.2548049632)91:0.5128714781)27:0.0537046633,(ENO_PYRAE:0.9409404089,ENO_THEAC:0.8805150300)89:0.2222008278)93:0.6535074613)87:0.0982756418)64:0.0583583813)49:0.0509913764,ENO_METKA:0.3616254197)53:0.0810338913,(((((ENO_SYNY3:0.2244259299,(ENO_SYNEL:0.1924723466,ENO_ANASP:0.1888593834)72:0.0561698268)100:0.1821038427,((ENO_CHLCV:0.0864388296,ENO_CHLTR:0.1827113514)88:0.0585864751,ENO_CHLPN:0.1820462907)100:0.5101016205)60:0.0612977173,((((ENO_THETN:0.1494196845,(ENO_CLOPE:0.1985322959,ENO_CLOAB:0.1539313313)93:0.0780416660)97:0.0883398840,((((ENO_BACHD:0.1574017430,ENO_LISMO:0.1328468780)94:0.0709892800,ENO_ENTFA:0.1363176804)61:0.0350928964,((ENO_BACFR:0.3311762489,(ENO_STAAM:0.1378981294,ENOA_LACLA:0.1532163458)89:0.0407397596)97:0.0909050534,ENOA_LACPL:0.3197425122)63:0.0251368072)92:0.0981225700,(((ENO_LEPIN:0.3115924476,(ENO_BORBU:0.2992296287,ENO2_CHLTE:0.2897804374)78:0.0475504694)80:0.0339769057,(((((ENO_RALSO:0.1618551046,ENO_NEIMA:0.2443497889)58:0.0400866493,ENO_NITEU:0.3032589531)82:0.0598392963,(ENO1_PSESM:0.1927133161,(ENO_AERHY:0.0971491677,((ENO_BUCAI:0.1919122291,ENO_WIGBR:0.3541877618)40:0.0605279350,ENO_BUCBP:0.3705087268)100:0.1441199732)100:0.1439427989)100:0.2063834508)71:0.0416523701,ENO_XANAC:0.4096780608)85:0.0306632828,((((ENO_AGRT5:0.0967791537,ENO_BARHE:0.2659918769)86:0.0663266290,ENO_CAUCR:0.2282771171)86:0.0687163693,ENO2_STRCO:0.5011029356)60:0.0389721143,ENO_ZYMMO:0.2713446113)98:0.1214884232)83:0.0535050048)45:0.0197763121,ENO_FUSNN:0.3664507635)50:0.0293700439)39:0.0121439602)76:0.0575989656,(ENO_DESVM:0.3836353487,ENO_TREPA:0.4939180375)85:0.0967333697)58:0.0623102682,(((ENO_AQUAE:0.3126723206,ENO_THEMA:0.2710298339)68:0.0631974153,ENO_DEIRA:0.4224293886)45:0.0132683582,((ENO_CAMJE:0.3469566702,ENO_HELPJ:0.3247298495)100:0.1957317286,((((ENO_MYCPN:0.1238828313,ENO_MYCGE:0.1581012068)100:0.2226638084,ENO_MYCPE:0.3751100375)91:0.1370638996,ENO_UREPA:0.7600764882)80:0.1241036059,ENO_MYCPU:0.4898621611)78:0.0619289456)85:0.0978041807)36:0.0286905505)53:0.0532415623)61:0.0293071400,((ENO1_CHLTE:0.4467815803,ENO2_PSESM:0.4822632767)90:0.0911420096,(ENOB_LACPL:0.4248091912,ENOB_LACLA:0.2574308283)100:0.3507594581)87:0.0719492271)80:0.0635467623,(((ENO1_STRCO:0.2177981700,ENO_MYCLE:0.3582712425)64:0.0612639712,ENO_COREF:0.2096487125)81:0.0768942454,ENO_BIFLO:0.4763277041)92:0.0679425383)88:0.1203625150)100:0.3744568412)70:0.0513275622,(ENO_MASBA:0.2563054461,ENO1_ENTHI:0.3293549383)97:0.1115927971)62:0.0668484017)88:0.0423781719)53:0.0148695998)100:0.1145418395)100:0.0982211162)71:0.0507204535)51:0.0129387679)75:0.0449877495);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB20039.treefile -m "LG+G4{0.819121}" --length 602
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20039.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20039.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:49:47 2026
+Total CPU time used: 2005.432853 seconds (0h:33m:25s)
+Total wall-clock time used: 508.329284 seconds (0h:8m:28s)
+

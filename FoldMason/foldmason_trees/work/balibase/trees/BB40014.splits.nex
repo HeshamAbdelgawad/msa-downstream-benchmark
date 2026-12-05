@@ -1,0 +1,61 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=9;
+TAXLABELS
+[1] '1bqb_A'
+[2] 'SEPA_STAEP'
+[3] '1esp_'
+[4] 'NPRS_BACST'
+[5] 'PRT1_ERWCA'
+[6] '1ezm_'
+[7] 'PROA_LEGLO'
+[8] 'HAPT_VIBCH'
+[9] 'PRZN_RENSA'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=9 nsplits=37;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	64	 3 4,
+	100	 5,
+	100	 9,
+	20	 5 9,
+	4	 3 4 5 9,
+	100	 6,
+	100	 7,
+	57	 6 7,
+	100	 8,
+	100	 6 7 8,
+	100	 1 2,
+	100	 1,
+	20	 1 2 3 4,
+	34	 1 2 5 9,
+	42	 1 2 9,
+	41	 6 8,
+	45	 5 6 7 8,
+	22	 3 6 7 8,
+	5	 6 7 8 9,
+	5	 1 2 3,
+	2	 7 8,
+	9	 1 2 5,
+	2	 3 4 5,
+	0	 3 5,
+	3	 4 9,
+	17	 3 4 9,
+	1	 1 2 4 5,
+	2	 4 6 7 8,
+	1	 1 2 3 9,
+	4	 3 9,
+	0	 4 5 9,
+	1	 4 5,
+	0	 1 2 4 9,
+	0	 1 2 3 5,
+;
+END; [Splits]
+

@@ -1,0 +1,150 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB11019.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 10 sequences with 482 amino-acid sites
+Number of constant sites: 62 (= 12.8631% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 62 (= 12.8631% of all sites)
+Number of parsimony informative sites: 231
+Number of distinct site patterns: 456
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.2733
+
+ Category  Relative_rate  Proportion
+  1         0.3239         0.2500
+  2         0.6812         0.2500
+  3         1.0755         0.2500
+  4         1.9194         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9038.8401 (s.e. 196.7421)
+Unconstrained log-likelihood (without tree): -2928.1059
+Number of free parameters (#branches + #model parameters): 18
+Akaike information criterion (AIC) score: 18113.6802
+Corrected Akaike information criterion (AICc) score: 18115.1575
+Bayesian information criterion (BIC) score: 18188.8832
+
+Total tree length (sum of branch lengths): 19.1169
+Sum of internal branch lengths: 2.5604 (13.3936% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ped_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------------1ped_A
+|
++----------------------2ohx_A
+|
+|     +-----------------1e3j_A
+|  +--| (49)
+|  |  +------------------------------1kol_A
++--| (40)
+   |    +---------------------1vj0_A
+   +----| (78)
+        |                     +---------------------1gu7_A
+        |            +--------| (90)
+        |            |        +------------------------------1vj1_A
+        |         +--| (40)
+        |         |  |     +-----------------1iyz_A
+        |         |  +-----| (86)
+        |         |        +--------------------------------1o89_A
+        +---------| (99)
+                  +--------------------------1qor_A
+
+Tree in newick format:
+
+(1ped_A:1.7249918460,2ohx_A:1.5170754357,((1e3j_A:1.1875729163,1kol_A:2.0603270493)49:0.2486678183,(1vj0_A:1.4746177121,(((1gu7_A:1.4447959663,1vj1_A:2.0035482699)90:0.6001601817,(1iyz_A:1.1993260019,1o89_A:2.1585404286)86:0.4378376227)40:0.0558018267,1qor_A:1.7856798939)99:0.6780364219)78:0.3750119977)40:0.1649259888);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9038.840000
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------------1ped_A
+|
++----------------------2ohx_A
+|
+|     +-----------------1e3j_A
+|  +--| (49)
+|  |  +------------------------------1kol_A
++--| (40)
+   |    +---------------------1vj0_A
+   +----| (78)
+        |                     +---------------------1gu7_A
+        |            +--------| (90)
+        |            |        +------------------------------1vj1_A
+        |         +--| (40)
+        |         |  |     +-----------------1iyz_A
+        |         |  +-----| (86)
+        |         |        +--------------------------------1o89_A
+        +---------| (99)
+                  +--------------------------1qor_A
+
+
+Consensus tree in newick format: 
+
+(1ped_A:1.7255250680,2ohx_A:1.5178276479,((1e3j_A:1.1882572715,1kol_A:2.0616265703)49:0.2474633209,(1vj0_A:1.4751635242,(((1gu7_A:1.4456786405,1vj1_A:2.0053177272)90:0.6009655956,(1iyz_A:1.2001477718,1o89_A:2.1605251352)86:0.4376832684)40:0.0554948143,1qor_A:1.7869771555)99:0.6784518796)78:0.3747483208)40:0.1643463718);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB11019.treefile -m "LG+G4{2.27327}" --length 482
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB11019.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB11019.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 23:30:02 2026
+Total CPU time used: 76.112801 seconds (0h:1m:16s)
+Total wall-clock time used: 19.40369821 seconds (0h:0m:19s)
+

@@ -1,0 +1,371 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20014.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 65 sequences with 1090 amino-acid sites
+Number of constant sites: 263 (= 24.1284% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 263 (= 24.1284% of all sites)
+Number of parsimony informative sites: 423
+Number of distinct site patterns: 900
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0715
+
+ Category  Relative_rate  Proportion
+  1         0.1510         0.2500
+  2         0.4972         0.2500
+  3         1.0109         0.2500
+  4         2.3409         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30466.7235 (s.e. 1219.3586)
+Unconstrained log-likelihood (without tree): -7241.8584
+Number of free parameters (#branches + #model parameters): 128
+Akaike information criterion (AIC) score: 61189.4469
+Corrected Akaike information criterion (AICc) score: 61223.8111
+Bayesian information criterion (BIC) score: 61828.6703
+
+Total tree length (sum of branch lengths): 80.1639
+Sum of internal branch lengths: 26.8854 (33.5380% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon '5ptp_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--5ptp_
+|
+|              +--CFAD_HUMAN
+|           +--| (48)
+|           |  +--CFAD_MOUSE
+|        +--| (68)
+|        |  |        +--EL2_BOVIN
+|        |  |     +--| (100)
+|        |  |     |  +--EL1_BOVIN
+|        |  |  +--| (18)
+|        |  |  |  |  +--PLMN_HORSE
+|        |  |  |  +--| (18)
+|        |  |  |     |     +--PLMN_CANFA
+|        |  |  |     |  +--| (13)
+|        |  |  |     |  |  |                     +----------1agj_A
+|        |  |  |     |  |  |              +------| (57)
+|        |  |  |     |  |  |              |      +---------------------------1svp_A
+|        |  |  |     |  |  +--------------| (91)
+|        |  |  |     |  |                 +--------------------------1hav_A
+|        |  |  |     +--| (16)
+|        |  |  |        +--PLMN_ERIEU
+|        |  +--| (15)
+|        |     |                 +--TMS5_HUMAN
+|        |     |              +--| (100)
+|        |     |              |  +--TMS5_MOUSE
+|        |     |           +--| (83)
+|        |     |           |  +--HEPS_HUMAN
+|        |     |        +--| (61)
+|        |     |        |  |    +--KAL_HUMAN
+|        |     |        |  +----| (97)
+|        |     |        |       +--KAL_RAT
+|        |     |     +--| (51)
+|        |     |     |  |  +--PSS8_HUMAN
+|        |     |     |  +--| (100)
+|        |     |     |     +--PSS8_MOUSE
+|        |     |  +--| (42)
+|        |     |  |  |  +--TRYT_PIG
+|        |     |  |  +--| (100)
+|        |     |  |     |     +--TRYT_CANFA
+|        |     |  |     |  +--| (64)
+|        |     |  |     |  |  |  +--MCT7_MOUSE
+|        |     |  |     |  |  +--| (67)
+|        |     |  |     |  |     |  +--MCT6_MOUSE
+|        |     |  |     |  |     +--| (81)
+|        |     |  |     |  |        +--TRB1_HUMAN
+|        |     |  |     +--| (61)
+|        |     |  |        +--TRYT_SHEEP
+|        |     +--| (60)
+|        |        |        +--TRYP_SIMVI
+|        |        |     +--| (85)
+|        |        |     |  |  +--TRY7_ANOGA
+|        |        |     |  +--| (99)
+|        |        |     |     |  +--TRY3_ANOGA
+|        |        |     |     +--| (86)
+|        |        |     |        |  +--TRY5_ANOGA
+|        |        |     |        +--| (100)
+|        |        |     |           +--TRY6_ANOGA
+|        |        |  +--| (95)
+|        |        |  |  +--DEF3_DERFA
+|        |        +--| (44)
+|        |           |    +--FA9_RAT
+|        |           +----| (100)
+|        |                |  +--FA9_CAVPO
+|        |                +--| (51)
+|        |                   +--FA9_BOVIN
+|     +--| (100)
+|     |  |                       +**KLK2_HUMAN
+|     |  |                    +--| (59)
+|     |  |                    |  +-----------------------2sga_
+|     |  |                 +--| (61)
+|     |  |                 |  +--KLK3_HUMAN
+|     |  |              +--| (50)
+|     |  |              |  +--ESTA_CANFA
+|     |  |           +--| (28)
+|     |  |           |  |  +--KLK1_HUMAN
+|     |  |           |  +--| (35)
+|     |  |           |     +--KLK_PIG
+|     |  |        +--| (60)
+|     |  |        |  |        +--KLK3_MOUSE
+|     |  |        |  |     +--| (44)
+|     |  |        |  |     |  |  +--KLKR_PRANA
+|     |  |        |  |     |  +--| (68)
+|     |  |        |  |     |     +--KLK4_MOUSE
+|     |  |        |  |  +--| (94)
+|     |  |        |  |  |  |  +--KLK1_MOUSE
+|     |  |        |  |  |  +--| (57)
+|     |  |        |  |  |     |  +--KLKB_MOUSE
+|     |  |        |  |  |     +--| (93)
+|     |  |        |  |  |        |  +--KLKM_MOUSE
+|     |  |        |  |  |        +--| (92)
+|     |  |        |  |  |           |  +--KLK8_MOUSE
+|     |  |        |  |  |           +--| (99)
+|     |  |        |  |  |              +--KLKG_MOUSE
+|     |  |        |  +--| (98)
+|     |  |        |     |  +--KLK1_RAT
+|     |  |        |     +--| (100)
+|     |  |        |        +--KLK2_RAT
+|     |  |     +--| (45)
+|     |  |     |  +--KLK7_HUMAN
+|     |  |  +--| (32)
+|     |  |  |  |        +--KLKB_HUMAN
+|     |  |  |  |     +--| (95)
+|     |  |  |  |     |  +--KLK9_HUMAN
+|     |  |  |  |  +--| (13)
+|     |  |  |  |  |  |     +--KLK8_HUMAN
+|     |  |  |  |  |  |  +--| (61)
+|     |  |  |  |  |  |  |  +--KLKC_HUMAN
+|     |  |  |  |  |  +--| (36)
+|     |  |  |  |  |     |  +--KLK6_HUMAN
+|     |  |  |  |  |     +--| (86)
+|     |  |  |  |  |        +--KLKD_HUMAN
+|     |  |  |  +--| (18)
+|     |  |  |     |  +--KLKE_HUMAN
+|     |  |  |     +--| (85)
+|     |  |  |        +--KLK5_HUMAN
+|     |  +--| (69)
+|     |     +--KLKF_HUMAN
+|  +--| (64)
+|  |  +--TRYP_SQUAC
++--| (81)
+|  +--TRY2_XENLA
+|
+|  +--TRY1_HUMAN
++--| (59)
+   |     +--TRY3_RAT
+   |  +--| (80)
+   |  |  +--TRYA_RAT
+   +--| (51)
+      +--TRY1_CANFA
+
+Tree in newick format:
+
+(5ptp_:0.2557964041,(((((CFAD_HUMAN:0.2730879026,CFAD_MOUSE:0.3549255329)48:1.1386645940,(((EL2_BOVIN:0.4573953159,EL1_BOVIN:0.5149540122)100:0.6041932730,(PLMN_HORSE:0.1032883384,((PLMN_CANFA:0.0739754910,((1agj_A:4.1534722499,1svp_A:9.9999981481)57:2.8071975600,1hav_A:9.4909380901)91:5.5834630930)13:0.0016498616,PLMN_ERIEU:0.3372200700)16:0.0661456811)18:1.0887856280)18:0.3596719499,((((((TMS5_HUMAN:0.1323903669,TMS5_MOUSE:0.1323406410)100:1.0459647850,HEPS_HUMAN:1.1564844153)83:0.3440262725,(KAL_HUMAN:0.0226789236,KAL_RAT:0.2787289351)97:1.8396968840)61:0.2759624196,(PSS8_HUMAN:0.1254832276,PSS8_MOUSE:0.2163263530)100:0.9404103407)51:0.2861635074,(TRYT_PIG:0.1316245639,((TRYT_CANFA:0.1921860663,(MCT7_MOUSE:0.2926290522,(MCT6_MOUSE:0.3294463562,TRB1_HUMAN:0.0793281506)81:0.0748368986)67:0.0536464206)64:0.0483448818,TRYT_SHEEP:0.2393264025)61:0.0458306696)100:0.8381097883)42:0.2254894599,(((TRYP_SIMVI:0.9617253888,(TRY7_ANOGA:0.1162672241,(TRY3_ANOGA:0.1345064094,(TRY5_ANOGA:0.1744040852,TRY6_ANOGA:0.1620938494)100:0.4458707731)86:0.1709721562)99:0.5113265845)85:0.3211220168,DEF3_DERFA:1.3039593998)95:0.4883694519,(FA9_RAT:0.1496505441,(FA9_CAVPO:0.1872599061,FA9_BOVIN:0.1358245276)51:0.0482423536)100:1.7565832970)44:0.1394701306)60:0.2815383113)15:0.1171268903)68:0.3761256778,((((((((KLK2_HUMAN:0.0000021556,2sga_:8.5139860176)59:0.1294043062,KLK3_HUMAN:0.2370770528)61:0.2065141033,ESTA_CANFA:0.4725806906)50:0.1679512896,(KLK1_HUMAN:0.2387700473,KLK_PIG:0.3348518556)35:0.0229041055)28:0.0804500376,(((KLK3_MOUSE:0.1090177633,(KLKR_PRANA:0.2047725304,KLK4_MOUSE:0.1646333780)68:0.0442878729)44:0.0240618542,(KLK1_MOUSE:0.1647085173,(KLKB_MOUSE:0.1371349039,(KLKM_MOUSE:0.1241518472,(KLK8_MOUSE:0.1291532822,KLKG_MOUSE:0.1768185545)99:0.1095578468)92:0.0671080289)93:0.0768997634)57:0.0295449247)94:0.0940182741,(KLK1_RAT:0.0962188843,KLK2_RAT:0.3238683507)100:0.1565431899)98:0.1909670741)60:0.7377033118,KLK7_HUMAN:0.9287464946)45:0.2203223155,(((KLKB_HUMAN:0.4300542473,KLK9_HUMAN:0.6464323285)95:0.2719846694,((KLK8_HUMAN:0.7182169130,KLKC_HUMAN:0.8817545946)61:0.1958189970,(KLK6_HUMAN:0.8355745625,KLKD_HUMAN:0.7015512192)86:0.1766293921)36:0.0817930145)13:0.0663375509,(KLKE_HUMAN:0.7399313820,KLK5_HUMAN:0.8409442539)85:0.2493117092)18:0.0716530835)32:0.0782582021,KLKF_HUMAN:0.7898812032)69:0.2277498540)100:0.5108459446,TRYP_SQUAC:0.3993177703)64:0.0734440836,TRY2_XENLA:0.2231118284)81:0.0707292385,(TRY1_HUMAN:0.2811690865,((TRY3_RAT:0.0725228316,TRYA_RAT:0.4965441817)80:0.0608435240,TRY1_CANFA:0.1953496755)51:0.0323093152)59:0.0344208782);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30469.733106
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--5ptp_
+|
+|                 +--CFAD_HUMAN
+|              +--| (48)
+|              |  +--CFAD_MOUSE
+|           +--| (55)
+|           |  |                      +------------1agj_A
+|           |  |              +-------| (57)
+|           |  |              |       +-----------------------------1svp_A
+|           |  +--------------| (91)
+|           |                 +---------------------------1hav_A
+|        +--| (68)
+|        |  |        +--EL2_BOVIN
+|        |  |     +--| (100)
+|        |  |     |  +--EL1_BOVIN
+|        |  |  +--| (77)
+|        |  |  |  |  +--PLMN_HORSE
+|        |  |  |  +--| (83)
+|        |  |  |     |  +--PLMN_CANFA
+|        |  |  |     +--| (68)
+|        |  |  |        +--PLMN_ERIEU
+|        |  +--| (48)
+|        |     |                 +--TMS5_HUMAN
+|        |     |              +--| (100)
+|        |     |              |  +--TMS5_MOUSE
+|        |     |           +--| (83)
+|        |     |           |  +--HEPS_HUMAN
+|        |     |        +--| (61)
+|        |     |        |  |    +--KAL_HUMAN
+|        |     |        |  +----| (97)
+|        |     |        |       +--KAL_RAT
+|        |     |     +--| (51)
+|        |     |     |  |  +--PSS8_HUMAN
+|        |     |     |  +--| (100)
+|        |     |     |     +--PSS8_MOUSE
+|        |     |  +--| (42)
+|        |     |  |  |  +--TRYT_PIG
+|        |     |  |  +--| (100)
+|        |     |  |     |     +--TRYT_CANFA
+|        |     |  |     |  +--| (64)
+|        |     |  |     |  |  |  +--MCT7_MOUSE
+|        |     |  |     |  |  +--| (67)
+|        |     |  |     |  |     |  +--MCT6_MOUSE
+|        |     |  |     |  |     +--| (81)
+|        |     |  |     |  |        +--TRB1_HUMAN
+|        |     |  |     +--| (61)
+|        |     |  |        +--TRYT_SHEEP
+|        |     +--| (60)
+|        |        |        +--TRYP_SIMVI
+|        |        |     +--| (85)
+|        |        |     |  |  +--TRY7_ANOGA
+|        |        |     |  +--| (99)
+|        |        |     |     |  +--TRY3_ANOGA
+|        |        |     |     +--| (86)
+|        |        |     |        |  +--TRY5_ANOGA
+|        |        |     |        +--| (100)
+|        |        |     |           +--TRY6_ANOGA
+|        |        |  +--| (95)
+|        |        |  |  +---DEF3_DERFA
+|        |        +--| (44)
+|        |           |    +--FA9_RAT
+|        |           +----| (100)
+|        |                |  +--FA9_CAVPO
+|        |                +--| (51)
+|        |                   +--FA9_BOVIN
+|     +--| (100)
+|     |  |                       +--KLK2_HUMAN
+|     |  |                    +--| (59)
+|     |  |                    |  +-------------------------2sga_
+|     |  |                 +--| (61)
+|     |  |                 |  +--KLK3_HUMAN
+|     |  |              +--| (50)
+|     |  |              |  +--ESTA_CANFA
+|     |  |           +--| (60)
+|     |  |           |  |     +--KLK1_HUMAN
+|     |  |           |  |  +--| (35)
+|     |  |           |  |  |  +--KLK_PIG
+|     |  |           |  +--| (54)
+|     |  |           |     |        +--KLK3_MOUSE
+|     |  |           |     |     +--| (44)
+|     |  |           |     |     |  |  +--KLKR_PRANA
+|     |  |           |     |     |  +--| (68)
+|     |  |           |     |     |     +--KLK4_MOUSE
+|     |  |           |     |  +--| (94)
+|     |  |           |     |  |  |  +--KLK1_MOUSE
+|     |  |           |     |  |  +--| (57)
+|     |  |           |     |  |     |  +--KLKB_MOUSE
+|     |  |           |     |  |     +--| (93)
+|     |  |           |     |  |        |  +--KLKM_MOUSE
+|     |  |           |     |  |        +--| (92)
+|     |  |           |     |  |           |  +--KLK8_MOUSE
+|     |  |           |     |  |           +--| (99)
+|     |  |           |     |  |              +--KLKG_MOUSE
+|     |  |           |     +--| (98)
+|     |  |           |        |  +--KLK1_RAT
+|     |  |           |        +--| (100)
+|     |  |           |           +--KLK2_RAT
+|     |  |        +--| (45)
+|     |  |        |  +--KLK7_HUMAN
+|     |  |     +--| (20)
+|     |  |     |  |  +--KLKE_HUMAN
+|     |  |     |  +--| (85)
+|     |  |     |     +--KLK5_HUMAN
+|     |  |  +--| (32)
+|     |  |  |  |     +--KLKB_HUMAN
+|     |  |  |  |  +--| (95)
+|     |  |  |  |  |  +--KLK9_HUMAN
+|     |  |  |  +--| (13)
+|     |  |  |     |     +--KLK8_HUMAN
+|     |  |  |     |  +--| (61)
+|     |  |  |     |  |  +--KLKC_HUMAN
+|     |  |  |     +--| (36)
+|     |  |  |        |  +--KLK6_HUMAN
+|     |  |  |        +--| (86)
+|     |  |  |           +--KLKD_HUMAN
+|     |  +--| (69)
+|     |     +--KLKF_HUMAN
+|  +--| (64)
+|  |  +--TRYP_SQUAC
++--| (81)
+|  +--TRY2_XENLA
+|
+|  +--TRY1_HUMAN
++--| (59)
+   |     +--TRY3_RAT
+   |  +--| (80)
+   |  |  +--TRYA_RAT
+   +--| (51)
+      +--TRY1_CANFA
+
+
+Consensus tree in newick format: 
+
+(5ptp_:0.2582996011,((((((CFAD_HUMAN:0.2767971512,CFAD_MOUSE:0.3553871211)48:0.3518366234,((1agj_A:4.2433030150,1svp_A:9.9999988017)57:2.7165299484,1hav_A:9.4184653009)91:4.9617201393)55:0.8037137692,(((EL2_BOVIN:0.4640054128,EL1_BOVIN:0.5148565622)100:0.6116076101,(PLMN_HORSE:0.1058627912,(PLMN_CANFA:0.0766801348,PLMN_ERIEU:0.3374566591)68:0.0638759246)83:1.0963274059)77:0.3528313137,((((((TMS5_HUMAN:0.1335175751,TMS5_MOUSE:0.1324137827)100:1.0531553577,HEPS_HUMAN:1.1639137384)83:0.3407135950,(KAL_HUMAN:0.0251692323,KAL_RAT:0.2774250813)97:1.8554435457)61:0.2768620998,(PSS8_HUMAN:0.1254832931,PSS8_MOUSE:0.2184616845)100:0.9544568196)51:0.2864202602,(TRYT_PIG:0.1332198326,((TRYT_CANFA:0.1936634158,(MCT7_MOUSE:0.2950134972,(MCT6_MOUSE:0.3317699366,TRB1_HUMAN:0.0799234511)81:0.0752642285)67:0.0539597596)64:0.0486785464,TRYT_SHEEP:0.2410025703)61:0.0456533268)100:0.8415840337)42:0.2390866985,(((TRYP_SIMVI:0.9692952144,(TRY7_ANOGA:0.1169343885,(TRY3_ANOGA:0.1355263269,(TRY5_ANOGA:0.1753983020,TRY6_ANOGA:0.1633480378)100:0.4488555207)86:0.1722922819)99:0.5159641351)85:0.3190674199,DEF3_DERFA:1.3174415216)95:0.4907689817,(FA9_RAT:0.1526378528,(FA9_CAVPO:0.1887650586,FA9_BOVIN:0.1367028538)51:0.0470935192)100:1.7721803577)44:0.1368455579)60:0.2854870593)48:0.1005485804)68:0.3926754164,((((((((KLK2_HUMAN:0.0000021122,2sga_:8.5223594806)59:0.1292498220,KLK3_HUMAN:0.2388604417)61:0.2156262375,ESTA_CANFA:0.4628834242)50:0.1148008973,((KLK1_HUMAN:0.2342561170,KLK_PIG:0.3400395508)35:0.0311629319,(((KLK3_MOUSE:0.1100473323,(KLKR_PRANA:0.2061047741,KLK4_MOUSE:0.1660238475)68:0.0446097671)44:0.0240772809,(KLK1_MOUSE:0.1660283158,(KLKB_MOUSE:0.1389767454,(KLKM_MOUSE:0.1251228656,(KLK8_MOUSE:0.1301954429,KLKG_MOUSE:0.1777421625)99:0.1101676257)92:0.0668612466)93:0.0775716295)57:0.0293151109)94:0.0918578531,(KLK1_RAT:0.0961959290,KLK2_RAT:0.3272024015)100:0.1608004041)98:0.2493889934)54:0.0801407718)60:0.7499798464,KLK7_HUMAN:0.9398028796)45:0.1836366143,(KLKE_HUMAN:0.7462089914,KLK5_HUMAN:0.8364685036)85:0.2252546750)20:0.0857610587,((KLKB_HUMAN:0.4294771279,KLK9_HUMAN:0.6529335708)95:0.2663120401,((KLK8_HUMAN:0.7238204243,KLKC_HUMAN:0.8829046964)61:0.2043903026,(KLK6_HUMAN:0.8505618347,KLKD_HUMAN:0.7022584398)86:0.1735099953)36:0.0898495090)13:0.0831886480)32:0.0938737426,KLKF_HUMAN:0.7923898665)69:0.2402051688)100:0.5156300423,TRYP_SQUAC:0.4021668070)64:0.0748685413,TRY2_XENLA:0.2234119637)81:0.0728421256,(TRY1_HUMAN:0.2834784233,((TRY3_RAT:0.0731564278,TRYA_RAT:0.5001706860)80:0.0612959017,TRY1_CANFA:0.1968568872)51:0.0325856411)59:0.0342156928);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB20014.treefile -m "LG+G4{1.07149}" --length 1090
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20014.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB20014.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:34:26 2026
+Total CPU time used: 2861.582585 seconds (0h:47m:41s)
+Total wall-clock time used: 722.361237 seconds (0h:12m:2s)
+

@@ -1,0 +1,182 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30006.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 1006 amino-acid sites
+Number of constant sites: 235 (= 23.3598% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 235 (= 23.3598% of all sites)
+Number of parsimony informative sites: 283
+Number of distinct site patterns: 859
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3725
+
+ Category  Relative_rate  Proportion
+  1         0.2049         0.2500
+  2         0.5659         0.2500
+  3         1.0420         0.2500
+  4         2.1873         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11705.6598 (s.e. 265.8544)
+Unconstrained log-likelihood (without tree): -6672.3330
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 23479.3196
+Corrected Akaike information criterion (AICc) score: 23481.7707
+Bayesian information criterion (BIC) score: 23646.3867
+
+Total tree length (sum of branch lengths): 32.4597
+Sum of internal branch lengths: 13.1114 (40.3930% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '2pna_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------2pna_
+|
+|                    +--------1a81_A
+|                 +--| (54)
+|                 |  |        +-----------1d4t_A
+|                 |  +--------| (85)
+|                 |           +----1i3z_A
+|            +----| (56)
+|            |    +--------------1jwo_A
+|        +---| (32)
+|        |   +----1ab2_
+|     +--| (12)
+|     |  +-----------1aya_A
+|  +--| (20)
+|  |  +--------------1lui_A
++--| (18)
+|  |  +-------------2pld_A
+|  +--| (37)
+|     |  +--------1ju5_A
+|     +--| (73)
+|        +------------1mil_
+|
+|               +--1bm2_A
+|  +------------| (97)
+|  |            +------SEM5_CAEEL
++--| (21)
+   |                                                     +--1bf5_A
+   |                                                  +--| (54)
+   |                                                  |  +---STA3_HUMAN
+   |                                           +------| (93)
+   |                                           |      +--STA4_HUMAN
+   +-------------------------------------------| (100)
+                                               |  +--STA2_HUMAN
+                                               +--| (54)
+                                                  +--STA2_MOUSE
+
+Tree in newick format:
+
+(2pna_:1.8149069078,((((((1a81_A:1.1689949316,(1d4t_A:1.6303677375,1i3z_A:0.7286465813)85:1.2298360790)54:0.0263452029,1jwo_A:1.9728420229)56:0.6768986811,1ab2_:0.7434549069)32:0.5372673326,1aya_A:1.5911749372)12:0.0269245144,1lui_A:1.9209970718)20:0.3074168707,(2pld_A:1.8466007362,(1ju5_A:1.1869620397,1mil_:1.6729040693)73:0.5005972706)37:0.4306460753)18:0.3631998056,((1bm2_A:0.1484160663,SEM5_CAEEL:0.9268979509)97:1.7144283670,(((1bf5_A:0.3505777022,STA3_HUMAN:0.6241489189)54:0.0954218087,STA4_HUMAN:0.5021099050)93:0.8982295803,(STA2_HUMAN:0.1967468293,STA2_MOUSE:0.3214893148)54:0.2989788817)100:5.6201951080)21:0.3850262195);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11705.711124
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------2pna_
+|
+|             +-------1a81_A
+|          +--| (54)
+|          |  |          +------------1d4t_A
+|          |  +----------| (85)
+|          |             +-----1i3z_A
+|     +----| (56)
+|     |    +---------------1jwo_A
+|  +--| (32)
+|  |  +-----1ab2_
++--| (28)
+|  |                       +--1bm2_A
+|  |     +-----------------| (97)
+|  |     |                 +------SEM5_CAEEL
+|  |  +--| (19)
+|  |  |  |    +--------1ju5_A
+|  |  |  +----| (73)
+|  |  |       +--------------1mil_
+|  +--| (25)
+|     |     +----------1aya_A
+|     |  +--| (39)
+|     |  |  +--------------2pld_A
+|     +--| (34)
+|        +-------------1lui_A
+|
+|                                                       +--1bf5_A
+|                                                    +--| (54)
+|                                                    |  +----STA3_HUMAN
+|                                             +------| (93)
+|                                             |      +---STA4_HUMAN
++---------------------------------------------| (100)
+                                              |  +--STA2_HUMAN
+                                              +--| (54)
+                                                 +--STA2_MOUSE
+
+
+Consensus tree in newick format: 
+
+(2pna_:1.8537061588,((((1a81_A:1.0076581740,(1d4t_A:1.6173440336,1i3z_A:0.7238990255)85:1.3678592137)54:0.3274972668,1jwo_A:1.9286869890)56:0.6282902871,1ab2_:0.7644069131)32:0.4306376488,(((1bm2_A:0.1559768465,SEM5_CAEEL:0.9181552276)97:2.2673152748,(1ju5_A:1.1455967281,1mil_:1.8283935594)73:0.7027725503)19:0.1751303751,((1aya_A:1.3545428439,2pld_A:1.9139160470)39:0.3057244091,1lui_A:1.7609800786)34:0.3699035699)25:0.1642092547)28:0.3939313731,(((1bf5_A:0.3500661874,STA3_HUMAN:0.6247527362)54:0.0957251837,STA4_HUMAN:0.5014765230)93:0.9361064676,(STA2_HUMAN:0.1964323873,STA2_MOUSE:0.3215865486)54:0.2623923381)100:5.5355412150);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30006.treefile -m "LG+G4{1.37246}" --length 1006
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30006.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30006.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 23:45:31 2026
+Total CPU time used: 404.414405 seconds (0h:6m:44s)
+Total wall-clock time used: 102.1956911 seconds (0h:1m:42s)
+

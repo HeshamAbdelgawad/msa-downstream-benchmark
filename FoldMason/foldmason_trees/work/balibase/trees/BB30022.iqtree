@@ -1,0 +1,377 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30022.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 66 sequences with 300 amino-acid sites
+Number of constant sites: 73 (= 24.3333% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 73 (= 24.3333% of all sites)
+Number of parsimony informative sites: 156
+Number of distinct site patterns: 266
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4799
+
+ Category  Relative_rate  Proportion
+  1         0.2222         0.2500
+  2         0.5852         0.2500
+  3         1.0492         0.2500
+  4         2.1434         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10882.4931 (s.e. 695.8647)
+Unconstrained log-likelihood (without tree): -1644.7669
+Number of free parameters (#branches + #model parameters): 130
+Akaike information criterion (AIC) score: 22024.9862
+Corrected Akaike information criterion (AICc) score: 22226.5246
+Bayesian information criterion (BIC) score: 22506.4779
+
+Total tree length (sum of branch lengths): 42.8216
+Sum of internal branch lengths: 16.8753 (39.4084% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0033) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ycc_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1ycc_
+|
++--CYC_DEBHA
+|
+|  +--CYC_ISSOR
++--| (54)
+   |           +--CYC_THELA
+   |        +--| (52)
+   |        |  |  +--CYC_NEUCR
+   |        |  +--| (82)
+   |        |     +--CYC1_ARATH
+   |     +--| (55)
+   |     |  +--CYC_USTSP
+   |  +--| (40)
+   |  |  +--CYC_ASPNG
+   +--| (96)
+      |  +--CYC_SCHPO
+      +--| (73)
+         |           +--CYC2_DROME
+         |        +--| (59)
+         |        |  +--CYC_MACMA
+         |     +--| (58)
+         |     |  |        +--CYC_ASTRU
+         |     |  |     +--| (71)
+         |     |  |     |  |  +--CYC_EISFO
+         |     |  |     |  +--| (87)
+         |     |  |     |     |     +--CYC1_ASCSU
+         |     |  |     |     |  +--| (54)
+         |     |  |     |     |  |  +--CYC2_ASCSU
+         |     |  |     |     +--| (100)
+         |     |  |     |        +--CYC2_CAEEL
+         |     |  |  +--| (34)
+         |     |  |  |  +--CYC_HELAS
+         |     |  +--| (47)
+         |     |     |     +--CYC2_MOUSE
+         |     |     |  +--| (77)
+         |     |     |  |  |  +--CYC_LAMTR
+         |     |     |  |  +--| (86)
+         |     |     |  |     +--CYC_CYPCA
+         |     |     +--| (92)
+         |     |        |  +--CYC_ATESP
+         |     |        +--| (75)
+         |     |           +--CYC_CROAT
+         |  +--| (65)
+         |  |  |  +--CYC_APIME
+         |  |  +**| (28)
+         |  |     +--CYC1_DROME
+         +--| (98)
+            |     +--CYC_CHLRE
+            |  +--| (98)
+            |  |  |  +--CYC2_ARATH
+            |  |  +--| (92)
+            |  |     |  +--CYC_GINBI
+            |  |     +--| (71)
+            |  |        +--CYC_ENTIN
+            +--| (59)
+               |        +--CYC_CRIFA
+               |     +--| (83)
+               |     |  +---CY2_RHOGL
+               |  +--| (83)
+               |  |  +--CYC_EUGGR
+               +--| (57)
+                  |        +--CY2_RHOVA
+                  |     +--| (76)
+                  |     |  |  +--CY22_RHOFU
+                  |     |  +--| (100)
+                  |     |     +--CY21_RHOFU
+                  |  +--| (36)
+                  |  |  |           +--CY2_RHOVI
+                  |  |  |        +**| (38)
+                  |  |  |        |  |  +--C550_NITWI
+                  |  |  |        |  +--| (97)
+                  |  |  |        |     +--C550_BRAJA
+                  |  |  |     +--| (37)
+                  |  |  |     |  |                                        +------------1cno_A
+                  |  |  |     |  |                        +---------------| (98)
+                  |  |  |     |  |                        |               |  +--CYSD_CHLTE
+                  |  |  |     |  |                        |               +--| (85)
+                  |  |  |     |  |                        |                  +--CYSD_CHLLT
+                  |  |  |     |  |                     +--| (80)
+                  |  |  |     |  |                     |  +**C551_PSEDE
+                  |  |  |     |  |                  +--| (53)
+                  |  |  |     |  |                  |  |        +--1a56_
+                  |  |  |     |  |                  |  |     +--| (61)
+                  |  |  |     |  |                  |  |     |  +--C552_HYDTH
+                  |  |  |     |  |                  |  |  +--| (87)
+                  |  |  |     |  |                  |  |  |  |  +---CY2_RHOTE
+                  |  |  |     |  |                  |  |  |  +--| (71)
+                  |  |  |     |  |                  |  |  |     |  +--C551_CHRVI
+                  |  |  |     |  |                  |  |  |     +--| (59)
+                  |  |  |     |  |                  |  |  |        +------CY2_RHOGE
+                  |  |  |     |  |                  |  +--| (59)
+                  |  |  |     |  |                  |     +--C551_AZOVI
+                  |  |  |     |  |               +--| (70)
+                  |  |  |     |  |               |  +--C551_PSEAE
+                  |  |  |     |  +---------------| (99)
+                  |  |  |     |                  |  +--C551_PSEFC
+                  |  |  |     |                  +--| (82)
+                  |  |  |     |                     +--C551_PSEST
+                  |  |  |  +--| (42)
+                  |  |  |  |  +--CY2_RHOAC
+                  |  |  +--| (44)
+                  |  |     |     +--1fj0_A
+                  |  |     |  +--| (99)
+                  |  |     |  |  +--CY21_RHOCE
+                  |  |     +--| (76)
+                  |  |        |        +--3c2c_
+                  |  |        |     +--| (81)
+                  |  |        |     |  +--CY2_RHOPH
+                  |  |        |  +--| (84)
+                  |  |        |  |  +---C550_AQUIT
+                  |  |        +--| (88)
+                  |  |           |  +--CY2_RHOSH
+                  |  |           +--| (96)
+                  |  |              |     +--CY2_RHOCA
+                  |  |              |  +--| (54)
+                  |  |              |  |  +---C550_PARDE
+                  |  |              +--| (80)
+                  |  |                 +--C551_ROSDE
+                  +--| (82)
+                     |  +----CYC_TETPY
+                     +--| (64)
+                        |     +----CYCM_BRAJA
+                        |  +--| (66)
+                        |  |  |  +-----CYCY_RHOCA
+                        |  |  +--| (88)
+                        |  |     +--C552_PARDE
+                        +--| (49)
+                           |  +---C550_THINO
+                           +--| (37)
+                              +--CY2_AGRTC
+
+Tree in newick format:
+
+(1ycc_:0.1418183793,CYC_DEBHA:0.1885883803,(CYC_ISSOR:0.1385865784,((((CYC_THELA:0.0760898833,(CYC_NEUCR:0.1379676928,CYC1_ARATH:0.2554830029)82:0.1078690357)52:0.0530203128,CYC_USTSP:0.3118481157)55:0.0555537928,CYC_ASPNG:0.2018680160)40:0.0420498934,(CYC_SCHPO:0.2500117500,((((CYC2_DROME:0.0822215481,CYC_MACMA:0.2730653711)59:0.0751426719,(((CYC_ASTRU:0.1130033532,(CYC_EISFO:0.1401085080,((CYC1_ASCSU:0.1214301480,CYC2_ASCSU:0.4660009165)54:0.0792663337,CYC2_CAEEL:0.2124056386)100:0.4223100065)87:0.0710699150)71:0.0528135330,CYC_HELAS:0.2459716304)34:0.0345861893,((CYC2_MOUSE:0.1027620337,(CYC_LAMTR:0.1345953654,CYC_CYPCA:0.0266086606)86:0.0547890601)77:0.0339386210,(CYC_ATESP:0.1312494890,CYC_CROAT:0.2288607303)75:0.0679635944)92:0.0720937410)47:0.0390040157)58:0.0500362429,(CYC_APIME:0.1329951184,CYC1_DROME:0.5065925055)28:0.0000026637)65:0.1137945126,((CYC_CHLRE:0.2756088748,(CYC2_ARATH:0.1741783260,(CYC_GINBI:0.1220051859,CYC_ENTIN:0.2266301730)71:0.0782416857)92:0.0636483437)98:0.2251962651,(((CYC_CRIFA:0.3583302293,CY2_RHOGL:0.7071980590)83:0.2827679203,CYC_EUGGR:0.6220758967)83:0.1749302355,(((CY2_RHOVA:0.3125348088,(CY22_RHOFU:0.2568968381,CY21_RHOFU:0.5175982905)100:0.4110490181)76:0.1443859148,((((CY2_RHOVI:0.2310880930,(C550_NITWI:0.3046480368,C550_BRAJA:0.1396625867)97:0.3576201840)38:0.0000020467,(((((1cno_A:2.3585886985,(CYSD_CHLTE:0.3995701346,CYSD_CHLLT:0.1523423671)85:0.5716842257)98:2.9202438640,C551_PSEDE:0.0000021147)80:0.5711493925,(((1a56_:0.3423829151,C552_HYDTH:0.6085378136)61:0.1096021199,(CY2_RHOTE:0.7208150630,(C551_CHRVI:0.4442625681,CY2_RHOGE:1.3138636237)59:0.2152807337)71:0.1802954899)87:0.3024588312,C551_AZOVI:0.2651268190)59:0.1726600875)53:0.1135009341,C551_PSEAE:0.2957792725)70:0.2011772203,(C551_PSEFC:0.2668487682,C551_PSEST:0.1327989660)82:0.1041556499)99:2.8722568370)37:0.2162243689,CY2_RHOAC:0.3577001014)42:0.0801678324,((1fj0_A:0.3978439716,CY21_RHOCE:0.2646855618)99:0.5161971858,(((3c2c_:0.3299019212,CY2_RHOPH:0.6577474601)81:0.1464527583,C550_AQUIT:0.7603284869)84:0.2760103984,(CY2_RHOSH:0.5035953445,((CY2_RHOCA:0.3132516409,C550_PARDE:0.7504470517)54:0.2087201540,C551_ROSDE:0.4804634676)80:0.2808320148)96:0.4449705407)88:0.3853265546)76:0.3393373324)44:0.1934533027)36:0.1549254546,(CYC_TETPY:0.9039890485,((CYCM_BRAJA:1.0368131534,(CYCY_RHOCA:1.2260223748,C552_PARDE:0.3952699152)88:0.4112469973)66:0.1590634061,(C550_THINO:0.7611889362,CY2_AGRTC:0.6375544119)37:0.1625894557)49:0.2161752878)64:0.2816663624)82:0.1811726355)57:0.1151867297)59:0.0839363154)98:0.1965114219)73:0.0882083352)96:0.1796444257)54:0.0596552726);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10883.800655
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1ycc_
+|
++--CYC_DEBHA
+|
+|  +--CYC_ISSOR
++--| (54)
+   |           +--CYC_THELA
+   |        +--| (52)
+   |        |  |  +--CYC_NEUCR
+   |        |  +--| (82)
+   |        |     +--CYC1_ARATH
+   |     +--| (55)
+   |     |  +--CYC_USTSP
+   |  +--| (40)
+   |  |  +--CYC_ASPNG
+   +--| (96)
+      |  +--CYC_SCHPO
+      +--| (73)
+         |           +--CYC2_DROME
+         |        +--| (59)
+         |        |  +--CYC_MACMA
+         |     +--| (58)
+         |     |  |        +--CYC_ASTRU
+         |     |  |     +--| (71)
+         |     |  |     |  |  +--CYC_EISFO
+         |     |  |     |  +--| (87)
+         |     |  |     |     |     +--CYC1_ASCSU
+         |     |  |     |     |  +--| (54)
+         |     |  |     |     |  |  +--CYC2_ASCSU
+         |     |  |     |     +--| (100)
+         |     |  |     |        +--CYC2_CAEEL
+         |     |  |  +--| (34)
+         |     |  |  |  +--CYC_HELAS
+         |     |  +--| (47)
+         |     |     |     +--CYC2_MOUSE
+         |     |     |  +--| (77)
+         |     |     |  |  |  +--CYC_LAMTR
+         |     |     |  |  +--| (86)
+         |     |     |  |     +--CYC_CYPCA
+         |     |     +--| (92)
+         |     |        |  +--CYC_ATESP
+         |     |        +--| (75)
+         |     |           +--CYC_CROAT
+         |  +--| (65)
+         |  |  |  +--CYC_APIME
+         |  |  +--| (28)
+         |  |     +--CYC1_DROME
+         +--| (98)
+            |     +--CYC_CHLRE
+            |  +--| (98)
+            |  |  |  +--CYC2_ARATH
+            |  |  +--| (92)
+            |  |     |  +--CYC_GINBI
+            |  |     +--| (71)
+            |  |        +--CYC_ENTIN
+            +--| (59)
+               |        +--CYC_CRIFA
+               |     +--| (83)
+               |     |  +---CY2_RHOGL
+               |  +--| (83)
+               |  |  +--CYC_EUGGR
+               +--| (57)
+                  |        +--CY2_RHOVA
+                  |     +--| (76)
+                  |     |  |  +--CY22_RHOFU
+                  |     |  +--| (100)
+                  |     |     +--CY21_RHOFU
+                  |  +--| (36)
+                  |  |  |        +--CY2_RHOVI
+                  |  |  |     +--| (44)
+                  |  |  |     |  |  +--CY2_RHOAC
+                  |  |  |     |  +--| (41)
+                  |  |  |     |     |  +--C550_NITWI
+                  |  |  |     |     +--| (97)
+                  |  |  |     |        +--C550_BRAJA
+                  |  |  |  +--| (42)
+                  |  |  |  |  |                                         +------------1cno_A
+                  |  |  |  |  |                         +---------------| (98)
+                  |  |  |  |  |                         |               |  +--CYSD_CHLTE
+                  |  |  |  |  |                         |               +--| (85)
+                  |  |  |  |  |                         |                  +--CYSD_CHLLT
+                  |  |  |  |  |                      +--| (80)
+                  |  |  |  |  |                      |  +--C551_PSEDE
+                  |  |  |  |  |                   +--| (53)
+                  |  |  |  |  |                   |  |        +--1a56_
+                  |  |  |  |  |                   |  |     +--| (61)
+                  |  |  |  |  |                   |  |     |  +--C552_HYDTH
+                  |  |  |  |  |                   |  |  +--| (87)
+                  |  |  |  |  |                   |  |  |  |  +---CY2_RHOTE
+                  |  |  |  |  |                   |  |  |  +--| (71)
+                  |  |  |  |  |                   |  |  |     |  +--C551_CHRVI
+                  |  |  |  |  |                   |  |  |     +--| (59)
+                  |  |  |  |  |                   |  |  |        +------CY2_RHOGE
+                  |  |  |  |  |                   |  +--| (59)
+                  |  |  |  |  |                   |     +--C551_AZOVI
+                  |  |  |  |  |                +--| (70)
+                  |  |  |  |  |                |  +--C551_PSEAE
+                  |  |  |  |  +----------------| (99)
+                  |  |  |  |                   |  +--C551_PSEFC
+                  |  |  |  |                   +--| (82)
+                  |  |  |  |                      +--C551_PSEST
+                  |  |  +--| (44)
+                  |  |     |     +--1fj0_A
+                  |  |     |  +--| (99)
+                  |  |     |  |  +--CY21_RHOCE
+                  |  |     +--| (76)
+                  |  |        |        +--3c2c_
+                  |  |        |     +--| (81)
+                  |  |        |     |  +--CY2_RHOPH
+                  |  |        |  +--| (84)
+                  |  |        |  |  +---C550_AQUIT
+                  |  |        +--| (88)
+                  |  |           |  +--CY2_RHOSH
+                  |  |           +--| (96)
+                  |  |              |     +--CY2_RHOCA
+                  |  |              |  +--| (54)
+                  |  |              |  |  +---C550_PARDE
+                  |  |              +--| (80)
+                  |  |                 +--C551_ROSDE
+                  +--| (82)
+                     |  +----CYC_TETPY
+                     +--| (64)
+                        |     +----CYCM_BRAJA
+                        |  +--| (66)
+                        |  |  |  +------CYCY_RHOCA
+                        |  |  +--| (88)
+                        |  |     +--C552_PARDE
+                        +--| (49)
+                           |  +---C550_THINO
+                           +--| (37)
+                              +--CY2_AGRTC
+
+
+Consensus tree in newick format: 
+
+(1ycc_:0.1424497277,CYC_DEBHA:0.1888951874,(CYC_ISSOR:0.1389749549,((((CYC_THELA:0.0763049708,(CYC_NEUCR:0.1383948412,CYC1_ARATH:0.2563835797)82:0.1083840164)52:0.0530417770,CYC_USTSP:0.3129808114)55:0.0557221987,CYC_ASPNG:0.2029237280)40:0.0422251292,(CYC_SCHPO:0.2509671400,((((CYC2_DROME:0.0824359347,CYC_MACMA:0.2735774263)59:0.0754631699,(((CYC_ASTRU:0.1133211620,(CYC_EISFO:0.1406695968,((CYC1_ASCSU:0.1207578610,CYC2_ASCSU:0.4674838840)54:0.0781884559,CYC2_CAEEL:0.2152123287)100:0.4245475216)87:0.0715751227)71:0.0529123725,CYC_HELAS:0.2464692082)34:0.0348500482,((CYC2_MOUSE:0.1031012136,(CYC_LAMTR:0.1349630900,CYC_CYPCA:0.0267345258)86:0.0550039133)77:0.0339927212,(CYC_ATESP:0.1316870175,CYC_CROAT:0.2297350151)75:0.0683679018)92:0.0724311458)47:0.0393778270)58:0.0499033668,(CYC_APIME:0.1348025379,CYC1_DROME:0.5058129053)28:0.0000020484)65:0.1115780165,((CYC_CHLRE:0.2740047322,(CYC2_ARATH:0.1747959760,(CYC_GINBI:0.1201233628,CYC_ENTIN:0.2284660377)71:0.0793809262)92:0.0661089093)98:0.2249192037,(((CYC_CRIFA:0.3541940424,CY2_RHOGL:0.7100111600)83:0.2801228844,CYC_EUGGR:0.6208125970)83:0.1831635583,(((CY2_RHOVA:0.3072592708,(CY22_RHOFU:0.2542324430,CY21_RHOFU:0.5229016076)100:0.4126376136)76:0.1678410867,(((CY2_RHOVI:0.3328083116,(CY2_RHOAC:0.3417383587,(C550_NITWI:0.2971464759,C550_BRAJA:0.1462603669)97:0.3289030172)41:0.1153666706)44:0.0644663592,(((((1cno_A:2.2957214791,(CYSD_CHLTE:0.4071421866,CYSD_CHLLT:0.1442587667)85:0.6207166350)98:2.9064709122,C551_PSEDE:0.0000022286)80:0.5728808203,(((1a56_:0.3430585746,C552_HYDTH:0.6091658232)61:0.1093987028,(CY2_RHOTE:0.7212718959,(C551_CHRVI:0.4459380464,CY2_RHOGE:1.3176729600)59:0.2141716613)71:0.1825969784)87:0.3035489092,C551_AZOVI:0.2651217963)59:0.1730982466)53:0.1139975384,C551_PSEAE:0.2981373377)70:0.2295173067,(C551_PSEFC:0.2648901841,C551_PSEST:0.1380943386)82:0.0755217398)99:2.9577578858)42:0.0639823299,((1fj0_A:0.4079207876,CY21_RHOCE:0.2558438381)99:0.4975580322,(((3c2c_:0.3226739198,CY2_RHOPH:0.6611596650)81:0.1466510795,C550_AQUIT:0.7634639873)84:0.2606330545,(CY2_RHOSH:0.5091952757,((CY2_RHOCA:0.3059066636,C550_PARDE:0.7602932049)54:0.2053126187,C551_ROSDE:0.4922695854)80:0.2789337130)96:0.4557546294)88:0.4054419227)76:0.3760352299)44:0.1782063412)36:0.1357169852,(CYC_TETPY:0.8971555569,((CYCM_BRAJA:1.0312408591,(CYCY_RHOCA:1.2270927001,C552_PARDE:0.4000042935)88:0.4151639384)66:0.1751510998,(C550_THINO:0.7623379739,CY2_AGRTC:0.6332921941)37:0.1522718842)49:0.2242729156)64:0.2814018759)82:0.1844350104)57:0.1114958707)59:0.0850623617)98:0.1983173091)73:0.0874377100)96:0.1802696023)54:0.0598959700);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30022.treefile -m "LG+G4{1.47993}" --length 300
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30022.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30022.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:07:57 2026
+Total CPU time used: 783.556927 seconds (0h:13m:3s)
+Total wall-clock time used: 198.5344398 seconds (0h:3m:18s)
+

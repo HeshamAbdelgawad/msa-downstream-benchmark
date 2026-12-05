@@ -1,0 +1,190 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30027.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 20 sequences with 251 amino-acid sites
+Number of constant sites: 88 (= 35.0598% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 88 (= 35.0598% of all sites)
+Number of parsimony informative sites: 117
+Number of distinct site patterns: 208
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.8257
+
+ Category  Relative_rate  Proportion
+  1         0.3753         0.2500
+  2         0.7214         0.2500
+  3         1.0815         0.2500
+  4         1.8218         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3960.3967 (s.e. 209.0733)
+Unconstrained log-likelihood (without tree): -1300.8983
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 7996.7934
+Corrected Akaike information criterion (AICc) score: 8010.7746
+Bayesian information criterion (BIC) score: 8130.7606
+
+Total tree length (sum of branch lengths): 18.8669
+Sum of internal branch lengths: 11.7673 (62.3701% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1dvh_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1dvh_
+|
++--C553_DESVM
+|
+|  +----C553_DESDN
++--| (94)
+   |          +--CYSD_CHLLT
+   |     +----| (98)
+   |     |    +--CYSD_CHLTE
+   |  +--| (79)
+   |  |  |     +----1cno_A
+   |  |  |  +--| (89)
+   |  |  |  |  +**C554_PARSP
+   |  |  +--| (45)
+   |  |     |      +--1h1o_A
+   |  |     +------| (85)
+   |  |            |                        +**1fj0_A
+   |  |            +------------------------| (100)
+   |  |                                     |                  +--155c_
+   |  |                                     |          +-------| (100)
+   |  |                                     |          |       +--C550_PARPN
+   |  |                                     |       +--| (40)
+   |  |                                     |       |  |     +--1akk_
+   |  |                                     |       |  |  +--| (97)
+   |  |                                     |       |  |  |  |     +--CYC_ASPNG
+   |  |                                     |       |  |  |  |  +--| (67)
+   |  |                                     |       |  |  |  |  |  +--CYC_DEBHA
+   |  |                                     |       |  |  |  +--| (78)
+   |  |                                     |       |  |  |     +--CYC_SCHPO
+   |  |                                     |       |  +--| (50)
+   |  |                                     |       |     |  +--CY2_RHOVA
+   |  |                                     |       |     +--| (56)
+   |  |                                     |       |        +--CY22_RHOFU
+   |  |                                     |  +----| (91)
+   |  |                                     |  |    +---CY2_RHOGL
+   |  |                                     +--| (85)
+   |  |                                        +--CY21_RHOCE
+   +--| (89)
+      +------------1b7v_A
+
+Tree in newick format:
+
+(1dvh_:0.1396439681,C553_DESVM:0.1649398051,(C553_DESDN:0.8041141539,(((CYSD_CHLLT:0.1509235542,CYSD_CHLTE:0.2431598478)98:0.8579772221,((1cno_A:0.8419571032,C554_PARSP:0.0000024186)89:0.6271320498,(1h1o_A:0.0482741516,(1fj0_A:0.0000023976,((((155c_:0.0455398578,C550_PARPN:0.1172818307)100:1.3649320870,((1akk_:0.1853329597,((CYC_ASPNG:0.2342721486,CYC_DEBHA:0.2361990589)67:0.0593228207,CYC_SCHPO:0.1089167181)78:0.1315335571)97:0.4348233224,(CY2_RHOVA:0.2437553038,CY22_RHOFU:0.5430950156)56:0.0842639960)50:0.0511009519)40:0.0938050292,CY2_RHOGL:0.7027842732)91:0.8131288148,CY21_RHOCE:0.0930851837)85:0.4230466075)100:4.0597851990)85:1.2818724190)45:0.1978505898)79:0.4317973526,1b7v_A:2.1962977373)89:0.4485318077)94:0.4063754754);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3960.543276
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1dvh_
+|
++--C553_DESVM
+|
+|  +----C553_DESDN
++--| (94)
+   |          +--CYSD_CHLLT
+   |     +----| (98)
+   |     |    +--CYSD_CHLTE
+   |  +--| (79)
+   |  |  |      +----1cno_A
+   |  |  |  +---| (89)
+   |  |  |  |   +--C554_PARSP
+   |  |  +--| (45)
+   |  |     |      +--1h1o_A
+   |  |     +------| (85)
+   |  |            |                         +--1fj0_A
+   |  |            +-------------------------| (100)
+   |  |                                      |              +--155c_
+   |  |                                      |      +-------| (100)
+   |  |                                      |      |       +--C550_PARPN
+   |  |                                      |  +---| (91)
+   |  |                                      |  |   |        +--1akk_
+   |  |                                      |  |   |     +--| (97)
+   |  |                                      |  |   |     |  |     +--CYC_ASPNG
+   |  |                                      |  |   |     |  |  +--| (67)
+   |  |                                      |  |   |     |  |  |  +--CYC_DEBHA
+   |  |                                      |  |   |     |  +--| (78)
+   |  |                                      |  |   |     |     +--CYC_SCHPO
+   |  |                                      |  |   |  +--| (50)
+   |  |                                      |  |   |  |  |  +--CY2_RHOVA
+   |  |                                      |  |   |  |  +--| (56)
+   |  |                                      |  |   |  |     +--CY22_RHOFU
+   |  |                                      |  |   +--| (48)
+   |  |                                      |  |      +---CY2_RHOGL
+   |  |                                      +--| (85)
+   |  |                                         +--CY21_RHOCE
+   +--| (89)
+      +-------------1b7v_A
+
+
+Consensus tree in newick format: 
+
+(1dvh_:0.1377885673,C553_DESVM:0.1654269198,(C553_DESDN:0.8027132153,(((CYSD_CHLLT:0.1486554787,CYSD_CHLTE:0.2434162174)98:0.8611504623,((1cno_A:0.8368786685,C554_PARSP:0.0000028011)89:0.6190943494,(1h1o_A:0.1434086725,(1fj0_A:0.0000025892,(((155c_:0.0441347416,C550_PARPN:0.1181099174)100:1.2705685934,(((1akk_:0.1852412711,((CYC_ASPNG:0.2333341536,CYC_DEBHA:0.2353995471)67:0.0593374727,CYC_SCHPO:0.1083463117)78:0.1299807990)97:0.4300004401,(CY2_RHOVA:0.2451945083,CY22_RHOFU:0.5385399966)56:0.0906348568)50:0.0648844594,CY2_RHOGL:0.7549766094)48:0.1694322091)91:0.7081604501,CY21_RHOCE:0.0857039105)85:0.4264220371)100:3.9756156317)85:1.1848546185)45:0.1926623180)79:0.4299187602,1b7v_A:2.1856517290)89:0.4457710716)94:0.3987128242);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB30027.treefile -m "LG+G4{2.82574}" --length 251
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30027.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB30027.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:43:34 2026
+Total CPU time used: 113.43391 seconds (0h:1m:53s)
+Total wall-clock time used: 28.78764081 seconds (0h:0m:28s)
+

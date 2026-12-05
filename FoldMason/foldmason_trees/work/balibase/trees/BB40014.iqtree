@@ -1,0 +1,146 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40014.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 9 sequences with 744 amino-acid sites
+Number of constant sites: 169 (= 22.7151% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 169 (= 22.7151% of all sites)
+Number of parsimony informative sites: 221
+Number of distinct site patterns: 638
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.2058
+
+ Category  Relative_rate  Proportion
+  1         0.1761         0.2500
+  2         0.5309         0.2500
+  3         1.0272         0.2500
+  4         2.2657         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9027.2332 (s.e. 172.3691)
+Unconstrained log-likelihood (without tree): -4683.2887
+Number of free parameters (#branches + #model parameters): 16
+Akaike information criterion (AIC) score: 18086.4663
+Corrected Akaike information criterion (AICc) score: 18087.2146
+Bayesian information criterion (BIC) score: 18160.2590
+
+Total tree length (sum of branch lengths): 12.2370
+Sum of internal branch lengths: 4.1075 (33.5662% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1bqb_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1bqb_A
+|
++--SEPA_STAEP
+|
+|                     +--1esp_
+|                 +---| (64)
+|                 |   +--NPRS_BACST
+|              +--| (42)
+|              |  |  +------------------------PRT1_ERWCA
+|              |  +--| (45)
+|              |     |                          +---1ezm_
+|              |     |                       +--| (41)
+|              |     |                       |  +-----HAPT_VIBCH
+|              |     +-----------------------| (100)
+|              |                             +------------PROA_LEGLO
++--------------| (100)
+               +---------------------------------------PRZN_RENSA
+
+Tree in newick format:
+
+(1bqb_A:0.1941268690,SEPA_STAEP:0.2014447012,(((1esp_:0.2430466777,NPRS_BACST:0.2489365499)64:0.3611463924,(PRT1_ERWCA:2.0270870140,((1ezm_:0.3822997320,HAPT_VIBCH:0.5189364382)41:0.0861670621,PROA_LEGLO:1.0994001777)100:1.9337431420)45:0.2254022377)42:0.2351981749,PRZN_RENSA:3.2142163317)100:1.2658424540);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9027.266397
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1bqb_A
+|
++--SEPA_STAEP
+|
+|                     +--1esp_
+|                 +---| (64)
+|                 |   +--NPRS_BACST
+|              +--| (42)
+|              |  |  +-----------------------PRT1_ERWCA
+|              |  +--| (45)
+|              |     |                         +---1ezm_
+|              |     |                      +--| (57)
+|              |     |                      |  +-------------PROA_LEGLO
+|              |     +----------------------| (100)
+|              |                            +----HAPT_VIBCH
++--------------| (100)
+               +-------------------------------------PRZN_RENSA
+
+
+Consensus tree in newick format: 
+
+(1bqb_A:0.1933116079,SEPA_STAEP:0.2025226192,(((1esp_:0.2429444449,NPRS_BACST:0.2506935805)64:0.3502882077,(PRT1_ERWCA:2.0497366476,((1ezm_:0.3664570836,PROA_LEGLO:1.1576607976)57:0.0974594974,HAPT_VIBCH:0.4578219751)100:1.9745317097)45:0.2185856878)42:0.2503414731,PRZN_RENSA:3.2077553752)100:1.2619409163);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/balibase/trees/BB40014.treefile -m "LG+G4{1.20585}" --length 744
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40014.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/balibase/alignments/BB40014.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:33:48 2026
+Total CPU time used: 81.456999 seconds (0h:1m:21s)
+Total wall-clock time used: 20.75265312 seconds (0h:0m:20s)
+

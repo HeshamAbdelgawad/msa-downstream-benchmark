@@ -1,0 +1,40 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=7;
+TAXLABELS
+[1] '1zip_'
+[2] '2ak2_'
+[3] '2ak3_A'
+[4] '1zak_A'
+[5] '1qf9_A'
+[6] '3adk_'
+[7] '1uky_'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=7 nsplits=18;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	91	 2 3,
+	100	 4,
+	100	 5,
+	100	 7,
+	100	 5 7,
+	100	 6,
+	100	 5 6 7,
+	88	 1 2 3,
+	100	 1,
+	3	 1 2,
+	5	 1 4,
+	4	 1 3,
+	5	 2 3 4,
+	2	 1 3 4,
+	2	 3 4,
+	0	 1 2 4,
+;
+END; [Splits]
+

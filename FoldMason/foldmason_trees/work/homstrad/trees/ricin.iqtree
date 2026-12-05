@@ -1,0 +1,138 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /fs/classhomes/awang136/foldmason_trees/work/homstrad/alignments/ricin.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 7 sequences with 283 amino-acid sites
+Number of constant sites: 38 (= 13.4276% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 38 (= 13.4276% of all sites)
+Number of parsimony informative sites: 146
+Number of distinct site patterns: 267
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.5552
+
+ Category  Relative_rate  Proportion
+  1         0.2337         0.2500
+  2         0.5975         0.2500
+  3         1.0535         0.2500
+  4         2.1153         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3553.8096 (s.e. 87.7404)
+Unconstrained log-likelihood (without tree): -1568.8891
+Number of free parameters (#branches + #model parameters): 12
+Akaike information criterion (AIC) score: 7131.6192
+Corrected Akaike information criterion (AICc) score: 7132.7748
+Bayesian information criterion (BIC) score: 7175.3646
+
+Total tree length (sum of branch lengths): 5.5070
+Sum of internal branch lengths: 2.4489 (44.4684% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1apa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--P1_1apa
+|
++---P1_1qcia
+|
+|                                 +---------------------P1_1abra
+|                             +---| (52)
+|                             |   |               +--P1_1mrj
+|                             |   |            +--| (72)
+|                             |   |            |  +-------P1_1mrg
+|                             |   +------------| (97)
+|                             |                +-------P1_1cf5a
++-----------------------------| (100)
+                              +-------------P1_1fmp
+
+Tree in newick format:
+
+(P1_1apa:0.1342275734,P1_1qcia:0.2002134091,((P1_1abra:1.0666462294,((P1_1mrj:0.1642329987,P1_1mrg:0.4265098735)72:0.1208829948,P1_1cf5a:0.3886661412)97:0.6290651855)52:0.2283679770,P1_1fmp:0.6776371215)100:1.4705658860);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3553.809833
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_1apa
+|
++---P1_1qcia
+|
+|                                 +---------------------P1_1abra
+|                             +---| (52)
+|                             |   |               +--P1_1mrj
+|                             |   |            +--| (72)
+|                             |   |            |  +-------P1_1mrg
+|                             |   +------------| (97)
+|                             |                +-------P1_1cf5a
++-----------------------------| (100)
+                              +-------------P1_1fmp
+
+
+Consensus tree in newick format: 
+
+(P1_1apa:0.1329112000,P1_1qcia:0.2012201463,((P1_1abra:1.0660141768,((P1_1mrj:0.1641052248,P1_1mrg:0.4262286984)72:0.1209971871,P1_1cf5a:0.3882446176)97:0.6289248303)52:0.2293550197,P1_1fmp:0.6767291919)100:1.4704403937);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/awang136/foldmason_trees/work/homstrad/trees/ricin.treefile -m "LG+G4{1.55516}" --length 283
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/homstrad/alignments/ricin.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/awang136/foldmason_trees/work/homstrad/alignments/ricin.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 10:42:37 2026
+Total CPU time used: 31.862398 seconds (0h:0m:31s)
+Total wall-clock time used: 8.147113085 seconds (0h:0m:8s)
+

@@ -1,0 +1,26 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=4;
+TAXLABELS
+[1] '1led_'
+[2] '1lte_'
+[3] '1avb_A'
+[4] 'LECN_PEA'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=4 nsplits=7;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	62	 1 4,
+	100	 4,
+	100	 1,
+	14	 1 2,
+	24	 1 3,
+;
+END; [Splits]
+
