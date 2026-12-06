@@ -150,5 +150,34 @@ def prep_homstrad(src):
     print(f"homstrad: {n} cases ({skipped} single-sequence families skipped)")
 
 
+def read_pir_nodesc(path):
+    """'>P1;name' headers directly followed by sequence lines (no PIR description line), '*' terminated."""
+    recs = read_fasta(path)
+    return [(nm.split(";", 1)[-1], s.rstrip("*")) for nm, s in recs]
+
+
+def prep_homstrad_aries(src):
+    """HOMSTRAD as distributed in the ARIES repo (github.com/Singh-Lab/ARIES, datasets/HOMSTRAD):
+    inputs/<fam>.fasta (ungapped) and reference_outputs/<fam>.aln (reference alignment).
+    A '/' chain-break marker is dropped from the input and becomes a gap in the reference."""
+    src = Path(src)
+    out = ROOT / "data/benchmarks/homstrad"
+    n = 0
+    for fa in sorted((src / "inputs").glob("*.fasta")):
+        case = fa.stem
+        inp = [(nm, s.replace("/", "").upper()) for nm, s in read_pir_nodesc(fa)]
+        ref = [(nm, norm_aln(s.replace("/", "-"))) for nm, s in read_pir_nodesc(src / "reference_outputs" / f"{case}.aln")]
+        if len({len(s) for _, s in ref}) != 1:
+            raise ValueError(f"{case}: reference rows have different lengths")
+        if len({nm for nm, _ in inp}) != len(inp):
+            raise ValueError(f"{case}: duplicate sequence names")
+        check(case, inp, ref)
+        write_fasta(out / "input" / f"{case}.fa", inp)
+        write_fasta(out / "ref" / f"{case}.fa", ref)
+        n += 1
+    print(f"homstrad: {n} cases")
+
+
 if __name__ == "__main__":
-    {"balibase": prep_balibase, "quantest2": prep_quantest2, "homstrad": prep_homstrad}[sys.argv[1]](sys.argv[2])
+    {"balibase": prep_balibase, "quantest2": prep_quantest2, "homstrad": prep_homstrad,
+     "homstrad_aries": prep_homstrad_aries}[sys.argv[1]](sys.argv[2])
