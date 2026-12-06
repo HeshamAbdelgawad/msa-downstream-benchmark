@@ -1,0 +1,150 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/data/benchmarks/homstrad/ref/igV.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 9 sequences with 137 amino-acid sites
+Number of constant sites: 5 (= 3.64964% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 5 (= 3.64964% of all sites)
+Number of parsimony informative sites: 68
+Number of distinct site patterns: 137
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.6301
+
+ Category  Relative_rate  Proportion
+  1         0.2447         0.2500
+  2         0.6089         0.2500
+  3         1.0572         0.2500
+  4         2.0892         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2530.9562 (s.e. 80.2427)
+Unconstrained log-likelihood (without tree): -674.0374
+Number of free parameters (#branches + #model parameters): 16
+Akaike information criterion (AIC) score: 5093.9123
+Corrected Akaike information criterion (AICc) score: 5098.4457
+Bayesian information criterion (BIC) score: 5140.6320
+
+Total tree length (sum of branch lengths): 21.7366
+Sum of internal branch lengths: 5.0100 (23.0487% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0073) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon '1tvdb' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------1tvdb
+|
++-------------1b88a
+|
+|  +----------------------1cd8
++--| (66)
+   |                 +----------------3cd4
+   |       +---------| (68)
+   |       |         |     +----------1neu
+   |       |         |  +--| (49)
+   |       |         |  |  |              +--------1hnf
+   |       |         |  |  +--------------| (94)
+   |       |         |  |                 +--1hnga
+   |       |         +**| (18)
+   |       |            +-------------------------------------1cid1
+   +-------| (43)
+           +-----------1qfpa
+
+Tree in newick format:
+
+(1tvdb:0.9154094763,1b88a:1.7576694398,(1cd8:2.9843866086,((3cd4:2.1599306899,((1neu:1.4534724226,(1hnf:1.1212801861,1hnga:0.0753839349)94:1.8807515920)49:0.4167477790,1cid1:4.7606805152)18:0.0000020898)68:1.3043701540,1qfpa:1.4983830462)43:1.0341933200)66:0.3739283965);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2531.012889
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------1tvdb
+|
++-------------1b88a
+|
+|              +---------------------1cd8
+|      +-------| (49)
+|      |       |         +----------------3cd4
+|      |       |      +--| (29)
+|      |       |      |  |  +----------1neu
+|      |       |      |  +--| (49)
+|      |       |      |     |              +-------1hnf
+|      |       |      |     +--------------| (94)
+|      |       |      |                    +--1hnga
+|      |       +------| (68)
+|      |              +------------------------------------1cid1
++------| (66)
+       +-------------1qfpa
+
+
+Consensus tree in newick format: 
+
+(1tvdb:0.9126238088,1b88a:1.7825799707,((1cd8:2.7461453509,((3cd4:2.1560824647,(1neu:1.3206305844,(1hnf:1.0627082011,1hnga:0.1276487707)94:1.9118184820)49:0.4503677405)29:0.0000025666,1cid1:4.5135890963)68:0.8481829979)49:0.9661207038,1qfpa:1.7651322772)66:0.8594697356);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/reference/homstrad/work/igV/igV.treefile -m "LG+G4{1.63007}" --length 137
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/homstrad/ref/igV.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/data/benchmarks/homstrad/ref/igV.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 11:05:19 2026
+Total CPU time used: 18.682612 seconds (0h:0m:18s)
+Total wall-clock time used: 20.95881701 seconds (0h:0m:20s)
+

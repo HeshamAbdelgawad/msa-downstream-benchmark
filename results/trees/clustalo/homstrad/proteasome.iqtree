@@ -1,0 +1,179 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/proteasome.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 17 sequences with 303 amino-acid sites
+Number of constant sites: 41 (= 13.5314% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 41 (= 13.5314% of all sites)
+Number of parsimony informative sites: 215
+Number of distinct site patterns: 296
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 3.3780
+
+ Category  Relative_rate  Proportion
+  1         0.4165         0.2500
+  2         0.7505         0.2500
+  3         1.0838         0.2500
+  4         1.7491         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8933.1736 (s.e. 264.2137)
+Unconstrained log-likelihood (without tree): -1721.0337
+Number of free parameters (#branches + #model parameters): 32
+Akaike information criterion (AIC) score: 17930.3472
+Corrected Akaike information criterion (AICc) score: 17938.1694
+Bayesian information criterion (BIC) score: 18049.1866
+
+Total tree length (sum of branch lengths): 21.3397
+Sum of internal branch lengths: 2.6979 (12.6428% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1rypb' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------1rypb
+|
+|     +----------1pmaa
+|  +--| (38)
+|  |  |     +-----------1rype
+|  |  |  +--| (30)
+|  |  |  |  +------------1rypd
+|  |  +--| (41)
+|  |     |  +-------------------1rypf
+|  |     +--| (43)
+|  |        |                    +--------------1pma1
+|  |        |                 +--| (31)
+|  |        |                 |  |  +---------------1rypl
+|  |        |                 |  +--| (83)
+|  |        |                 |     |  +--------------1rypi
+|  |        |                 |     +--| (82)
+|  |        |                 |        +------------------------1neda
+|  |        |              +--| (27)
+|  |        |              |  +----------------------------------1ryp2
+|  |        +--------------| (100)
+|  |                       |  +----------------1ryph
+|  |                       +--| (62)
+|  |                          |  +------------------------1rypk
+|  |                          +--| (36)
+|  |                             |     +------------------1ryp1
+|  |                             +-----| (63)
+|  |                                   +----------------------1rypj
++--| (72)
+|  +------------1rypc
+|
+|  +---------------1rypg
++--| (88)
+   +-----------------1rypa
+
+Tree in newick format:
+
+(1rypb:0.8326554237,((1pmaa:0.6923588860,((1rype:0.7369662873,1rypd:0.8123795708)30:0.0483017793,(1rypf:1.2290958207,(((1pma1:0.9280514900,(1rypl:0.9780549730,(1rypi:0.9297888894,1neda:1.4961596991)82:0.1557370669)83:0.2017359223)31:0.0826665633,1ryp2:2.0960866450)27:0.1240973985,(1ryph:1.0560849216,(1rypk:1.4899159643,(1ryp1:1.1733798332,1rypj:1.3717147956)63:0.3541761356)36:0.0693562282)62:0.2178949843)100:0.9155331327)43:0.0913483852)41:0.1023272124)38:0.0741643331,1rypc:0.7789810711)72:0.1375049984,(1rypg:0.9651863838,1rypa:1.0748835704)88:0.1230943887);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8933.173806
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------1rypb
+|
+|     +----------1pmaa
+|  +--| (38)
+|  |  |     +-----------1rype
+|  |  |  +--| (30)
+|  |  |  |  +------------1rypd
+|  |  +--| (41)
+|  |     |  +-------------------1rypf
+|  |     +--| (43)
+|  |        |                    +--------------1pma1
+|  |        |                 +--| (31)
+|  |        |                 |  |  +---------------1rypl
+|  |        |                 |  +--| (83)
+|  |        |                 |     |  +--------------1rypi
+|  |        |                 |     +--| (82)
+|  |        |                 |        +------------------------1neda
+|  |        |              +--| (27)
+|  |        |              |  +----------------------------------1ryp2
+|  |        +--------------| (100)
+|  |                       |  +----------------1ryph
+|  |                       +--| (62)
+|  |                          |  +------------------------1rypk
+|  |                          +--| (36)
+|  |                             |     +------------------1ryp1
+|  |                             +-----| (63)
+|  |                                   +----------------------1rypj
++--| (72)
+|  +------------1rypc
+|
+|  +---------------1rypg
++--| (88)
+   +-----------------1rypa
+
+
+Consensus tree in newick format: 
+
+(1rypb:0.8326463567,((1pmaa:0.6923659951,((1rype:0.7369935512,1rypd:0.8123732045)30:0.0483300210,(1rypf:1.2296357376,(((1pma1:0.9272320139,(1rypl:0.9781963628,(1rypi:0.9293308709,1neda:1.4956879909)82:0.1559765197)83:0.2012962375)31:0.0852764120,1ryp2:2.0955624312)27:0.1221824305,(1ryph:1.0558531865,(1rypk:1.4901672081,(1ryp1:1.1735707033,1rypj:1.3716484751)63:0.3540013693)36:0.0695952667)62:0.2180776709)100:0.9160372470)43:0.0910296175)41:0.1023086344)38:0.0741838267,1rypc:0.7790404052)72:0.1373790182,(1rypg:0.9651631544,1rypa:1.0748870908)88:0.1231584478);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/homstrad/work/proteasome/proteasome.treefile -m "LG+G4{3.37802}" --length 303
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/proteasome.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/proteasome.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 11:09:35 2026
+Total CPU time used: 59.538092 seconds (0h:0m:59s)
+Total wall-clock time used: 60.75510907 seconds (0h:1m:0s)
+
