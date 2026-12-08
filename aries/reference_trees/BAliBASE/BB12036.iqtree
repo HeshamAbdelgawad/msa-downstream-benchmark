@@ -1,0 +1,129 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB12036.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 7 sequences with 238 amino-acid sites
+Number of constant sites: 33 (= 13.8655% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 33 (= 13.8655% of all sites)
+Number of parsimony informative sites: 93
+Number of distinct site patterns: 221
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3188.7945 (s.e. 82.4365)
+Unconstrained log-likelihood (without tree): -1268.3244
+Number of free parameters (#branches + #model parameters): 11
+Akaike information criterion (AIC) score: 6399.5889
+Corrected Akaike information criterion (AICc) score: 6400.7571
+Bayesian information criterion (BIC) score: 6437.7839
+
+Total tree length (sum of branch lengths): 4.8025
+Sum of internal branch lengths: 1.3376 (27.8516% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1zip_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------1zip_
+|
+|       +----------------------2ak2_
++-------| (97)
+|       +-------------------------2ak3_A
+|
+|    +-------------------1zak_A
++----| (82)
+     |                                    +---------------1qf9_A
+     |                   +----------------| (100)
+     |                   |                +-------------1uky_
+     +-------------------| (100)
+                         +-----------3adk_
+
+Tree in newick format:
+
+(1zip_:0.5390856504,(2ak2_:0.5977997464,2ak3_A:0.6870654081)97:0.2263182644,(1zak_A:0.5311225343,((1qf9_A:0.4189449982,1uky_:0.3681485481)100:0.4577663949,3adk_:0.3227761463)100:0.5153200074)82:0.1381777978);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3188.794489
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------1zip_
+|
+|       +----------------------2ak2_
++-------| (97)
+|       +-------------------------2ak3_A
+|
+|    +-------------------1zak_A
++----| (82)
+     |                                    +---------------1qf9_A
+     |                   +----------------| (100)
+     |                   |                +-------------1uky_
+     +-------------------| (100)
+                         +-----------3adk_
+
+
+Consensus tree in newick format: 
+
+(1zip_:0.5390776329,(2ak2_:0.5977973644,2ak3_A:0.6870773975)97:0.2262745088,(1zak_A:0.5311943432,((1qf9_A:0.4191754576,1uky_:0.3682245154)100:0.4578979175,3adk_:0.3224813282)100:0.5153137189)82:0.1382884101);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB12036.treefile -m "LG" --length 238
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB12036.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB12036.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 20:59:02 2026
+Total CPU time used: 4.934943 seconds (0h:0m:4s)
+Total wall-clock time used: 5.127463552 seconds (0h:0m:5s)
+

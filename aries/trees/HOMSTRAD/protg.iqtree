@@ -1,0 +1,117 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/protg.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 4 sequences with 87 amino-acid sites
+Number of constant sites: 39 (= 44.8276% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 39 (= 44.8276% of all sites)
+Number of parsimony informative sites: 1
+Number of distinct site patterns: 69
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -488.3204 (s.e. 22.7529)
+Unconstrained log-likelihood (without tree): -361.6712
+Number of free parameters (#branches + #model parameters): 5
+Akaike information criterion (AIC) score: 986.6408
+Corrected Akaike information criterion (AICc) score: 987.3816
+Bayesian information criterion (BIC) score: 998.9704
+
+Total tree length (sum of branch lengths): 2.9405
+Sum of internal branch lengths: 0.0361 (1.2290% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1pgx' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--P1_1pgx
+|
+|  +**P1_2gb1
++--| (37)
+|  +----------------------------------------------------------P1_2ptl
+|
++--P1_1gb4
+
+Tree in newick format:
+
+(P1_1pgx:0.1040748587,(P1_2gb1:0.0000020751,P1_2ptl:2.6740385656)37:0.0361390944,P1_1gb4:0.1262170664);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -488.362826
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_1pgx
+|
+|  +--P1_2gb1
++--| (45)
+|  +--P1_1gb4
+|
++-----------------------------------------------------------P1_2ptl
+
+
+Consensus tree in newick format: 
+
+(P1_1pgx:0.0463752360,(P1_2gb1:0.0353335684,P1_1gb4:0.1271069918)45:0.0570905469,P1_2ptl:2.5601605982);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/HOMSTRAD/protg.treefile -m "LG" --length 87
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/protg.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/protg.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:32:52 2026
+Total CPU time used: 7.724218 seconds (0h:0m:7s)
+Total wall-clock time used: 2.042826406 seconds (0h:0m:2s)
+

@@ -1,0 +1,193 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20007.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 23 sequences with 515 amino-acid sites
+Number of constant sites: 33 (= 6.40777% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 33 (= 6.40777% of all sites)
+Number of parsimony informative sites: 404
+Number of distinct site patterns: 511
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20857.4942 (s.e. 433.4300)
+Unconstrained log-likelihood (without tree): -3210.2008
+Number of free parameters (#branches + #model parameters): 43
+Akaike information criterion (AIC) score: 41800.9883
+Corrected Akaike information criterion (AICc) score: 41809.0223
+Bayesian information criterion (BIC) score: 41983.4875
+
+Total tree length (sum of branch lengths): 23.4436
+Sum of internal branch lengths: 4.6887 (20.0001% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1oxa_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------1oxa_
+|
+|                   +---1cl6_A
+|           +-------| (100)
+|           |       +--NOR2_CYLTO
+|        +--| (98)
+|        |  |      +--CPS2_STRCC
+|        |  |  +---| (100)
+|        |  |  |   +--CPXE_STRGO
+|        |  +--| (98)
+|        |     +------CPXH_STRGR
+|     +--| (96)
+|     |  +------CPXF_STRGO
+|  +--| (51)
+|  |  +--------CPXG_STRSQ
++--| (89)
+|  |       +------1lgf_A
+|  |  +----| (100)
+|  |  |    +--------C5C4_AMYOR
+|  +--| (89)
+|     +---------FAS1_RHOFA
+|
+|              +-------------1cpt_
+|           +--| (40)
+|           |  |               +-----------------2hpd_A
+|           |  |            +--| (22)
+|           |  |            |  |  +------------------1e9x_A
+|           |  |            |  +--| (33)
+|           |  |            |     +-----------------------1dt6_A
+|           |  +------------| (100)
+|           |               |  +------------------------------1izo_A
+|           |               +--| (34)
+|           |                  +--------------------1n97_A
+|        +--| (33)
+|        |  +-----------------1phd_
+|     +--| (44)
+|     |  +----------CPXM_BACSU
+|  +--| (59)
+|  |  |  +---------------1pkf_A
+|  |  +--| (51)
+|  |     |  +-------BIOI_BACSU
+|  |     +--| (80)
+|  |        +-----------C13B_XYLFA
++--| (43)
+   +------CPXK_SACER
+
+Tree in newick format:
+
+(1oxa_:0.6080451062,(((((1cl6_A:0.2905135153,NOR2_CYLTO:0.1687118745)100:0.5859564817,((CPS2_STRCC:0.1188658512,CPXE_STRGO:0.1449052965)100:0.2738561827,CPXH_STRGR:0.4752730046)98:0.1397244637)98:0.1227524181,CPXF_STRGO:0.5289124950)96:0.1748490874,CPXG_STRSQ:0.6470575591)51:0.0685339865,((1lgf_A:0.5249193033,C5C4_AMYOR:0.6509427632)100:0.3498819300,FAS1_RHOFA:0.6932123271)89:0.1904432369)89:0.2613556371,(((((1cpt_:1.0085092009,((2hpd_A:1.2251044527,(1e9x_A:1.3174520402,1dt6_A:1.6838137736)33:0.2054775607)22:0.1619038692,(1izo_A:2.1485650763,1n97_A:1.4305369436)34:0.1398502073)100:0.9115021791)40:0.1639066795,1phd_:1.2686137412)33:0.2077741230,CPXM_BACSU:0.7839451521)44:0.2157170892,(1pkf_A:1.1186954280,(BIOI_BACSU:0.5638331710,C13B_XYLFA:0.8436846756)80:0.1498287264)51:0.0949456796)59:0.1739660462,CPXK_SACER:0.5107523701)43:0.0965104462);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20858.815154
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------1oxa_
+|
+|                   +---1cl6_A
+|           +-------| (100)
+|           |       +--NOR2_CYLTO
+|        +--| (98)
+|        |  |      +--CPS2_STRCC
+|        |  |  +---| (100)
+|        |  |  |   +--CPXE_STRGO
+|        |  +--| (98)
+|        |     +------CPXH_STRGR
+|     +--| (96)
+|     |  +-------CPXF_STRGO
+|  +--| (51)
+|  |  +--------CPXG_STRSQ
++--| (89)
+|  |       +------1lgf_A
+|  |  +----| (100)
+|  |  |    +--------C5C4_AMYOR
+|  +--| (89)
+|     +---------FAS1_RHOFA
+|
+|              +---------------1cpt_
+|           +--| (48)
+|           |  +-----------------1phd_
+|        +--| (42)
+|        |  +----------CPXM_BACSU
+|     +--| (44)
+|     |  |                  +-----------------2hpd_A
+|     |  |               +--| (28)
+|     |  |               |  |  +-------------------------------1izo_A
+|     |  |               |  +--| (34)
+|     |  |               |     +--------------------1n97_A
+|     |  +---------------| (100)
+|     |                  |  +------------------1e9x_A
+|     |                  +--| (33)
+|     |                     +-------------------------1dt6_A
+|  +--| (59)
+|  |  |  +----------------1pkf_A
+|  |  +--| (51)
+|  |     |  +-------BIOI_BACSU
+|  |     +--| (80)
+|  |        +-----------C13B_XYLFA
++--| (43)
+   +------CPXK_SACER
+
+
+Consensus tree in newick format: 
+
+(1oxa_:0.6086414044,(((((1cl6_A:0.2911179590,NOR2_CYLTO:0.1680833503)100:0.5865076327,((CPS2_STRCC:0.1186118806,CPXE_STRGO:0.1452082869)100:0.2746884242,CPXH_STRGR:0.4740611233)98:0.1401589066)98:0.1219183766,CPXF_STRGO:0.5285022575)96:0.1761118283,CPXG_STRSQ:0.6457843609)51:0.0709352661,((1lgf_A:0.5238607316,C5C4_AMYOR:0.6526845770)100:0.3481376925,FAS1_RHOFA:0.6969206364)89:0.1864498839)89:0.2602397096,(((((1cpt_:1.0723169109,1phd_:1.2359636655)48:0.2185109875,CPXM_BACSU:0.7653014682)42:0.1226214672,((2hpd_A:1.2458949473,(1izo_A:2.1341459489,1n97_A:1.4443422310)34:0.1446443971)28:0.1386659811,(1e9x_A:1.2911493298,1dt6_A:1.7142843867)33:0.1907133976)100:1.1099005196)44:0.1541706049,(1pkf_A:1.1293457677,(BIOI_BACSU:0.5670336669,C13B_XYLFA:0.8438933727)80:0.1415370049)51:0.1025542773)59:0.1742094169,CPXK_SACER:0.5141056078)43:0.0922393541);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB20007.treefile -m "LG" --length 515
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20007.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20007.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:00:18 2026
+Total CPU time used: 45.048917 seconds (0h:0m:45s)
+Total wall-clock time used: 45.68028357 seconds (0h:0m:45s)
+

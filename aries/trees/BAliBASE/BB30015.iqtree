@@ -1,0 +1,185 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB30015.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 21 sequences with 778 amino-acid sites
+Number of constant sites: 236 (= 30.3342% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 236 (= 30.3342% of all sites)
+Number of parsimony informative sites: 317
+Number of distinct site patterns: 631
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9833.5059 (s.e. 269.4581)
+Unconstrained log-likelihood (without tree): -4860.4156
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 19745.0119
+Corrected Akaike information criterion (AICc) score: 19749.2395
+Bayesian information criterion (BIC) score: 19926.6242
+
+Total tree length (sum of branch lengths): 12.1601
+Sum of internal branch lengths: 5.6370 (46.3565% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1aac_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------1aac_
+|
+|     +--1j5c_A
+|  +--| (23)
+|  |  |       +----------1ag6_
+|  |  |  +----| (81)
+|  |  |  |    +---PLAS_SCEOB
+|  |  +--| (38)
+|  |     |      +--1b3i_A
+|  |     |   +--| (65)
+|  |     |   |  |                                     +----1cuo_A
+|  |     |   |  |                               +-----| (99)
+|  |     |   |  |                               |     +----AZUR_METFL
+|  |     |   |  |                            +--| (68)
+|  |     |   |  |                            |  +--AZU1_METJ
+|  |     |   |  +----------------------------| (100)
+|  |     |   |                               |     +-----AZU2_ALCXX
+|  |     |   |                               |  +--| (38)
+|  |     |   |                               |  |  +--AZU1_ALCXX
+|  |     |   |                               +--| (40)
+|  |     |   |                                  +--AZUR_BORPE
+|  |     +---| (72)
+|  |         |     +-----------------AZUP_RHILV
+|  |         +-----| (55)
+|  |               |                                 +-----1fwx_A
+|  |               |                              +--| (62)
+|  |               |                              |  |  +--NOSZ_BRUME
+|  |               |                              |  +--| (66)
+|  |               |                              |     +--NOSZ_BRAJA
+|  |               |                         +----| (62)
+|  |               |                         |    |  +--NSZ1_PSEAE
+|  |               |                         |    +--| (100)
+|  |               |                         |       +--NOSZ_PSEFL
+|  |               +-------------------------| (99)
+|  |                                         +-----NOSZ_ALCEU
++--| (33)
+|  +----PLAS_SYNP7
+|
+|  +-----PLAS_ANASO
++--| (95)
+   +----1baw_A
+
+Tree in newick format:
+
+(1aac_:1.0753790656,((1j5c_A:0.1829595207,((1ag6_:0.6007092766,PLAS_SCEOB:0.2491893399)81:0.2571232288,((1b3i_A:0.1332878788,(((1cuo_A:0.2756603414,AZUR_METFL:0.2921323374)99:0.3445091890,AZU1_METJ:0.1850126293)68:0.1250924540,((AZU2_ALCXX:0.3153990546,AZU1_ALCXX:0.1004176339)38:0.0586457575,AZUR_BORPE:0.1433756338)40:0.0307608043)100:1.4980142850)65:0.1675311261,(AZUP_RHILV:0.9387848243,(((1fwx_A:0.3113025843,(NOSZ_BRUME:0.1590568003,NOSZ_BRAJA:0.1274888687)66:0.1236942351)62:0.1404114120,(NSZ1_PSEAE:0.1082737943,NOSZ_PSEFL:0.1305575603)100:0.1324699798)62:0.3003883961,NOSZ_ALCEU:0.3335783988)99:1.3694102400)55:0.3469443246)72:0.2538275873)38:0.1159040875)23:0.1124543997,PLAS_SYNP7:0.2651705548)33:0.0960002356,(PLAS_ANASO:0.3301447571,1baw_A:0.2652039963)95:0.1637982232);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9834.094387
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------------------1aac_
+|
+|  +---1j5c_A
++--| (51)
+|  |  +----PLAS_SYNP7
+|  +--| (34)
+|     |    +------PLAS_ANASO
+|     +----| (95)
+|          +----1baw_A
+|
+|       +------------1ag6_
+|  +----| (81)
+|  |    +----PLAS_SCEOB
++--| (38)
+   |        +--1b3i_A
+   |    +---| (65)
+   |    |   |                                         +----1cuo_A
+   |    |   |                                  +------| (99)
+   |    |   |                                  |      +------AZUR_METFL
+   |    |   |                               +--| (68)
+   |    |   |                               |  +---AZU1_METJ
+   |    |   +-------------------------------| (100)
+   |    |                                   |  +-----AZU2_ALCXX
+   |    |                                   +--| (40)
+   |    |                                      |  +--AZU1_ALCXX
+   |    |                                      +--| (43)
+   |    |                                         +--AZUR_BORPE
+   +----| (72)
+        |      +--------------------AZUP_RHILV
+        +------| (55)
+               |                                      +-----1fwx_A
+               |                                   +--| (62)
+               |                                   |  |  +--NOSZ_BRUME
+               |                                   |  +--| (66)
+               |                                   |     +--NOSZ_BRAJA
+               |                             +-----| (62)
+               |                             |     |  +--NSZ1_PSEAE
+               |                             |     +--| (100)
+               |                             |        +--NOSZ_PSEFL
+               +-----------------------------| (99)
+                                             +------NOSZ_ALCEU
+
+
+Consensus tree in newick format: 
+
+(1aac_:1.0661159052,(1j5c_A:0.1832442678,(PLAS_SYNP7:0.2668413136,(PLAS_ANASO:0.3356857197,1baw_A:0.2576894652)95:0.2458922282)34:0.0967950740)51:0.1247790069,((1ag6_:0.5964017594,PLAS_SCEOB:0.2653706790)81:0.2546184355,((1b3i_A:0.1347647682,(((1cuo_A:0.2455020903,AZUR_METFL:0.3215631696)99:0.3411652195,AZU1_METJ:0.1986141722)68:0.1176053476,(AZU2_ALCXX:0.2971063747,(AZU1_ALCXX:0.1156531188,AZUR_BORPE:0.1586053456)43:0.0609370391)40:0.0000026550)100:1.4733580199)65:0.1889902048,(AZUP_RHILV:0.9486937957,(((1fwx_A:0.3113780676,(NOSZ_BRUME:0.1589274916,NOSZ_BRAJA:0.1275948681)66:0.1236017481)62:0.1402605867,(NSZ1_PSEAE:0.1082146613,NOSZ_PSEFL:0.1306208755)100:0.1325389845)62:0.2934545573,NOSZ_ALCEU:0.3410482590)99:1.3709323111)55:0.3209350729)72:0.2326468554)38:0.0194272470);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/BAliBASE/BB30015.treefile -m "LG" --length 778
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB30015.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB30015.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:11:19 2026
+Total CPU time used: 78.727957 seconds (0h:1m:18s)
+Total wall-clock time used: 20.39227497 seconds (0h:0m:20s)
+

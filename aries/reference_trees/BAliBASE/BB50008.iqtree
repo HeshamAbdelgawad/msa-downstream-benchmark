@@ -1,0 +1,205 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50008.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 26 sequences with 810 amino-acid sites
+Number of constant sites: 395 (= 48.7654% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 395 (= 48.7654% of all sites)
+Number of parsimony informative sites: 313
+Number of distinct site patterns: 472
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15871.3682 (s.e. 594.3095)
+Unconstrained log-likelihood (without tree): -4422.2610
+Number of free parameters (#branches + #model parameters): 49
+Akaike information criterion (AIC) score: 31840.7364
+Corrected Akaike information criterion (AICc) score: 31847.1837
+Bayesian information criterion (BIC) score: 32070.8910
+
+Total tree length (sum of branch lengths): 15.5059
+Sum of internal branch lengths: 5.5407 (35.7331% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1cpj_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--1cpj_A
+|
++----CATB_CHICK
+|
+|                      +----CYS1_OSTOS
+|                   +--| (81)
+|                   |  +------CYS1_HAECO
+|            +------| (100)
+|            |      +--CYS3_OSTOS
+|         +--| (66)
+|         |  |     +-----CPR4_CAEEL
+|         |  |  +--| (92)
+|         |  |  |  +-----CPR5_CAEEL
+|         |  +--| (96)
+|         |     +-------CYS1_CAEEL
+|      +--| (56)
+|      |  |                     +-----CAL2_GIALA
+|      |  |             +-------| (99)
+|      |  |             |       +---------CAL1_GIALA
+|      |  +-------------| (100)
+|      |                |                              +------1ppn_
+|      |                |                        +-----| (99)
+|      |                |                        |     +---1yal_
+|      |                |                     +--| (41)
+|      |                |                     |  +----1cqd_A
+|      |                |                  +--| (25)
+|      |                |                  |  |  +----1iwd_A
+|      |                |                  |  +--| (64)
+|      |                |                  |     +-----1aec_
+|      |                |               +--| (87)
+|      |                |               |  +----1s4v_A
+|      |                |            +--| (80)
+|      |                |            |  |     +-----1atk_
+|      |                |            |  |  +--| (64)
+|      |                |            |  |  |  +------------ACP1_ENTHI
+|      |                |            |  +--| (82)
+|      |                |            |     |     +------CYS7_DICDI
+|      |                |            |     +-----| (100)
+|      |                |            |           +-----CYS2_DICDI
+|      |                +------------| (100)
+|      |                             |        +------------CPR1_DROME
+|      |                             |     +--| (71)
+|      |                             |     |  +-----------CATL_SCHMA
+|      |                             |  +--| (47)
+|      |                             |  |  +-----------------CATV_NPVAP
+|      |                             +--| (94)
+|      |                                +----------CYSP_PEA
++------| (100)
+       |       +--CYSP_SCHMA
+       +-------| (100)
+               +---CYSP_SCHJA
+
+Tree in newick format:
+
+(1cpj_A:0.0868519137,CATB_CHICK:0.2867285226,(((((CYS1_OSTOS:0.2955859808,CYS1_HAECO:0.3876924055)81:0.1226854293,CYS3_OSTOS:0.1778602551)100:0.3705878749,((CPR4_CAEEL:0.3068012484,CPR5_CAEEL:0.3461166595)92:0.1874744326,CYS1_CAEEL:0.4294058783)96:0.1818803867)66:0.1294679453,((CAL2_GIALA:0.3504124779,CAL1_GIALA:0.5340272911)99:0.4531154857,((((((1ppn_:0.4019802458,1yal_:0.2378986931)99:0.3061257619,1cqd_A:0.2630846682)41:0.0450753210,(1iwd_A:0.2712701780,1aec_:0.3098636511)64:0.0884310395)25:0.0372981606,1s4v_A:0.2898076223)87:0.1907434493,((1atk_:0.3470109366,ACP1_ENTHI:0.7123805011)64:0.1053539155,(CYS7_DICDI:0.3789603836,CYS2_DICDI:0.3393185087)100:0.3225806891)82:0.1259443399)80:0.1583416372,(((CPR1_DROME:0.6955150795,CATL_SCHMA:0.6166965790)71:0.1398871796,CATV_NPVAP:0.9348729639)47:0.1078243829,CYSP_PEA:0.5863305487)94:0.1700066660)100:0.7036555534)100:0.7176115977)56:0.0605098875,(CYSP_SCHMA:0.1571336498,CYSP_SCHJA:0.2215308564)100:0.4534043471)100:0.3627226395);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15871.368221
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1cpj_A
+|
++----CATB_CHICK
+|
+|                      +----CYS1_OSTOS
+|                   +--| (81)
+|                   |  +------CYS1_HAECO
+|            +------| (100)
+|            |      +--CYS3_OSTOS
+|         +--| (66)
+|         |  |     +-----CPR4_CAEEL
+|         |  |  +--| (92)
+|         |  |  |  +-----CPR5_CAEEL
+|         |  +--| (96)
+|         |     +-------CYS1_CAEEL
+|      +--| (56)
+|      |  |                     +-----CAL2_GIALA
+|      |  |             +-------| (99)
+|      |  |             |       +---------CAL1_GIALA
+|      |  +-------------| (100)
+|      |                |                              +------1ppn_
+|      |                |                        +-----| (99)
+|      |                |                        |     +---1yal_
+|      |                |                     +--| (41)
+|      |                |                     |  +----1cqd_A
+|      |                |                  +--| (25)
+|      |                |                  |  |  +----1iwd_A
+|      |                |                  |  +--| (64)
+|      |                |                  |     +-----1aec_
+|      |                |               +--| (87)
+|      |                |               |  +----1s4v_A
+|      |                |            +--| (80)
+|      |                |            |  |     +-----1atk_
+|      |                |            |  |  +--| (64)
+|      |                |            |  |  |  +------------ACP1_ENTHI
+|      |                |            |  +--| (82)
+|      |                |            |     |     +------CYS7_DICDI
+|      |                |            |     +-----| (100)
+|      |                |            |           +-----CYS2_DICDI
+|      |                +------------| (100)
+|      |                             |        +------------CPR1_DROME
+|      |                             |     +--| (71)
+|      |                             |     |  +-----------CATL_SCHMA
+|      |                             |  +--| (47)
+|      |                             |  |  +-----------------CATV_NPVAP
+|      |                             +--| (94)
+|      |                                +----------CYSP_PEA
++------| (100)
+       |       +--CYSP_SCHMA
+       +-------| (100)
+               +---CYSP_SCHJA
+
+
+Consensus tree in newick format: 
+
+(1cpj_A:0.0868554413,CATB_CHICK:0.2867267157,(((((CYS1_OSTOS:0.2955862872,CYS1_HAECO:0.3876911710)81:0.1226856521,CYS3_OSTOS:0.1778633249)100:0.3705832057,((CPR4_CAEEL:0.3068019177,CPR5_CAEEL:0.3461161982)92:0.1874712796,CYS1_CAEEL:0.4294088991)96:0.1818873857)66:0.1294076269,((CAL2_GIALA:0.3505266238,CAL1_GIALA:0.5339660636)99:0.4530267520,((((((1ppn_:0.4019813855,1yal_:0.2378003838)99:0.3061217472,1cqd_A:0.2629916076)41:0.0450348529,(1iwd_A:0.2712648122,1aec_:0.3098498571)64:0.0884451968)25:0.0373822347,1s4v_A:0.2897409878)87:0.1906512916,((1atk_:0.3470244580,ACP1_ENTHI:0.7123575823)64:0.1053714880,(CYS7_DICDI:0.3789171132,CYS2_DICDI:0.3393447501)100:0.3226856475)82:0.1261302623)80:0.1580663176,(((CPR1_DROME:0.6954907155,CATL_SCHMA:0.6167012893)71:0.1398651719,CATV_NPVAP:0.9349032827)47:0.1078643051,CYSP_PEA:0.5863221582)94:0.1699557974)100:0.7038862956)100:0.7175838713)56:0.0605937442,(CYSP_SCHMA:0.1571441914,CYSP_SCHJA:0.2215275964)100:0.4533944207)100:0.3627223617);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB50008.treefile -m "LG" --length 810
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50008.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50008.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:28:40 2026
+Total CPU time used: 49.570794 seconds (0h:0m:49s)
+Total wall-clock time used: 50.50590044 seconds (0h:0m:50s)
+

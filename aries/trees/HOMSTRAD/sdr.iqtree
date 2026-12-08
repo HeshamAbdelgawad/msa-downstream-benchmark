@@ -1,0 +1,153 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/sdr.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 13 sequences with 397 amino-acid sites
+Number of constant sites: 116 (= 29.2191% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 116 (= 29.2191% of all sites)
+Number of parsimony informative sites: 217
+Number of distinct site patterns: 350
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8166.4809 (s.e. 272.8285)
+Unconstrained log-likelihood (without tree): -2298.1645
+Number of free parameters (#branches + #model parameters): 23
+Akaike information criterion (AIC) score: 16378.9619
+Corrected Akaike information criterion (AICc) score: 16381.9217
+Bayesian information criterion (BIC) score: 16470.5924
+
+Total tree length (sum of branch lengths): 15.3850
+Sum of internal branch lengths: 2.5627 (16.6573% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1fmca' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------P1_1fmca
+|
+|           +-----------P1_1cyda
+|        +--| (52)
+|        |  +----------------------------P1_1sep
+|     +--| (11)
+|     |  |  +----------------P1_1hdca
+|     |  +--| (18)
+|     |     |      +-------------P1_1bdb
+|     |     |   +--| (41)
+|     |     |   |  +------------------------------------------P1_1dhr
+|     |     +---| (30)
+|     |         +---------------------------------P1_1fds
+|  +--| (27)
+|  |  |          +---P1_1ae1a
+|  |  +----------| (100)
+|  |             +--P1_2ae1
++--| (35)
+|  +--------------P1_1ybva
+|
+|         +----------------P1_1enp
++---------| (98)
+          |  +---------P1_1dfia
+          +--| (78)
+             +----------------P1_1zid
+
+Tree in newick format:
+
+(P1_1fmca:0.5748568401,((((P1_1cyda:0.6919934599,P1_1sep:1.6490838518)52:0.1819010192,(P1_1hdca:0.9456327002,((P1_1bdb:0.7932447212,P1_1dhr:2.3999258256)41:0.1391118860,P1_1fds:1.9099736920)30:0.2275322795)18:0.1336941734)11:0.1088888874,(P1_1ae1a:0.2742066757,P1_2ae1:0.2125011801)100:0.6353815232)27:0.1664336575,P1_1ybva:0.8618660377)35:0.1484179871,(P1_1enp:0.9664743849,(P1_1dfia:0.5709685566,P1_1zid:0.9715336331)78:0.2133839255)98:0.6079794300);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8167.371309
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------P1_1fmca
+|
+|        +-----------P1_1cyda
+|     +--| (52)
+|     |  +----------------------------P1_1sep
+|  +--| (27)
+|  |  |     +----------------P1_1hdca
+|  |  |  +--| (18)
+|  |  |  |  |     +-------------P1_1bdb
+|  |  |  |  |  +--| (41)
+|  |  |  |  |  |  +-------------------------------------------P1_1dhr
+|  |  |  |  +--| (30)
+|  |  |  |     +----------------------------------P1_1fds
+|  |  +--| (14)
+|  |     |          +---P1_1ae1a
+|  |     +----------| (100)
+|  |                +---P1_2ae1
++--| (40)
+|  |          +-----------------P1_1enp
+|  +----------| (98)
+|             |  +---------P1_1dfia
+|             +--| (78)
+|                +-----------------P1_1zid
+|
++--------------P1_1ybva
+
+
+Consensus tree in newick format: 
+
+(P1_1fmca:0.6258749439,(((P1_1cyda:0.6909564295,P1_1sep:1.6293115372)52:0.1945036017,((P1_1hdca:0.9725857766,((P1_1bdb:0.7697308815,P1_1dhr:2.4184486487)41:0.1516257587,P1_1fds:1.9317073893)30:0.2134664180)18:0.1217324768,(P1_1ae1a:0.2609299444,P1_2ae1:0.2252133978)100:0.6402423866)14:0.1224887664)27:0.1092505574,(P1_1enp:0.9952235031,(P1_1dfia:0.5592198860,P1_1zid:0.9877385612)78:0.1932799726)98:0.6177452590)40:0.1367416427,P1_1ybva:0.8658930765);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/HOMSTRAD/sdr.treefile -m "LG" --length 397
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/sdr.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/sdr.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:33:16 2026
+Total CPU time used: 46.267059 seconds (0h:0m:46s)
+Total wall-clock time used: 11.95567487 seconds (0h:0m:11s)
+

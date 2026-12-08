@@ -1,0 +1,125 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/cyt3.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 6 sequences with 135 amino-acid sites
+Number of constant sites: 42 (= 31.1111% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 42 (= 31.1111% of all sites)
+Number of parsimony informative sites: 34
+Number of distinct site patterns: 117
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1434.4270 (s.e. 58.3419)
+Unconstrained log-likelihood (without tree): -627.6129
+Number of free parameters (#branches + #model parameters): 9
+Akaike information criterion (AIC) score: 2886.8540
+Corrected Akaike information criterion (AICc) score: 2888.2940
+Bayesian information criterion (BIC) score: 2913.0014
+
+Total tree length (sum of branch lengths): 4.2765
+Sum of internal branch lengths: 1.0895 (25.4766% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_2cdv' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**P1_2cdv
+|
+|  +**P1_2cym
++--| (64)
+|  |           +---------------P1_3cyr
+|  +-----------| (81)
+|              |            +---------------P1_2cy3
+|              +------------| (93)
+|                           +-----------------------------P1_1aqe
+|
++-----------------------P1_1wad
+
+Tree in newick format:
+
+(P1_2cdv:0.0018964236,(P1_2cym:0.0000029295,(P1_3cyr:0.5868105092,(P1_2cy3:0.6178991116,P1_1aqe:1.1023892709)93:0.5012182006)81:0.4461433484)64:0.1421352585,P1_1wad:0.8779616441);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1434.427096
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--P1_2cdv
+|
+|  +--P1_2cym
++--| (64)
+|  |           +---------------P1_3cyr
+|  +-----------| (81)
+|              |            +---------------P1_2cy3
+|              +------------| (93)
+|                           +-----------------------------P1_1aqe
+|
++-----------------------P1_1wad
+
+
+Consensus tree in newick format: 
+
+(P1_2cdv:0.0021058838,(P1_2cym:0.0000024939,(P1_3cyr:0.5879199025,(P1_2cy3:0.6189372731,P1_1aqe:1.1018574729)93:0.5012440298)81:0.4456284132)64:0.1415722109,P1_1wad:0.8778354526);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/HOMSTRAD/cyt3.treefile -m "LG" --length 135
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/cyt3.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/cyt3.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:31:56 2026
+Total CPU time used: 15.211829 seconds (0h:0m:15s)
+Total wall-clock time used: 3.994683713 seconds (0h:0m:3s)
+

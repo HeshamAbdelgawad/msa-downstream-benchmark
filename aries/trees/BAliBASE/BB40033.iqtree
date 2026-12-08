@@ -1,0 +1,177 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB40033.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 19 sequences with 1754 amino-acid sites
+Number of constant sites: 1098 (= 62.5998% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1098 (= 62.5998% of all sites)
+Number of parsimony informative sites: 446
+Number of distinct site patterns: 884
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20566.0079 (s.e. 597.2738)
+Unconstrained log-likelihood (without tree): -10881.6810
+Number of free parameters (#branches + #model parameters): 35
+Akaike information criterion (AIC) score: 41202.0158
+Corrected Akaike information criterion (AICc) score: 41203.4826
+Bayesian information criterion (BIC) score: 41393.4537
+
+Total tree length (sum of branch lengths): 15.0597
+Sum of internal branch lengths: 6.6548 (44.1893% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'SYS_AQUAE' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------SYS_AQUAE
+|
+|  +---------------SYSM_BOVIN
++--| (61)
+|  +------------1ser_A
+|
+|                                         +----SYT_THETN
+|                                      +--| (64)
+|                                      |  +-------1evk_A
+|                                   +--| (81)
+|                                   |  |       +--SYT_SULTO
+|                                   |  +-------| (100)
+|                                   |          +---SYT_SULSO
+|                 +-----------------| (100)
+|                 |                 |    +------SYTM_SCHPO
+|                 |                 +----| (100)
+|                 |                      +------SYTM_YEAST
++-----------------| (100)
+                  |                             +---1h4q_A
+                  |                          +--| (97)
+                  |                          |  +------SYP_MYCLE
+                  |                       +--| (59)
+                  |                       |  +------SYP_BORBU
+                  |                    +--| (36)
+                  |                    |  +-----------YHI0_YEAST
+                  |                 +--| (64)
+                  |                 |  +----SYP_CLOST
+                  |             +---| (95)
+                  |             |   |                +--SYP_MYCPN
+                  |             |   +----------------| (100)
+                  |             |                    +----SYP_MYCGE
+                  +-------------| (100)
+                                |     +----1nj8_A
+                                +-----| (100)
+                                      |  +---SYP_METTH
+                                      +--| (96)
+                                         +--------SYP_ARCFU
+
+Tree in newick format:
+
+(SYS_AQUAE:0.4472756874,(SYSM_BOVIN:0.9712400815,1ser_A:0.8283790696)61:0.1569417455,((((SYT_THETN:0.3398744261,1evk_A:0.5272027508)64:0.1448421563,(SYT_SULTO:0.1899246513,SYT_SULSO:0.2604818913)100:0.4809079720)81:0.2054634121,(SYTM_SCHPO:0.4530531155,SYTM_YEAST:0.4193315489)100:0.3401554897)100:1.1036857390,((((((1h4q_A:0.2545641703,SYP_MYCLE:0.4693407740)97:0.1725676426,SYP_BORBU:0.4663588129)59:0.0899508414,YHI0_YEAST:0.7540210850)36:0.0773068459,SYP_CLOST:0.3288795053)64:0.1609152921,(SYP_MYCPN:0.2353848740,SYP_MYCGE:0.3490295057)100:1.0088177730)95:0.2756121527,(1nj8_A:0.3036934103,(SYP_METTH:0.2518438374,SYP_ARCFU:0.5550462481)96:0.1143179545)100:0.3976675388)100:0.8423001280)100:1.0833122990);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20566.007984
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------SYS_AQUAE
+|
+|  +---------------SYSM_BOVIN
++--| (61)
+|  +------------1ser_A
+|
+|                                         +----SYT_THETN
+|                                      +--| (64)
+|                                      |  +-------1evk_A
+|                                   +--| (81)
+|                                   |  |       +--SYT_SULTO
+|                                   |  +-------| (100)
+|                                   |          +---SYT_SULSO
+|                 +-----------------| (100)
+|                 |                 |    +------SYTM_SCHPO
+|                 |                 +----| (100)
+|                 |                      +------SYTM_YEAST
++-----------------| (100)
+                  |                             +---1h4q_A
+                  |                          +--| (97)
+                  |                          |  +------SYP_MYCLE
+                  |                       +--| (59)
+                  |                       |  +------SYP_BORBU
+                  |                    +--| (36)
+                  |                    |  +-----------YHI0_YEAST
+                  |                 +--| (64)
+                  |                 |  +----SYP_CLOST
+                  |             +---| (95)
+                  |             |   |                +--SYP_MYCPN
+                  |             |   +----------------| (100)
+                  |             |                    +----SYP_MYCGE
+                  +-------------| (100)
+                                |     +----1nj8_A
+                                +-----| (100)
+                                      |  +---SYP_METTH
+                                      +--| (96)
+                                         +--------SYP_ARCFU
+
+
+Consensus tree in newick format: 
+
+(SYS_AQUAE:0.4472373647,(SYSM_BOVIN:0.9712367789,1ser_A:0.8283902751)61:0.1569601150,((((SYT_THETN:0.3398743715,1evk_A:0.5272031769)64:0.1448424327,(SYT_SULTO:0.1899304573,SYT_SULSO:0.2604796947)100:0.4809068182)81:0.2053226625,(SYTM_SCHPO:0.4530436135,SYTM_YEAST:0.4193430872)100:0.3403807918)100:1.1037351648,((((((1h4q_A:0.2545663799,SYP_MYCLE:0.4693399457)97:0.1725663523,SYP_BORBU:0.4663581900)59:0.0899677196,YHI0_YEAST:0.7540701492)36:0.0772579541,SYP_CLOST:0.3288569582)64:0.1613482869,(SYP_MYCPN:0.2353412674,SYP_MYCGE:0.3490629266)100:1.0087138865)95:0.2750954950,(1nj8_A:0.3036663320,(SYP_METTH:0.2518447566,SYP_ARCFU:0.5550384794)96:0.1143337078)100:0.3978196597)100:0.8422813647)100:1.0833465890);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/BAliBASE/BB40033.treefile -m "LG" --length 1754
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB40033.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB40033.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:19:39 2026
+Total CPU time used: 100.585674 seconds (0h:1m:40s)
+Total wall-clock time used: 25.82123258 seconds (0h:0m:25s)
+

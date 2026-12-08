@@ -1,0 +1,153 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/HOMSTRAD/sdr.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 13 sequences with 362 amino-acid sites
+Number of constant sites: 51 (= 14.0884% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 51 (= 14.0884% of all sites)
+Number of parsimony informative sites: 217
+Number of distinct site patterns: 348
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8114.6339 (s.e. 225.7870)
+Unconstrained log-likelihood (without tree): -2111.7973
+Number of free parameters (#branches + #model parameters): 23
+Akaike information criterion (AIC) score: 16275.2679
+Corrected Akaike information criterion (AICc) score: 16278.5342
+Bayesian information criterion (BIC) score: 16364.7757
+
+Total tree length (sum of branch lengths): 15.0754
+Sum of internal branch lengths: 2.4367 (16.1633% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1fmca' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------P1_1fmca
+|
+|     +-------------P1_1cyda
+|  +--| (21)
+|  |  |                 +-------------------P1_1enp
+|  |  |              +--| (42)
+|  |  |              |  +----------------P1_1zid
+|  |  |    +---------| (99)
+|  |  |    |         +----------P1_1dfia
+|  |  +----| (45)
+|  |       +--------------------------------P1_1fds
++--| (37)
+|  |     +------------------P1_1hdca
+|  |  +--| (27)
+|  |  |  +-------------------------------P1_1sep
+|  +--| (17)
+|     |       +----------------P1_1bdb
+|     |  +----| (53)
+|     |  |    +---------------------------------------------P1_1dhr
+|     +--| (34)
+|        |          +---P1_1ae1a
+|        +----------| (100)
+|                   +---P1_2ae1
+|
++----------------P1_1ybva
+
+Tree in newick format:
+
+(P1_1fmca:0.7173979784,((P1_1cyda:0.7318998143,(((P1_1enp:1.0052663747,P1_1zid:0.8688132628)42:0.1356309118,P1_1dfia:0.5517879527)99:0.5256616933,P1_1fds:1.6684631526)45:0.2886101541)21:0.1438358734,((P1_1hdca:0.9614767891,P1_1sep:1.6211481063)27:0.1223127813,((P1_1bdb:0.8758966757,P1_1dhr:2.3261261392)53:0.2589009050,(P1_1ae1a:0.2248048971,P1_2ae1:0.2281285559)100:0.5575266921)34:0.1387684814)17:0.1162202590)37:0.1492097861,P1_1ybva:0.8575265644);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8115.016078
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------P1_1fmca
+|
+|     +-------------P1_1cyda
+|  +--| (21)
+|  |  |              +------------------P1_1enp
+|  |  |    +---------| (99)
+|  |  |    |         |  +----------P1_1dfia
+|  |  |    |         +--| (52)
+|  |  |    |            +-----------------P1_1zid
+|  |  +----| (45)
+|  |       +--------------------------------P1_1fds
++--| (37)
+|  |     +------------------P1_1hdca
+|  |  +--| (27)
+|  |  |  +-------------------------------P1_1sep
+|  +--| (17)
+|     |       +----------------P1_1bdb
+|     |  +----| (53)
+|     |  |    +---------------------------------------------P1_1dhr
+|     +--| (34)
+|        |          +---P1_1ae1a
+|        +----------| (100)
+|                   +---P1_2ae1
+|
++----------------P1_1ybva
+
+
+Consensus tree in newick format: 
+
+(P1_1fmca:0.7123003742,((P1_1cyda:0.7354858693,((P1_1enp:0.9988060439,(P1_1dfia:0.5706788703,P1_1zid:0.9155910900)52:0.1047281839)99:0.5054662438,P1_1fds:1.6845214080)45:0.2693073272)21:0.1407317319,((P1_1hdca:0.9576960402,P1_1sep:1.6192270618)27:0.1221314294,((P1_1bdb:0.8692683233,P1_1dhr:2.3398932756)53:0.2629927400,(P1_1ae1a:0.2272537773,P1_2ae1:0.2256973980)100:0.5554406994)34:0.1395588014)17:0.1137326686)37:0.1510811631,P1_1ybva:0.8638193656);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/HOMSTRAD/sdr.treefile -m "LG" --length 362
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/HOMSTRAD/sdr.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/HOMSTRAD/sdr.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:31:50 2026
+Total CPU time used: 17.208928 seconds (0h:0m:17s)
+Total wall-clock time used: 17.56254649 seconds (0h:0m:17s)
+
