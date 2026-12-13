@@ -2,6 +2,8 @@
 # Settings for scoring FoldMason and building its trees on Nexus (class account: all in $HOME).
 #   DATASET=balibase | homstrad | quantest2   (default balibase)
 DATASET=${DATASET:-balibase}
+QT2_MAX_SEQS=${QT2_MAX_SEQS:-250}   # QuanTest2: the first N sequences per case, as bali-struct ran it (0 = all)
+QT2_TAG=""
 ARIES_DIR=${ARIES_DIR:-$HOME/ARIES}
 TREES_HOME=${TREES_HOME:-$HOME/foldmason_trees}                    # this folder on the cluster
 BALI_WORK=${BALI_WORK:-$HOME/bali-work}                             # the bali-struct WORK folder
@@ -18,8 +20,9 @@ case $DATASET in
     TREES=1; OTHER=MAFFT; SCORE_OPTS="" ;;
   quantest2)
     # scored as the Clustal Omega arm scores it: the 3 reference rows of the 1,000; no trees
-    LABEL=QuanTest2; FM_MSA=${BALI_WORK}_quantest2/msa
-    INPUTS=${QT2_DIR:-$HOME/quantest2}/input; INPUT_SUFFIX=.fa
+    if (( QT2_MAX_SEQS > 0 )); then QT2_TAG=_first$QT2_MAX_SEQS; fi
+    LABEL=QuanTest2; FM_MSA=${BALI_WORK}_quantest2$QT2_TAG/msa
+    INPUTS=${QT2_DIR:-$HOME/quantest2}/input$QT2_TAG; INPUT_SUFFIX=.fa
     REFS=${QT2_DIR:-$HOME/quantest2}/ref; REF_SUFFIX=.fa
     TREES=0; OTHER="Clustal Omega"; SCORE_OPTS="--reference_rows_only" ;;
   *) echo "unknown DATASET=$DATASET" >&2; return 1 2>/dev/null || exit 1 ;;
@@ -31,7 +34,7 @@ if [[ $OTHER == MAFFT ]]; then
 else
   OTHER_MSA=$OTHER_SCORES/clustalo_quantest2.tsv; OTHER_TREE=""
 fi
-WORK=${WORK_TREES:-$TREES_HOME/work}/$DATASET                       # alignments/, trees/, scores/, logs/
+WORK=${WORK_TREES:-$TREES_HOME/work}/$DATASET$QT2_TAG                       # alignments/, trees/, scores/, logs/
 TREE_ENV=${TREE_ENV:-$HOME/envs/STARC}                              # python >= 3.8 with numpy (any version)
 IQTREE_DIR=${IQTREE_DIR:-$HOME/envs/iqtree/bin}                     # folder holding the iqtree3 binary
 PARTITION=${PARTITION:-class}; ACCOUNT=${ACCOUNT:-class}; QOS=${QOS:-default}

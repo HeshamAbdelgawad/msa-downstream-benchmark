@@ -285,6 +285,13 @@ DATASET=quantest2 ./submit_all.sh         # needs ~/quantest2/input (see foldmas
   `DATASET=quantest2 QT2_MAX_FAMS=1 ./submit_all.sh` (one family per task).
   At BAliBASE's measured rate this is roughly 190-340 GPU hours (2-3.5 days on the class
   partition's 4 GPUs); a resubmission skips families already aligned.
+- **QuanTest2 subset (the default).** `QT2_MAX_SEQS=250` folds only the first 250 sequences of
+  each case. `submit_all.sh` writes them with `subsample_fasta.py` to `<QT2_INPUTS>_first250/`
+  (records copied unchanged, in input order); the 3 reference sequences, the only rows scored, are
+  always kept: one that comes after record 250 takes the place of the last other record, and
+  `subsample.tsv` there lists such swaps. Results go to `<WORK>_quantest2_first250/`. Estimated
+  ~30-55 GPU hours (about half a day on 4 GPUs), from the BAliBASE/HOMSTRAD fold logs.
+  `QT2_MAX_SEQS=0` runs all 1,000; set it the same way for foldmason_trees.
 - Every array task counts toward the QoS limit on submitted jobs, so stage 4 (FoldMason) also runs
   as a few workers (`FM_WORKERS`, 4), not one task per family. `./submit_all.sh foldmason [JOBID]`
   submits stage 4 alone, after JOBID if given.

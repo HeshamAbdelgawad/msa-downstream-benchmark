@@ -36,7 +36,7 @@ Not comparable by design: FoldMason covers 172 families (sequences up to 1,022 r
 |---|---|---|---|---|
 | `balibase` | 172 (the rest exceed 1,022 residues) | FastSP-style, whole alignment | yes, vs MAMMLE topologies | MAFFT |
 | `homstrad` | 571 (trees: the 133 with >= 4 sequences) | FastSP-style, whole alignment | yes, vs reference-alignment ML trees | MAFFT |
-| `quantest2` | 151 (1,000 sequences each) | the Clustal Omega arm's `score_msa.py` rules: the 3 reference rows only | no (neither other arm has QuanTest2 trees) | Clustal Omega |
+| `quantest2` | 151 (the first 250 of 1,000 sequences each, references always kept; `QT2_MAX_SEQS=0`: all 1,000) | the Clustal Omega arm's `score_msa.py` rules: the 3 reference rows only | no (neither other arm has QuanTest2 trees) | Clustal Omega |
 
 Checked against the other arms' own results: `msa_metrics.py` reproduces MAFFT's HOMSTRAD scores
 exactly (571/571) and Clustal Omega's QuanTest2 scores to their 4 printed decimals (151/151, with
