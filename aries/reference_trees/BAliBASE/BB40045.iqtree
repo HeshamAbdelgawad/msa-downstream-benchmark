@@ -1,0 +1,145 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB40045.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 650 amino-acid sites
+Number of constant sites: 190 (= 29.2308% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 190 (= 29.2308% of all sites)
+Number of parsimony informative sites: 83
+Number of distinct site patterns: 354
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5708.7296 (s.e. 204.4454)
+Unconstrained log-likelihood (without tree): -3582.3393
+Number of free parameters (#branches + #model parameters): 19
+Akaike information criterion (AIC) score: 11455.4592
+Corrected Akaike information criterion (AICc) score: 11456.6656
+Bayesian information criterion (BIC) score: 11540.5217
+
+Total tree length (sum of branch lengths): 11.1017
+Sum of internal branch lengths: 3.8135 (34.3510% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1wad_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----1wad_
+|
+|                                    +------------1czj_
+|                               +----| (70)
+|                               |    +-------------------3cao_A
+|                            +--| (34)
+|                            |  +----------CY3B_DESAF
+|                    +-------| (47)
+|                    |       |  +--CYC3_DESSA
+|                    |       +--| (41)
+|                    |          +-----------------1gyo_A
+|           +--------| (46)
+|           |        +------------CY31_DESDN
+|        +--| (22)
+|        |  +--------1gm4_A
++--------| (45)
+|        +---CYC3_DESVH
+|
+|                         +-------FRDA_SHEFR
++-------------------------| (100)
+                          +----------------------FRD2_SHEFR
+
+Tree in newick format:
+
+(1wad_:0.2919770781,((((((1czj_:0.7240649399,3cao_A:1.1374682056)70:0.2986919793,CY3B_DESAF:0.6142846048)34:0.1557151095,(CYC3_DESSA:0.1910091737,1gyo_A:1.0194399453)41:0.1635403650)47:0.4816573365,CY31_DESDN:0.7518261759)46:0.5181469106,1gm4_A:0.5443303929)22:0.1896481894,CYC3_DESVH:0.2607610750)45:0.5268689053,(FRDA_SHEFR:0.4575904535,FRD2_SHEFR:1.2954247344)100:1.4792792060);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5712.630822
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------1wad_
+|
+|                              +-------------1czj_
+|                        +-----| (70)
+|                        |     +---------------------3cao_A
+|                     +--| (34)
+|                     |  +----------CY3B_DESAF
+|              +------| (47)
+|              |      |  +--CYC3_DESSA
+|              |      +--| (41)
+|              |         +-------------------1gyo_A
+|           +--| (46)
+|           |  +----------------CY31_DESDN
+|  +--------| (53)
+|  |        |                           +------------FRDA_SHEFR
+|  |        +---------------------------| (100)
+|  |                                    +-------------------FRD2_SHEFR
++--| (25)
+|  +----CYC3_DESVH
+|
++-----------1gm4_A
+
+
+Consensus tree in newick format: 
+
+(1wad_:0.7294542283,((((((1czj_:0.7249257449,3cao_A:1.1300154491)70:0.3106164824,CY3B_DESAF:0.6029684321)34:0.1583113775,(CYC3_DESSA:0.1878455854,1gyo_A:1.0301392032)41:0.1513376846)47:0.3676962453,CY31_DESDN:0.8801573948)46:0.1600120316,(FRDA_SHEFR:0.7030295254,FRD2_SHEFR:1.0553772413)100:1.4440003026)53:0.4835408829,CYC3_DESVH:0.2573103799)25:0.0918445317,1gm4_A:0.6486755743);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB40045.treefile -m "LG" --length 650
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB40045.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB40045.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:27:09 2026
+Total CPU time used: 13.032979 seconds (0h:0m:13s)
+Total wall-clock time used: 13.33698226 seconds (0h:0m:13s)
+

@@ -1,0 +1,145 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB12001.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 683 amino-acid sites
+Number of constant sites: 186 (= 27.2328% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 186 (= 27.2328% of all sites)
+Number of parsimony informative sites: 327
+Number of distinct site patterns: 594
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12137.2749 (s.e. 288.2911)
+Unconstrained log-likelihood (without tree): -4302.7871
+Number of free parameters (#branches + #model parameters): 19
+Akaike information criterion (AIC) score: 24312.5498
+Corrected Akaike information criterion (AICc) score: 24313.6961
+Bayesian information criterion (BIC) score: 24398.5532
+
+Total tree length (sum of branch lengths): 10.7085
+Sum of internal branch lengths: 1.2567 (11.7355% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1ac5_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------------------------------1ac5_
+|
+|                +-------------------------1ysc_
+|          +-----| (78)
+|          |     +-------------------------------CPS1_PENJA
+|   +------| (85)
+|   |      +-------------------------CBPX_ORYSA
++---| (50)
+|   |                     +-----------------1ivy_A
+|   |                  +--| (33)
+|   |                  |  +-----------------------------YSS2_CAEEL
+|   |             +----| (64)
+|   |             |    +------------------------YUA6_CAEEL
+|   |   +---------| (99)
+|   |   |         |    +---------------------------------CBP1_HORVU
+|   |   |         +----| (50)
+|   |   |              +------------------------------NF31_NAEFO
+|   +---| (59)
+|       +-------------------------------------CPVL_HUMAN
+|
++--------------------------------------------------RISC_HUMAN
+
+Tree in newick format:
+
+(1ac5_:1.1856497762,(((1ysc_:0.6920687118,CPS1_PENJA:0.8458146232)78:0.1590649448,CBPX_ORYSA:0.6855295466)85:0.2059982958,((((1ivy_A:0.4788450620,YSS2_CAEEL:0.8109037084)33:0.0866273558,YUA6_CAEEL:0.6689540610)64:0.1542576353,(CBP1_HORVU:0.8938157710,NF31_NAEFO:0.8162312975)50:0.1315967027)99:0.2777420489,CPVL_HUMAN:1.0177578207)59:0.1250734054)50:0.1163434950,RISC_HUMAN:1.3562619967);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12137.274923
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------------------------------1ac5_
+|
+|                +-------------------------1ysc_
+|          +-----| (78)
+|          |     +-------------------------------CPS1_PENJA
+|   +------| (85)
+|   |      +-------------------------CBPX_ORYSA
++---| (50)
+|   |                     +-----------------1ivy_A
+|   |                  +--| (33)
+|   |                  |  +-----------------------------YSS2_CAEEL
+|   |             +----| (64)
+|   |             |    +------------------------YUA6_CAEEL
+|   |   +---------| (99)
+|   |   |         |    +---------------------------------CBP1_HORVU
+|   |   |         +----| (50)
+|   |   |              +------------------------------NF31_NAEFO
+|   +---| (59)
+|       +-------------------------------------CPVL_HUMAN
+|
++--------------------------------------------------RISC_HUMAN
+
+
+Consensus tree in newick format: 
+
+(1ac5_:1.1856058451,(((1ysc_:0.6920732039,CPS1_PENJA:0.8458134558)78:0.1590692364,CBPX_ORYSA:0.6855236965)85:0.2060102166,((((1ivy_A:0.4787877480,YSS2_CAEEL:0.8108341229)33:0.0866194797,YUA6_CAEEL:0.6690388915)64:0.1542089303,(CBP1_HORVU:0.8937844161,NF31_NAEFO:0.8162848803)50:0.1315512092)99:0.2779267142,CPVL_HUMAN:1.0178410081)59:0.1249457775)50:0.1164117401,RISC_HUMAN:1.3562297849);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/BAliBASE/BB12001.treefile -m "LG" --length 683
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB12001.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/BAliBASE/BB12001.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:03:24 2026
+Total CPU time used: 28.453532 seconds (0h:0m:28s)
+Total wall-clock time used: 7.793437645 seconds (0h:0m:7s)
+

@@ -1,0 +1,149 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/igcon.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 12 sequences with 121 amino-acid sites
+Number of constant sites: 21 (= 17.3554% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 21 (= 17.3554% of all sites)
+Number of parsimony informative sites: 81
+Number of distinct site patterns: 117
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2211.0165 (s.e. 100.8625)
+Unconstrained log-likelihood (without tree): -574.7455
+Number of free parameters (#branches + #model parameters): 21
+Akaike information criterion (AIC) score: 4464.0330
+Corrected Akaike information criterion (AICc) score: 4473.3663
+Bayesian information criterion (BIC) score: 4522.7446
+
+Total tree length (sum of branch lengths): 7.2201
+Sum of internal branch lengths: 2.4847 (34.4130% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'P1_1pfc' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------P1_1pfc
+|
+|                              +--------------------------P1_1fc1ac1
+|                           +--| (25)
+|                           |  +--P1_1dfblc
+|                    +------| (43)
+|                    |      +---P1_2fbjlc
+|              +-----| (81)
+|              |     +-----------P1_2fb4lc
+|  +-----------| (98)
+|  |           |                 +--P1_1mamhc
+|  |           |             +---| (47)
+|  |           |             |   |  +--P1_4fabhc
+|  |           |             |   +--| (48)
+|  |           |             |      +--P1_3hflhc
+|  |           |      +------| (81)
+|  |           |      |      +---P1_2fb4hc
+|  |           +------| (96)
+|  |                  +---------------------P1_2fbjhc
++--| (55)
+|  +--P1_1fc1ac2
+|
++-----P1_1cqka
+
+Tree in newick format:
+
+(P1_1pfc:0.4178193902,(((((P1_1fc1ac1:1.3370932096,P1_1dfblc:0.1744441726)25:0.1638518458,P1_2fbjlc:0.2211969885)43:0.3374671631,P1_2fb4lc:0.6167467383)81:0.3156284723,(((P1_1mamhc:0.0771696869,(P1_4fabhc:0.0557718747,P1_3hflhc:0.1057693659)48:0.0128850187)47:0.1937412869,P1_2fb4hc:0.2366188482)81:0.3776429464,P1_2fbjhc:1.1019730402)96:0.3597130829)98:0.5988509049,P1_1fc1ac2:0.0947901582)55:0.1248769028,P1_1cqka:0.2960711565);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2211.795875
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------P1_1pfc
+|
+|                        +------------------------------P1_1fc1ac1
+|                  +-----| (81)
+|                  |     |          +-------P1_1dfblc
+|                  |     |  +-------| (55)
+|                  |     |  |       +-----P1_2fbjlc
+|                  |     +--| (50)
+|                  |        +----------------P1_2fb4lc
+|  +---------------| (98)
+|  |               |                       +--P1_1mamhc
+|  |               |                  +----| (47)
+|  |               |                  |    |  +--P1_4fabhc
+|  |               |                  |    +--| (48)
+|  |               |                  |       +--P1_3hflhc
+|  |               |         +--------| (81)
+|  |               |         |        +-----P1_2fb4hc
+|  |               +---------| (96)
+|  |                         +-----------------------------P1_2fbjhc
++--| (55)
+|  +--P1_1fc1ac2
+|
++------P1_1cqka
+
+
+Consensus tree in newick format: 
+
+(P1_1pfc:0.4202882524,(((P1_1fc1ac1:1.1678709705,((P1_1dfblc:0.3066296354,P1_2fbjlc:0.2421222615)55:0.3210700839,P1_2fb4lc:0.6679310172)50:0.0997513743)81:0.2447578922,(((P1_1mamhc:0.0774284219,(P1_4fabhc:0.0558173079,P1_3hflhc:0.1057110987)48:0.0126853733)47:0.2057638468,P1_2fb4hc:0.2238528556)81:0.3430132266,P1_2fbjhc:1.1452124053)96:0.3767676664)98:0.6019150342,P1_1fc1ac2:0.1158045973)55:0.1101426355,P1_1cqka:0.2895360094);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/results/HOMSTRAD/igcon.treefile -m "LG" --length 121
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/igcon.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/ARIES_handoff/alignments/HOMSTRAD/igcon.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 23:32:21 2026
+Total CPU time used: 26.99409 seconds (0h:0m:26s)
+Total wall-clock time used: 7.032289862 seconds (0h:0m:7s)
+

@@ -1,0 +1,185 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20011.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 21 sequences with 873 amino-acid sites
+Number of constant sites: 489 (= 56.0137% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 489 (= 56.0137% of all sites)
+Number of parsimony informative sites: 118
+Number of distinct site patterns: 422
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8404.0389 (s.e. 352.2882)
+Unconstrained log-likelihood (without tree): -4608.7528
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 16886.0779
+Corrected Akaike information criterion (AICc) score: 16889.8234
+Bayesian information criterion (BIC) score: 17072.1834
+
+Total tree length (sum of branch lengths): 16.1511
+Sum of internal branch lengths: 5.1165 (31.6787% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1i7h_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**1i7h_A
+|
+|  +--FER_PSEAE
++--| (44)
+|  |         +---------------------FER5_AQUAE
+|  |     +---| (41)
+|  |     |   |                    +---------ETP1_SCHPO
+|  |     |   |                 +--| (81)
+|  |     |   |                 |  +--------ADRX_YEAST
+|  |     |   |              +--| (84)
+|  |     |   |              |  +--FDX2_RICCN
+|  |     |   |        +-----| (93)
+|  |     |   |        |     |            +--ADX_CHICK
+|  |     |   |        |     +------------| (100)
+|  |     |   |        |                  +--ADX1_BOVIN
+|  |     |   |    +---| (82)
+|  |     |   |    |   +----------ADXH_DROME
+|  |     |   +----| (94)
+|  |     |        |        +-------THCC_RHOER
+|  |     |        |     +--| (37)
+|  |     |        |     |  +--------PUTX_PSEPU
+|  |     |        +-----| (98)
+|  |     |              |     +----FER6_RHOCA
+|  |     |              |  +--| (83)
+|  |     |              |  |  +----FER2_CAUCR
+|  |     |              +--| (40)
+|  |     |                 +-----------TERP_PSESP
+|  |  +--| (40)
+|  |  |  +---FER_HAEIN
+|  +--| (28)
+|     |      +--FER_BUCAI
+|     |   +--| (99)
+|     |   |  +--FER_BUCAP
+|     +---| (83)
+|         +---FER_BUCBP
+|
+|                   +------------XYLZ_PSEPU
++-------------------| (92)
+                    |  +------------------PAAE_ECOLI
+                    +--| (38)
+                       +------------------------------------2pia_
+
+Tree in newick format:
+
+(1i7h_A:0.0000022381,(FER_PSEAE:0.1368745745,(((FER5_AQUAE:1.3019719311,(((((ETP1_SCHPO:0.5985464703,ADRX_YEAST:0.5647321952)81:0.2293964259,FDX2_RICCN:0.2086123541)84:0.2040230625,(ADX_CHICK:0.0777363159,ADX1_BOVIN:0.2213851967)100:0.7613675462)93:0.3976761036,ADXH_DROME:0.6404196217)82:0.2795141808,((THCC_RHOER:0.4985370805,PUTX_PSEPU:0.5520360200)37:0.0853704166,((FER6_RHOCA:0.3000018959,FER2_CAUCR:0.2919626362)83:0.1819056526,TERP_PSESP:0.7033864483)40:0.0623111126)98:0.3749498127)94:0.3148490994)41:0.2519585722,FER_HAEIN:0.2767092216)40:0.0842395362,((FER_BUCAI:0.1848927280,FER_BUCAP:0.1368564785)99:0.1396985362,FER_BUCBP:0.2490776015)83:0.2601584583)28:0.0637955813)44:0.0983381781,(XYLZ_PSEPU:0.7993771484,(PAAE_ECOLI:1.1422924087,2pia_:2.1492496154)38:0.1113457818)92:1.2155720200);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8405.102042
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1i7h_A
+|
+|  +--FER_PSEAE
++--| (23)
+|  |     +---FER_HAEIN
+|  |  +--| (45)
+|  |  |  |                           +----------ETP1_SCHPO
+|  |  |  |                       +---| (81)
+|  |  |  |                       |   +---------ADRX_YEAST
+|  |  |  |                    +--| (84)
+|  |  |  |                    |  +--FDX2_RICCN
+|  |  |  |              +-----| (93)
+|  |  |  |              |     |             +--ADX_CHICK
+|  |  |  |              |     +-------------| (100)
+|  |  |  |              |                   +---ADX1_BOVIN
+|  |  |  |         +----| (82)
+|  |  |  |         |    +-----------ADXH_DROME
+|  |  |  +---------| (94)
+|  |  |            |        +--------THCC_RHOER
+|  |  |            |     +--| (37)
+|  |  |            |     |  +---------PUTX_PSEPU
+|  |  |            +-----| (98)
+|  |  |                  |     +----FER6_RHOCA
+|  |  |                  |  +--| (83)
+|  |  |                  |  |  +----FER2_CAUCR
+|  |  |                  +--| (40)
+|  |  |                     +------------TERP_PSESP
+|  +--| (20)
+|     |      +--FER_BUCAI
+|     |   +--| (99)
+|     |   |  +--FER_BUCAP
+|     +---| (83)
+|         +---FER_BUCBP
+|
+|           +-------------------FER5_AQUAE
++-----------| (54)
+            |            +--------------XYLZ_PSEPU
+            |         +--| (48)
+            |         |  +--------------------PAAE_ECOLI
+            +---------| (92)
+                      +------------------------------------2pia_
+
+
+Consensus tree in newick format: 
+
+(1i7h_A:0.0178461756,(FER_PSEAE:0.1379675583,((FER_HAEIN:0.2618460228,(((((ETP1_SCHPO:0.6012686576,ADRX_YEAST:0.5633270718)81:0.2334059484,FDX2_RICCN:0.2062562651)84:0.2027500173,(ADX_CHICK:0.0805269539,ADX1_BOVIN:0.2183229751)100:0.7623895286)93:0.3740864039,ADXH_DROME:0.6599029847)82:0.2900083242,((THCC_RHOER:0.5040420796,PUTX_PSEPU:0.5435303604)37:0.0884030875,((FER6_RHOCA:0.3072243734,FER2_CAUCR:0.2847680161)83:0.1755194401,TERP_PSESP:0.7166725609)40:0.0586076621)98:0.3646045509)94:0.5441391055)45:0.1120564072,((FER_BUCAI:0.1840813372,FER_BUCAP:0.1375161471)99:0.1409492162,FER_BUCBP:0.2490288113)83:0.2706468147)20:0.0505598856)23:0.0773580721,(FER5_AQUAE:1.0943349479,((XYLZ_PSEPU:0.8289799895,PAAE_ECOLI:1.1444866703)48:0.1637144750,2pia_:2.0264102701)92:0.5625574510)54:0.6684363935);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB20011.treefile -m "LG" --length 873
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20011.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB20011.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:00:27 2026
+Total CPU time used: 36.294602 seconds (0h:0m:36s)
+Total wall-clock time used: 36.94985893 seconds (0h:0m:36s)
+

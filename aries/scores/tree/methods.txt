@@ -1,0 +1,13 @@
+Compare ARIES ML trees with ML trees inferred from curated alignments.
+
+Inputs are read only. Metrics describe reference agreement, not known truth.
+RF normalization: RF / (number of nontrivial splits in both trees combined).
+Quartet agreement: (same resolved + both unresolved) / choose(n, 4).
+Strong support: fraction of ARIES nontrivial splits with UFBoot >= 95.
+Summary values are unweighted means across successfully evaluated families.
+
+Support threshold: 95 (inclusive).
+Maximum-likelihood .treefile outputs; support is read from ARIES trees.
+Same leaf sets required; no automatic pruning, collapsing, or exclusions.
+Both-unresolved quartets count as agreement; their counts are retained.
+Families that fail evaluation are listed in errors.csv.

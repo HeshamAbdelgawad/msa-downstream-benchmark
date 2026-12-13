@@ -52,9 +52,16 @@ def main():
     ap.add_argument("dataset")
     ap.add_argument("--jobs", type=int, default=14)
     ap.add_argument("--threads", type=int, default=1)
+    ap.add_argument("--min-taxa", type=int, default=4,
+                    help="skip families with fewer sequences (<4 has a single unrooted topology)")
     a = ap.parse_args()
     cases = sorted(p.stem for p in (ROOT / "data/benchmarks" / a.dataset / "ref").glob("*.fa"))
     cases = [c for c in cases if aln_path(a.method, a.dataset, c).exists()]
+    nseq = lambda c: sum(1 for l in open(aln_path(a.method, a.dataset, c)) if l.startswith(">"))
+    small = [c for c in cases if nseq(c) < a.min_taxa]
+    cases = [c for c in cases if c not in set(small)]
+    if small:
+        print(f"skipping {len(small)} families with < {a.min_taxa} sequences")
     (ROOT / "results/trees" / a.method / a.dataset).mkdir(parents=True, exist_ok=True)
     fails = 0
     with ProcessPoolExecutor(a.jobs) as ex:

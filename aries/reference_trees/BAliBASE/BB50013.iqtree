@@ -1,0 +1,173 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50013.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 386 amino-acid sites
+Number of constant sites: 74 (= 19.171% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 74 (= 19.171% of all sites)
+Number of parsimony informative sites: 271
+Number of distinct site patterns: 367
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7632.8611 (s.e. 237.5226)
+Unconstrained log-likelihood (without tree): -2270.5206
+Number of free parameters (#branches + #model parameters): 33
+Akaike information criterion (AIC) score: 15331.7222
+Corrected Akaike information criterion (AICc) score: 15338.0972
+Bayesian information criterion (BIC) score: 15462.2648
+
+Total tree length (sum of branch lengths): 9.0360
+Sum of internal branch lengths: 5.9509 (65.8582% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1tis_' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**1tis_
+|
+|                              +--1b02_A
+|                           +--| (100)
+|                           |  +--TYSA_BACAM
+|                        +--| (43)
+|                        |  |                                    +**1b49_A
+|                        |  |  +---------------------------------| (100)
+|                        |  |  |                                 +--DCHM_BPT2
+|                        |  +--| (37)
+|                        |     +------TYSY_FUSNN
+|                     +--| (29)
+|                     |  |           +--TYSY_STRP3
+|                     |  +-----------| (100)
+|                     |              +--TYSY_LACLA
+|              +------| (97)
+|              |      +---TYSY_CLOAB
+|           +--| (33)
+|           |  |           +--TYSY_LISIN
+|           |  |        +--| (71)
+|           |  |        |  |  +--TYSY_LACPL
+|           |  |        |  +--| (99)
+|           |  |        |     +--TYSY_LACCA
+|           |  |     +--| (64)
+|           |  |     |  +--TYSY_BACAN
+|           |  |  +--| (69)
+|           |  |  |  +--TYSY_OCEIH
+|           |  +--| (96)
+|           |     +--TYSY_STAAM
+|        +--| (49)
+|        |  +--TYSY_CAUCR
++--------| (100)
+|        +-----TYSY_WIGBR
+|
++**TYSY_BPT4
+
+Tree in newick format:
+
+(1tis_:0.0000022662,(((((((1b02_A:0.0050262813,TYSA_BACAM:0.0131257100)100:0.2702566453,((1b49_A:0.0000027209,DCHM_BPT2:0.0085015848)100:2.4817359380,TYSY_FUSNN:0.5113494850)37:0.1924428533)43:0.1906067080,(TYSY_STRP3:0.2080732791,TYSY_LACLA:0.1205418224)100:0.8891932865)29:0.1035121128,TYSY_CLOAB:0.3235357219)97:0.5177449273,((((TYSY_LISIN:0.2035432348,(TYSY_LACPL:0.2145673941,TYSY_LACCA:0.1668798366)99:0.1125519384)71:0.0506461947,TYSY_BACAN:0.1619917031)64:0.0485815203,TYSY_OCEIH:0.1798667887)69:0.0818359892,TYSY_STAAM:0.2319148972)96:0.1600913496)33:0.0487943231,TYSY_CAUCR:0.2776104831)49:0.1390687590,TYSY_WIGBR:0.4585120685)100:0.6638629740,TYSY_BPT4:0.0000010000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7633.654609
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--1tis_
+|
+|                                 +--1b02_A
+|                              +--| (100)
+|                              |  +--TYSA_BACAM
+|                           +--| (53)
+|                           |  +---------TYSY_FUSNN
+|                        +--| (43)
+|                        |  |                                    +--1b49_A
+|                        |  +------------------------------------| (100)
+|                        |                                       +--DCHM_BPT2
+|                     +--| (29)
+|                     |  |           +--TYSY_STRP3
+|                     |  +-----------| (100)
+|                     |              +--TYSY_LACLA
+|              +------| (97)
+|              |      +---TYSY_CLOAB
+|           +--| (33)
+|           |  |           +--TYSY_LISIN
+|           |  |        +--| (71)
+|           |  |        |  |  +--TYSY_LACPL
+|           |  |        |  +--| (99)
+|           |  |        |     +--TYSY_LACCA
+|           |  |     +--| (64)
+|           |  |     |  +--TYSY_BACAN
+|           |  |  +--| (69)
+|           |  |  |  +--TYSY_OCEIH
+|           |  +--| (96)
+|           |     +--TYSY_STAAM
+|        +--| (49)
+|        |  +---TYSY_CAUCR
++--------| (100)
+|        +-----TYSY_WIGBR
+|
++--TYSY_BPT4
+
+
+Consensus tree in newick format: 
+
+(1tis_:0.0000022662,((((((((1b02_A:0.0048429988,TYSA_BACAM:0.0132864877)100:0.2747320064,TYSY_FUSNN:0.6914143249)53:0.1064661676,(1b49_A:0.0000022682,DCHM_BPT2:0.0085041030)100:2.5679279977)43:0.0918242295,(TYSY_STRP3:0.2068382888,TYSY_LACLA:0.1217577315)100:0.8870133841)29:0.1010931968,TYSY_CLOAB:0.3285947015)97:0.5140759768,((((TYSY_LISIN:0.2034747985,(TYSY_LACPL:0.2146466740,TYSY_LACCA:0.1667982462)99:0.1125646483)71:0.0506471777,TYSY_BACAN:0.1619732322)64:0.0485398792,TYSY_OCEIH:0.1800563416)69:0.0822934453,TYSY_STAAM:0.2316911827)96:0.1595394084)33:0.0490600676,TYSY_CAUCR:0.2786251988)49:0.1378929105,TYSY_WIGBR:0.4580707484)100:0.6645745162,TYSY_BPT4:0.0000022662);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB50013.treefile -m "LG" --length 386
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50013.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50013.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:29:13 2026
+Total CPU time used: 23.529217 seconds (0h:0m:23s)
+Total wall-clock time used: 24.02223996 seconds (0h:0m:24s)
+

@@ -1,0 +1,139 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/RuBisCO_small.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 7 sequences with 163 amino-acid sites
+Number of constant sites: 53 (= 32.5153% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 53 (= 32.5153% of all sites)
+Number of parsimony informative sites: 59
+Number of distinct site patterns: 147
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.8748
+
+ Category  Relative_rate  Proportion
+  1         0.2779         0.2500
+  2         0.6410         0.2500
+  3         1.0665         0.2500
+  4         2.0146         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1550.7337 (s.e. 69.0235)
+Unconstrained log-likelihood (without tree): -805.6678
+Number of free parameters (#branches + #model parameters): 12
+Akaike information criterion (AIC) score: 3125.4673
+Corrected Akaike information criterion (AICc) score: 3127.5473
+Bayesian information criterion (BIC) score: 3162.5923
+
+Total tree length (sum of branch lengths): 3.6924
+Sum of internal branch lengths: 1.4607 (39.5582% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1bxni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----------1bxni
+|
++-------------1bwvs
+|
+|                                                     +---8ruci
+|                                                  +--| (60)
+|                                                  |  +--1burs
+|                                 +----------------| (99)
+|                                 |                +----3rubs
+|                              +--| (55)
+|                              |  +------------1gk8i
++------------------------------| (100)
+                               +---------------------------1rblm
+
+Tree in newick format:
+
+(1bxni:0.3202734235,1bwvs:0.3844971889,((((8ruci:0.1243200084,1burs:0.0938615007)60:0.0828139639,3rubs:0.1563312258)99:0.4814112113,1gk8i:0.3716377869)55:0.0586022680,1rblm:0.7808353802)100:0.8378230237);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1550.733661
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------1bxni
+|
++-------------1bwvs
+|
+|                                                     +---8ruci
+|                                                  +--| (60)
+|                                                  |  +--1burs
+|                                 +----------------| (99)
+|                                 |                +----3rubs
+|                              +--| (55)
+|                              |  +------------1gk8i
++------------------------------| (100)
+                               +---------------------------1rblm
+
+
+Consensus tree in newick format: 
+
+(1bxni:0.3204787621,1bwvs:0.3843446546,((((8ruci:0.1242931540,1burs:0.0937928064)60:0.0827544356,3rubs:0.1562778520)99:0.4814595838,1gk8i:0.3711906257)55:0.0597329724,1rblm:0.7797807094)100:0.8372706151);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /home/rushiketkar/CMSC702/final-proj/results/trees/clustalo/homstrad/work/RuBisCO_small/RuBisCO_small.treefile -m "LG+G4{1.87484}" --length 163
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/RuBisCO_small.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/rushiketkar/CMSC702/final-proj/results/alignments/clustalo/homstrad/RuBisCO_small.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 11:07:30 2026
+Total CPU time used: 4.473023 seconds (0h:0m:4s)
+Total wall-clock time used: 4.62987113 seconds (0h:0m:4s)
+

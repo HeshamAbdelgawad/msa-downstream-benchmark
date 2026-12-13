@@ -1,0 +1,237 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50001.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 123
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 34 sequences with 944 amino-acid sites
+Number of constant sites: 73 (= 7.73305% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 73 (= 7.73305% of all sites)
+Number of parsimony informative sites: 689
+Number of distinct site patterns: 923
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34982.5017 (s.e. 745.8935)
+Unconstrained log-likelihood (without tree): -6431.5801
+Number of free parameters (#branches + #model parameters): 65
+Akaike information criterion (AIC) score: 70095.0035
+Corrected Akaike information criterion (AICc) score: 70104.7757
+Bayesian information criterion (BIC) score: 70410.2617
+
+Total tree length (sum of branch lengths): 23.6220
+Sum of internal branch lengths: 10.3520 (43.8235% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon '1qe0_A' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------1qe0_A
+|
++---------1adj_A
+|
+|                                                    +----SYP_ZYMMO
+|                                                +---| (100)
+|                                                |   +-----SYP_RICPR
+|                                             +--| (85)
+|                                             |  |     +--SYP_HAEIN
+|                                             |  |  +--| (100)
+|                                             |  |  |  +--SYP_ECOLI
+|                                             |  +--| (95)
+|                                             |     |     +--SYP_BUCAI
+|                                             |     +-----| (100)
+|                                             |           +--SYP_BUCAP
+|                                          +--| (58)
+|                                          |  |  +---------SYP_TREPA
+|                                          |  +--| (96)
+|                                          |     +----SYP_BACSU
+|                                       +--| (47)
+|                                       |  |        +----SYP_STRCO
+|                                       |  |  +-----| (100)
+|                                       |  |  |     +------SYP_MYCTU
+|                                       |  +--| (32)
+|                                       |     |  +-----------SYP_HELPJ
+|                                       |     +--| (38)
+|                                       |        +-------SYP_SYNY3
+|                                   +---| (94)
+|                                   |   |       +--SYP_CHLMU
+|                                   |   +-------| (100)
+|                                   |           +--SYP_CHLPN
+|                       +-----------| (100)
+|                       |           |       +-------SYPC_CANAL
+|                       |           +-------| (100)
+|                       |                   +---------SYPC_YEAST
++-----------------------| (100)
+                        |                        +--1ati_A
+                        |                    +---| (100)
+                        |                    |   +--SYG_DEIRA
+                        |                 +--| (45)
+                        |                 |  |  +--SYG_STRCO
+                        |                 |  +--| (100)
+                        |                 |     +---SYG_MYCTU
+                        |            +----| (100)
+                        |            |    |     +---SYG_STAAM
+                        |            |    |  +--| (95)
+                        |            |    |  |  |  +---SYG_UREPA
+                        |            |    |  |  +--| (100)
+                        |            |    |  |     |      +--SYG_MYCPN
+                        |            |    |  |     +------| (100)
+                        |            |    |  |            +--SYG_MYCGE
+                        |            |    +--| (57)
+                        |            |       +-----SYG_BORBU
+                        +------------| (100)
+                                     |           +-----SYG_PYRAB
+                                     |        +--| (24)
+                                     |        |  |  +----SYG_METJA
+                                     |        |  +--| (45)
+                                     |        |     +----SYG_METTH
+                                     |     +--| (45)
+                                     |     |  +----SYG_METKA
+                                     |  +--| (84)
+                                     |  |  +------SYG_ARCFU
+                                     +--| (92)
+                                        |       +-----SYG_YEAST
+                                        +-------| (100)
+                                                +---SYG_SCHPO
+
+Tree in newick format:
+
+(1qe0_A:0.5989951638,1adj_A:0.7108512154,(((((((SYP_ZYMMO:0.3907809420,SYP_RICPR:0.4637111575)100:0.3449634963,((SYP_HAEIN:0.1859873272,SYP_ECOLI:0.1254436379)100:0.1493584224,(SYP_BUCAI:0.2327567123,SYP_BUCAP:0.2245788059)100:0.4254153875)95:0.1273098459)85:0.1265003198,(SYP_TREPA:0.7271262222,SYP_BACSU:0.3656043323)96:0.1786846221)58:0.0793322951,((SYP_STRCO:0.3955670852,SYP_MYCTU:0.4954807321)100:0.4355498109,(SYP_HELPJ:0.8344702891,SYP_SYNY3:0.5532524935)38:0.0933743890)32:0.0880216428)47:0.1549714205,(SYP_CHLMU:0.2148909218,SYP_CHLPN:0.1746961689)100:0.5713014625)94:0.3075866968,(SYPC_CANAL:0.5843801114,SYPC_YEAST:0.7356524338)100:0.5551843704)100:0.8784101168,((((1ati_A:0.2320640314,SYG_DEIRA:0.2725765185)100:0.3342414646,(SYG_STRCO:0.1720433522,SYG_MYCTU:0.2865600662)100:0.2473821263)45:0.0689162308,((SYG_STAAM:0.3402944434,(SYG_UREPA:0.3292781842,(SYG_MYCPN:0.1867383543,SYG_MYCGE:0.1995939405)100:0.5085929133)100:0.2138166766)95:0.1458612315,SYG_BORBU:0.4517808510)57:0.0688738368)100:0.3965752238,((((SYG_PYRAB:0.4466607194,(SYG_METJA:0.3466103238,SYG_METTH:0.3740809167)45:0.0911750430)24:0.0552667442,SYG_METKA:0.4050803554)45:0.1335932802,SYG_ARCFU:0.5038074908)84:0.1115787955,(SYG_YEAST:0.4186918596,SYG_SCHPO:0.2899026551)100:0.5753754275)92:0.2701183328)100:0.9511892784)100:1.6634527920);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34982.501779
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------1qe0_A
+|
++---------1adj_A
+|
+|                                                    +----SYP_ZYMMO
+|                                                +---| (100)
+|                                                |   +-----SYP_RICPR
+|                                             +--| (85)
+|                                             |  |     +--SYP_HAEIN
+|                                             |  |  +--| (100)
+|                                             |  |  |  +--SYP_ECOLI
+|                                             |  +--| (95)
+|                                             |     |     +--SYP_BUCAI
+|                                             |     +-----| (100)
+|                                             |           +--SYP_BUCAP
+|                                          +--| (58)
+|                                          |  |  +---------SYP_TREPA
+|                                          |  +--| (96)
+|                                          |     +----SYP_BACSU
+|                                       +--| (47)
+|                                       |  |        +----SYP_STRCO
+|                                       |  |  +-----| (100)
+|                                       |  |  |     +------SYP_MYCTU
+|                                       |  +--| (32)
+|                                       |     |  +-----------SYP_HELPJ
+|                                       |     +--| (38)
+|                                       |        +-------SYP_SYNY3
+|                                   +---| (94)
+|                                   |   |       +--SYP_CHLMU
+|                                   |   +-------| (100)
+|                                   |           +--SYP_CHLPN
+|                       +-----------| (100)
+|                       |           |       +-------SYPC_CANAL
+|                       |           +-------| (100)
+|                       |                   +---------SYPC_YEAST
++-----------------------| (100)
+                        |                        +--1ati_A
+                        |                    +---| (100)
+                        |                    |   +--SYG_DEIRA
+                        |                 +--| (45)
+                        |                 |  |  +--SYG_STRCO
+                        |                 |  +--| (100)
+                        |                 |     +---SYG_MYCTU
+                        |            +----| (100)
+                        |            |    |     +---SYG_STAAM
+                        |            |    |  +--| (95)
+                        |            |    |  |  |  +---SYG_UREPA
+                        |            |    |  |  +--| (100)
+                        |            |    |  |     |      +--SYG_MYCPN
+                        |            |    |  |     +------| (100)
+                        |            |    |  |            +--SYG_MYCGE
+                        |            |    +--| (57)
+                        |            |       +-----SYG_BORBU
+                        +------------| (100)
+                                     |           +-----SYG_PYRAB
+                                     |        +--| (24)
+                                     |        |  |  +----SYG_METJA
+                                     |        |  +--| (45)
+                                     |        |     +----SYG_METTH
+                                     |     +--| (45)
+                                     |     |  +----SYG_METKA
+                                     |  +--| (84)
+                                     |  |  +------SYG_ARCFU
+                                     +--| (92)
+                                        |       +-----SYG_YEAST
+                                        +-------| (100)
+                                                +---SYG_SCHPO
+
+
+Consensus tree in newick format: 
+
+(1qe0_A:0.6013765137,1adj_A:0.7091420136,(((((((SYP_ZYMMO:0.3907625472,SYP_RICPR:0.4637241618)100:0.3449724339,((SYP_HAEIN:0.1859761727,SYP_ECOLI:0.1254518897)100:0.1493532488,(SYP_BUCAI:0.2327591376,SYP_BUCAP:0.2245776029)100:0.4254210269)95:0.1273095080)85:0.1265077701,(SYP_TREPA:0.7271118416,SYP_BACSU:0.3656201333)96:0.1786956909)58:0.0792768666,((SYP_STRCO:0.3955732863,SYP_MYCTU:0.4954745664)100:0.4355697699,(SYP_HELPJ:0.8344797518,SYP_SYNY3:0.5532501063)38:0.0933565095)32:0.0880371531)47:0.1551768445,(SYP_CHLMU:0.2148206126,SYP_CHLPN:0.1747436962)100:0.5712312567)94:0.3065412987,(SYPC_CANAL:0.5845014245,SYPC_YEAST:0.7355653311)100:0.5558122053)100:0.8792134986,((((1ati_A:0.2320614562,SYG_DEIRA:0.2725786550)100:0.3342448708,(SYG_STRCO:0.1720398626,SYG_MYCTU:0.2865625151)100:0.2473791228)45:0.0689149964,((SYG_STAAM:0.3402914374,(SYG_UREPA:0.3292790681,(SYG_MYCPN:0.1867354765,SYG_MYCGE:0.1995962510)100:0.5085924144)100:0.2138189566)95:0.1458599092,SYG_BORBU:0.4517808998)57:0.0688728070)100:0.3962853327,((((SYG_PYRAB:0.4466585998,(SYG_METJA:0.3466130878,SYG_METTH:0.3740776564)45:0.0911790615)24:0.0552668191,SYG_METKA:0.4050747257)45:0.1336011800,SYG_ARCFU:0.5037979625)84:0.1115879613,(SYG_YEAST:0.4186853244,SYG_SCHPO:0.2899078226)100:0.5753734135)92:0.2704360448)100:0.9508564953)100:1.6631080375);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /fs/classhomes/ghays/aries_trees/reference_results/BAliBASE/BB50001.treefile -m "LG" --length 944
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50001.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /fs/classhomes/ghays/aries_trees/reference_tree_inputs/BAliBASE/BB50001.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 21:29:09 2026
+Total CPU time used: 124.077541 seconds (0h:2m:4s)
+Total wall-clock time used: 125.4472739 seconds (0h:2m:5s)
+
