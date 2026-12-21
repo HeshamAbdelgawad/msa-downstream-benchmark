@@ -15,6 +15,13 @@ Run from inside the ARIES repo (it imports msa_tools / scoring), in the ARIES en
 
     # sanity check: feeding the references back in must give SP=TC=1.000
     python score_structural_msa.py --inputs ... --refs ... --selftest
+
+--drop-nonstandard (a sensitivity check, as msa_metrics.py --drop_nonstandard in foldmason_trees):
+residues other than the 20 standard amino acids (X, B, Z, ...) become gaps in both the reference
+and the prediction before scoring, for the full-length and the core-block scores alike, so no
+residue that ESMFold cannot model is scored. Columns are kept (columns with fewer than two
+residues never count), so core-block positions are unchanged. Use it with the repaired alignments
+(foldmason_trees work/<dataset>/alignments, --pred-suffix .fasta), which hold every input residue.
 """
 import argparse, csv, os, re, sys
 from collections import OrderedDict
@@ -24,6 +31,13 @@ from scoring import load_core_domain, project_to_domain
 from pr_metrics import sp_prf, tc_prf, assert_matches_aries
 
 GAPS = "-."
+STD = set("ACDEFGHIKLMNPQRSTVWY")
+
+
+def std_only(rows):
+    """Non-standard residues -> gaps (columns kept). Returns (rows, residues removed)."""
+    out = ["".join(c if (c in STD or c in GAPS) else "-" for c in r) for r in rows]
+    return out, sum(len(ungap(a)) - len(ungap(b)) for a, b in zip(rows, out))
 
 
 def read_fasta(path):
@@ -102,6 +116,8 @@ def main():
     ap.add_argument("--csv")
     ap.add_argument("--selftest", action="store_true", help="score the references against themselves")
     ap.add_argument("--lddt-dir", help="folder of saved msa2lddt output, adds an lddt column")
+    ap.add_argument("--drop-nonstandard", action="store_true",
+                    help="score standard residues only (X, B, Z, ... removed from reference and prediction)")
     ap.add_argument("--check-metrics", action="store_true",
                     help="assert our recall reproduces ARIES's SP/TC exactly, per family")
     args = ap.parse_args()
@@ -147,6 +163,9 @@ def main():
         if ref_indices:
             ref_ordered = [ref[ids[i]] for i in ref_indices]
             eval_rows = [pred_rows[i] for i in ref_indices]
+            if args.drop_nonstandard:          # same residues in both, so the same ones go
+                ref_ordered, row["dropped_residues"] = std_only(ref_ordered)
+                eval_rows, _ = std_only(eval_rows)
             try:
                 # sp/tc are ARIES's own numbers; sp == sp_recall by construction
                 row["sp"] = multiple_sp_score(ref_ordered, eval_rows, normalize=True)
@@ -169,6 +188,9 @@ def main():
             if loaded:
                 targets, domain_ref, idx_sets = loaded
                 proj = project_to_domain(pred_rows, idx_sets, targets)
+                if proj is not None and args.drop_nonstandard:
+                    domain_ref, _ = std_only(domain_ref)
+                    proj, _ = std_only(proj)
                 if proj is not None:
                     row["core_sp"] = multiple_sp_score(domain_ref, proj, normalize=True)
                     row["core_tc"] = multiple_tc_score(domain_ref, proj, normalize=True)
@@ -230,6 +252,10 @@ def main():
               f"{os.path.join(args.lddt_dir, lddt_unparsed[0] + '.txt')} — "
               f"check msa2lddt's actual output format and adjust read_lddt()")
 
+    if args.drop_nonstandard:
+        d = [r.get("dropped_residues", 0) for r in rows]
+        print(f"\nstandard residues only: dropped {sum(d)} non-standard residues in {sum(x > 0 for x in d)} families")
+
     if failures:
         print(f"\n{len(failures)} family/families not scored:")
         for fam, why in failures[:15]:
@@ -244,6 +270,8 @@ def main():
                 "tc_prec", "tc_rec", "tc_f1",
                 "core_sp_prec", "core_sp_rec", "core_sp_f1",
                 "core_tc_prec", "core_tc_rec", "core_tc_f1", "lddt"]
+        if args.drop_nonstandard:
+            keys.append("dropped_residues")
         with open(args.csv, "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=keys, extrasaction="ignore")
             w.writeheader()

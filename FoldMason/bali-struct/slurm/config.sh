@@ -8,6 +8,10 @@
 DATASET=${DATASET:-balibase}
 ARIES_DIR=${ARIES_DIR:-$HOME/ARIES}                       # your clone of Singh-Lab/ARIES
 QT2_INPUTS=${QT2_INPUTS:-$HOME/quantest2/input}           # QuanTest2 <case>.fa (not part of ARIES)
+QT2_REFS=${QT2_REFS:-$HOME/quantest2/ref}                 # QuanTest2 references (3 sequence IDs per case)
+# Fold only the first QT2_MAX_SEQS sequences of each case (0 = all 1,000). submit_all.sh writes them,
+# with the 3 references always among them, to <QT2_INPUTS>_first<N>; the run gets its own WORK folder.
+QT2_MAX_SEQS=${QT2_MAX_SEQS:-250}
 # WORK holds the ESMFold weights (8.4GB) and every output (~1GB). Network scratch if your
 # account has it (200GB, not backed up); otherwise, e.g. class accounts, the home folder.
 if [[ -z "${WORK:-}" ]]; then
@@ -54,11 +58,16 @@ export MODEL=${MODEL:-facebook/esmfold_v1}
 # the BAliBASE WORK folder (weights live here). Strip a dataset suffix first: the jobs source this
 # file again with WORK already set to <base>_homstrad (exported by submit_all.sh's environment),
 # which would otherwise give <base>_homstrad_homstrad and a second 8 GB copy of the weights.
-BASE_WORK=${WORK%_homstrad}; BASE_WORK=${BASE_WORK%_quantest2}
+BASE_WORK=${WORK%_homstrad}; BASE_WORK=${BASE_WORK%_quantest2*}
 case $DATASET in
   balibase)  INPUTS=$ARIES_DIR/datasets/BAliBASE/inputs ;;
   homstrad)  INPUTS=$ARIES_DIR/datasets/HOMSTRAD/inputs; WORK=${BASE_WORK}_homstrad ;;
-  quantest2) INPUTS=$QT2_INPUTS;                         WORK=${BASE_WORK}_quantest2 ;;
+  quantest2)
+    if (( QT2_MAX_SEQS > 0 )); then
+      INPUTS=${QT2_INPUTS}_first$QT2_MAX_SEQS; WORK=${BASE_WORK}_quantest2_first$QT2_MAX_SEQS
+    else
+      INPUTS=$QT2_INPUTS;                     WORK=${BASE_WORK}_quantest2
+    fi ;;
   *) echo "unknown DATASET=$DATASET (balibase, homstrad or quantest2)" >&2; return 1 2>/dev/null || exit 1 ;;
 esac
 REFS=$ARIES_DIR/datasets/BAliBASE/reference_outputs
@@ -69,8 +78,8 @@ LOGS=$WORK/logs
 # ~15 GB, more than a 30 GB home folder has free.
 QT2_THROTTLE=${QT2_THROTTLE:-4}       # GPU tasks at once (the class partition allows 4 GPUs)
 QT2_WORKERS=${QT2_WORKERS:-4}         # GPU tasks; task t takes families t, t+W, ... and resubmits itself
-QT2_TIME=${QT2_TIME:-08:00:00}        # per task: it starts a family only if the slowest so far still fits
-QT2_FAM_EST=${QT2_FAM_EST:-10800}     # seconds to allow a family until one has been timed
+QT2_TIME=${QT2_TIME:-08:00:00}        # per task: it starts a family only if twice the slowest so far still fits
+QT2_FAM_EST=${QT2_FAM_EST:-$(( QT2_MAX_SEQS > 0 ? 3600 : 10800 ))}   # seconds to allow a family until one has been timed
 
 # Home is only 30GB on Nexus, and HuggingFace defaults to ~/.cache — that fills
 # it up fast and then every job fails on a confusing write error. Keep the model

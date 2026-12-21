@@ -10,6 +10,7 @@
 #   DATASET=homstrad ./submit_all.sh        # HOMSTRAD (stages 1-4; score with foldmason_trees)
 #   DATASET=quantest2 ./submit_all.sh       # QuanTest2: plan, then QT2_WORKERS GPU tasks fold + align
 #   DATASET=quantest2 QT2_MAX_FAMS=1 ./submit_all.sh   # QuanTest2 test: one family per GPU task
+#   (QuanTest2 folds the first QT2_MAX_SEQS=250 sequences per case; QT2_MAX_SEQS=0 for all 1,000)
 #   DATASET=homstrad ./submit_all.sh foldmason [JOBID] # stage 4 alone (after JOBID, if given)
 set -euo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -23,6 +24,12 @@ echo "dataset=$DATASET partition=$PARTITION account=$ACCOUNT qos=${QOS:-<none>} 
 echo "inputs=$INPUTS"
 echo "work=$WORK"
 echo
+# QuanTest2 subset: the first QT2_MAX_SEQS sequences of each case (references always kept)
+if [[ $DATASET == quantest2 ]] && (( QT2_MAX_SEQS > 0 )); then
+  python3 "$SCRIPTS/subsample_fasta.py" --inputs "$QT2_INPUTS" --refs "$QT2_REFS" --ref_suffix .fa \
+      --n "$QT2_MAX_SEQS" --out "$INPUTS" || { echo "subsampling QuanTest2 failed" >&2; exit 1; }
+  echo
+fi
 [[ -d "$INPUTS" ]] || { echo "no input folder $INPUTS" >&2; exit 1; }
 NFAM=$(ls "$INPUTS" | grep -cE '\.(fasta|fa)$')
 # Array tasks each count toward the QoS limit on submitted jobs, so FoldMason and QuanTest2 run as a
@@ -54,6 +61,11 @@ case "${1:-all}" in
   all) ;;
   *) echo "usage: $0 [all|plan|test|foldmason [JOBID]]" >&2; exit 1 ;;
 esac
+
+# FoldMason is needed by every dataset (stage 4, or the QuanTest2 workers): check it before submitting
+if ! ( activate_env "$FOLDMASON_ENV" && command -v foldmason >/dev/null ); then
+  echo "foldmason not on PATH (FOLDMASON_ENV='${FOLDMASON_ENV:-}', ~/foldmason/bin, or your PATH): nothing submitted" >&2; exit 1
+fi
 
 # --- 1. plan + prefetch weights (CPU) ----------------------------------------
 j1=$(sbatch --parsable "${SB[@]}" -D "$LOGS" "$HERE/01_plan_prefetch.sbatch")
